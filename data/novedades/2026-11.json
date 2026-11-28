@@ -363,6 +363,371 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "eefa4993decd",
+  "url_hash": "eefa4993decd22e50c1299811ba7f5af5fd37d3c872a6a019c53a352c0bf2ef6",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/28/alquilo-un-auto-en-sus-vacaciones-en-brasil-lo-chocaron-y-tuvo-que-pagar-el-arreglo-demando-a-la-agencia-y-deberan-indemnizarlo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Plataforma de viajes condenada por no informar franquicia en alquiler de auto",
+  "titulo_original": "Alquiló un auto en sus vacaciones en Brasil, lo chocaron y tuvo que pagar el arreglo: demandó a la agencia y deberán indemnizarlo",
+  "bajada": "La Cámara confirmó la responsabilidad de una plataforma de intermediación turística por no detallar los alcances de la cobertura y la franquicia de un vehículo alquilado en el exterior, afectando los derechos del consumidor.",
+  "tipo": "Noticia",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara Segunda de Apelación en lo Civil y Comercial de La Plata, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara determinó que la plataforma de viajes integra la cadena de comercialización y debe responder por el incumplimiento del deber de información, al no haber detallado con precisión las condiciones de la cobertura parcial ni la existencia de una franquicia antes de la contratación. Asimismo, consideró procedente la restitución de los importes debitados, la indemnización por daño moral y redujo prudencialmente la multa civil.",
+  "puntos_clave": [
+   "Las plataformas intermediarias en la comercialización de servicios turísticos responden ante el consumidor por la falta de información clara sobre seguros y franquicias.",
+   "La mención genérica a una 'cobertura parcial' resulta insuficiente para cumplir con el deber de información en las relaciones de consumo.",
+   "La devolución de sumas indebidas en moneda extranjera debe respetar la moneda de origen o su equivalente en pesos al tipo de cambio oficial vendedor."
+  ],
+  "impacto_practico": "Es un precedente relevante para litigantes y operadores jurídicos en materia de derecho del consumidor y turismo, delimitando la responsabilidad solidaria de las plataformas intermediarias digitales y la exigencia de transparencia en contratos redactados en idiomas extranjeros.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "defensa del consumidor",
+   "deber de información",
+   "plataforma de viajes",
+   "franquicia",
+   "daño moral"
+  ],
+  "cita_sugerida": "Cámara Segunda de Apelación en lo Civil y Comercial de La Plata, Sala I, noviembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-28T05:12:51+00:00",
+  "ingresado": "2026-11-28T19:50:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9f32a15458ee",
+  "url_hash": "9f32a15458ee457f619a5cab7c351ce0ef84d905b3f4d7d9265682479f6979cb",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/28/una-adolescente-se-fracturo-en-una-clase-de-hockey-la-familia-gano-el-juicio-pero-la-camara-revirtio-el-fallo-y-rechazo-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocan condena a un municipio por lesión en clase de hockey en polideportivo",
+  "titulo_original": "Una adolescente se fracturó en una clase de hockey: la familia ganó el juicio, pero la Cámara revirtió el fallo y rechazó la demanda",
+  "bajada": "La Cámara de Apelación en lo Contencioso Administrativo de San Martín revocó una indemnización de $7,25 millones al determinar que un polideportivo municipal no constituye un establecimiento educativo y que la lesión ocurrió en una jugada propia del deporte.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara revocó la sentencia de primera instancia que había aplicado el régimen de responsabilidad objetiva de los establecimientos educativos (art. 1117 del Código Civil). El tribunal de alzada determinó que una clase recreativa de hockey en un polideportivo municipal no integra el sistema educativo formal. Por tratarse de un accidente deportivo, exigió la prueba de una deficiencia en las instalaciones, la organización o la supervisión, o bien una acción antirreglamentaria, extremos que no se acreditaron en autos.",
+  "puntos_clave": [
+   "Un polideportivo municipal y una clase recreativa de hockey no se equiparan a un establecimiento educativo formal a los fines de aplicar una responsabilidad agravada.",
+   "El riesgo propio de la práctica deportiva excluye la responsabilidad de los organizadores si no media una acción antirreglamentaria, intencional o imprudente, ni fallas en las instalaciones o supervisión.",
+   "No se acreditó que una supuesta demora en la atención médica posterior hubiera agravado las secuelas físicas constatadas en la pericia médica."
+  ],
+  "impacto_practico": "Útil para litigantes y asesores letrados de municipios y entidades deportivas, ya que delimita el alcance de la responsabilidad civil en actividades recreativas extracurriculares, diferenciándola del régimen estricto aplicable a los establecimientos educativos formales.",
+  "normas_citadas": [
+   "art. 1117 del Código Civil"
+  ],
+  "etiquetas": [
+   "responsabilidad civil",
+   "accidente deportivo",
+   "polideportivo municipal",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de San Martín, Provincia de Buenos Aires, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-28T05:12:03+00:00",
+  "ingresado": "2026-11-28T19:51:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0b192fd34bd8",
+  "url_hash": "0b192fd34bd82c73733e375adf37b895aca6df69bcb306c2b03bea3abc980d61",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/28/secuestraron-su-auto-fueron-a-retirarlo-y-habia-desaparecido-la-justicia-confirmo-la-condena-contra-la-municipalidad/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman condena a municipio por la desaparición de un auto secuestrado en un control",
+  "titulo_original": "Secuestraron su auto, fueron a retirarlo y había desaparecido: la Justicia confirmó la condena contra la municipalidad",
+  "bajada": "La Cámara de Apelación confirmó la sentencia que obliga a una municipalidad a indemnizar a la propietaria de un vehículo retenido que desapareció del predio de custodia.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara confirmó la condena al municipio por la desaparición de un automóvil secuestrado en un operativo de tránsito, al determinar que la comuna tiene el deber de custodia y conservación de los bienes retenidos por sus inspectores, sin poder desligarse de su responsabilidad atribuyéndola a otra fuerza estatal.",
+  "puntos_clave": [
+   "El Estado tiene la obligación de conservar y restituir en las mismas condiciones los bienes que secuestra de forma compulsiva.",
+   "La intervención municipal en el operativo y en la asignación del predio impide desligarse de la responsabilidad por la pérdida del rodado.",
+   "Se desestimó el argumento comunal sobre la supuesta falta de legitimación pasiva y la exclusividad de guarda policial."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos en demandas por responsabilidad patrimonial del Estado derivadas de la pérdida, deterioro o indebida disposición de vehículos secuestrados en operativos de tránsito.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad del estado",
+   "secuestro vehicular",
+   "daños y perjuicios",
+   "contencioso administrativo"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de Mar del Plata",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-28T05:11:33+00:00",
+  "ingresado": "2026-11-28T19:51:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d82e7aa19c02",
+  "url_hash": "d82e7aa19c024383cbb7ff73b249b488dce829ef63b4277b9d29d4727462d276",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/28/caso-afa-las-cajas-con-las-pruebas-de-la-mansion-de-pilar-ya-estan-en-comodoro-py/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Avanza en Comodoro Py la causa contra Claudio Tapia por lavado y enriquecimiento",
+  "titulo_original": "Caso AFA: las cajas con las pruebas de la mansión de Pilar ya están en Comodoro Py",
+  "bajada": "Las cajas con pruebas sobre la mansión de Pilar llegaron al juzgado federal de Daniel Rafecas, mientras avanzan medidas de prueba solicitadas por la fiscalía en paralelo con la investigación por enriquecimiento ilícito.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal N° 3",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Las causas penales contra el presidente de la AFA, Claudio Tapia, y el tesorero Pablo Toviggino por presunto lavado de activos y enriquecimiento ilícito se concentraron en los tribunales de Comodoro Py, donde los magistrados y fiscales analizan la documentación secuestrada y avanzan sobre operaciones inmobiliarias y financieras vinculadas a los imputados.",
+  "puntos_clave": [
+   "La documentación física de la causa por presunto lavado de activos y desvío de fondos fue remitida al juzgado federal 3 a cargo de Daniel Rafecas.",
+   "En paralelo, el fiscal Gerardo Pollicita impulsa medidas de prueba en la investigación por enriquecimiento ilícito que tramita en el juzgado de Ariel Lijo.",
+   "La fiscalía solicitó informes sobre nueve inmuebles y múltiples operaciones bancarias para esclarecer el origen y destino de fondos y transferencias en dólares."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el estado procesal y la radicación de las actuaciones por presunto lavado y enriquecimiento ilícito que involucran a la cúpula de la AFA, así como las líneas de investigación sobre operaciones inmobiliarias.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de activos",
+   "enriquecimiento ilícito",
+   "comodoro py",
+   "afa"
+  ],
+  "cita_sugerida": "Infobae Judiciales, 28 de noviembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-28T05:10:20+00:00",
+  "ingresado": "2026-11-28T19:52:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bde73dc0358c",
+  "url_hash": "bde73dc0358c57eb95784b8101a9eb8592347753928f8e045cefaca20ee400ce",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/28/corrupcion-en-la-afa-allanaron-una-segunda-casaquinta-de-los-presuntos-testaferros-de-dirigentes-de-la-afa/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Allanaron una segunda casaquinta atribuida a presuntos testaferros de dirigentes de la AFA",
+  "titulo_original": "Corrupción en la AFA: allanaron una segunda casaquinta de los presuntos testaferros de las autoridades",
+  "bajada": "El juez federal Daniel Rafecas ordenó el allanamiento de una propiedad en Pilar vinculada a la investigación por presunto lavado de dinero que involucra a la AFA.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal a cargo de Daniel Rafecas",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En el marco de una causa por presunto lavado de dinero vinculado a fondos de la Asociación del Fútbol Argentino, el juez federal Daniel Rafecas dispuso el allanamiento de una finca en Pilar titularizada por la firma Real Central SRL, vinculada a los imputados Luciano Pantano y Ana Conte, ante indicios de nuevas construcciones y movimientos en el lugar.",
+  "puntos_clave": [
+   "Se ordenó el allanamiento de una finca en La Lonja, Pilar, vinculada a los presuntos testaferros investigados.",
+   "La medida fue dispuesta por el juez federal Daniel Rafecas a raíz de una presentación de legisladores porteños.",
+   "La investigación apunta a un presunto esquema de lavado de dinero con fondos desviados de la AFA."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores seguir el avance de las medidas probatorias, medidas de resguardo patrimonial y diligencias de rigor en causas por lavado de activos de trascendencia institucional.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de dinero",
+   "allanamiento",
+   "afa",
+   "justicia federal"
+  ],
+  "cita_sugerida": "Juzgado Federal a cargo de Daniel Rafecas, causa s/ corrupción en la AFA, noviembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-28T05:02:12+00:00",
+  "ingresado": "2026-11-28T19:52:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e93617e63e75",
+  "url_hash": "e93617e63e756b9fc4f3fdb212dc7b411aa6256675dc3ac2d5c7cd6e17cdd26c",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/legislacion/92187-ciberdelito-sin-fronteras-unidad-247-pasa-orbita-politica-criminal",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reubicación de la Unidad 24/7 de Delitos Informáticos en Política Criminal",
+  "titulo_original": "Ciberdelito sin fronteras: la Unidad 24/7 pasa a la órbita de Política Criminal",
+  "bajada": "La Resolución N° 549/2026 reubica la Unidad 24/7 de Delitos Informáticos y Evidencia Digital bajo la órbita de la Subsecretaría de Política Criminal.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Justicia",
+  "caratula": "",
+  "identificador_legal": "Resolución N° 549/2026",
+  "id_legal_norm": "RESOLUCION 549/2026",
+  "holding": "Se dispuso el traslado funcional de la Unidad 24/7 de Delitos Informáticos y Evidencia Digital desde la Dirección Nacional de Asuntos Internacionales hacia la Subsecretaría de Política Criminal del Ministerio de Justicia, manteniendo su coordinación con la Cancillería en el marco del Convenio de Budapest.",
+  "puntos_clave": [
+   "La Unidad 24/7 de Delitos Informáticos pasa a depender de la Subsecretaría de Política Criminal.",
+   "Se sustituyen los artículos 2, 5 y 6 de la Resolución N° 1291/2019.",
+   "La Cancillería conserva el carácter de autoridad central para la asistencia mutua."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y fiscales identificar la nueva dependencia administrativa de la unidad de contacto nacional para la evidencia digital transnacional.",
+  "normas_citadas": [
+   "Resolución N° 549/2026",
+   "Convenio de Budapest",
+   "Ley 27.411",
+   "Resolución N° 483/2026",
+   "Resolución N° 1291/2019"
+  ],
+  "etiquetas": [
+   "ciberdelito",
+   "evidencia digital",
+   "politica criminal",
+   "convenio de budapest"
+  ],
+  "cita_sugerida": "Ministerio de Justicia, Resolución N° 549/2026, 05/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4082.pdf"
+  },
+  "fecha": "2026-11-27T23:53:53+00:00",
+  "ingresado": "2026-11-28T19:46:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c57112454874",
+  "url_hash": "c57112454874163cfe817ce130ba456166fbb7ce638e7f6e7066c1fdba5a1ec8",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92186-duda-no-puede-ser-pura-subjetividad-suprema-corte-bonaerense-revoca-absolucion-caso",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Suprema Corte bonaerense revoca absolución en caso de abuso sexual infantil",
+  "titulo_original": "Una duda que no puede ser pura subjetividad: la Suprema Corte bonaerense revoca la absolución en un caso de abuso sexual infantil y advierte sobre la multiplicidad de revisiones ginecológicas a niñas",
+  "bajada": "La SCBA revocó por arbitrariedad la absolución dictada por Casación a favor de un padre y un tío condenados por abuso sexual infantil.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de Buenos Aires",
+  "caratula": "D’GREGORIO, María Laura E. -Fiscal Adjunta interinamente a cargo de la Fiscalía de Casación- s/ Recurso extraordinario de inaplicabilidad de ley, en causa n° 123.673 del Tribunal de Casación Penal, Sala III, seguida a A., A. R. y A., L. E.” (P. 142.",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Suprema Corte de Justicia de Buenos Aires dejó sin efecto la absolución dictada por la Sala III del Tribunal de Casación Penal al considerar arbitraria la valoración probatoria, advirtiendo sobre la improcedencia de reingresar prueba del fuero de familia y la exigencia de evitar la subjetividad en la duda.",
+  "puntos_clave": [
+   "Se hizo lugar al recurso extraordinario de inaplicabilidad de ley interpuesto por la fiscalía.",
+   "Se cuestionó el reingreso impropio de prueba del fuero de familia y testigos desistidos en la etapa revisora.",
+   "Se advirtió sobre la exigencia de que la duda en casos de abuso sexual infantil no se funde en una mera subjetividad."
+  ],
+  "impacto_practico": "Establece un precedente relevante sobre los límites de la revisión en Casación respecto a la valoración de la prueba y la prohibición de introducir elementos probatorios desistidos o ajenos al debate original.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "abuso sexual infantil",
+   "arbitrariedad",
+   "recurso de inaplicabilidad de ley",
+   "prueba"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de Buenos Aires, D’GREGORIO, María Laura E. s/ Recurso extraordinario de inaplicabilidad de ley, causa n° 123.673",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4087.pdf"
+  },
+  "fecha": "2026-11-27T23:48:42+00:00",
+  "ingresado": "2026-11-28T19:46:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "2408321b9684",
   "url_hash": "2408321b96842f2c0cedd4b1abfe72890ae4755256b18c1fd58520d9d0d1324f",
   "fuente": "mpf",
@@ -413,6 +778,60 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "5ba8ce38812c",
+  "url_hash": "5ba8ce38812cc1d231f849237d7a600a434f9d39b50d4660a454a5db795b8f1d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/sistema-acusatorio-casacion-reorganizo-la-justicia-federal-de-entre-rios-ante-la-entrada-en-vigencia-del-nuevo-codigo-procesal-penal/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación reorganizó la Justicia federal de Entre Ríos por el sistema acusatorio",
+  "titulo_original": "Sistema acusatorio: Casación reorganizó la Justicia federal de Entre Ríos ante la entrada en vigencia del nuevo Código Procesal Penal",
+  "bajada": "La Cámara Federal de Casación Penal dispuso la creación de tres colegios de jueces en Entre Ríos ante la entrada en vigencia del Código Procesal Penal Federal.",
+  "tipo": "Acordada",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "Acordada 5/2026",
+  "id_legal_norm": "ACORDADA 5/2026",
+  "holding": "La Cámara Federal de Casación Penal dictó la Acordada 5/2026 para reorganizar la Justicia federal de Entre Ríos mediante la conformación de tres colegios de jueces (Revisión, Juicio y Ejecución, y Garantías), con el fin de instrumentar el sistema acusatorio previsto por el nuevo Código Procesal Penal Federal a partir del 30 de noviembre.",
+  "puntos_clave": [
+   "Se constituyeron tres colegios de jueces: Revisión, Juicio y Ejecución, y Garantías.",
+   "La medida se instrumentó mediante la Acordada 5/2026 ante la vigencia del sistema acusatorio.",
+   "Se implementaron oficinas judiciales autónomas para asumir las tareas administrativas y de gestión."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores judiciales conocer la nueva estructura organizativa y de gestión de audiencias en la jurisdicción federal de Entre Ríos bajo el sistema acusatorio.",
+  "normas_citadas": [
+   "Acordada 5/2026",
+   "Ley 27.146",
+   "Resolución 417/2026"
+  ],
+  "etiquetas": [
+   "sistema acusatorio",
+   "entre rios",
+   "camara federal de casacion penal",
+   "codigo procesal penal federal"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Acordada 5/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T21:06:44+00:00",
+  "ingresado": "2026-11-28T19:53:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "05fe6b377bf0",
   "url_hash": "05fe6b377bf0242d606b451ff6266ed8bcdf70268fcfa13468eb5f42e7ce72c3",
   "fuente": "mpf",
@@ -453,14 +872,23 @@
   "oficial": {},
   "fecha": "2026-11-27T20:59:22+00:00",
   "ingresado": "2026-11-28T08:53:22+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/27/la-justicia-entrego-al-gobernador-vidal-la-administracion-de-dos-estancias-de-lazaro-baez-en-santa-cruz/",
+    "titulo": "La Justicia entregó al gobernador Vidal la administración de dos estancias de Lázaro Báez en Santa Cruz",
+    "fecha": "2026-11-27T17:56:56+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-11-28T19:54:20+00:00"
  },
  {
   "id": "59027b3d34a4",
@@ -511,6 +939,56 @@
    "avisos": [
     "caratula descartado: no figura en la fuente"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ea4f38c1d41b",
+  "url_hash": "ea4f38c1d41b40b8723d3518facdc8a49d8a9270a6f71b02cf8edf69dc8b4977",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/el-ex-intendente-de-pilar-nicolas-ducote-intento-sin-exito-frenar-la-televisacion-del-juicio-en-su-contra/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación confirmó la televisación del juicio oral contra el ex intendente Nicolás Ducoté",
+  "titulo_original": "El ex intendente de Pilar Nicolás Ducoté intentó sin éxito frenar la televisación del juicio en su contra",
+  "bajada": "La Cámara Federal de Casación rechazó un planteo de la defensa para frenar la transmisión de las audiencias a través del canal de YouTube del Poder Judicial.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación ratificó que la decisión de televisar un debate oral pertenece a las facultades de organización del tribunal a cargo y no constituye una sentencia definitiva ni equiparable, por lo que resulta inalcanzable a través de la vía de queja en esa instancia.",
+  "puntos_clave": [
+   "La Sala I de Casación rechazó la queja de la defensa contra la televisación del juicio oral.",
+   "Se determinó que la organización del debate y la publicidad de los actos procesales son resorte del tribunal de juicio.",
+   "El proceso investiga supuestas irregularidades en el manejo de fondos nacionales para obras y microcréditos en Pilar."
+  ],
+  "impacto_practico": "Confirma el criterio de que las decisiones sobre la modalidad de transmisión y publicidad de los debates orales son discrecionales del tribunal de origen y no habilitan la revisión inmediata en Casación por no tratarse de sentencias definitivas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "juicio oral",
+   "televisación",
+   "casación",
+   "malversación de caudales públicos"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala I, noviembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T19:52:34+00:00",
+  "ingresado": "2026-11-28T19:53:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -627,6 +1105,109 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "f1a35b0767fd",
+  "url_hash": "f1a35b0767fd40bd8e40947e1fb14c551e16dea215ccecbafcfe14151458a2cb",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104980-a-prevenir-el-fuego",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Autorizan trabajos de prevención de incendios en inmueble sujeto a cautelar",
+  "titulo_original": "A prevenir el fuego",
+  "bajada": "El Juzgado Civil de Bariloche permitió la ejecución urgente de labores de mitigación de riesgo de incendios forestales en un predio en litigio, manteniendo vigentes las restricciones cautelares sobre el mismo.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Unidad Jurisdiccional Civil Nº 5 de San Carlos de Bariloche",
+  "caratula": "OLYMPUS S.A. C/ LOBO, HECTOR ANTONIO S/ REIVINDICACIÓN",
+  "identificador_legal": "BA-02809-C-2023",
+  "id_legal_norm": "BA-02809-C-2023",
+  "holding": "El tribunal resolvió autorizar una excepción limitada a la medida cautelar que pesa sobre el inmueble para realizar trabajos urgentes de prevención de incendios forestales, avalado por un informe técnico de riesgo crítico emitido por el SPLIF, ponderando la protección de la vida y la seguridad por sobre los efectos de la medida precautoria, sin habilitar la comercialización de la madera resultante.",
+  "puntos_clave": [
+   "Se autorizaron trabajos urgentes de prevención de incendios en un inmueble en disputa judicial ante el riesgo crítico advertido por el SPLIF.",
+   "La medida se dictó como una excepción limitada sin levantar la medida cautelar de prohibición que rige sobre el predio desde 2023.",
+   "Se prohibió expresamente la comercialización de la madera resultante solicitada por los ocupantes para afrontar los costos de las tareas."
+  ],
+  "impacto_practico": "Permite a los litigantes y poseedores de inmuebles bajo medidas cautelares gestionar excepciones de carácter urgente avaladas por organismos técnicos para mitigación de riesgos ambientales y de seguridad.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "medida cautelar",
+   "incendios forestales",
+   "reivindicación",
+   "prevención"
+  ],
+  "cita_sugerida": "Unidad Jurisdiccional Civil Nº 5 de San Carlos de Bariloche, OLYMPUS S.A. C/ LOBO, HECTOR ANTONIO S/ REIVINDICACIÓN, 10/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063335-original.pdf"
+  },
+  "fecha": "2026-11-27T15:59:01+00:00",
+  "ingresado": "2026-11-28T19:47:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "df23bd439ffb",
+  "url_hash": "df23bd439ffbef90479d30f7aaf55502bbc724189a07efec375e94f5328b71ec",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104979-se-viene-el-registro-nacional-de-deudores",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Creación del Registro Nacional Único de Alimentantes Morosos",
+  "titulo_original": "Se viene el registro nacional de deudores",
+  "bajada": "El Senado aprobó por unanimidad un proyecto de ley para crear el ReNUAM, una base de datos federal que centraliza la información de deudores alimentarios de todo el país.",
+  "tipo": "Norma",
+  "materia": "Familia",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Senado de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Senado de la Nación dio media sanción a un proyecto de ley que crea el Registro Nacional Único de Alimentantes Morosos (ReNUAM) para centralizar la información sobre incumplidores de obligaciones alimentarias provenientes de las jurisdicciones adheridas, estableciendo además restricciones de ingreso a espectáculos públicos y juegos de azar para los inscriptos sin alterar las competencias procesales locales.",
+  "puntos_clave": [
+   "Creación del Registro Nacional Único de Alimentantes Morosos (ReNUAM) con base de datos digital, unificada y de acceso público y gratuito.",
+   "Prohibición de ingreso y permanencia de los inscriptos en establecimientos de juegos de azar y en eventos musicales, artísticos, deportivos y de entretenimiento con entrada paga.",
+   "El registro centraliza los datos comunicados por las provincias y CABA sin modificar los requisitos de inscripción ni las competencias procesales locales."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y jurisdicciones contar con una herramienta federal unificada para evitar que los deudores alimentarios eludan sus obligaciones mediante el cambio de jurisdicción.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "alimentos",
+   "deudor alimentario",
+   "registro nacional",
+   "cuota alimentaria",
+   "senado"
+  ],
+  "cita_sugerida": "Senado de la Nación, proyecto de ley de creación del Registro Nacional Único de Alimentantes Morosos, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T15:52:40+00:00",
+  "ingresado": "2026-11-28T19:48:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9f6e8190ef6d",
   "url_hash": "9f6e8190ef6d5f205bf46a201ea5ed66cb4012df6f8e44cc0d4125f4ad049441",
   "fuente": "mpf",
@@ -681,6 +1262,119 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "f44c434549d4",
+  "url_hash": "f44c434549d4942001e90f1e5975d1d9dc8dc6c397876b76e41025530d3ab568",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/juicio-hotesur-los-sauces-las-acusaciones-contra-cfk-por-el-manejo-de-sus-hoteles/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio Hotesur-Los Sauces: avanza el debate oral y leerán las acusaciones",
+  "titulo_original": "Juicio Hotesur-Los Sauces: las acusaciones por los hoteles de los Kirchner se leerán desde el lunes",
+  "bajada": "El Tribunal Oral Federal 5 concluyó la lectura de la elevación a juicio de Los Sauces y programó para el lunes el inicio de la lectura de las acusaciones por Hotesur.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 5",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal 5 reanudó el debate oral acumulado de las causas Hotesur y Los Sauces, concluyendo la lectura del requerimiento de elevación a juicio respecto a Los Sauces y fijando la lectura de la acusación fiscal y de la querella para el tramo Hotesur, disponiendo además la dispensa de concurrencia para aquellos imputados que no se encuentran acusados en este último tramo.",
+  "puntos_clave": [
+   "El Tribunal Oral Federal 5 fijó para el próximo lunes el inicio de la lectura de las acusaciones de la fiscalía y la querella en el tramo Hotesur.",
+   "Se investiga una presunta maniobra de lavado de activos mediante la actividad hotelera con fondos vinculados a la adjudicación irregular de obra pública vial.",
+   "El tribunal resolvió dispensar de concurrir a la lectura de la acusación de Hotesur a aquellos defensores cuyos clientes no están imputados en dicha causa."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores conocer el avance del debate oral y las pautas procesales dispuestas sobre la concurrencia de las partes según los tramos de la acusación.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "hotesur",
+   "los sauces",
+   "lavado de activos",
+   "juicio oral",
+   "tribunal oral federal 5"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 5, causa Hotesur-Los Sauces, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T15:17:55+00:00",
+  "ingresado": "2026-11-28T19:54:28+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/10/23/hotesur-y-los-sauces-comenzo-el-juicio-oral-a-cristina-y-maximo-kirchner/",
+    "titulo": "Hotesur y Los Sauces: según la acusación, Cristina Kirchner “diseñó, ejecutó y dirigió” un esquema para reciclar fondos “ilícitos”",
+    "fecha": "2026-11-27T14:15:16+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-11-28T19:56:04+00:00"
+ },
+ {
+  "id": "072cf2e63697",
+  "url_hash": "072cf2e63697f75e038c6db4409897c759f90dc9e1d71fc818333cbae416c997",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/me-arrepiento-de-lo-que-hice-la-declaracion-de-la-mujer-acusada-de-matar-a-su-expareja-en-salta/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Investigan homicidio de expareja en Salta: defensa pide legítima defensa por violencia de género",
+  "titulo_original": "“Me arrepiento de lo que hice”: la declaración de la mujer acusada de matar a su expareja en Salta",
+  "bajada": "Una mujer imputada por homicidio calificado cumple prisión domiciliaria mientras su defensa solicita el cambio de calificación legal, alegando un contexto de violencia de género tras años de agresiones.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Salta",
+  "tribunal": "Justicia de Salta",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La defensa de la imputada por homicidio calificado solicita que el hecho sea encuadrado como legítima defensa en un contexto de violencia de género continuada, cuestionando la falta de respuestas previas de las autoridades judiciales frente a las denuncias presentadas.",
+  "puntos_clave": [
+   "Romina Balverdi se encuentra imputada por homicidio calificado y cumple prisión domiciliaria.",
+   "La defensa solicita que el caso se encuadre en legítima defensa en un contexto de violencia de género de larga data.",
+   "Se promovió un pedido de jury de enjuiciamiento contra funcionarias judiciales por presunta falta de respuesta ante denuncias previas."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar la relevancia probatoria de los antecedentes de violencia de género y la figura de legítima defensa en contextos de vulnerabilidad.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "homicidio calificado",
+   "violencia de género",
+   "legítima defensa",
+   "prisión domiciliaria",
+   "salta"
+  ],
+  "cita_sugerida": "Infobae Judiciales, “Me arrepiento de lo que hice”: la declaración de la mujer acusada de matar a su expareja en Salta, 27 de noviembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T15:17:04+00:00",
+  "ingresado": "2026-11-28T19:54:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "74436252b4c4",
   "url_hash": "74436252b4c43050baafa3f0d17ff9981cfcc8cf30f173898fa3f852d3ca086e",
   "fuente": "palabras_derecho",
@@ -725,14 +1419,23 @@
   "oficial": {},
   "fecha": "2026-11-27T15:00:00+00:00",
   "ingresado": "2026-11-27T18:37:33+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-104982-firmes-contra-la-ludopatia",
+    "titulo": "Firmes contra la ludopatía",
+    "fecha": "2026-11-27T16:58:28+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-11-28T19:47:26+00:00"
  },
  {
   "id": "15b773a63177",
@@ -777,6 +1480,108 @@
   "oficial": {},
   "fecha": "2026-11-27T15:00:00+00:00",
   "ingresado": "2026-11-27T18:38:04+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5f11445a19f8",
+  "url_hash": "5f11445a19f8cba6e405bfb7511ef70d0a2f4ec879dbe7b93cde9e0f46b0cfd3",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/enriquecimiento-ilicito-investigan-una-millonaria-transferencia-de-la-afa-a-claudio-chiqui-tapia/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Investigan transferencia millonaria de la AFA a Claudio 'Chiqui' Tapia por enriquecimiento ilícito",
+  "titulo_original": "Enriquecimiento ilícito: investigan una millonaria transferencia de la AFA a Claudio \"Chiqui\" Tapia",
+  "bajada": "La fiscalía federal solicitó nuevas medidas de prueba para esclarecer una transferencia de 260 millones de pesos y otros movimientos financieros vinculados al presidente de la AFA en una causa por supuesto enriquecimiento ilícito.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal en lo Criminal y Correccional",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En el marco de una investigación por presunto enriquecimiento ilícito contra Claudio Tapia en su rol de funcionario del CEAMSE, la fiscalía requirió al juez medidas de prueba para determinar el origen y justificación de una transferencia por 260 millones de pesos desde cuentas de la AFA, así como diversas operaciones en efectivo y gastos con tarjetas corporativas.",
+  "puntos_clave": [
+   "La fiscalía solicitó informes a la AFA sobre una transferencia de $260 millones efectuada en junio de 2023 hacia una cuenta vinculada a Claudio Tapia.",
+   "Se investigan además operaciones en efectivo por USD 620.000, extracciones, consumos con tarjetas corporativas y el pago de vuelos privados.",
+   "La causa se originó por una denuncia vinculada al incremento patrimonial del imputado durante su desempeño como funcionario en el CEAMSE."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el avance de la instrucción penal preparatoria y las medidas probatorias ordenadas en causas por delitos de corrupción y enriquecimiento ilícito.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "enriquecimiento ilícito",
+   "afa",
+   "claudio tapia",
+   "comodoro py",
+   "ceamse"
+  ],
+  "cita_sugerida": "Infobae Judiciales, 'Enriquecimiento ilícito: investigan una millonaria transferencia de la AFA a Claudio \"Chiqui\" Tapia', 27 de noviembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T14:25:28+00:00",
+  "ingresado": "2026-11-28T19:55:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0ffde8c8026e",
+  "url_hash": "0ffde8c8026ef07d5bd71e7394d8792ce71fdde4548bb94dd2ffab99aab1876a",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104978-el-traspaso-se-lleva-otro-fuero",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aprobación del traspaso de competencias penales y de menores al Poder Judicial porteño",
+  "titulo_original": "El traspaso se lleva otro fuero",
+  "bajada": "La Cámara de Diputados aprobó los convenios para transferir la Justicia de Menores y nuevas competencias penales a la Ciudad Autónoma de Buenos Aires, generando cuestionamientos por la falta de garantías laborales para el personal.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Diputados de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara de Diputados aprobó la transferencia de la Justicia Nacional de Menores y la cuarta transferencia progresiva de competencias penales al Poder Judicial porteño, estableciendo que la Ciudad investigará delitos no federales de adolescentes desde los 14 años y nuevas materias penales, aunque la medida generó fuertes observaciones legislativas sobre la estabilidad y derechos laborales de unos 400 trabajadores afectados.",
+  "puntos_clave": [
+   "Se aprobó el traspaso de la materia criminal y correccional de menores al ámbito de la Ciudad Autónoma de Buenos Aires.",
+   "La justicia porteña asumirá la investigación de delitos no federales cometidos por adolescentes de 14 a 18 años y delitos conexos con adultos.",
+   "Se aprobó la cuarta transferencia progresiva de competencias penales, incorporando delitos contra el honor, integridad sexual, libertad, transporte, comunicaciones y otros."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y litigantes conocer la modificación en la distribución de competencias entre la justicia nacional y la de la Ciudad Autónoma de Buenos Aires en materia penal y de menores, advirtiendo sobre las discusiones en torno a la situación del personal judicial.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "traspaso",
+   "justicia penal",
+   "menores",
+   "competencia",
+   "caba"
+  ],
+  "cita_sugerida": "Cámara de Diputados de la Nación, aprobación de traspaso de fuero penal y menores a la CABA, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T11:14:43+00:00",
+  "ingresado": "2026-11-28T19:48:35+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -1922,6 +2727,344 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "cdf0a64a710c",
+  "url_hash": "cdf0a64a710c62cc0d1a1a6e83d3f58405d16bbdf221a499d237c1594c0cb0ed",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104977-sin-senal-para-la-exencion",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Federal de Paraná confirma validez de tasas municipales a Telefónica",
+  "titulo_original": "Sin señal para la exención",
+  "bajada": "La Cámara Federal de Paraná rechazó la apelación de Telefónica Móviles Argentina S.A. y ratificó la exigibilidad de la Tasa por Inspección Sanitaria, Higiene, Profilaxis y Seguridad (TISHPS) y del Fondo Municipal de Promoción.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Paraná",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La jurisdicción federal en materia de telecomunicaciones es compatible con el ejercicio del poder de policía y la potestad fiscal de los municipios, siempre que se acredite la puesta a disposición del servicio y el municipio actúe dentro de sus competencias locales sin interferir en la política nacional.",
+  "puntos_clave": [
+   "La competencia federal en telecomunicaciones no excluye automáticamente el poder de policía ni la potestad tributaria municipal sobre locales comerciales.",
+   "El municipio acreditó el despliegue de su actividad mediante expedientes administrativos de habilitación y la normativa local vigente.",
+   "La invocación del art. 39 de la Ley 19.798 resulta inaplicable para eximir de tributos locales que no corresponden al derecho de ocupación de la vía pública."
+  ],
+  "impacto_practico": "Permite a los municipios exigir tasas retributivas a empresas de telecomunicaciones por establecimientos locales, delimitando el alcance de la potestad tributaria local frente a la jurisdicción federal.",
+  "normas_citadas": [
+   "arts. 16, 17, 28, 31, 33, 75 incs. 13, 18, 32; 126 de la CN",
+   "Ley 19.798",
+   "Ley 27.078",
+   "DNU 690/2020"
+  ],
+  "etiquetas": [
+   "tasas municipales",
+   "telecomunicaciones",
+   "poder de policia",
+   "tishps",
+   "jurisdiccion federal"
+  ],
+  "cita_sugerida": "Cámara Federal de Paraná, \"Telefónica Móviles Argentina S.A. c/ EN-ENACOM y otro s/ contencioso administrativo\", 17/11/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063332-original.pdf"
+  },
+  "fecha": "2026-11-27T08:44:21+00:00",
+  "ingresado": "2026-11-28T19:49:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente",
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4aeb69a370e1",
+  "url_hash": "4aeb69a370e1ae99e1280ccb0afb8203cdb2fd4bb94c1914e0ffb841c3093676",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104975-tropezar-con-la-misma-piedra",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Estafa telefónica: revocan multa a banco y billetera por culpa grave del usuario",
+  "titulo_original": "Tropezar con la misma piedra",
+  "bajada": "La Cámara Civil de Santa Rosa dejó sin efecto una multa aplicada a un banco y a Mercado Libre tras determinar que la estafa ocurrió por la negligencia exclusiva del usuario, quien ya había protagonizado un episodio similar.",
+  "tipo": "Fallo",
+  "materia": "Derechos Humanos",
+  "instancia": "Cámara",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Sala III de la Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa",
+  "caratula": "\"MERCADO PAGO de MERCADO LIBRE y Otro (Ley 24.240 de Defensa del Consumidor) S/ Recurso Directo\"",
+  "identificador_legal": "25260r.C.A.",
+  "id_legal_norm": "25260R.C.A",
+  "holding": "Se deja sin efecto la multa administrativa impuesta a las entidades financieras y de pago al acreditarse que el perjuicio se originó exclusivamente por la conducta negligente del consumidor, quien siguió instrucciones de terceros para realizar transferencias y solicitar créditos utilizando sus propias credenciales, configurándose una eximente de responsabilidad por culpa grave de la víctima.",
+  "puntos_clave": [
+   "La responsabilidad objetiva y el deber de seguridad de los proveedores no constituyen una obligación de indemnidad absoluta ante el obrar incauto del usuario.",
+   "La culpa grave y reiterada de la víctima opera como eximente de responsabilidad frente a las sanciones impuestas por Defensa del Consumidor.",
+   "Se valoró como antecedente que el mismo cliente ya había sufrido un hecho similar con anterioridad y recibido advertencias y protocolos de seguridad."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para entidades bancarias y fintech al delimitar el alcance del deber de seguridad frente a fraudes informáticos cometidos mediante ingeniería social y la participación voluntaria del cliente.",
+  "normas_citadas": [
+   "Ley 24.240",
+   "Ley 26.993",
+   "art. 40 bis LDC",
+   "art. 75 inc. 12 CN"
+  ],
+  "etiquetas": [
+   "defensa del consumidor",
+   "estafa telefonica",
+   "culpa de la victima",
+   "banco de la pampa",
+   "mercado pago"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa, Sala III, \"MERCADO PAGO de MERCADO LIBRE y Otro S/ Recurso Directo\", 26/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063329-original.pdf"
+  },
+  "fecha": "2026-11-27T07:55:57+00:00",
+  "ingresado": "2026-11-28T19:49:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 4 LDC",
+    "norma descartada: art. 5 LDC"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2142dff3202a",
+  "url_hash": "2142dff3202abccc270e3b416d409b2c333d8870631572ef97ac1a052214e901",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104974-el-bot-dijo-no-pero-el-juzgado-dijo-si",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Tutela contra Meta por bloqueo arbitrario de cuenta de Instagram de abogado",
+  "titulo_original": "El bot dijo no, pero el juzgado dijo sí",
+  "bajada": "Un juzgado colombiano ordenó a Meta restablecer la cuenta de Instagram de un abogado y garantizar el debido proceso tras una inhabilitación automatizada por supuestas normas comunitarias.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Colombia",
+  "tribunal": "Juzgado 96 Penal Municipal con Función de Conocimiento de Bogotá",
+  "caratula": "",
+  "identificador_legal": "Acción de Tutela",
+  "id_legal_norm": null,
+  "holding": "El juzgado amparó los derechos fundamentales al debido proceso, libertad de expresión, hábeas data y buen nombre al advertir que la inhabilitación automatizada de la cuenta por parte de Meta constituyó una decisión opaca e inapelable que vulneró la autodeterminación informática del usuario y configuró un escenario de indefensión.",
+  "puntos_clave": [
+   "Se ordenó a Meta abstenerse de borrar el perfil y restablecer el acceso pleno o permitir la descarga de datos sin exigir el inicio de sesión.",
+   "El tribunal determinó que la empresa sustituyó el debido proceso por una decisión automatizada opaca e inapelable.",
+   "Se impuso a la compañía la obligación de notificar la conducta reprochada en español y garantizar una revisión humana de los descargos."
+  ],
+  "impacto_practico": "Constituye un precedente relevante frente a la responsabilidad de las plataformas digitales y la procedencia de acciones constitucionales ante bloqueos arbitrarios de cuentas de usuarios.",
+  "normas_citadas": [
+   "art. 86 Constitución Política",
+   "art. 37 Decreto 2591 de 1991",
+   "Ley 1581 de 2012",
+   "Decreto 1069 de 2015"
+  ],
+  "etiquetas": [
+   "debido proceso",
+   "redes sociales",
+   "hábeas data",
+   "acción de tutela",
+   "libertad de expresión"
+  ],
+  "cita_sugerida": "Juzgado 96 Penal Municipal con Función de Conocimiento de Bogotá, Cristian David Sarmiento Páez c/ Meta Platforms, Inc., 18/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063327-original.pdf"
+  },
+  "fecha": "2026-11-27T07:40:38+00:00",
+  "ingresado": "2026-11-28T19:50:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e9a3a1e8844c",
+  "url_hash": "e9a3a1e8844caa9a54691fa47adc956bbc8945ee1589835e4797cb75536981b0",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/tuvieron-que-volver-a-operarla-para-retirarle-una-gasa-olvidada-en-su-cuerpo-diez-anos-despues-ordenan-pagarle-casi-40-millones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a clínica y a médico por gasa olvidada en una cesárea",
+  "titulo_original": "Tuvieron que volver a operarla para retirarle una gasa “olvidada” en su cuerpo: diez años después, ordenan pagarle casi $40 millones",
+  "bajada": "Un juzgado civil y comercial ordenó indemnizar con casi 40 millones de pesos a una mujer que debió ser operada nuevamente tras encontrarse una gasa en su abdomen.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 9 de La Matanza",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se atribuyó responsabilidad civil al médico cirujano y a la clínica por mala praxis al comprobarse la existencia de un oblito quirúrgico tras una cesárea, destacando que la falta de un recuento eficaz del material en el quirófano configura un evento evitable que genera deber de indemnizar.",
+  "puntos_clave": [
+   "Se confirmó la responsabilidad objetiva y subjetiva del médico y del sanatorio por el olvido de una gasa (oblito quirúrgico).",
+   "La falta de constancia de un recuento eficaz del material quirúrgico en la historia clínica sella la responsabilidad de los demandados.",
+   "Se fijó una indemnización integral comprensiva de incapacidad psicofísica, gastos, daño moral y tratamiento psicológico, con actualización por el Índice de Salarios del INDEC."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos contar con un precedente sobre la cuantificación de daños y la responsabilidad concurrente de profesionales y sanatorios en casos de mala praxis por material quirúrgico olvidado.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mala praxis",
+   "responsabilidad médica",
+   "daños y perjuicios",
+   "oblito quirúrgico"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 9 de La Matanza, noviembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T05:37:43+00:00",
+  "ingresado": "2026-11-28T19:56:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d11972e24ed3",
+  "url_hash": "d11972e24ed3d9b1561432074a23918bf28db806e79ada2fb9db17999525220c",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/iban-a-ver-a-la-seleccion-en-estados-unidos-quedaron-fuera-del-vuelo-y-se-perdieron-el-partido-la-aerolinea-debera-indemnizarlos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a aerolínea por dejar a familia sin vuelo y perderse la Copa América",
+  "titulo_original": "Iban a ver a la Selección en Estados Unidos, quedaron fuera del vuelo y se perdieron el partido: la aerolínea deberá indemnizarlos",
+  "bajada": "La Justicia federal ordenó indemnizar a una familia que no pudo abordar su vuelo internacional y se perdió el partido inaugural de la Copa América 2024 por un incumplimiento contractual.",
+  "tipo": "Noticia",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil y Comercial Federal n.° 4",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó a una aerolínea por incumplimiento de un contrato de transporte aéreo internacional al acreditarse que dejó fuera del vuelo a pasajeros con reserva confirmada, invocando una falla técnica falsa. Con fundamento en el Convenio de Montreal de 1999, se reconoció el daño material por la pérdida de pasajes, entradas y servicios conexos, compensación por equipaje demorado y daño moral, rechazando los daños punitivos por prohibición expresa de dicho tratado.",
+  "puntos_clave": [
+   "La aerolínea incumplió el contrato al impedir el embarque de pasajeros con reserva para priorizar a otros viajeros, sin acreditar la supuesta falla técnica invocada.",
+   "Se aplicó el Convenio de Montreal de 1999 para regular la responsabilidad y fijar límites, prohibiendo expresamente la procedencia de daños punitivos.",
+   "La condena incluyó el reembolso de entradas al partido inaugural, pasajes de conexión perdidos, alojamiento, alquiler de vehículo, daño material por equipaje demorado y daño moral."
+  ],
+  "impacto_practico": "Resulta de utilidad para abogados litigantes en derecho del consumidor y aeronáutico al precisar la aplicación de los topes del Convenio de Montreal, la improcedencia de los daños punitivos en vuelos internacionales y los rubros indemnizables ante la frustración de conexiones y eventos por denegación de embarque.",
+  "normas_citadas": [
+   "Convenio de Montreal de 1999"
+  ],
+  "etiquetas": [
+   "transporte aéreo",
+   "convenio de montreal",
+   "pérdida de conexión",
+   "daño moral",
+   "daño punitivo"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil y Comercial Federal n.° 4, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T05:37:02+00:00",
+  "ingresado": "2026-11-28T19:56:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "83847691bf64",
+  "url_hash": "83847691bf6451ff21692568c11e7d0e59679693215f2d752e1537eb3671a76d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/27/un-pozo-en-la-calle-una-fractura-frente-a-su-casa-y-un-juicio-contra-el-municipio-por-que-la-justicia-rechazo-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan demanda contra municipio por caída en un pozo ante errores en encuadre legal y prueba",
+  "titulo_original": "Un pozo en la calle, una fractura frente a su casa y un juicio contra el municipio: por qué la Justicia rechazó la demanda",
+  "bajada": "Un juzgado de Mar del Plata desestimó un reclamo indemnizatorio por daños y perjuicios al concluir que la accionante invocó normas de responsabilidad civil ajenas al dominio público y no logró acreditar la mecánica del hecho.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Juzgado en lo Contencioso Administrativo n.° 1 de Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La demanda fue rechazada porque se fundó erróneamente en la responsabilidad de dueños o guardianes de cosas riesgosas del Código Civil y Comercial —inaplicable al dominio público estatal, regido por el derecho administrativo— y porque los testimonios aportados resultaron contradictorios o no presenciales para probar la mecánica de la caída.",
+  "puntos_clave": [
+   "Las calles y bienes destinados al uso público pertenecen al dominio público y su responsabilidad no se rige por las normas civiles de cosas riesgosas.",
+   "Los tribunales no pueden suplir de oficio el encuadre jurídico ni modificar el factor de atribución escogido en la demanda.",
+   "La prueba testimonial contradictoria e insuficiente sobre la mecánica del hecho impide tener por acreditada la responsabilidad estatal."
+  ],
+  "impacto_practico": "Advierte a los litigantes sobre la necesidad de encuadrar adecuadamente las demandas por daños contra el Estado bajo las normas del derecho administrativo y de respaldar sólidamente la prueba de la mecánica del accidente.",
+  "normas_citadas": [
+   "artículos 1757 y 1758 del Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "responsabilidad estatal",
+   "dominio público",
+   "daños y perjuicios",
+   "mar del plata",
+   "prueba testimonial"
+  ],
+  "cita_sugerida": "Juzgado en lo Contencioso Administrativo n.° 1 de Mar del Plata, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T05:35:29+00:00",
+  "ingresado": "2026-11-28T19:57:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "224426a75ce3",
   "url_hash": "224426a75ce3cbb39adfd8ea5e86f8d6ce1c3dce1d5c0eaa02a2ce1f3262332b",
   "fuente": "bora",
@@ -2240,6 +3383,56 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c2422b15a386",
+  "url_hash": "c2422b15a38607419edddb3641a9c861035579dbd99ac0683b9c3f4ba4ce8fe8",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/26/ex-futbolistas-dirigentes-de-boca-river-y-argentinos-juniors-seran-testigos-en-el-juicio-contra-sergio-urribarri/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Admiten testigos y pruebas en el juicio por enriquecimiento ilícito contra Sergio Urribarri",
+  "titulo_original": "Ex futbolistas, dirigentes de Boca, River y Argentinos Juniors serán testigos en el juicio contra Sergio Urribarri",
+  "bajada": "El juez de Garantías N° 7 de Paraná admitió la prueba documental y testimonial para el juicio oral contra el exgobernador entrerriano Sergio Urribarri, incluyendo contratos y referentes del ámbito futbolístico.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Juzgado de Garantías N° 7 de Paraná",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado interviniente admitió la nómina de testigos y la documentación contractual y financiera vinculada a la carrera futbolística del hijo del exgobernador para dilucidar el origen de los fondos patrimoniales investigados, rechazando a su vez las oposiciones y nuevas medidas periciales de las defensas.",
+  "puntos_clave": [
+   "Se admitieron casi 80 testigos y documentación de clubes de fútbol para esclarecer ingresos del grupo familiar.",
+   "El Ministerio Público Fiscal solicitó una pena de cinco años y diez meses de prisión efectiva e inhabilitación perpetua.",
+   "El período investigado abarca desde el 1 de enero de 2008 hasta el 31 de diciembre de 2015."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer las pruebas admitidas, la inclusión de testigos del sector deportivo y el criterio sobre las pericias rechazadas en la causa por enriquecimiento ilícito.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "enriquecimiento ilícito",
+   "juicio oral",
+   "entre ríos",
+   "testigos"
+  ],
+  "cita_sugerida": "Juzgado de Garantías N° 7 de Paraná, causa por enriquecimiento ilícito contra Sergio Urribarri, noviembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-26T20:46:29+00:00",
+  "ingresado": "2026-11-28T19:57:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -3416,6 +4609,160 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "a7ec9625f60a",
+  "url_hash": "a7ec9625f60a13592ab0cd2b1e87ebdf6235eea3f5116aed146a573c2fa873d3",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/26/pasaron-mas-de-cuatro-anos-presos-terminaron-absueltos-y-reclamaron-una-indemnizacion-la-justicia-ordeno-pagarles-mas-de-67-millones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad estatal por prisión preventiva basada en investigación policial irregular",
+  "titulo_original": "Pasaron más de cuatro años presos, terminaron absueltos y reclamaron una indemnización: la Justicia ordenó pagarles más de $67 millones",
+  "bajada": "La Cámara confirmó la condena a la Provincia de Buenos Aires a pagar indemnizaciones a dos hombres absueltos tras pasar más de cuatro años presos, al comprobarse una investigación policial defectuosa.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La responsabilidad del Estado por prisión preventiva no deriva de la mera absolución posterior, sino de la acreditación de una falta de servicio materializada en una investigación policial irregular que indujo al dictado y mantenimiento de la medida cautelar.",
+  "puntos_clave": [
+   "La absolución penal por sí sola no genera derecho automático a indemnización por prisión preventiva.",
+   "Se configuró falta de servicio por irregularidades policiales, actas cuestionadas y fallas en los reconocimientos.",
+   "Se confirmó la reparación por daño moral y psíquico, rechazándose el lucro cesante por falta de prueba de ingresos."
+  ],
+  "impacto_practico": "Establece un importante precedente para litigantes en materia de responsabilidad extracontractual del Estado, delimitando que la prueba de la falta de servicio en la etapa instructora o policial es el eje central para obtener indemnizaciones por prisión preventiva prolongada.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión preventiva",
+   "responsabilidad del estado",
+   "falta de servicio",
+   "daño moral",
+   "absolución"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de San Martín, noviembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-26T05:07:58+00:00",
+  "ingresado": "2026-11-28T19:58:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "26780f968614",
+  "url_hash": "26780f968614059f6915f21e4d4f82e361055a025c65ddda247fbc9f8f043c5f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/26/la-justicia-ordeno-indemnizar-a-dos-turistas-argentinas-que-sufrieron-un-robo-en-playa-del-carmen/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Plataforma de reservas debe indemnizar a turistas por robo en el exterior",
+  "titulo_original": "La Justicia ordenó indemnizar a dos turistas argentinas que sufrieron un robo en Playa del Carmen",
+  "bajada": "La Cámara Comercial confirmó que una plataforma digital es solidariamente responsable por un robo sufrido por dos turistas argentinas en un alojamiento en el extranjero.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial, Sala A",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala A de la Cámara Comercial determinó que una plataforma de reservas turísticas forma parte de la cadena de comercialización y debe responder solidariamente por el incumplimiento del deber de seguridad, al constatarse fallas en las condiciones del hospedaje contratado y impedimentos para dejar reseñas.",
+  "puntos_clave": [
+   "Las plataformas de intermediación turística integran la cadena de comercialización y responden solidariamente ante fallas de seguridad.",
+   "Se confirmó la restitución de dinero sustraído y el pago de daño moral a las consumidoras afectadas.",
+   "El tribunal rechazó el argumento de la empresa sobre su sucursal en el extranjero al haber participado en la actividad comercial."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores en derecho del consumidor para delimitar la responsabilidad de intermediarios digitales en servicios turísticos contratados online.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "defensa del consumidor",
+   "turismo",
+   "responsabilidad solidaria",
+   "daño moral",
+   "plataformas digitales"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Comercial, Sala A, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-26T05:07:38+00:00",
+  "ingresado": "2026-11-28T19:58:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fa508c5cbb61",
+  "url_hash": "fa508c5cbb618b098a9bea18419bfe3d846f39b3da7e8ba87336d12343619a96",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/26/le-robaron-el-auto-y-el-seguro-no-quiso-pagar-porque-dijo-que-era-usado-como-uber-condenaron-a-la-aseguradora/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a aseguradora a pagar indemnización por robo de auto usado en app de viajes",
+  "titulo_original": "Le robaron el auto y el seguro no quiso pagar porque dijo que era usado como Uber: condenaron a la aseguradora",
+  "bajada": "La Justicia bonaerense ordenó a una compañía de seguros indemnizar a un cliente cuyo vehículo fue robado, al considerar que no probó que el uso del rodado en una aplicación de transporte alterara de forma concreta el riesgo asumido.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 5 de Lomas de Zamora",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó que la aseguradora no pudo justificar la declinación de cobertura ya que, si bien se acreditó un cambio en el destino del vehículo, la empresa no demostró mediante un dictamen técnico o pericial que dicha circunstancia elevara efectivamente el riesgo de robo o hubiera impedido la contratación.",
+  "puntos_clave": [
+   "La aseguradora rechazó el pago por supuesta reticencia y declaración falsa sobre el uso particular del vehículo.",
+   "El juez sostuvo que la compañía debía probar que el uso comercial elevaba el riesgo asumido mediante pericia o dictamen actuarial.",
+   "Se admitió la indemnización por el valor asegurado y daño moral, pero se rechazó la privación de uso y los daños punitivos."
+  ],
+  "impacto_practico": "Es útil para litigantes en materia de seguros y defensa del consumidor, al fijar el criterio de que el rechazo de cobertura por uso comercial o en aplicaciones de transporte requiere prueba técnica concreta de la agravación del riesgo.",
+  "normas_citadas": [
+   "Ley de Seguros"
+  ],
+  "etiquetas": [
+   "contrato de seguro",
+   "robo de automotor",
+   "agravación del riesgo",
+   "defensa del consumidor"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 5 de Lomas de Zamora, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-26T05:07:03+00:00",
+  "ingresado": "2026-11-28T19:59:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "e135f9af7019",
   "url_hash": "e135f9af7019e3f7de94232f29618be14934015b32a58210e4220f30d1ec98a6",
   "fuente": "bora",
@@ -3949,14 +5296,23 @@
   "oficial": {},
   "fecha": "2026-11-25T23:29:45+00:00",
   "ingresado": "2026-11-28T09:10:50+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/28/causa-opus-dei-los-hechos-por-los-que-seran-indagados-tres-sacerdotes-y-que-la-prelatura-niega/",
+    "titulo": "Causa Opus Dei: los hechos por los que serán indagados tres sacerdotes y que la prelatura niega",
+    "fecha": "2026-11-28T05:11:02+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-11-28T19:52:12+00:00"
  },
  {
   "id": "b3afff9ace27",

@@ -15,12 +15,12 @@
   "embedding": 95
  },
  "2026-11-28": {
-  "tarea:RespuestaTriage": 2,
-  "texto": 215,
-  "gemini-3.5-flash-lite": 215,
-  "tarea:FichaCurada": 60,
-  "embedding": 52,
-  "tarea:VeredictoDuplicado": 135,
+  "tarea:RespuestaTriage": 3,
+  "texto": 323,
+  "gemini-3.5-flash-lite": 323,
+  "tarea:FichaCurada": 89,
+  "embedding": 81,
+  "tarea:VeredictoDuplicado": 213,
   "error:503": 18,
   "reintento:FichaCurada": 8,
   "reintento:VeredictoDuplicado": 10
