@@ -1,5 +1,56 @@
 [
  {
+  "id": "1d2a67263e2d",
+  "url_hash": "1d2a67263e2dc55e00dc49f294ad910efa3e4c157ce0d1867752f5d505494b8a",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/29/la-justicia-aguarda-dos-informes-para-definir-si-investiga-el-traslado-del-oro-argentino-a-londres/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aguardan informes de la AGN y el BCRA para definir si investigan el traslado de oro a Londres",
+  "titulo_original": "La Justicia aguarda dos informes para definir si investiga el traslado del oro argentino a Londres",
+  "bajada": "El juez federal Ariel Lijo y el fiscal Gerardo Pollicita esperan documentación clave para resolver si abren una investigación formal sobre la salida de lingotes de oro y supuestas pérdidas financieras.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal N° 4 de Comodoro Py",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La justicia federal instruye medidas preliminares y aguarda informes del Banco Central y de la Auditoría General de la Nación para determinar el mérito de una denuncia vinculada al traslado de 1.000 lingotes de oro al exterior y el manejo de reservas.",
+  "puntos_clave": [
+   "Se tramitan medidas preliminares en el Juzgado Federal N° 4 a cargo de Ariel Lijo con intervención del fiscal Gerardo Pollicita.",
+   "La denuncia involucra al ministro de Economía Luis Caputo y al titular del BCRA Santiago Bausili, entre otros funcionarios.",
+   "La causa se originó tras un informe de la AGN que cuestionó la trazabilidad, los controles y las pérdidas derivadas de la operación."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el estado procesal preliminar de una causa de alto impacto institucional sobre la administración de reservas internacionales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "oro",
+   "banco central",
+   "agn",
+   "reservas",
+   "lujo"
+  ],
+  "cita_sugerida": "Juzgado Federal N° 4 de Comodoro Py, investigación preliminar sobre traslado de oro al exterior, noviembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-29T18:20:44+00:00",
+  "ingresado": "2026-11-29T20:11:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "d98325016945",
   "url_hash": "d98325016945dd5fd7ea2dc70d13ebf6b38739fcb6fcbb8ed39e74bad051f7c1",
   "fuente": "infobae",
