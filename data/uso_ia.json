@@ -24,5 +24,15 @@
   "error:503": 18,
   "reintento:FichaCurada": 8,
   "reintento:VeredictoDuplicado": 10
+ },
+ "2026-11-29": {
+  "tarea:RespuestaTriage": 1,
+  "texto": 22,
+  "gemini-3.5-flash-lite": 22,
+  "tarea:FichaCurada": 5,
+  "embedding": 5,
+  "tarea:VeredictoDuplicado": 15,
+  "error:503": 1,
+  "reintento:VeredictoDuplicado": 1
  }
 }

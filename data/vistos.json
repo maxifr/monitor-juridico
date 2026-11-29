@@ -3421,5 +3421,55 @@
   "fecha": "2026-11-28T19:59:34+00:00",
   "novedad": "fa508c5cbb61",
   "fuente": "infobae"
+ },
+ "62282b9d2b4f064c53d51f02417b720ae378b0c18c4a4a95c0c9fea3cf30ffd4": {
+  "estado": "antiguo",
+  "fecha": "2026-11-29T08:40:13+00:00",
+  "fuente": "palabras_derecho"
+ },
+ "1c84c00d076db7410e942eb31d0f30dba92849a340e4268b6c13434133ea3d8a": {
+  "estado": "antiguo",
+  "fecha": "2026-11-29T08:40:15+00:00",
+  "fuente": "palabras_derecho"
+ },
+ "6b2968f1cd52057b693a32d7fdccdaab6935cd07b22f57e157bf5b1f30ff912a": {
+  "estado": "descartado_triage",
+  "fecha": "2026-11-29T08:40:16+00:00",
+  "fuente": "infobae"
+ },
+ "3a7b2725789e8998868b8accd4a849a2325c6a032017e8197dae3ff4ae19ee4b": {
+  "estado": "descartado_triage",
+  "fecha": "2026-11-29T08:40:16+00:00",
+  "fuente": "infobae"
+ },
+ "d98325016945dd5fd7ea2dc70d13ebf6b38739fcb6fcbb8ed39e74bad051f7c1": {
+  "estado": "publicado",
+  "fecha": "2026-11-29T08:40:54+00:00",
+  "novedad": "d98325016945",
+  "fuente": "infobae"
+ },
+ "7e680f548df5fda88f5c9ba7a5b1678cba303dcf1bb01edb9376fe8a4c808bb8": {
+  "estado": "publicado",
+  "fecha": "2026-11-29T08:41:32+00:00",
+  "novedad": "7e680f548df5",
+  "fuente": "infobae"
+ },
+ "f89d2e94a4dd55eae0b9983d0bf6f896cd3cb1e08c8b6d0eeae126c361ce5ca5": {
+  "estado": "publicado",
+  "fecha": "2026-11-29T08:42:09+00:00",
+  "novedad": "f89d2e94a4dd",
+  "fuente": "infobae"
+ },
+ "9cd49a74f972d1250863de1e196c316dfa6554a41de4da67a9f698ce311a1c08": {
+  "estado": "publicado",
+  "fecha": "2026-11-29T08:42:35+00:00",
+  "novedad": "9cd49a74f972",
+  "fuente": "infobae"
+ },
+ "92d5fcfd8ebc62db409155166ccbd6ef4e9d366a3fadbc1760810031252aedcf": {
+  "estado": "publicado",
+  "fecha": "2026-11-29T08:43:11+00:00",
+  "novedad": "92d5fcfd8ebc",
+  "fuente": "infobae"
  }
 }
