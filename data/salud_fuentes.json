@@ -45,13 +45,18 @@
     "f": "2026-11-29T20:11:03+00:00",
     "ok": true,
     "n": 20
+   },
+   {
+    "f": "2026-11-30T09:46:32+00:00",
+    "ok": true,
+    "n": 20
    }
   ],
-  "ultima": "2026-11-29T20:11:03+00:00",
+  "ultima": "2026-11-30T09:46:32+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:03+00:00",
+  "ultimo_ok": "2026-11-30T09:46:32+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 6.0,
+  "duracion_s": 5.5,
   "ultimo_error": "ErrorHTTP: No se pudo obtener https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html: timed out"
  },
  "csjn_noticias": {
@@ -100,13 +105,18 @@
     "f": "2026-11-29T20:11:06+00:00",
     "ok": true,
     "n": 20
+   },
+   {
+    "f": "2026-11-30T09:46:35+00:00",
+    "ok": true,
+    "n": 20
    }
   ],
-  "ultima": "2026-11-29T20:11:06+00:00",
+  "ultima": "2026-11-30T09:46:35+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:06+00:00",
+  "ultimo_ok": "2026-11-30T09:46:35+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 2.8,
+  "duracion_s": 3.3,
   "ultimo_error": "ErrorHTTP: No se pudo obtener https://www.csjn.gov.ar/novedades: timed out"
  },
  "infoleg": {
@@ -189,13 +199,18 @@
     "f": "2026-11-29T20:11:09+00:00",
     "ok": true,
     "n": 75
+   },
+   {
+    "f": "2026-11-30T09:46:37+00:00",
+    "ok": true,
+    "n": 70
    }
   ],
-  "ultima": "2026-11-29T20:11:09+00:00",
+  "ultima": "2026-11-30T09:46:37+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:09+00:00",
+  "ultimo_ok": "2026-11-30T09:46:37+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 2.3,
+  "duracion_s": 1.8,
   "ultimo_error": "ErrorHTTP: No se pudo obtener https://www.boletinoficial.gob.ar/seccion/primera: timed out"
  },
  "saij": {
@@ -244,11 +259,16 @@
     "f": "2026-11-29T20:11:11+00:00",
     "ok": true,
     "n": 20
+   },
+   {
+    "f": "2026-11-30T09:46:39+00:00",
+    "ok": true,
+    "n": 20
    }
   ],
-  "ultima": "2026-11-29T20:11:11+00:00",
+  "ultima": "2026-11-30T09:46:39+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:11+00:00",
+  "ultimo_ok": "2026-11-30T09:46:39+00:00",
   "fallas_consecutivas": 0,
   "duracion_s": 2.2
  },
@@ -298,13 +318,18 @@
     "f": "2026-11-29T20:11:15+00:00",
     "ok": true,
     "n": 9
+   },
+   {
+    "f": "2026-11-30T09:46:43+00:00",
+    "ok": true,
+    "n": 9
    }
   ],
-  "ultima": "2026-11-29T20:11:15+00:00",
+  "ultima": "2026-11-30T09:46:43+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:15+00:00",
+  "ultimo_ok": "2026-11-30T09:46:43+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 3.8
+  "duracion_s": 4.2
  },
  "saij_boletin": {
   "historial": [
@@ -352,13 +377,18 @@
     "f": "2026-11-29T20:11:16+00:00",
     "ok": true,
     "n": 86
+   },
+   {
+    "f": "2026-11-30T09:46:45+00:00",
+    "ok": true,
+    "n": 86
    }
   ],
-  "ultima": "2026-11-29T20:11:16+00:00",
+  "ultima": "2026-11-30T09:46:45+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:16+00:00",
+  "ultimo_ok": "2026-11-30T09:46:45+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 1.2
+  "duracion_s": 1.6
  },
  "mpf": {
   "historial": [
@@ -406,13 +436,18 @@
     "f": "2026-11-29T20:11:18+00:00",
     "ok": true,
     "n": 20
+   },
+   {
+    "f": "2026-11-30T09:46:46+00:00",
+    "ok": true,
+    "n": 20
    }
   ],
-  "ultima": "2026-11-29T20:11:18+00:00",
+  "ultima": "2026-11-30T09:46:46+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:18+00:00",
+  "ultimo_ok": "2026-11-30T09:46:46+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 2.1
+  "duracion_s": 1.6
  },
  "mpd": {
   "historial": [
@@ -498,13 +533,18 @@
     "f": "2026-11-29T20:11:22+00:00",
     "ok": true,
     "n": 8
+   },
+   {
+    "f": "2026-11-30T09:46:49+00:00",
+    "ok": true,
+    "n": 8
    }
   ],
-  "ultima": "2026-11-29T20:11:22+00:00",
+  "ultima": "2026-11-30T09:46:49+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:22+00:00",
+  "ultimo_ok": "2026-11-30T09:46:49+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 3.8,
+  "duracion_s": 2.7,
   "ultimo_error": "ErrorHTTP: No se pudo obtener https://www.justicia.ar/novedades: timed out"
  },
  "ijudicial": {
@@ -553,13 +593,18 @@
     "f": "2026-11-29T20:11:23+00:00",
     "ok": true,
     "n": 10
+   },
+   {
+    "f": "2026-11-30T09:46:50+00:00",
+    "ok": true,
+    "n": 10
    }
   ],
-  "ultima": "2026-11-29T20:11:23+00:00",
+  "ultima": "2026-11-30T09:46:50+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:23+00:00",
+  "ultimo_ok": "2026-11-30T09:46:50+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 1.4
+  "duracion_s": 1.1
  },
  "palabras_derecho": {
   "historial": [
@@ -607,13 +652,18 @@
     "f": "2026-11-29T20:11:24+00:00",
     "ok": true,
     "n": 17
+   },
+   {
+    "f": "2026-11-30T09:46:51+00:00",
+    "ok": true,
+    "n": 17
    }
   ],
-  "ultima": "2026-11-29T20:11:24+00:00",
+  "ultima": "2026-11-30T09:46:51+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:24+00:00",
+  "ultimo_ok": "2026-11-30T09:46:51+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 0.9,
+  "duracion_s": 0.5,
   "ultimo_error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
  },
  "pensamiento_penal": {
@@ -662,13 +712,18 @@
     "f": "2026-11-29T20:11:24+00:00",
     "ok": true,
     "n": 10
+   },
+   {
+    "f": "2026-11-30T09:46:51+00:00",
+    "ok": true,
+    "n": 10
    }
   ],
-  "ultima": "2026-11-29T20:11:24+00:00",
+  "ultima": "2026-11-30T09:46:51+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:24+00:00",
+  "ultimo_ok": "2026-11-30T09:46:51+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 0.5
+  "duracion_s": 0.4
  },
  "app": {
   "historial": [
@@ -750,13 +805,18 @@
     "f": "2026-11-29T20:11:25+00:00",
     "ok": true,
     "n": 20
+   },
+   {
+    "f": "2026-11-30T09:46:52+00:00",
+    "ok": true,
+    "n": 20
    }
   ],
-  "ultima": "2026-11-29T20:11:25+00:00",
+  "ultima": "2026-11-30T09:46:52+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:25+00:00",
+  "ultimo_ok": "2026-11-30T09:46:52+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 0.8
+  "duracion_s": 0.7
  },
  "diario_judicial": {
   "historial": [
@@ -804,13 +864,18 @@
     "f": "2026-11-29T20:11:25+00:00",
     "ok": true,
     "n": 20
+   },
+   {
+    "f": "2026-11-30T09:46:52+00:00",
+    "ok": true,
+    "n": 20
    }
   ],
-  "ultima": "2026-11-29T20:11:25+00:00",
+  "ultima": "2026-11-30T09:46:52+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:25+00:00",
+  "ultimo_ok": "2026-11-30T09:46:52+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 0.2
+  "duracion_s": 0.4
  },
  "infobae": {
   "historial": [
@@ -858,13 +923,18 @@
     "f": "2026-11-29T20:11:28+00:00",
     "ok": true,
     "n": 20
+   },
+   {
+    "f": "2026-11-30T09:46:53+00:00",
+    "ok": true,
+    "n": 20
    }
   ],
-  "ultima": "2026-11-29T20:11:28+00:00",
+  "ultima": "2026-11-30T09:46:53+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:28+00:00",
+  "ultimo_ok": "2026-11-30T09:46:53+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 0.8
+  "duracion_s": 0.5
  },
  "eldial": {
   "historial": [
@@ -887,12 +957,17 @@
     "f": "2026-11-29T20:11:27+00:00",
     "ok": true,
     "n": 10
+   },
+   {
+    "f": "2026-11-30T09:46:53+00:00",
+    "ok": true,
+    "n": 9
    }
   ],
-  "ultima": "2026-11-29T20:11:27+00:00",
+  "ultima": "2026-11-30T09:46:53+00:00",
   "ultimo_estado": "ok",
-  "ultimo_ok": "2026-11-29T20:11:27+00:00",
+  "ultimo_ok": "2026-11-30T09:46:53+00:00",
   "fallas_consecutivas": 0,
-  "duracion_s": 1.3
+  "duracion_s": 0.7
  }
 }
