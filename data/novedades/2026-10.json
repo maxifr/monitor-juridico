@@ -109,6 +109,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "ab5fa2070e7b",
+  "url_hash": "ab5fa2070e7bd9812685f836d437a01d4d848e42f6438264c9f7f65443d7cea4",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPT0010021",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Tucumán: Régimen integral de recursos genéticos",
+  "titulo_original": "Tucumán establece un régimen integral para regular el acceso y aprovechamiento de sus recursos genéticos",
+  "bajada": "Se estableció un marco normativo provincial para regular la colecta, investigación y aprovechamiento de los recursos biológicos, genéticos y bioquímicos.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Tucumán",
+  "tribunal": "Legislatura de la Provincia de Tucumán",
+  "caratula": "",
+  "identificador_legal": "Ley 10021 de Tucumán",
+  "id_legal_norm": "LEY 10021",
+  "holding": "La provincia de Tucumán sancionó la Ley 10021 para regular de manera integral el acceso y aprovechamiento de sus recursos genéticos, biológicos y bioquímicos, alineándose con estándares internacionales como el Convenio sobre la Diversidad Biológica y el Protocolo de Nagoya.",
+  "puntos_clave": [
+   "Regulación del acceso y colecta de recursos genéticos y biológicos provinciales.",
+   "Incorporación de estándares del Convenio sobre la Diversidad Biológica.",
+   "Adopción de directrices del Protocolo de Nagoya a nivel local."
+  ],
+  "impacto_practico": "Provee a investigadores, empresas y autoridades de aplicación un marco legal específico para la gestión, investigación y aprovechamiento sustentable de los recursos genéticos en la jurisdicción de Tucumán.",
+  "normas_citadas": [
+   "Ley 10021"
+  ],
+  "etiquetas": [
+   "recursos genéticos",
+   "biodiversidad",
+   "tucumán",
+   "protocolo de nagoya"
+  ],
+  "cita_sugerida": "Ley 10021 de Tucumán, B.O. 29/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Ley 10021 de Tucumán",
+   "Convenio sobre la Diversidad Biológica y el Protocolo de Nagoya"
+  ],
+  "extracto_oficial": "Regularon el acceso, la colecta, la investigación y el aprovechamiento de los recursos biológicos, genéticos y bioquímicos de la provincia, en consonancia con el Convenio sobre la Diversidad Biológica y el Protocolo de Nagoya.",
+  "oficial": {},
+  "fecha": "2026-10-29T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:29:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "02e2bd843d6a",
   "url_hash": "02e2bd843d6ac3a864639604f3e15ba135fa887e869cac71397e51d759165267",
   "fuente": "csjn",

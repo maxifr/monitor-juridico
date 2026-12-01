@@ -1,844 +1,4 @@
 {
- "d3ec24cd82442c7a30119747cbf50b9b4cc53da4353caddbdd89c8046b0325af": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432547",
-   "titulo": "La Defensoría General de la Nación modificó los límites y las competencias para contratar",
-   "resumen": "Establecieron una nueva escala de montos máximos para los procedimientos de selección de contratistas, en función de la evolución de los precios y de una inflación acumulada. Los topes se fijaron en $14 millones para la contratación directa por trámite ...",
-   "fecha": "2026-11-25T15:00:00+00:00",
-   "seccion": "Defensoría General de la Nación",
-   "oficial": {
-    "identificador_legal": "Resolución 1484/26",
-    "tribunal": "Defensoría General de la Nación"
-   },
-   "texto": "La Defensoría General de la Nación modificó los límites y las competencias para contratar. Resolución 1484/26 - Defensoría General de la Nación. B.O. 25/11/2026. Establecieron una nueva escala de montos máximos para los procedimientos de selección de contratistas, en función de la evolución de los precios y de una inflación acumulada. Los topes se fijaron en $14 millones para la contratación directa por trámite ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "5d5052705f5b1271f2eb3ae5e6719a085d5984775b64872befa219c8c9869004": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432584",
-   "titulo": "El Servicio Nacional de Sanidad y Calidad Agroalimentaria elimina normativa obsoleta",
-   "resumen": "Dejaron sin efecto circulares como parte de un proceso de revisión, depuración y ordenamiento de la normativa interna del organismo, a fin de eliminar normativa que quedó desactualizada o perdió operatividad debido a cambios técnicos, sanitarios, administrativos ...",
-   "fecha": "2026-11-25T15:00:00+00:00",
-   "seccion": "Dirección Nacional de Inocuidad y Calidad Agroalimentaria",
-   "oficial": {
-    "identificador_legal": "Disposición 2/26",
-    "tribunal": "Dirección Nacional de Inocuidad y Calidad Agroalimentaria"
-   },
-   "texto": "El Servicio Nacional de Sanidad y Calidad Agroalimentaria elimina normativa obsoleta. Disposición 2/26 - Dirección Nacional de Inocuidad y Calidad Agroalimentaria. B.O. 25/11/2026. Dejaron sin efecto circulares como parte de un proceso de revisión, depuración y ordenamiento de la normativa interna del organismo, a fin de eliminar normativa que quedó desactualizada o perdió operatividad debido a cambios técnicos, sanitarios, administrativos ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "d5cf33419e86de8ccdf3f311b883dff5a1792b98715d46b1dd454973dea8e33e": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432572",
-   "titulo": "ANMAT suspendió la elaboración y comercialización de medicamentos que contengan rosiglitazona",
-   "resumen": "Cancelaron todos los registros sanitarios correspondientes,del fármaco antidiabético, indicado para tratar la diabetes tipo 2, ordenando a los laboratorios retirar inmediatamente los productos del mercado y notificar su cumplimiento al Instituto Nacional ...",
-   "fecha": "2026-11-25T15:00:00+00:00",
-   "seccion": "Administración Nacional de Medicamentos, Alimentos y Tecnología Médica",
-   "oficial": {
-    "identificador_legal": "Disposición 7557/26",
-    "tribunal": "Administración Nacional de Medicamentos, Alimentos y Tecnología Médica"
-   },
-   "texto": "ANMAT suspendió la elaboración y comercialización de medicamentos que contengan rosiglitazona. Disposición 7557/26 - Administración Nacional de Medicamentos, Alimentos y Tecnología Médica. B.O. 25/11/2026. Cancelaron todos los registros sanitarios correspondientes,del fármaco antidiabético, indicado para tratar la diabetes tipo 2, ordenando a los laboratorios retirar inmediatamente los productos del mercado y notificar su cumplimiento al Instituto Nacional ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "9a23e9fa86e2003a96a74d36490ef17a1c8acb9868b98fa3f06eb2fc7aa9dc47": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432587",
-   "titulo": "La SRT actualizó el aporte al Fondo de Enfermedades Profesionales para noviembre de 2026",
-   "resumen": "La Gerencia de Control Prestacional de la Superintendencia de Riesgos del Trabajo estableció en $2.010 el valor de la suma fija prevista en el art. 5 del Decreto 590/97, destinada al financiamiento del Fondo Fiduciario de Enfermedades Profesionales (FFEP), ...",
-   "fecha": "2026-11-25T15:00:00+00:00",
-   "seccion": "Gerencia de Control Prestacional",
-   "oficial": {
-    "identificador_legal": "Disposición 11/26",
-    "tribunal": "Gerencia de Control Prestacional"
-   },
-   "texto": "La SRT actualizó el aporte al Fondo de Enfermedades Profesionales para noviembre de 2026. Disposición 11/26 - Gerencia de Control Prestacional. B.O. 25/11/2026. La Gerencia de Control Prestacional de la Superintendencia de Riesgos del Trabajo estableció en $2.010 el valor de la suma fija prevista en el art. 5 del Decreto 590/97, destinada al financiamiento del Fondo Fiduciario de Enfermedades Profesionales (FFEP), ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "114a6425d71b437a905f1ca596d2b723fcaf0ce16635526784e19f98147cc55d": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/B20260002298",
-   "titulo": "La provincia de Buenos Aires tendrá nuevos horarios de atención bancaria en 76 municipios a partir del 30 de noviembre",
-   "resumen": "Dispusieron un horario especial de verano para las entidades bancarias ubicadas en los municipios incluidos en el anexo del decreto, que regirá desde el 30 de noviembre de 2026 hasta el 23 de marzo de 2027 inclusive, donde la atención al público se realizará ...",
-   "fecha": "2026-11-25T15:00:00+00:00",
-   "seccion": "Decreto 2298/26 de Buenos Aires",
-   "oficial": {
-    "identificador_legal": "Decreto 2298/26 de Buenos Aires",
-    "tribunal": ""
-   },
-   "texto": "La provincia de Buenos Aires tendrá nuevos horarios de atención bancaria en 76 municipios a partir del 30 de noviembre. Decreto 2298/26 de Buenos Aires. B.O. 25/11/2026. Dispusieron un horario especial de verano para las entidades bancarias ubicadas en los municipios incluidos en el anexo del decreto, que regirá desde el 30 de noviembre de 2026 hasta el 23 de marzo de 2027 inclusive, donde la atención al público se realizará ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "09820a155e5ca039c52d45b3e800b7362c727cc9853c11194c5787eeb2b57bf7": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPA0008564",
-   "titulo": "Los organizadores de espectáculos masivos deberán garantizar el acceso libre e ilimitado al agua potable en Salta",
-   "resumen": "Dispusieron la obligatoriedad de instalar puestos de hidratación con agua potable gratuita, libre, ilimitada y de fácil acceso en recitales, espectáculos musicales y reuniones bailables de carácter masivo, tanto en espacios cerrados como al aire libre. ...",
-   "fecha": "2026-11-24T15:00:00+00:00",
-   "seccion": "Ley 8564 de Salta",
-   "oficial": {
-    "identificador_legal": "Ley 8564 de Salta",
-    "tribunal": ""
-   },
-   "texto": "Los organizadores de espectáculos masivos deberán garantizar el acceso libre e ilimitado al agua potable en Salta. Ley 8564 de Salta. B.O. 24/11/2026. Dispusieron la obligatoriedad de instalar puestos de hidratación con agua potable gratuita, libre, ilimitada y de fácil acceso en recitales, espectáculos musicales y reuniones bailables de carácter masivo, tanto en espacios cerrados como al aire libre. ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "3b195d13084ff1ceaa05cc3f7213a422f989e46e0c61b6e712d162c5b4f3a85b": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/M20260002501",
-   "titulo": "Acuerdo entre Nación, Mendoza y el Municipio de Santa Rosa por el funcionamiento de un radar meteorológico",
-   "resumen": "Aprobaron un nuevo acuerdo entre la provincia, el Estado nacional y la Municipalidad de Santa Rosa para avanzar con la puesta en funcionamiento del radar meteorológico RMA Santa Rosa, que se instalará en el Predio Ferial Ganadero de esa localidad.",
-   "fecha": "2026-11-24T15:00:00+00:00",
-   "seccion": "Decreto 2501/26 de Mendoza",
-   "oficial": {
-    "identificador_legal": "Decreto 2501/26 de Mendoza",
-    "tribunal": ""
-   },
-   "texto": "Acuerdo entre Nación, Mendoza y el Municipio de Santa Rosa por el funcionamiento de un radar meteorológico. Decreto 2501/26 de Mendoza. B.O. 24/11/2026. Aprobaron un nuevo acuerdo entre la provincia, el Estado nacional y la Municipalidad de Santa Rosa para avanzar con la puesta en funcionamiento del radar meteorológico RMA Santa Rosa, que se instalará en el Predio Ferial Ganadero de esa localidad.",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "b8ba1b0ff496137f1895faeef98cd9bbe02669987438426a43eec4b3468d23b3": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPK0005973",
-   "titulo": "Catamarca expropiaron terrenos en Paclín para obras municipales, deportivas y recreativas",
-   "resumen": "Declararon de utilidad pública y sujetas a expropiación diversas fracciones de inmuebles ubicados en las localidades de La Merced y Balcozna, que serán destinados a la creación de un loteo municipal para soluciones habitacionales, la construcción del ...",
-   "fecha": "2026-11-20T15:00:00+00:00",
-   "seccion": "Ley 5973 de Catamarca",
-   "oficial": {
-    "identificador_legal": "Ley 5973 de Catamarca",
-    "tribunal": ""
-   },
-   "texto": "Catamarca expropiaron terrenos en Paclín para obras municipales, deportivas y recreativas. Ley 5973 de Catamarca. B.O. 20/11/2026. Declararon de utilidad pública y sujetas a expropiación diversas fracciones de inmuebles ubicados en las localidades de La Merced y Balcozna, que serán destinados a la creación de un loteo municipal para soluciones habitacionales, la construcción del ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "9ad5ea6d0001d5ed73bc55fc2f4951137082a468807562452f35dcb374781629": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPH0304272",
-   "titulo": "Modificaron el régimen de protección integral y asistencia médica para bomberos voluntarios del Chaco",
-   "resumen": "Actualizaron los arts. 21, 22 y 23 de la Ley 2088-C, estableciendo nuevas condiciones como la contratación de seguros por accidentes personales, riesgos propios de la actividad, asistencia médica para quienes carezcan de cobertura de salud y seguros obligatorios ...",
-   "fecha": "2026-11-20T15:00:00+00:00",
-   "seccion": "Ley 4272 de Chaco",
-   "oficial": {
-    "identificador_legal": "Ley 4272 de Chaco",
-    "tribunal": ""
-   },
-   "texto": "Modificaron el régimen de protección integral y asistencia médica para bomberos voluntarios del Chaco. Ley 4272 de Chaco. B.O. 20/11/2026. Actualizaron los arts. 21, 22 y 23 de la Ley 2088-C, estableciendo nuevas condiciones como la contratación de seguros por accidentes personales, riesgos propios de la actividad, asistencia médica para quienes carezcan de cobertura de salud y seguros obligatorios ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "4f3579fd80bd5ac4cc787b79b1dc56f22e216668105fbc549912fa40a2a66639": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPH0104276",
-   "titulo": "La Legislatura chaqueña modificó la estructura de la Fiscalía de Estado",
-   "resumen": "Establecieron la creación de tres cargos de Secretario Relator en la Fiscalía de Estado de la provincia del Chaco y determinaron que los nuevos funcionarios tendrán las responsabilidades y funciones previstas en el Manual de Objetivos, Responsabilidades ...",
-   "fecha": "2026-11-20T15:00:00+00:00",
-   "seccion": "Ley 4276 de Chaco",
-   "oficial": {
-    "identificador_legal": "Ley 4276 de Chaco",
-    "tribunal": ""
-   },
-   "texto": "La Legislatura chaqueña modificó la estructura de la Fiscalía de Estado. Ley 4276 de Chaco. B.O. 20/11/2026. Establecieron la creación de tres cargos de Secretario Relator en la Fiscalía de Estado de la provincia del Chaco y determinaron que los nuevos funcionarios tendrán las responsabilidades y funciones previstas en el Manual de Objetivos, Responsabilidades ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "d4acd38bd7c747ba8f3b71dd2c32b71daf874fb43da2bc07584e2cfb4b1e5bbb": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPH0104258",
-   "titulo": "Chaco crea un registro para proteger el patrimonio de personas con consumos problemáticos y adicciones",
-   "resumen": "El Registro Provincial de Protección está destinado a resguardar el patrimonio y la integridad socioeconómica de personas que atraviesan consumos problemáticos, incluyendo adicciones a sustancias psicoactivas, alcoholismo y ludopatía. La inscripción podrá ...",
-   "fecha": "2026-11-20T15:00:00+00:00",
-   "seccion": "Ley 4258 de Chaco",
-   "oficial": {
-    "identificador_legal": "Ley 4258 de Chaco",
-    "tribunal": ""
-   },
-   "texto": "Chaco crea un registro para proteger el patrimonio de personas con consumos problemáticos y adicciones. Ley 4258 de Chaco. B.O. 20/11/2026. El Registro Provincial de Protección está destinado a resguardar el patrimonio y la integridad socioeconómica de personas que atraviesan consumos problemáticos, incluyendo adicciones a sustancias psicoactivas, alcoholismo y ludopatía. La inscripción podrá ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "67aad150eea6db3acade189fbf4d05062a0cd773549f377e7615d347601a80b7": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPU0200326",
-   "titulo": "Chubut autoriza la emisión de Letras del Tesoro",
-   "resumen": "El Poder Ejecutivo provincial podrá, a través del Ministerio de Economía, a emitir Letras del Tesoro durante el ejercicio 2027 por un monto máximo en circulación de $350.000 millones o su equivalente en otras monedas, con el objetivo de cubrir deficiencias ...",
-   "fecha": "2026-11-20T15:00:00+00:00",
-   "seccion": "Ley 326 de Chubut",
-   "oficial": {
-    "identificador_legal": "Ley 326 de Chubut",
-    "tribunal": ""
-   },
-   "texto": "Chubut autoriza la emisión de Letras del Tesoro. Ley 326 de Chubut. B.O. 20/11/2026. El Poder Ejecutivo provincial podrá, a través del Ministerio de Economía, a emitir Letras del Tesoro durante el ejercicio 2027 por un monto máximo en circulación de $350.000 millones o su equivalente en otras monedas, con el objetivo de cubrir deficiencias ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "f2992213129c31bf81b5b2af45d86ab4bcec41b4815f12518cbca0e06bff3925": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPU0200325",
-   "titulo": "La Legislatura de Chubut aprobó una ampliación presupuestaria",
-   "resumen": "Modificaron el Presupuesto General de la Administración Provincial para el ejercicio 2026, mediante un incremento de $255.882.520.000 en el total de erogaciones y de $134.010.200.000 en el cálculo de recursos.",
-   "fecha": "2026-11-20T15:00:00+00:00",
-   "seccion": "Ley 325 de Chubut",
-   "oficial": {
-    "identificador_legal": "Ley 325 de Chubut",
-    "tribunal": ""
-   },
-   "texto": "La Legislatura de Chubut aprobó una ampliación presupuestaria. Ley 325 de Chubut. B.O. 20/11/2026. Modificaron el Presupuesto General de la Administración Provincial para el ejercicio 2026, mediante un incremento de $255.882.520.000 en el total de erogaciones y de $134.010.200.000 en el cálculo de recursos.",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "78eca4ded3c8c14909ea81de98147ff4dcf097d89b1d3af54406cccdadc835c3": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPW0006769",
-   "titulo": "Corrientes declaró la emergencia climática e hídrica en toda la provincia por 180 días",
-   "resumen": "La declaración reconoce el impacto que las condiciones climáticas e hídricas pueden generar sobre distintos sectores de la provincia y establece un marco de emergencia para afrontar sus consecuencias.",
-   "fecha": "2026-11-20T15:00:00+00:00",
-   "seccion": "Ley 6769 de Corrientes",
-   "oficial": {
-    "identificador_legal": "Ley 6769 de Corrientes",
-    "tribunal": ""
-   },
-   "texto": "Corrientes declaró la emergencia climática e hídrica en toda la provincia por 180 días. Ley 6769 de Corrientes. B.O. 20/11/2026. La declaración reconoce el impacto que las condiciones climáticas e hídricas pueden generar sobre distintos sectores de la provincia y establece un marco de emergencia para afrontar sus consecuencias.",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "75795d96bcee933da1ef6760bbe71a9ddfc9e3cf587fc41938e47ffa2d2d0534": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPN0100182",
-   "titulo": "Misiones amplía las facultades del Tribunal de Cuentas para fiscalizar empresas y sociedades estatales",
-   "resumen": "Modificaron la Ley Orgánica del Tribunal de Cuentas, extendiendo sus competencias para incluir la fiscalización externa de empresas y sociedades del Estado provincial y municipal, sociedades anónimas con participación estatal mayoritaria y otras entidades ...",
-   "fecha": "2026-11-19T15:00:00+00:00",
-   "seccion": "Ley 182 de Misiones",
-   "oficial": {
-    "identificador_legal": "Ley 182 de Misiones",
-    "tribunal": ""
-   },
-   "texto": "Misiones amplía las facultades del Tribunal de Cuentas para fiscalizar empresas y sociedades estatales. Ley 182 de Misiones. B.O. 19/11/2026. Modificaron la Ley Orgánica del Tribunal de Cuentas, extendiendo sus competencias para incluir la fiscalización externa de empresas y sociedades del Estado provincial y municipal, sociedades anónimas con participación estatal mayoritaria y otras entidades ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "02b12d8d90c631c2a09195d81fc48f42e341ea1e19a0e3c99ad6ede91d05335b": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/W20260002442",
-   "titulo": "Corrientes prorrogó la emergencia hídrica y climática por los efectos del fenómeno El Niño",
-   "resumen": "Extendieron el estado de emergencia hídrica y climática en todo el territorio provincial debido a la continuidad y el agravamiento de los eventos críticos asociados a la corriente de El Niño. La emergencia continuará vigente el tiempo que duren los fenómenos ...",
-   "fecha": "2026-11-17T15:00:00+00:00",
-   "seccion": "Decreto 2442/26 de Corrientes",
-   "oficial": {
-    "identificador_legal": "Decreto 2442/26 de Corrientes",
-    "tribunal": ""
-   },
-   "texto": "Corrientes prorrogó la emergencia hídrica y climática por los efectos del fenómeno El Niño. Decreto 2442/26 de Corrientes. B.O. 17/11/2026. Extendieron el estado de emergencia hídrica y climática en todo el territorio provincial debido a la continuidad y el agravamiento de los eventos críticos asociados a la corriente de El Niño. La emergencia continuará vigente el tiempo que duren los fenómenos ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "ab5fa2070e7bd9812685f836d437a01d4d848e42f6438264c9f7f65443d7cea4": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPT0010021",
-   "titulo": "Tucumán establece un régimen integral para regular el acceso y aprovechamiento de sus recursos genéticos",
-   "resumen": "Regularon el acceso, la colecta, la investigación y el aprovechamiento de los recursos biológicos, genéticos y bioquímicos de la provincia, en consonancia con el Convenio sobre la Diversidad Biológica y el Protocolo de Nagoya.",
-   "fecha": "2026-10-29T15:00:00+00:00",
-   "seccion": "Ley 10021 de Tucumán",
-   "oficial": {
-    "identificador_legal": "Ley 10021 de Tucumán",
-    "tribunal": ""
-   },
-   "texto": "Tucumán establece un régimen integral para regular el acceso y aprovechamiento de sus recursos genéticos. Ley 10021 de Tucumán. B.O. 29/10/2026. Regularon el acceso, la colecta, la investigación y el aprovechamiento de los recursos biológicos, genéticos y bioquímicos de la provincia, en consonancia con el Convenio sobre la Diversidad Biológica y el Protocolo de Nagoya.",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "487645755308c4ed20ec0dbedbe31e149c174f1167f510038a19148dac8faaff": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52849",
-   "titulo": "Una inhabilitación absoluta perpetua vigente impide declarar la caducidad registral de esa pena",
-   "resumen": "La Sala 1 rechazó el recurso de casación y confirmó la decisión que mantuvo la comunicación de la inhabilitación absoluta perpetua, pese a la caducidad registral de la pena de prisión en suspenso. Sostuvo que no puede comenzar el plazo del artículo 51 ...",
-   "fecha": null,
-   "seccion": "Sala 01 - 23/10/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Nacional de Casación en lo Criminal y Correccional",
-    "tribunal": "Sala 01 - 23/10/2026"
-   },
-   "texto": "Una inhabilitación absoluta perpetua vigente impide declarar la caducidad registral de esa pena. Cámara Nacional de Casación en lo Criminal y Correccional - Sala 01 - 23/10/2026. . La Sala 1 rechazó el recurso de casación y confirmó la decisión que mantuvo la comunicación de la inhabilitación absoluta perpetua, pese a la caducidad registral de la pena de prisión en suspenso. Sostuvo que no puede comenzar el plazo del artículo 51 ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "6d697dc992d7f8656801b9092a8f1278482203aabfce7c1da7fa26591326ca8f": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52850",
-   "titulo": "Confirmaron cuatro años de prisión por hechos de violencia de género y reiteradas desobediencias",
-   "resumen": "La Cámara de Casación rechazó el recurso defensista y mantuvo la pena de cuatro años de prisión efectiva impuesta por distintos delitos cometidos en un contexto de violencia de género, incluidas lesiones, amenazas y desobediencias a órdenes judiciales. ...",
-   "fecha": null,
-   "seccion": "Sala 01 - 23/10/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Nacional de Casación en lo Criminal y Correccional",
-    "tribunal": "Sala 01 - 23/10/2026"
-   },
-   "texto": "Confirmaron cuatro años de prisión por hechos de violencia de género y reiteradas desobediencias. Cámara Nacional de Casación en lo Criminal y Correccional - Sala 01 - 23/10/2026. . La Cámara de Casación rechazó el recurso defensista y mantuvo la pena de cuatro años de prisión efectiva impuesta por distintos delitos cometidos en un contexto de violencia de género, incluidas lesiones, amenazas y desobediencias a órdenes judiciales. ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "418ab4b94a7b888562e2450feba26d41e340e5c991e6a314054dacfe79ea6d39": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52880",
-   "titulo": "La Cámara del Crimen confirmó el procesamiento de una mujer por sustraer instrumentos médicos de su esposo",
-   "resumen": "El tribunal ratificó el procesamiento de la imputada que ingresó al departamento de su esposo con ayuda de un cerrajero y se apoderó de instrumentos destinados al ejercicio de la profesión médica. Consideró que, pese a la subsistencia del vínculo matrimonial ...",
-   "fecha": null,
-   "seccion": "Sala 07 - 03/11/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional",
-    "tribunal": "Sala 07 - 03/11/2026"
-   },
-   "texto": "La Cámara del Crimen confirmó el procesamiento de una mujer por sustraer instrumentos médicos de su esposo. Cámara Nacional de Apelaciones en lo Criminal y Correccional - Sala 07 - 03/11/2026. . El tribunal ratificó el procesamiento de la imputada que ingresó al departamento de su esposo con ayuda de un cerrajero y se apoderó de instrumentos destinados al ejercicio de la profesión médica. Consideró que, pese a la subsistencia del vínculo matrimonial ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "6a864dea71ac028e6f12377ff2440f93850946648ec00d24ef7eb37c7ea30db1": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52903",
-   "titulo": "La Cámara laboral invocó las reflexiones de León XIV y Francisco sobre la dignidad del trabajo",
-   "resumen": "La justicia del trabajo confirmó la sentencia que reconoció la existencia de una relación laboral no registrada y condenó a las empleadoras a reparar los daños y perjuicios ocasionados por la clandestinidad del vínculo, así como la responsabilidad personal, ...",
-   "fecha": null,
-   "seccion": "Sala 05 - 24/11/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Nacional de Apelaciones del Trabajo",
-    "tribunal": "Sala 05 - 24/11/2026"
-   },
-   "texto": "La Cámara laboral invocó las reflexiones de León XIV y Francisco sobre la dignidad del trabajo. Cámara Nacional de Apelaciones del Trabajo - Sala 05 - 24/11/2026. . La justicia del trabajo confirmó la sentencia que reconoció la existencia de una relación laboral no registrada y condenó a las empleadoras a reparar los daños y perjuicios ocasionados por la clandestinidad del vínculo, así como la responsabilidad personal, ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "aea75c41454da8e2a9be1ef83c36cdaa32bf9e02770c877fd4b085b4ef322c2d": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52905",
-   "titulo": "Las personas jurídicas no pueden recurrir un sobreseimiento en calidad de víctimas si no son querellantes",
-   "resumen": "La Cámara Criminal desestimó el recurso presentado por la defensa de una sociedad anónima frente a la denegatoria de apelación contra un auto de sobreseimiento, al considerar que las personas jurídicas no encuadran en el concepto de víctima habilitada ...",
-   "fecha": null,
-   "seccion": "Sala 05 - 05/11/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional",
-    "tribunal": "Sala 05 - 05/11/2026"
-   },
-   "texto": "Las personas jurídicas no pueden recurrir un sobreseimiento en calidad de víctimas si no son querellantes. Cámara Nacional de Apelaciones en lo Criminal y Correccional - Sala 05 - 05/11/2026. . La Cámara Criminal desestimó el recurso presentado por la defensa de una sociedad anónima frente a la denegatoria de apelación contra un auto de sobreseimiento, al considerar que las personas jurídicas no encuadran en el concepto de víctima habilitada ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "d040d76d8ba9eb9c5e65130f0ece6c33dd8f4b406a26ec4f9f0eb07ef75bd0ec": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52851",
-   "titulo": "Una apelación firmada solo por el patrocinante fue declarada erróneamente concedida",
-   "resumen": "La Sala I de la Cámara Federal de San Martín consideró que el abogado patrocinante no estaba habilitado para interponer autónomamente la apelación sin la firma del querellante ni un mandato especial en los términos del artículo 83 del Código Procesal ...",
-   "fecha": null,
-   "seccion": "Sala 01 de san Martin - Buenos Aires - 18/11/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Federal de Apelaciones",
-    "tribunal": "Sala 01 de san Martin - Buenos Aires - 18/11/2026"
-   },
-   "texto": "Una apelación firmada solo por el patrocinante fue declarada erróneamente concedida. Cámara Federal de Apelaciones - Sala 01 de san Martin - Buenos Aires - 18/11/2026. . La Sala I de la Cámara Federal de San Martín consideró que el abogado patrocinante no estaba habilitado para interponer autónomamente la apelación sin la firma del querellante ni un mandato especial en los términos del artículo 83 del Código Procesal ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "7c1ff30b044082a328d316537074dfd01a8068e2e0ea4fac227d719dcb4c28f4": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52861",
-   "titulo": "La Corte Suprema sostuvo que la prisión y la multa deben aplicarse juntas",
-   "resumen": "El máximo tribunal dejó sin efecto la sentencia que había anulado las multas impuestas a seis personas condenadas por tenencia de estupefacientes con fines de comercialización, y señaló que la prisión y la multa son penas principales de aplicación conjunta ...",
-   "fecha": null,
-   "seccion": "19/11/2026",
-   "oficial": {
-    "identificador_legal": "Corte Suprema de Justicia de la Nación",
-    "tribunal": "19/11/2026"
-   },
-   "texto": "La Corte Suprema sostuvo que la prisión y la multa deben aplicarse juntas. Corte Suprema de Justicia de la Nación - 19/11/2026. . El máximo tribunal dejó sin efecto la sentencia que había anulado las multas impuestas a seis personas condenadas por tenencia de estupefacientes con fines de comercialización, y señaló que la prisión y la multa son penas principales de aplicación conjunta ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "8ac1b01da3712feea9415cf79097c48fc2d37cc2c66bb597daa90bf0d717667d": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52904",
-   "titulo": "El Estado carece de legitimación para cuestionar la constitucionalidad de las normas que dicta",
-   "resumen": "La Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal declaró la nulidad de la cesantía impuesta a un agente del Ministerio de Cultura de la Nación por presuntas ausencias injustificadas, al considerar prescripta la facultad disciplinaria ...",
-   "fecha": null,
-   "seccion": "Sala 01 - 01/09/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Nac. Apelac. en lo Contencioso Administrativo Federal",
-    "tribunal": "Sala 01 - 01/09/2026"
-   },
-   "texto": "El Estado carece de legitimación para cuestionar la constitucionalidad de las normas que dicta. Cámara Nac. Apelac. en lo Contencioso Administrativo Federal - Sala 01 - 01/09/2026. . La Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal declaró la nulidad de la cesantía impuesta a un agente del Ministerio de Cultura de la Nación por presuntas ausencias injustificadas, al considerar prescripta la facultad disciplinaria ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "62318f1c42527cb3e9b4581d9c05103b55cfaf08631c92590d0be8416087302d": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52862",
-   "titulo": "La Corte dejó firme la destitución del exjuez federal Walter Bento por mal desempeño",
-   "resumen": "Al rechazar la queja del exmagistrado, la Corte Suprema sostuvo que el proceso de remoción ante el Jurado de Enjuiciamiento tiene naturaleza esencialmente política y que su revisión extraordinaria solo procede ante violaciones manifiestas del debido proceso ...",
-   "fecha": null,
-   "seccion": "19/11/2026",
-   "oficial": {
-    "identificador_legal": "Corte Suprema de Justicia de la Nación",
-    "tribunal": "19/11/2026"
-   },
-   "texto": "La Corte dejó firme la destitución del exjuez federal Walter Bento por mal desempeño. Corte Suprema de Justicia de la Nación - 19/11/2026. . Al rechazar la queja del exmagistrado, la Corte Suprema sostuvo que el proceso de remoción ante el Jurado de Enjuiciamiento tiene naturaleza esencialmente política y que su revisión extraordinaria solo procede ante violaciones manifiestas del debido proceso ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "b695108ef70f8b332f9fcfa0f3993bf692606abc96561b2385fd3fe84f0d8990": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52869",
-   "titulo": "La Cámara Federal de Resistencia confirmó el procesamiento de Capitanich por la adjudicación irregular de tierras fiscal",
-   "resumen": "Por mayoría, el tribunal confirmó el procesamiento sin prisión preventiva del exgobernador del Chaco por los delitos de fraude en perjuicio de la administración pública, abuso de autoridad e incumplimiento de los deberes de funcionario público y negociaciones ...",
-   "fecha": null,
-   "seccion": "Chaco - 17/11/2026",
-   "oficial": {
-    "identificador_legal": "Cámara Federal de Apelaciones de Resistencia",
-    "tribunal": "Chaco - 17/11/2026"
-   },
-   "texto": "La Cámara Federal de Resistencia confirmó el procesamiento de Capitanich por la adjudicación irregular de tierras fiscal. Cámara Federal de Apelaciones de Resistencia - Chaco - 17/11/2026. . Por mayoría, el tribunal confirmó el procesamiento sin prisión preventiva del exgobernador del Chaco por los delitos de fraude en perjuicio de la administración pública, abuso de autoridad e incumplimiento de los deberes de funcionario público y negociaciones ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "6c8c7cca7786d58b7b4d4f694ad4516fc865de1def2d4ee5a9a6bf09429e2658": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52863",
-   "titulo": "Un juzgado federal rechazó el reclamo contra una aerolínea por un viaje frustrado",
-   "resumen": "El pasajero demandó a KLM por daños y perjuicios después de que, en el marco de una causa penal, le denegaran la autorización judicial para salir del país. El juzgado federal de Córdoba consideró que la aerolínea puso el vuelo a su disposición en las ...",
-   "fecha": null,
-   "seccion": "Córdoba - 06/10/2026",
-   "oficial": {
-    "identificador_legal": "Juzgado Federal nro 1 de Cordoba",
-    "tribunal": "Córdoba - 06/10/2026"
-   },
-   "texto": "Un juzgado federal rechazó el reclamo contra una aerolínea por un viaje frustrado. Juzgado Federal nro 1 de Cordoba - Córdoba - 06/10/2026. . El pasajero demandó a KLM por daños y perjuicios después de que, en el marco de una causa penal, le denegaran la autorización judicial para salir del país. El juzgado federal de Córdoba consideró que la aerolínea puso el vuelo a su disposición en las ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "4e455dc833df05038b3c72606b63dca24414aada227e5b7af1cda3ea71ee52b5": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52906",
-   "titulo": "La Justicia federal ordenó impedir la inscripción de transferencias de tierras en la Península de Magallanes",
-   "resumen": "El Juzgado Federal de Río Gallegos dictó una medida conservatoria por la que ordenó al Registro de la Propiedad Inmueble provincial abstenerse de inscribir actos de transferencia de dominio, cesiones o constitución de derechos reales sobre dos parcelas ...",
-   "fecha": null,
-   "seccion": "Santa Cruz - 16/10/2026",
-   "oficial": {
-    "identificador_legal": "Juzgado Federal de rio Gallegos",
-    "tribunal": "Santa Cruz - 16/10/2026"
-   },
-   "texto": "La Justicia federal ordenó impedir la inscripción de transferencias de tierras en la Península de Magallanes. Juzgado Federal de rio Gallegos - Santa Cruz - 16/10/2026. . El Juzgado Federal de Río Gallegos dictó una medida conservatoria por la que ordenó al Registro de la Propiedad Inmueble provincial abstenerse de inscribir actos de transferencia de dominio, cesiones o constitución de derechos reales sobre dos parcelas ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "dc9b763a4770da9923e1c8ac35507c195acf1d00593b7b7c9b6970539dbed86d": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52882",
-   "titulo": "La Corte Suprema actualizó el valor de la Unidad de Medida Arancelaria (UMA)",
-   "resumen": "El máximo tribunal hizo saber que el nuevo valor de la Unidad de Medida Arancelaria (UMA) asciende a $110.381, con vigencia a partir del 1 de octubre de 2026.",
-   "fecha": null,
-   "seccion": "Corte Suprema de Justicia de la Nación",
-   "oficial": {
-    "identificador_legal": "Resolución 3006/26",
-    "tribunal": "Corte Suprema de Justicia de la Nación"
-   },
-   "texto": "La Corte Suprema actualizó el valor de la Unidad de Medida Arancelaria (UMA). Resolución 3006/26 - Corte Suprema de Justicia de la Nación. . El máximo tribunal hizo saber que el nuevo valor de la Unidad de Medida Arancelaria (UMA) asciende a $110.381, con vigencia a partir del 1 de octubre de 2026.",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "a86310832322d1e7a3255f07a2ec00385d8ddb6a7be0765441caadf15fb6b6db": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52883",
-   "titulo": "La justicia argentina se declaró incompetente para resolver la nulidad de un matrimonio con último domicilio en España",
-   "resumen": "La Cámara Civil y Comercial de San Isidro confirmó la falta de jurisdicción internacional de los tribunales argentinos para entender en una demanda de nulidad de un matrimonio celebrado en el país, fundada en la existencia de un vínculo matrimonial anterior ...",
-   "fecha": null,
-   "seccion": "Sala 02 de SAN ISIDRO - BUENOS AIRES - 21/10/2026",
-   "oficial": {
-    "identificador_legal": "Cámara 1ra de Apelación en lo Civil y Comercial",
-    "tribunal": "Sala 02 de SAN ISIDRO - BUENOS AIRES - 21/10/2026"
-   },
-   "texto": "La justicia argentina se declaró incompetente para resolver la nulidad de un matrimonio con último domicilio en España. Cámara 1ra de Apelación en lo Civil y Comercial - Sala 02 de SAN ISIDRO - BUENOS AIRES - 21/10/2026. . La Cámara Civil y Comercial de San Isidro confirmó la falta de jurisdicción internacional de los tribunales argentinos para entender en una demanda de nulidad de un matrimonio celebrado en el país, fundada en la existencia de un vínculo matrimonial anterior ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "bf858950312985e6e21d5a1b0b6d095a987d2f77d03594aa9fdaafd2f656fcad": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52848",
-   "titulo": "Una Cámara examinó la legitimidad de una tasa municipal según la prestación efectiva del servicio",
-   "resumen": "En una controversia por la tasa de mantenimiento de la red vial de Daireaux, la Cámara abordó la correspondencia entre la prestación del servicio municipal y la obligación tributaria. El examen comprendió los distintos inmuebles y períodos reclamados, ...",
-   "fecha": null,
-   "seccion": "BUENOS AIRES - 20/10/2026",
-   "oficial": {
-    "identificador_legal": "Cámara de Apelación en lo Contencioso Administrativo de SAN MARTIN",
-    "tribunal": "BUENOS AIRES - 20/10/2026"
-   },
-   "texto": "Una Cámara examinó la legitimidad de una tasa municipal según la prestación efectiva del servicio. Cámara de Apelación en lo Contencioso Administrativo de SAN MARTIN - BUENOS AIRES - 20/10/2026. . En una controversia por la tasa de mantenimiento de la red vial de Daireaux, la Cámara abordó la correspondencia entre la prestación del servicio municipal y la obligación tributaria. El examen comprendió los distintos inmuebles y períodos reclamados, ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "44cb706fe880461861fe5689f6d559020c7ef0f59e4b047efdcfeab1f5b7c359": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52836",
-   "titulo": "Dispusieron una prohibición de acercamiento a un niño inimputable para proteger a una víctima de abuso sexual",
-   "resumen": "La Cámara de Apelación y Garantías en lo Penal de Bahía Blanca revocó la resolución que había denegado la medida cautelar solicitada por la Fiscalía y dispuso una prohibición de acercamiento por 60 días. Consideró que la intervención de los organismos ...",
-   "fecha": null,
-   "seccion": "Sala 01 de BAHIA BLANCA - BUENOS AIRES - 12/11/2026",
-   "oficial": {
-    "identificador_legal": "Cámara de Apelación y Garantías en lo Penal",
-    "tribunal": "Sala 01 de BAHIA BLANCA - BUENOS AIRES - 12/11/2026"
-   },
-   "texto": "Dispusieron una prohibición de acercamiento a un niño inimputable para proteger a una víctima de abuso sexual. Cámara de Apelación y Garantías en lo Penal - Sala 01 de BAHIA BLANCA - BUENOS AIRES - 12/11/2026. . La Cámara de Apelación y Garantías en lo Penal de Bahía Blanca revocó la resolución que había denegado la medida cautelar solicitada por la Fiscalía y dispuso una prohibición de acercamiento por 60 días. Consideró que la intervención de los organismos ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "95d81fb59a69cc205a382f1a19eca9c59fc20ea1495eee40f2b8857aacde1515": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52870",
-   "titulo": "El TSJ porteño dejó sin efecto una condena a una aerolínea por un error reconocible en la tarifa ofrecida",
-   "resumen": "En una controversia originada por la cancelación unilateral de pasajes aéreos adquiridos durante una campaña de descuentos, el Tribunal Superior de Justicia de la Ciudad Autónoma de Buenos Aires consideró que la obligatoriedad de la oferta prevista en ...",
-   "fecha": null,
-   "seccion": "CIUDAD DE BUENOS AIRES - 04/11/2026",
-   "oficial": {
-    "identificador_legal": "Tribunal Superior de Justicia",
-    "tribunal": "CIUDAD DE BUENOS AIRES - 04/11/2026"
-   },
-   "texto": "El TSJ porteño dejó sin efecto una condena a una aerolínea por un error reconocible en la tarifa ofrecida. Tribunal Superior de Justicia - CIUDAD DE BUENOS AIRES - 04/11/2026. . En una controversia originada por la cancelación unilateral de pasajes aéreos adquiridos durante una campaña de descuentos, el Tribunal Superior de Justicia de la Ciudad Autónoma de Buenos Aires consideró que la obligatoriedad de la oferta prevista en ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "8bc85215e015da3cd6b8142dc3b043074b101cd684b3eb63b08b7c9c7f348157": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52847",
-   "titulo": "El TSJ porteño dispuso aplicar la Ley de Modernización Laboral a la actualización de un crédito por despido",
-   "resumen": "Por mayoría, el Tribunal Superior de Justicia de la Ciudad de Buenos Aires admitió la queja de la entidad bancaria, revocó el criterio de actualización del crédito laboral fijado por la Cámara y rechazó el planteo de inconstitucionalidad del artículo ...",
-   "fecha": null,
-   "seccion": "CIUDAD DE BUENOS AIRES - 18/11/2026",
-   "oficial": {
-    "identificador_legal": "Tribunal Superior de Justicia",
-    "tribunal": "CIUDAD DE BUENOS AIRES - 18/11/2026"
-   },
-   "texto": "El TSJ porteño dispuso aplicar la Ley de Modernización Laboral a la actualización de un crédito por despido. Tribunal Superior de Justicia - CIUDAD DE BUENOS AIRES - 18/11/2026. . Por mayoría, el Tribunal Superior de Justicia de la Ciudad de Buenos Aires admitió la queja de la entidad bancaria, revocó el criterio de actualización del crédito laboral fijado por la Cámara y rechazó el planteo de inconstitucionalidad del artículo ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-01T01:32:38+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
  "e85f1d3907a8abb3d02555d16d6f75d27355b88ff371b1ac006ab2ac9137b8fc": {
   "candidato": {
    "fuente": "saij_boletin",
@@ -860,7 +20,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "cf2588153579b6127c8787c15464a344422f2227e338b308eee330bd5a86d5b4": {
@@ -884,7 +44,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "b892392626a4bbe69c8aa69f94c8c97e7658c978a232fb6408c63379a8aeb2fa": {
@@ -908,7 +68,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "55e2edb4f09f163cac0fdf0c631e3f10941c16a7d095c327e536a347c0497e89": {
@@ -932,7 +92,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "d0dcd787bb0c928a940e288015011fcdf752c25b8cd40babd54d452944bc98e8": {
@@ -956,7 +116,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "d8db46b186807fd6b1884627996420866376ec1dbad205235d5f9dc9ef658b35": {
@@ -980,7 +140,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "5ff89d9e25ef37ccfebe154216df3860fb4f24554f8f6baceab5d68d5dcc15dd": {
@@ -1004,7 +164,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "5be3407e37450962590f862c779e447b4220782f4f63869f27d08c3235b52371": {
@@ -1028,7 +188,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "0bb19c86c8494e61a5ea8bff8fe7246cd788065c5be706b455d32611c2e4dd38": {
@@ -1052,7 +212,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "1ca9dce68bcc1b9e369b6a7df1327cc9f1587fa2591e38321845c6ca2ea7fbd7": {
@@ -1076,7 +236,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "56f5a2b92ca32bd9d3278c75577725bedc452bd24c81460fd253f92e6ff8d0c1": {
@@ -1100,7 +260,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "21ce58c86b921bc50370f6144cef8643a557e708cf33671a7682e9b4951f6636": {
@@ -1124,7 +284,7 @@
   },
   "desde": "2026-12-01T01:32:38+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  }
 }

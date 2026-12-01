@@ -1,5 +1,57 @@
 [
  {
+  "id": "1a38ecdb5a65",
+  "url_hash": "1a38ecdb5a65fbcb4f0c547a9fde48fbe0713dbfc349f08c2f0fd84bc3a26bee",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92190-procesamiento-hurto-y-tentativa-hurto-supermercado-fundamentos",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Procesamiento por hurto y tentativa en supermercado",
+  "titulo_original": "Procesamiento por hurto y tentativa de hurto en supermercado: fundamentos",
+  "bajada": "Dos mujeres fueron procesadas por hurto consumado y tentativa en concurso real, valorándose filmaciones, roles y antecedentes.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Criminal y Correccional N° 25",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juzgado tuvo por acreditados los delitos de hurto consumado y tentativa de hurto en concurso real mediante filmaciones, testimonios y el secuestro de mercadería. Diferenció la tentativa del delito consumado según la posibilidad de disponibilidad de los efectos por parte de las imputadas tras retirarse del establecimiento, dictando la prisión preventiva de una de ellas por registrar condenas anteriores y peligro de fuga.",
+  "puntos_clave": [
+   "Se procesó a dos mujeres como coautoras de hurto consumado y tentativa de hurto en concurso real.",
+   "La calificación legal distinguió entre tentativa por falta de disponibilidad y consumación por el retiro del local.",
+   "Se dictó la prisión preventiva de una de las imputadas debido a condenas condicionales previas y riesgo procesal."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los criterios de consumación en delitos contra la propiedad en supermercados y la valoración de antecedentes para la prisión preventiva.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "hurto",
+   "tentativa",
+   "concurso real",
+   "prisión preventiva"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Criminal y Correccional N° 25, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4118_redacted (1)_redacted (1).pdf"
+  },
+  "fecha": "2026-11-30T23:28:46+00:00",
+  "ingresado": "2026-12-01T17:37:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "113db22962d6",
   "url_hash": "113db22962d6248c57080fac014ebf42fbf04ced0b0886e12e4fc41ef03ae488",
   "fuente": "infobae",
@@ -52,6 +104,60 @@
    "avisos": [
     "caratula descartado: no figura en la fuente"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f7dcf9015fe1",
+  "url_hash": "f7dcf9015fe14c1d3fabb85ed974f817de93a1eee6763d1eb8665304d6815700",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92189-acoso-sexual-laboral-entre-policias-superior-jerarquia-del-art-84-es-situacion-mando-y",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Acoso sexual laboral entre policías: la jerarquía como situación de mando",
+  "titulo_original": "Acoso sexual laboral entre policías: la \"superior jerarquía\" del art. 84 es una situación de mando y no un grado más alto",
+  "bajada": "Un tribunal determinó que la superior jerarquía en el acoso sexual laboral constituye una situación de mando y no un grado superior en el escalafón.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Santa Fe",
+  "tribunal": "Tribunal Unipersonal",
+  "caratula": "F., E. U. s/ Acoso sexual\".",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal resolvió que puede configurarse el delito de acoso sexual previsto en el art. 84 entre pares del mismo grado cuando existe una situación de mando efectivo sobre las condiciones de trabajo. Asimismo, se valoró la declaración de la víctima con perspectiva de género y se computó la prescripción a la fecha de la sentencia.",
+  "puntos_clave": [
+   "La superior jerarquía del art. 84 abarca situaciones de mando funcional.",
+   "La palabra de la víctima fue valorada bajo perspectiva de género.",
+   "Se descartó el delito continuado y se computó la prescripción."
+  ],
+  "impacto_practico": "Permite encuadrar figuras de acoso laboral y de género entre agentes del mismo grado policial cuando uno detenta poder de mando sobre los turnos o condiciones laborales.",
+  "normas_citadas": [
+   "art. 84"
+  ],
+  "etiquetas": [
+   "acoso sexual",
+   "violencia laboral",
+   "perspectiva de género",
+   "fuerzas de seguridad"
+  ],
+  "cita_sugerida": "Tribunal Unipersonal, F., E. U. s/ Acoso sexual",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4167 (1).pdf"
+  },
+  "fecha": "2026-11-30T22:06:22+00:00",
+  "ingresado": "2026-12-01T17:37:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -1404,14 +1510,23 @@
   "oficial": {},
   "fecha": "2026-11-30T09:00:10+00:00",
   "ingresado": "2026-11-30T09:52:40+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67106",
+    "titulo": "Violencia simbólica (Río Negro / Civil)",
+    "fecha": "2026-12-01T17:18:44+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T17:42:07+00:00"
  },
  {
   "id": "f9bdf50deacc",
@@ -3227,6 +3342,13 @@
     "url": "https://www.infobae.com/judiciales/2026/11/30/el-juez-rafecas-ordeno-tasar-la-segunda-casaquinta-de-los-presuntos-testaferros-de-tapia-y-toviggino/",
     "titulo": "El juez Rafecas ordenó tasar la segunda casaquinta de los presuntos testaferros de Tapia y Toviggino",
     "fecha": "2026-11-30T18:09:12+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/01/el-casero-de-las-quintas-de-pilar-dijo-que-no-conoce-a-tapia-y-toviggino-y-que-para-el-las-casas-son-del-supuesto-testaferro/",
+    "titulo": "El casero de las quintas de Pilar dijo que no conoce a Tapia y Toviggino y afirmó que para él las casas son del supuesto testaferro",
+    "fecha": "2026-12-01T15:43:38+00:00"
    }
   ],
   "verificacion": {
@@ -3236,7 +3358,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-01T01:54:44+00:00"
+  "actualizado": "2026-12-01T17:43:35+00:00"
  },
  {
   "id": "e93617e63e75",
@@ -4411,58 +4533,6 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "15b773a63177",
-  "url_hash": "15b773a63177107dbb1fae053f97dddb6a476bde1f08c37b65d75e991ee1ef27",
-  "fuente": "palabras_derecho",
-  "fuente_nombre": "Palabras del Derecho",
-  "url": "https://www.palabrasdelderecho.com.ar/articulo/7128/Con-cita-al-papa-Leon-XIV,-la-Camara-del-Trabajo-confirmo-una-indemnizacion-civil-de-16-sueldos-por-trabajo-no-registrado",
-  "prioridad": 72,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Cámara del Trabajo confirmó indemnización civil por trabajo no registrado citando doctrina pontificia",
-  "titulo_original": "Con cita al papa León XIV, la Cámara del Trabajo confirmó una indemnización civil de 16 sueldos por trabajo no registrado",
-  "bajada": "La Sala V ratificó un resarcimiento civil por daños ante la derogación de indemnizaciones laborales de la Ley Bases, apoyándose en la encíclica Magnífica Humanitas.",
-  "tipo": "Fallo",
-  "materia": "Laboral",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Nacional de Apelaciones del Trabajo, Sala V",
-  "caratula": "VASOLD, VANESA SOLEDAD c/ MPV CONSTRUCCIONES S.R.L. Y OTROS s/ DESPIDO",
-  "identificador_legal": "VASOLD, VANESA SOLEDAD c/ MPV CONSTRUCCIONES S.R.L. Y OTROS s/ DESPIDO",
-  "id_legal_norm": null,
-  "holding": "La Cámara confirmó una indemnización civil integral de 16 sueldos por trabajo no registrado —ante la eliminación de las multas específicas dispuestas por la Ley Bases—, fundamentando el principio protectorio y la primacía de la realidad mediante consideraciones de la doctrina pontificia y el ordenamiento laboral.",
-  "puntos_clave": [
-   "Se confirmó una reparación integral de 16 salarios (12 por daño material y 4 por daño moral) ante la clandestinidad laboral.",
-   "La decisión se fundamenta en la derogación de las indemnizaciones laborales por trabajo no registrado dispuesta por la Ley Bases.",
-   "Se aplicó la tasa pasiva del Banco Central para los accesorios con el fin de preservar el poder adquisitivo."
-  ],
-  "impacto_practico": "Permite a los litigantes respaldar reclamos por daños y perjuicios derivados del empleo no registrado bajo una óptica de reparación integral tras la vigencia de la Ley Bases.",
-  "normas_citadas": [
-   "Ley Bases"
-  ],
-  "etiquetas": [
-   "trabajo no registrado",
-   "indemnización civil",
-   "ley bases",
-   "cámara del trabajo"
-  ],
-  "cita_sugerida": "Cámara Nacional de Apelaciones del Trabajo, Sala V, \"VASOLD, VANESA SOLEDAD c/ MPV CONSTRUCCIONES S.R.L. Y OTROS s/ DESPIDO\", 24/11/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-27T15:00:00+00:00",
-  "ingresado": "2026-11-27T18:38:04+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -7333,73 +7403,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "84ee3d2b1d9c",
-  "url_hash": "84ee3d2b1d9c6e5da8eb27d120c5f262cc46c9106fbf981423d1d02db0342a19",
-  "fuente": "palabras_derecho",
-  "fuente_nombre": "Palabras del Derecho",
-  "url": "https://www.palabrasdelderecho.com.ar/articulo/7123/Peninsula-de-Magallanes-la-Justicia-freno-las-inscripciones-registrales-por-la-venta-de-tierras-a-una-firma-extranjera-y-giro-la-causa-a-la-Corte-Suprema",
-  "prioridad": 72,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Península de Magallanes: medida cautelar y competencia originaria de la Corte por venta de tierras",
-  "titulo_original": "Península de Magallanes: la Justicia frenó las inscripciones registrales por la venta de tierras a una firma extranjera y giró la causa a la Corte Suprema",
-  "bajada": "La Justicia federal dictó una medida conservatoria registral sobre tierras en Santa Cruz y remitió la causa a la Corte Suprema por la intervención de la Provincia.",
-  "tipo": "Fallo",
-  "materia": "Constitucional",
-  "instancia": "Primera instancia",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Juzgado Federal de Río Gallegos",
-  "caratula": "Mora Doldán, María Agostina y otros c/ Estado Nacional – Poder Ejecutivo s/ Amparo Ley 16.986",
-  "identificador_legal": "Expte. N° 16306/2026",
-  "id_legal_norm": "EXPTE. 16306/2026",
-  "holding": "El Juzgado Federal de Río Gallegos declaró su incompetencia y remitió los autos a la competencia originaria de la Corte Suprema de Justicia de la Nación, al advertir la existencia de un litisconsorcio pasivo necesario que incluye a la Provincia de Santa Cruz junto al Estado Nacional. Previamente, dictó una medida conservatoria de alcance registral para impedir la transferencia de dominio de tierras linderas al Parque Nacional Los Glaciares a favor de una firma extranjera.",
-  "puntos_clave": [
-   "Se dictó una medida conservatoria en el Registro de la Propiedad Inmueble para frenar inscripciones sobre parcelas en la Península de Magallanes.",
-   "El juez declaró su incompetencia y derivó el amparo a la instancia originaria de la Corte Suprema por la participación de la Provincia de Santa Cruz.",
-   "El litigio involucra la impugnación del artículo 154 del DNU 70/2023 y de un decreto provincial que exceptuó la venta de tierras rurales a una firma extranjera."
-  ],
-  "impacto_practico": "Permite a los litigantes y operadores jurídicos analizar los presupuestos para la apertura de la competencia originaria de la Corte Suprema ante la conformación de litisconsorcios que involucran a provincias y al Estado Nacional.",
-  "normas_citadas": [
-   "art. 117 CN",
-   "art. 89 CPCCN",
-   "art. 196 CPCCN",
-   "art. 230 CPCCN",
-   "Ley 26.737",
-   "Ley 26.854"
-  ],
-  "etiquetas": [
-   "corte suprema",
-   "competencia originaria",
-   "ley de tierras",
-   "glaciares",
-   "medida cautelar"
-  ],
-  "cita_sugerida": "Juzgado Federal de Río Gallegos, \"Mora Doldán, María Agostina y otros c/ Estado Nacional – Poder Ejecutivo s/ Amparo Ley 16.986\", 26-11-2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-26T15:00:00+00:00",
-  "ingresado": "2026-11-27T18:35:42+00:00",
-  "fuentes_adicionales": [
-   {
-    "fuente": "infobae",
-    "fuente_nombre": "Infobae Judiciales",
-    "url": "https://www.infobae.com/judiciales/2026/11/25/la-justicia-suspendio-la-venta-de-tierras-frente-al-glaciar-perito-moreno-por-que-debe-definir-la-corte/",
-    "titulo": "La Justicia suspendió la venta de tierras frente al glaciar Perito Moreno: por qué debe definir la Corte",
-    "fecha": "2026-11-25T20:34:55+00:00"
-   }
-  ],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-28T09:12:32+00:00"
- },
- {
   "id": "4f2ab5fe2228",
   "url_hash": "4f2ab5fe22288473589668aba048ad7cd9e4060d02abfdb4fc3dbcfaaddc88d8",
   "fuente": "saij_boletin",
@@ -9080,6 +9083,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "d5cf33419e86",
+  "url_hash": "d5cf33419e86de8ccdf3f311b883dff5a1792b98715d46b1dd454973dea8e33e",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432572",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ANMAT suspendió la elaboración y comercialización de rosiglitazona",
+  "titulo_original": "ANMAT suspendió la elaboración y comercialización de medicamentos que contengan rosiglitazona",
+  "bajada": "La ANMAT prohibió el fármaco antidiabético por medio de la Disposición 7557/26, cancelando sus registros sanitarios y ordenando el retiro del mercado.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración Nacional de Medicamentos, Alimentos y Tecnología Médica",
+  "caratula": "",
+  "identificador_legal": "Disposición 7557/26",
+  "id_legal_norm": "DISPOSICION 7557/2026",
+  "holding": "Se dispuso la suspensión de la elaboración y comercialización de medicamentos con rosiglitazona, cancelando los registros sanitarios del fármaco antidiabético y ordenando a los laboratorios el retiro inmediato de los productos del mercado.",
+  "puntos_clave": [
+   "Suspensión de elaboración y comercialización de rosiglitazona.",
+   "Cancelación de todos los registros sanitarios del fármaco.",
+   "Obligación para los laboratorios de retirar el producto del mercado."
+  ],
+  "impacto_practico": "Obliga a los laboratorios y operadores farmacéuticos a cesar la comercialización de rosiglitazona y retirar los stocks existentes del mercado.",
+  "normas_citadas": [
+   "Disposición 7557/26"
+  ],
+  "etiquetas": [
+   "anmat",
+   "medicamentos",
+   "salud pública",
+   "rosiglitazona"
+  ],
+  "cita_sugerida": "Administración Nacional de Medicamentos, Alimentos y Tecnología Médica, Disposición 7557/26, B.O. 25/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "ANMAT suspendió la elaboración y comercialización de medicamentos que contengan rosiglitazona",
+   "Cancelaron todos los registros sanitarios correspondientes"
+  ],
+  "extracto_oficial": "Cancelaron todos los registros sanitarios correspondientes,del fármaco antidiabético, indicado para tratar la diabetes tipo 2, ordenando a los laboratorios retirar inmediatamente los productos del mercado y notificar su cumplimiento al Instituto Nacional ...",
+  "oficial": {},
+  "fecha": "2026-11-25T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:23:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "b345ecf875e7",
   "url_hash": "b345ecf875e7e88223ebfd526ca8273068cc7b81d1d5de4765782a3a311009c9",
   "fuente": "saij_boletin",
@@ -9133,57 +9191,57 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "9e1b49309464",
-  "url_hash": "9e1b4930946464a5cdc641a6faa05b8cdee1dbc8da720a5319e05906d4e65df2",
-  "fuente": "palabras_derecho",
-  "fuente_nombre": "Palabras del Derecho",
-  "url": "https://www.palabrasdelderecho.com.ar/articulo/7120/Cesantia-en-el-empleo-publico-el-Estado-no-esta-legitimado-para-plantear-la-inconstitucionalidad-de-las-leyes",
-  "prioridad": 72,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Cesantía en el empleo público: el Estado no está legitimado para plantear la inconstitucionalidad de las leyes",
-  "titulo_original": "Cesantía en el empleo público: el Estado no está legitimado para plantear la inconstitucionalidad de las leyes",
-  "bajada": "La Cámara Contencioso Administrativo Federal declaró la nulidad por prescripción de una cesantía y ordenó la reinstalación del agente, ratificando que el Estado carece de legitimación para cuestionar la constitucionalidad de las normas que dicta.",
-  "tipo": "Fallo",
+  "id": "5d5052705f5b",
+  "url_hash": "5d5052705f5b1271f2eb3ae5e6719a085d5984775b64872befa219c8c9869004",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432584",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Eliminación de normativa obsoleta en el Senasa",
+  "titulo_original": "El Servicio Nacional de Sanidad y Calidad Agroalimentaria elimina normativa obsoleta",
+  "bajada": "Se dejaron sin efecto circulares internas en el marco de un proceso de revisión y depuración normativa del organismo.",
+  "tipo": "Norma",
   "materia": "Contencioso Administrativo",
-  "instancia": "Cámara",
+  "instancia": "Otro",
   "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal, Sala I",
+  "tribunal": "Dirección Nacional de Inocuidad y Calidad Agroalimentaria",
   "caratula": "",
-  "identificador_legal": "Expte. 39284685/18",
-  "id_legal_norm": "EXPTE. 39284685/18",
-  "holding": "La Sala I de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal resolvió declarar la nulidad de la resolución que dispuso la cesantía de un agente público por haberse operado la prescripción de la facultad disciplinaria de la Administración. Para así decidir, el tribunal descartó el planteo estatal sobre la inconstitucionalidad de los plazos legales, reafirmando que el Estado Nacional no está legitimado para solicitar ni declarar la inconstitucionalidad de las normas dictadas por él mismo, siendo esta una atribución exclusiva del Poder Judicial.",
+  "identificador_legal": "Disposición 2/26",
+  "id_legal_norm": "DISPOSICION 2/2026",
+  "holding": "La Dirección Nacional de Inocuidad y Calidad Agroalimentaria dispuso dejar sin efecto diversas circulares que habían perdido operatividad y vigencia debido a modificaciones técnicas, sanitarias y administrativas.",
   "puntos_clave": [
-   "El Estado carece de legitimación para plantear la inconstitucionalidad de las leyes que él mismo emite.",
-   "La facultad disciplinaria de la Administración para aplicar sanciones de cesantía se encuentra sujeta a los plazos de prescripción previstos en la Ley Marco de Empleo Público.",
-   "Verificado el transcurso del plazo legal de prescripción, corresponde declarar la nulidad del acto sancionatorio y ordenar la reinstalación del agente."
+   "Depuración de normativa interna obsoleta en el Senasa.",
+   "Eliminación de circulares que perdieron operatividad.",
+   "Adecuación a los cambios técnicos y sanitarios actuales."
   ],
-  "impacto_practico": "Sirve para los litigantes y defensores de agentes públicos en sumarios disciplinarios para oponer la prescripción ante sanciones extemporáneas e impedir que el Estado intente salvar su inacción mediante planteos de inconstitucionalidad de las normas que rigen la materia.",
+  "impacto_practico": "Permite a los operadores del sector agroalimentario contar con un marco normativo interno actualizado y depurado de exigencias caídas en desuso.",
   "normas_citadas": [
-   "Ley Marco de Empleo Público N° 25.164"
+   "Disposición 2/26"
   ],
   "etiquetas": [
-   "empleo público",
-   "cesantía",
-   "prescripción",
-   "inconstitucionalidad",
-   "sanciones disciplinarias"
+   "senasa",
+   "desregulación",
+   "normativa",
+   "alimentos"
   ],
-  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal, Sala I, \"Yomaiel Claudio Hernán c/ EN-M. Cultura de la Nación – Expte. 39284685/18 s/ empleo público\", 1/09/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
+  "cita_sugerida": "Dirección Nacional de Inocuidad y Calidad Agroalimentaria, Disposición 2/26, B.O. 25/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "El Servicio Nacional de Sanidad y Calidad Agroalimentaria elimina normativa obsoleta",
+   "Dejaron sin efecto circulares como parte de un proceso de revisión"
+  ],
+  "extracto_oficial": "Dejaron sin efecto circulares como parte de un proceso de revisión, depuración y ordenamiento de la normativa interna del organismo, a fin de eliminar normativa que quedó desactualizada o perdió operatividad debido a cambios técnicos, sanitarios, administrativos ...",
   "oficial": {},
   "fecha": "2026-11-25T15:00:00+00:00",
-  "ingresado": "2026-11-27T10:07:22+00:00",
+  "ingresado": "2026-12-01T17:23:15+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
-   "avisos": [
-    "caratula descartado: no figura en la fuente"
-   ]
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -9296,6 +9354,61 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "114a6425d71b",
+  "url_hash": "114a6425d71b437a905f1ca596d2b723fcaf0ce16635526784e19f98147cc55d",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/B20260002298",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Nuevo horario de atención bancaria de verano en 76 municipios bonaerenses",
+  "titulo_original": "La provincia de Buenos Aires tendrá nuevos horarios de atención bancaria en 76 municipios a partir del 30 de noviembre",
+  "bajada": "El Poder Ejecutivo provincial estableció un horario especial de atención para entidades bancarias en determinados partidos a partir del 30 de noviembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Poder Ejecutivo de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Decreto 2298/26 de Buenos Aires",
+  "id_legal_norm": "DECRETO 2298/2026",
+  "holding": "Se dispuso la implementación de un horario especial de verano para las entidades bancarias ubicadas en los 76 municipios incluidos en el anexo del decreto, con vigencia desde el 30 de noviembre de 2026 hasta el 23 de marzo de 2027 inclusive.",
+  "puntos_clave": [
+   "Establece un horario de atención bancaria de verano.",
+   "Abarca a 76 municipios de la provincia de Buenos Aires.",
+   "Rige desde el 30 de noviembre de 2026 hasta el 23 de marzo de 2027 inclusive."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos, ciudadanos y entidades bancarias conocer la modificación temporal en la atención al público en el ámbito de la provincia de Buenos Aires.",
+  "normas_citadas": [
+   "Decreto 2298/26"
+  ],
+  "etiquetas": [
+   "horario bancario",
+   "buenos aires",
+   "decreto",
+   "verano"
+  ],
+  "cita_sugerida": "Decreto 2298/26 de Buenos Aires, B.O. 25/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Dispusieron un horario especial de verano para las entidades bancarias",
+   "desde el 30 de noviembre de 2026 hasta el 23 de marzo de 2027"
+  ],
+  "extracto_oficial": "Dispusieron un horario especial de verano para las entidades bancarias ubicadas en los municipios incluidos en el anexo del decreto, que regirá desde el 30 de noviembre de 2026 hasta el 23 de marzo de 2027 inclusive, donde la atención al público se realizará ...",
+  "oficial": {},
+  "fecha": "2026-11-25T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:24:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -9985,14 +10098,23 @@
   "oficial": {},
   "fecha": "2026-11-25T03:00:00+00:00",
   "ingresado": "2026-11-26T01:59:48+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432547",
+    "titulo": "La Defensoría General de la Nación modificó los límites y las competencias para contratar",
+    "fecha": "2026-11-25T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T17:23:08+00:00"
  },
  {
   "id": "9c169584316a",
@@ -10331,6 +10453,13 @@
     "url": "https://aldiaargentina.microjuris.com/2026/11/25/legislacion-fondo-fiduciario-de-enfermedades-profesionales-nueva-suma-fija-con-vencimiento-en-diciembre-2026/",
     "titulo": "Fondo Fiduciario de Enfermedades Profesionales: nueva suma fija con vencimiento en diciembre 2026",
     "fecha": "2026-11-25T08:17:04+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432587",
+    "titulo": "La SRT actualizó el aporte al Fondo de Enfermedades Profesionales para noviembre de 2026",
+    "fecha": "2026-11-25T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -10340,7 +10469,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-27T18:48:55+00:00"
+  "actualizado": "2026-12-01T17:24:16+00:00"
  },
  {
   "id": "586e2aea16f9",
@@ -11144,6 +11273,61 @@
   "oficial": {},
   "fecha": "2026-11-24T15:00:00+00:00",
   "ingresado": "2026-11-26T20:25:55+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "09820a155e5c",
+  "url_hash": "09820a155e5ca039c52d45b3e800b7362c727cc9853c11194c5787eeb2b57bf7",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPA0008564",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Salta: obligación de garantizar acceso libre a agua potable en eventos",
+  "titulo_original": "Los organizadores de espectáculos masivos deberán garantizar el acceso libre e ilimitado al agua potable en Salta",
+  "bajada": "Se dispuso la obligatoriedad de instalar puestos de hidratación con agua potable gratuita y de fácil acceso en espectáculos masivos.",
+  "tipo": "Norma",
+  "materia": "Consumo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Salta",
+  "tribunal": "Poder Legislativo de Salta",
+  "caratula": "",
+  "identificador_legal": "Ley 8564 de Salta",
+  "id_legal_norm": "LEY 8564",
+  "holding": "La normativa establece que los organizadores de espectáculos masivos y reuniones bailables deben proveer agua potable gratuita, libre e ilimitada mediante puestos de hidratación ubicados tanto en espacios cerrados como al aire libre.",
+  "puntos_clave": [
+   "Obligatoriedad para organizadores de espectáculos masivos.",
+   "Provisión de agua potable gratuita, libre e ilimitada.",
+   "Alcance a recitales, eventos musicales y bailes en espacios cerrados o al aire libre."
+  ],
+  "impacto_practico": "Obliga a los organizadores de eventos masivos en la provincia de Salta a adecuar su infraestructura para garantizar el acceso al agua potable bajo apercibimiento legal.",
+  "normas_citadas": [
+   "Ley 8564"
+  ],
+  "etiquetas": [
+   "agua potable",
+   "espectáculos masivos",
+   "salta",
+   "derechos del consumidor"
+  ],
+  "cita_sugerida": "Ley 8564 de Salta, B.O. 24/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Los organizadores de espectáculos masivos deberán garantizar el acceso libre e ilimitado al agua potable en Salta.",
+   "Dispusieron la obligatoriedad de instalar puestos de hidratación con agua potable gratuita"
+  ],
+  "extracto_oficial": "Dispusieron la obligatoriedad de instalar puestos de hidratación con agua potable gratuita, libre, ilimitada y de fácil acceso en recitales, espectáculos musicales y reuniones bailables de carácter masivo, tanto en espacios cerrados como al aire libre. ...",
+  "oficial": {},
+  "fecha": "2026-11-24T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:24:53+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -11983,6 +12167,116 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "d4acd38bd7c7",
+  "url_hash": "d4acd38bd7c747ba8f3b71dd2c32b71daf874fb43da2bc07584e2cfb4b1e5bbb",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPH0104258",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Chaco: Creación del registro para proteger patrimonio por adicciones",
+  "titulo_original": "Chaco crea un registro para proteger el patrimonio de personas con consumos problemáticos y adicciones",
+  "bajada": "Se sancionó la Ley 4258 en Chaco, la cual crea un registro provincial para resguardar el patrimonio e integridad socioeconómica de personas con consumos problemáticos.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Chaco",
+  "tribunal": "Poder Legislativo de la Provincia del Chaco",
+  "caratula": "",
+  "identificador_legal": "Ley 4258 de Chaco",
+  "id_legal_norm": "LEY 4258",
+  "holding": "La norma establece la creación del Registro Provincial de Protección con el fin de resguardar el patrimonio y la integridad socioeconómica de quienes atraviesan consumos problemáticos, abarcando adicciones a sustancias psicoactivas, alcoholismo y ludopatía.",
+  "puntos_clave": [
+   "Creación del Registro Provincial de Protección en Chaco.",
+   "Alcance a personas con consumos problemáticos, alcoholismo y ludopatía.",
+   "Objetivo enfocado en el resguardo patrimonial e integridad socioeconómica."
+  ],
+  "impacto_practico": "Permite a operadores jurídicos y familiares contar con una herramienta normativa provincial específica para la protección patrimonial ante situaciones de consumos problemáticos.",
+  "normas_citadas": [
+   "Ley 4258"
+  ],
+  "etiquetas": [
+   "consumos problemáticos",
+   "protección patrimonial",
+   "chaco",
+   "ley provincial"
+  ],
+  "cita_sugerida": "Ley 4258 de Chaco, B.O. 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Chaco crea un registro para proteger el patrimonio de personas con consumos problemáticos y adicciones",
+   "El Registro Provincial de Protección está destinado a resguardar el patrimonio y la integridad socioeconómica"
+  ],
+  "extracto_oficial": "El Registro Provincial de Protección está destinado a resguardar el patrimonio y la integridad socioeconómica de personas que atraviesan consumos problemáticos, incluyendo adicciones a sustancias psicoactivas, alcoholismo y ludopatía. La inscripción podrá ...",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:27:01+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b8ba1b0ff496",
+  "url_hash": "b8ba1b0ff496137f1895faeef98cd9bbe02669987438426a43eec4b3468d23b3",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPK0005973",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Catamarca: expropiación de terrenos en Paclín para obras y viviendas",
+  "titulo_original": "Catamarca expropiaron terrenos en Paclín para obras municipales, deportivas y recreativas",
+  "bajada": "Se declaran de utilidad pública y sujetas a expropiación inmuebles en La Merced y Balcozna destinados a soluciones habitacionales y obras municipales.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Catamarca",
+  "tribunal": "Legislatura de la Provincia de Catamarca",
+  "caratula": "",
+  "identificador_legal": "Ley 5973 de Catamarca",
+  "id_legal_norm": "LEY 5973",
+  "holding": "La norma declara de utilidad pública y sujeta a expropiación diversas fracciones de inmuebles ubicados en La Merced y Balcozna para destinarlas a un loteo municipal, soluciones habitacionales y obras recreativas y deportivas.",
+  "puntos_clave": [
+   "Declaración de utilidad pública de inmuebles en Paclín.",
+   "Destino de los terrenos a loteo municipal y soluciones habitacionales.",
+   "Inclusión de áreas para obras recreativas y deportivas."
+  ],
+  "impacto_practico": "Permite al municipio disponer de los inmuebles afectados mediante el proceso expropiatorio para el desarrollo urbano y obras comunitarias.",
+  "normas_citadas": [
+   "Ley 5973"
+  ],
+  "etiquetas": [
+   "expropiación",
+   "catamarca",
+   "vivienda",
+   "paclín"
+  ],
+  "cita_sugerida": "Ley 5973 de Catamarca, B.O. 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "expropiaron terrenos en Paclín para obras municipales, deportivas y recreativas",
+   "Declararon de utilidad pública y sujetas a expropiación diversas fracciones de inmuebles"
+  ],
+  "extracto_oficial": "Declararon de utilidad pública y sujetas a expropiación diversas fracciones de inmuebles ubicados en las localidades de La Merced y Balcozna, que serán destinados a la creación de un loteo municipal para soluciones habitacionales, la construcción del ...",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:25:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "a20dd9517f72",
   "url_hash": "a20dd9517f72d56c3650d9e1c0b79195c38dc77e6dd0ccec4fa0565b272573c8",
   "fuente": "saij_boletin",
@@ -12028,6 +12322,62 @@
   "oficial": {},
   "fecha": "2026-11-20T15:00:00+00:00",
   "ingresado": "2026-11-26T20:27:55+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9ad5ea6d0001",
+  "url_hash": "9ad5ea6d0001d5ed73bc55fc2f4951137082a468807562452f35dcb374781629",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPH0304272",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificaron el régimen de protección para bomberos voluntarios",
+  "titulo_original": "Modificaron el régimen de protección integral y asistencia médica para bomberos voluntarios del Chaco",
+  "bajada": "La provincia del Chaco reformó su normativa sobre asistencia médica y seguros obligatorios para el cuerpo de bomberos voluntarios.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Chaco",
+  "tribunal": "Legislatura de la Provincia del Chaco",
+  "caratula": "",
+  "identificador_legal": "Ley 4272 de Chaco",
+  "id_legal_norm": "LEY 4272",
+  "holding": "Se modificaron los artículos 21, 22 y 23 de la Ley 2088-C para actualizar las condiciones de cobertura, implementando seguros por accidentes personales, riesgos propios de la actividad y asistencia médica para quienes no posean obra social.",
+  "puntos_clave": [
+   "Actualización de los artículos 21, 22 y 23 de la Ley 2088-C.",
+   "Incorporación de la contratación obligatoria de seguros por accidentes personales y riesgos específicos de la actividad.",
+   "Garantía de asistencia médica para los bomberos voluntarios que carezcan de cobertura de salud."
+  ],
+  "impacto_practico": "Obliga a las entidades competentes a adecuar las coberturas de seguros y la asistencia sanitaria de los bomberos voluntarios en el ámbito de la provincia del Chaco.",
+  "normas_citadas": [
+   "Ley 4272",
+   "Ley 2088-C"
+  ],
+  "etiquetas": [
+   "bomberos voluntarios",
+   "seguros",
+   "asistencia médica",
+   "chaco"
+  ],
+  "cita_sugerida": "Ley 4272 de Chaco, B.O. 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Modificaron el régimen de protección integral y asistencia médica",
+   "contratación de seguros por accidentes personales"
+  ],
+  "extracto_oficial": "Actualizaron los arts. 21, 22 y 23 de la Ley 2088-C, estableciendo nuevas condiciones como la contratación de seguros por accidentes personales, riesgos propios de la actividad, asistencia médica para quienes carezcan de cobertura de salud y seguros obligatorios ...",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:26:01+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -12205,6 +12555,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "78eca4ded3c8",
+  "url_hash": "78eca4ded3c8c14909ea81de98147ff4dcf097d89b1d3af54406cccdadc835c3",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPW0006769",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Corrientes: declaran emergencia climática e hídrica por 180 días",
+  "titulo_original": "Corrientes declaró la emergencia climática e hídrica en toda la provincia por 180 días",
+  "bajada": "La provincia de Corrientes declaró la emergencia climática e hídrica en todo su territorio por el plazo de 180 días mediante la Ley 6769.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Corrientes",
+  "tribunal": "Legislatura de la Provincia de Corrientes",
+  "caratula": "",
+  "identificador_legal": "Ley 6769 de Corrientes",
+  "id_legal_norm": "LEY 6769",
+  "holding": "Se establece un marco de emergencia de 180 días en toda la provincia de Corrientes para afrontar las consecuencias e impacto de las condiciones climáticas e hídricas sobre distintos sectores.",
+  "puntos_clave": [
+   "Declaración de emergencia climática e hídrica en la provincia de Corrientes.",
+   "Plazo de vigencia establecido en 180 días corridos.",
+   "Implementación de un marco normativo para mitigar consecuencias sectoriales."
+  ],
+  "impacto_practico": "Faculta a los operadores estatales y litigantes involucrados en la gestión administrativa a aplicar regímenes especiales de excepción y contratación previstos para situaciones de emergencia.",
+  "normas_citadas": [
+   "Ley 6769 de Corrientes"
+  ],
+  "etiquetas": [
+   "emergencia hídrica",
+   "emergencia climática",
+   "corrientes",
+   "ley provincial"
+  ],
+  "cita_sugerida": "Ley 6769 de Corrientes, B.O. 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Corrientes declaró la emergencia climática e hídrica en toda la provincia por 180 días",
+   "establece un marco de emergencia para afrontar sus consecuencias"
+  ],
+  "extracto_oficial": "La declaración reconoce el impacto que las condiciones climáticas e hídricas pueden generar sobre distintos sectores de la provincia y establece un marco de emergencia para afrontar sus consecuencias.",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:28:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "74406f6b140b",
   "url_hash": "74406f6b140bd40a14f1922501253c4f6a09390371b7cc56401d5ff82b811822",
   "fuente": "saij_boletin",
@@ -12248,6 +12653,61 @@
   "oficial": {},
   "fecha": "2026-11-20T15:00:00+00:00",
   "ingresado": "2026-11-26T20:30:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "67aad150eea6",
+  "url_hash": "67aad150eea6db3acade189fbf4d05062a0cd773549f377e7615d347601a80b7",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPU0200326",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Chubut: Autorización para la emisión de Letras del Tesoro",
+  "titulo_original": "Chubut autoriza la emisión de Letras del Tesoro",
+  "bajada": "La provincia de Chubut autoriza al Poder Ejecutivo a emitir Letras del Tesoro durante el ejercicio 2027.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Chubut",
+  "tribunal": "Legislatura de la Provincia del Chubut",
+  "caratula": "",
+  "identificador_legal": "Ley 326 de Chubut",
+  "id_legal_norm": "LEY 326",
+  "holding": "Se faculta al Poder Ejecutivo provincial, por intermedio del Ministerio de Economía, a emitir Letras del Tesoro durante el ejercicio 2027 hasta un monto máximo en circulación de $350.000 millones o su equivalente en otras monedas, con la finalidad de cubrir deficiencias estacionales de caja.",
+  "puntos_clave": [
+   "Autorización de emisión de Letras del Tesoro para el ejercicio 2027.",
+   "Monto máximo fijado en $350.000 millones o su equivalente en otras monedas.",
+   "Objetivo orientado a cubrir deficiencias financieras estacionales de caja."
+  ],
+  "impacto_practico": "Permite al Estado provincial contar con una herramienta financiera de endeudamiento a corto plazo para afrontar desequilibrios estacionales de caja durante el año 2027.",
+  "normas_citadas": [
+   "Ley 326"
+  ],
+  "etiquetas": [
+   "letras del tesoro",
+   "chubut",
+   "emision de deuda",
+   "finanzas publicas"
+  ],
+  "cita_sugerida": "Ley 326 de Chubut, Boletín Oficial del 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Chubut autoriza la emisión de Letras del Tesoro",
+   "Ley 326 de Chubut. B.O. 20/11/2026"
+  ],
+  "extracto_oficial": "El Poder Ejecutivo provincial podrá, a través del Ministerio de Economía, a emitir Letras del Tesoro durante el ejercicio 2027 por un monto máximo en circulación de $350.000 millones o su equivalente en otras monedas, con el objetivo de cubrir deficiencias ...",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:27:31+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -12364,6 +12824,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "4f3579fd80bd",
+  "url_hash": "4f3579fd80bd5ac4cc787b79b1dc56f22e216668105fbc549912fa40a2a66639",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPH0104276",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Chaco: modifican estructura de la Fiscalía de Estado",
+  "titulo_original": "La Legislatura chaqueña modificó la estructura de la Fiscalía de Estado",
+  "bajada": "La Legislatura de Chaco sancionó la Ley 4276, que establece la creación de tres cargos de Secretario Relator en la Fiscalía de Estado provincial.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Chaco",
+  "tribunal": "Legislatura de la Provincia del Chaco",
+  "caratula": "",
+  "identificador_legal": "Ley 4276 de Chaco",
+  "id_legal_norm": "LEY 4276",
+  "holding": "Se modificó la estructura orgánica de la Fiscalía de Estado de la provincia del Chaco mediante la creación de tres cargos de Secretario Relator, cuyos funcionarios cumplirán funciones conforme al Manual de Objetivos y Responsabilidades.",
+  "puntos_clave": [
+   "Creación de tres cargos de Secretario Relator en la Fiscalía de Estado.",
+   "Modificación de la estructura orgánica del organismo de control y asesoramiento.",
+   "Establecimiento de funciones sujetas al Manual de Objetivos y Responsabilidades."
+  ],
+  "impacto_practico": "Permite reorganizar el funcionamiento interno y la planta de funcionarios de la Fiscalía de Estado provincial.",
+  "normas_citadas": [
+   "Ley 4276"
+  ],
+  "etiquetas": [
+   "fiscalía de estado",
+   "chaco",
+   "estructura orgánica",
+   "secretario relator"
+  ],
+  "cita_sugerida": "Ley 4276 de Chaco, B.O. 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "La Legislatura chaqueña modificó la estructura de la Fiscalía de Estado",
+   "Establecieron la creación de tres cargos de Secretario Relator"
+  ],
+  "extracto_oficial": "Establecieron la creación de tres cargos de Secretario Relator en la Fiscalía de Estado de la provincia del Chaco y determinaron que los nuevos funcionarios tendrán las responsabilidades y funciones previstas en el Manual de Objetivos, Responsabilidades ...",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:26:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "0ace75f643ac",
   "url_hash": "0ace75f643ac6217de5964ca272f00e195940dc85a0779ff66d4dfaa0926b84e",
   "fuente": "saij_boletin",
@@ -12413,60 +12928,6 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "052e1f49b632",
-  "url_hash": "052e1f49b632248c94108fd85debfff31a167a8a4cd62b4cede62359c463605c",
-  "fuente": "palabras_derecho",
-  "fuente_nombre": "Palabras del Derecho",
-  "url": "https://www.palabrasdelderecho.com.ar/articulo/7113/El-maximo-tribunal-porteno-dejo-sin-efecto-una-condena-a-una-aerolinea-por-cancelar-pasajes-vendidos-a-un-precio-irrisorio",
-  "prioridad": 72,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "TSJ porteño dejó sin efecto condena a aerolínea por pasajes a precio irrisorio",
-  "titulo_original": "El máximo tribunal porteño dejó sin efecto una condena a una aerolínea por cancelar pasajes vendidos a un precio irrisorio",
-  "bajada": "El Tribunal Superior de Justicia de la CABA revocó una condena contra una aerolínea al considerar que existió un error esencial y reconocible en la tarifa publicada.",
-  "tipo": "Fallo",
-  "materia": "Consumo",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "CABA",
-  "tribunal": "Tribunal Superior de Justicia de la Ciudad Autónoma de Buenos Aires",
-  "caratula": "United Airlines Inc S/ Queja Por Recurso De Inconstitucionalidad Denegado En Peon Carlos Maria C/ United Airlines Inc S/ Ordinario",
-  "identificador_legal": "Expte. N° 2296/2020",
-  "id_legal_norm": "EXPTE. 2296/2020",
-  "holding": "El Tribunal Superior de Justicia determinó que la obligatoriedad de la oferta en las relaciones de consumo cede cuando se configura un error esencial y reconocible por parte del destinatario. En el caso, un pasaje vendido por menos de USD 10 (con una reducción del 99,8 % respecto al valor histórico) evidenciaba una equivocación manifiesta que el consumidor estaba en condiciones de advertir, por lo que la sentencia condenatoria anterior resultó arbitraria.",
-  "puntos_clave": [
-   "La obligatoriedad de la oferta en la Ley de Defensa del Consumidor admite excepciones ante el error esencial y reconocible.",
-   "El error reconocible se evalúa conforme a las circunstancias de persona, tiempo, lugar y la magnitud desproporcionada de la diferencia de precio.",
-   "La mera existencia de campañas de promoción o precios dinámicos no convalida tarifas que constituyan un error evidente para el adquirente."
-  ],
-  "impacto_practico": "Permite a proveedores y aerolíneas invocar la teoría del error esencial del Código Civil y Comercial para eximirse de cumplir con ofertas publicadas con diferencias de precio drásticas e irrisorias, aun en contextos de promociones comerciales.",
-  "normas_citadas": [
-   "artículo 265 del Código Civil y Comercial de la Nación",
-   "artículo 266 del Código Civil y Comercial de la Nación",
-   "artículo 7 de la Ley 24.240"
-  ],
-  "etiquetas": [
-   "error esencial",
-   "derecho del consumidor",
-   "pasajes a precios irrisorios",
-   "tsj caba"
-  ],
-  "cita_sugerida": "TSJ CABA, \"United Airlines Inc S/ Queja Por Recurso De Inconstitucionalidad Denegado En Peon Carlos Maria C/ United Airlines Inc S/ Ordinario\", 20/11/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-20T15:00:00+00:00",
-  "ingresado": "2026-11-27T10:07:52+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -12684,63 +13145,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "79dd6dfe6fae",
-  "url_hash": "79dd6dfe6fae9b70ce041d12af833da8200b19eb3ceefa091d0d2f55bcd955eb",
-  "fuente": "aldia",
-  "fuente_nombre": "Al Día Argentina (Microjuris)",
-  "url": "https://aldiaargentina.microjuris.com/2026/11/20/fallos-reforma-laboral-tsj-caba-se-revoca-la-sentencia-que-dispuso-la-actualizacion-del-credito-laboral-mediante-ipc-mas-interes-puro-del-3-anual-y-se-ordena-aplicar-el-regimen-previsto-en-el-art/",
-  "prioridad": 63,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "TSJ CABA: Revocan actualización por IPC y ordenan aplicar art. 55 de la ley 27.802",
-  "titulo_original": "Reforma laboral – TSJ CABA: Se revoca la sentencia que dispuso la actualización del crédito laboral mediante IPC más interés puro del 3% anual y se ordena aplicar el régimen previsto en el art. 55 de la ley 27.802 para la determinación de los accesorios del crédito, cuya inconstitucionalidad se rechaza",
-  "bajada": "El Tribunal Superior de Justicia revocó la sentencia que había dispuesto actualizar el crédito laboral mediante IPC más interés puro, ordenando la aplicación del régimen previsto en el art. 55 de la ley 27.802.",
-  "tipo": "Fallo",
-  "materia": "Laboral",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "CABA",
-  "tribunal": "Tribunal Superior de Justicia de la Ciudad Autónoma de Buenos Aires",
-  "caratula": "Souto María Laura c/ Banco Hipotecario S.A. y otro s/ despido",
-  "identificador_legal": "EXPTE. N° 36335/2017",
-  "id_legal_norm": "EXPTE. 36335/2017",
-  "holding": "El Tribunal Superior resolvió que la aplicación del mecanismo previsto en el art. 55 de la ley 27.802 para los juicios en trámite no resulta irrazonable ni arbitrario, destacando que el Poder Judicial no debe sustituir el juicio de oportunidad y mérito del legislador en materia de accesorios de los créditos laborales.",
-  "puntos_clave": [
-   "Se revoca la sentencia que aplicaba IPC más interés puro del 3% anual a un crédito laboral.",
-   "Se convalida la constitucionalidad del art. 55 de la ley 27.802 para causas en trámite.",
-   "Se destaca que el Poder Judicial debe dar efecto a las normas vigentes sin sustituir el criterio del legislador."
-  ],
-  "impacto_practico": "Permite a los litigantes y operadores jurídicos aplicar el régimen de actualización y accesorios previsto en la ley 27.802 para juicios laborales pendientes de sentencia definitiva en la CABA.",
-  "normas_citadas": [
-   "art. 55 de la ley 27.802",
-   "art. 14 bis CN",
-   "art. 16 CN",
-   "art. 17 CN",
-   "art. 768 CCivCom"
-  ],
-  "etiquetas": [
-   "crédito laboral",
-   "actualización",
-   "intereses",
-   "ley 27.802",
-   "tsj caba"
-  ],
-  "cita_sugerida": "TSJ CABA, Souto María Laura c/ Banco Hipotecario S.A. y otro s/ despido, 18/11/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-20T09:00:09+00:00",
-  "ingresado": "2026-11-27T18:51:41+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "8c0ac5fa1ecd",
   "url_hash": "8c0ac5fa1ecdfc80c1b1c6b58c6cb8be22e8e0aabc22e77fc72e431fd9f72c20",
   "fuente": "aldia",
@@ -12842,14 +13246,23 @@
   "oficial": {},
   "fecha": "2026-11-20T03:00:00+00:00",
   "ingresado": "2026-11-26T01:57:47+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/NV52882",
+    "titulo": "La Corte Suprema actualizó el valor de la Unidad de Medida Arancelaria (UMA)",
+    "fecha": "2026-12-01T17:35:08+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T17:35:15+00:00"
  },
  {
   "id": "128cc641e45f",
@@ -13206,6 +13619,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "75795d96bcee",
+  "url_hash": "75795d96bcee933da1ef6760bbe71a9ddfc9e3cf587fc41938e47ffa2d2d0534",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPN0100182",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Misiones: amplían facultades del Tribunal de Cuentas",
+  "titulo_original": "Misiones amplía las facultades del Tribunal de Cuentas para fiscalizar empresas y sociedades estatales",
+  "bajada": "Se modificó la Ley Orgánica del Tribunal de Cuentas para extender su fiscalización a empresas y sociedades estatales provinciales y municipales.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Misiones",
+  "tribunal": "Legislatura de la Provincia de Misiones",
+  "caratula": "",
+  "identificador_legal": "Ley 182 de Misiones",
+  "id_legal_norm": "LEY 182",
+  "holding": "Se amplían las competencias del Tribunal de Cuentas provincial para incluir la fiscalización externa de empresas y sociedades del Estado, así como sociedades anónimas con participación estatal mayoritaria y otras entidades.",
+  "puntos_clave": [
+   "Extensión de competencias de control a empresas y sociedades del Estado.",
+   "Inclusión de sociedades anónimas con participación estatal mayoritaria.",
+   "Alcance provincial y municipal en la fiscalización externa."
+  ],
+  "impacto_practico": "Permite al Tribunal de Cuentas ejercer un control externo más amplio sobre las entidades con participación estatal en la provincia de Misiones.",
+  "normas_citadas": [
+   "Ley 182 de Misiones"
+  ],
+  "etiquetas": [
+   "tribunal de cuentas",
+   "control estatal",
+   "misiones",
+   "sociedades del estado"
+  ],
+  "cita_sugerida": "Ley 182 de Misiones, B.O. 19/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Modificaron la Ley Orgánica del Tribunal de Cuentas",
+   "extendiendo sus competencias para incluir la fiscalización externa"
+  ],
+  "extracto_oficial": "Modificaron la Ley Orgánica del Tribunal de Cuentas, extendiendo sus competencias para incluir la fiscalización externa de empresas y sociedades del Estado provincial y municipal, sociedades anónimas con participación estatal mayoritaria y otras entidades ...",
+  "oficial": {},
+  "fecha": "2026-11-19T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:28:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "742596a51ab8",
   "url_hash": "742596a51ab85d2f76a3db511e7ce0ce4c70ab04693b94e2decbd68986aed5b5",
   "fuente": "saij_boletin",
@@ -13433,6 +13901,13 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67045",
     "titulo": "Destitución de magistrado federal (Nacional / Contencioso Administrativo)",
     "fecha": "2026-11-28T08:52:11+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/NV52862",
+    "titulo": "La Corte dejó firme la destitución del exjuez federal Walter Bento por mal desempeño",
+    "fecha": "2026-12-01T17:33:38+00:00"
    }
   ],
   "verificacion": {
@@ -13442,7 +13917,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-28T09:04:45+00:00"
+  "actualizado": "2026-12-01T17:33:45+00:00"
  },
  {
   "id": "5bf63f252955",
@@ -14988,6 +15463,59 @@
   "oficial": {},
   "fecha": "2026-11-17T15:00:00+00:00",
   "ingresado": "2026-11-26T20:44:45+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "02b12d8d90c6",
+  "url_hash": "02b12d8d90c631c2a09195d81fc48f42e341ea1e19a0e3c99ad6ede91d05335b",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/W20260002442",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Corrientes prorrogó la emergencia hídrica y climática",
+  "titulo_original": "Corrientes prorrogó la emergencia hídrica y climática por los efectos del fenómeno El Niño",
+  "bajada": "El gobierno provincial extendió la emergencia hídrica y climática en todo el territorio debido a los efectos del fenómeno El Niño.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Corrientes",
+  "tribunal": "Poder Ejecutivo de la Provincia de Corrientes",
+  "caratula": "",
+  "identificador_legal": "Decreto 2442/26 de Corrientes",
+  "id_legal_norm": "DECRETO 2442/2026",
+  "holding": "Se dispuso la prórroga del estado de emergencia hídrica y climática en todo el territorio provincial de Corrientes ante la persistencia de los eventos críticos derivados del fenómeno El Niño, manteniendo su vigencia durante el tiempo que duren dichos fenómenos.",
+  "puntos_clave": [
+   "Prórroga del estado de emergencia hídrica y climática.",
+   "Alcance general en todo el territorio de la provincia de Corrientes.",
+   "Vigencia sujeta a la duración de los eventos críticos climáticos."
+  ],
+  "impacto_practico": "Permite al Estado provincial mantener herramientas administrativas y presupuestarias extraordinarias para mitigar los daños ocasionados por el fenómeno climático.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "emergencia hídrica",
+   "clima",
+   "corrientes",
+   "decreto"
+  ],
+  "cita_sugerida": "Decreto 2442/26 de Corrientes, B.O. 17/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Corrientes prorrogó la emergencia hídrica y climática por los efectos del fenómeno El Niño",
+   "Extendieron el estado de emergencia hídrica y climática en todo el territorio provincial"
+  ],
+  "extracto_oficial": "Extendieron el estado de emergencia hídrica y climática en todo el territorio provincial debido a la continuidad y el agravamiento de los eventos críticos asociados a la corriente de El Niño. La emergencia continuará vigente el tiempo que duren los fenómenos ...",
+  "oficial": {},
+  "fecha": "2026-11-17T15:00:00+00:00",
+  "ingresado": "2026-12-01T17:29:08+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
