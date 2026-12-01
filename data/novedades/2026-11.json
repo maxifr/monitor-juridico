@@ -1,5 +1,1054 @@
 [
  {
+  "id": "113db22962d6",
+  "url_hash": "113db22962d6248c57080fac014ebf42fbf04ced0b0886e12e4fc41ef03ae488",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/30/la-justicia-rechazo-el-pedido-de-una-empresa-de-colectivos-para-suspender-el-nuevo-regimen-de-subsidios/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan medida cautelar de empresa de colectivos contra nuevo régimen de subsidios",
+  "titulo_original": "La Justicia rechazó el pedido de una empresa de colectivos para suspender el nuevo régimen de subsidios",
+  "bajada": "La Justicia desestimó el pedido de una empresa de transporte para suspender los nuevos criterios de distribución de subsidios dispuestos por la Secretaría de Transporte.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Contencioso Administrativo Federal N° 4",
+  "caratula": "",
+  "identificador_legal": "Resolución 31/2026",
+  "id_legal_norm": "RESOLUCION 31/2026",
+  "holding": "La jueza rechazó la medida cautelar al considerar que coincidía con el objeto principal de la acción de amparo y que no se acreditó la existencia de un daño irreparable en esta instancia preliminar, permitiendo la continuidad de la aplicación del nuevo régimen de compensaciones tarifarias.",
+  "puntos_clave": [
+   "Se rechazó la medida cautelar solicitada por la empresa prestataria de las líneas 86 y 193.",
+   "El tribunal advirtió que la cautelar coincidía con el objeto de la pretensión de fondo, vedado por la Ley 26.854.",
+   "El nuevo régimen de subsidios de la Secretaría de Transporte continuará vigente mientras se sustancia el amparo."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores jurídicos sobre los límites para el dictado de medidas cautelares contra el Estado en materia de tarifas y subsidios al transporte, conforme a la Ley 26.854.",
+  "normas_citadas": [
+   "Ley 26.854",
+   "Resolución 31/2026"
+  ],
+  "etiquetas": [
+   "subsidios",
+   "transporte",
+   "medida cautelar",
+   "amparo",
+   "contencioso administrativo"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Contencioso Administrativo Federal N° 4, Resolución sobre medida cautelar en autos DUVI S.A. c/ Estado Nacional s/ amparo, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T23:28:17+00:00",
+  "ingresado": "2026-12-01T01:52:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ee40b36dbbb1",
+  "url_hash": "ee40b36dbbb190657081e46145471e2aa87c76a3303cc30671ff8b6188a04aef",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/30/causa-vialidad-ii-empresarios-y-tecnicos-detallaron-como-se-preparaban-las-licitaciones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa Vialidad II: declaran testigos y empresarios sobre licitaciones",
+  "titulo_original": "Causa Vialidad II: empresarios y técnicos detallaron cómo se preparaban las licitaciones",
+  "bajada": "Testigos y empresarios declararon en el juicio oral por el segundo tramo de la causa Vialidad sobre la preparación de licitaciones y obras públicas en Santa Cruz.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En el juicio oral del segundo tramo de la causa Vialidad, testigos, empresarios y exfuncionarios técnicos detallaron cómo se elaboraban los estudios de prefactibilidad, presupuestos y ofertas para las licitaciones viales, así como la dinámica de adjudicación y control de contratos entre 2003 y 2015.",
+  "puntos_clave": [
+   "Declararon testigos y empresarios sobre la preparación de proyectos y ofertas en licitaciones de obra pública vial en Santa Cruz.",
+   "Se detalló el rol de las consultoras en la elaboración de presupuestos de referencia para Vialidad Nacional.",
+   "Exfuncionarios técnicos expusieron sobre el circuito administrativo de los convenios y la falta de previsiones presupuestarias."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los testimonios y elementos ventilados en el juicio oral del segundo tramo de la causa Vialidad respecto de la operatoria de las licitaciones viales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "causa vialidad",
+   "obra pública",
+   "licitaciones",
+   "fraude al estado"
+  ],
+  "cita_sugerida": "Infobae Judiciales, Causa Vialidad II: empresarios y técnicos detallaron cómo se preparaban las licitaciones, 30/11/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T19:17:21+00:00",
+  "ingresado": "2026-12-01T01:52:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2899edbaccf9",
+  "url_hash": "2899edbaccf94a9d2184d62039b65c03318cdffa7726458c3b5688c8d5edb343",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104996-entra-en-vigencia-el-sistema-acusatorio-en-toda-la-jurisdiccion-federal-de-entre-rios",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Entra en vigencia el sistema acusatorio en la jurisdicción federal de Entre Ríos",
+  "titulo_original": "Entra en vigencia el sistema acusatorio en toda la jurisdicción federal de Entre Ríos",
+  "bajada": "El Código Procesal Penal Federal comenzó a regir en toda la provincia de Entre Ríos con la implementación del sistema acusatorio, oral y adversarial.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Cámara Federal de Apelaciones de Paraná",
+  "caratula": "",
+  "identificador_legal": "Resolución 417/2026",
+  "id_legal_norm": "RESOLUCION 417/2026",
+  "holding": "Se dispuso la entrada en vigencia del Código Procesal Penal Federal en la jurisdicción de la Cámara Federal de Apelaciones de Paraná, acompañada por la creación de cargos, la reorganización del Ministerio Público Fiscal y la habilitación de salas de audiencia equipadas tecnológicamente.",
+  "puntos_clave": [
+   "Entrada en vigencia del Código Procesal Penal Federal en toda la provincia de Entre Ríos desde el 30 de noviembre.",
+   "Creación de cargos y reorganización del Ministerio Público Fiscal con nuevas unidades fiscales y sedes descentralizadas.",
+   "Adecuación de infraestructura con la habilitación de salas de audiencia equipadas con tecnología de audio y video."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales de la jurisdicción federal de Entre Ríos litigar bajo el modelo acusatorio, oral y adversarial, modificando la distribución de funciones fiscales y la gestión de audiencias.",
+  "normas_citadas": [
+   "Resolución 417/2026",
+   "Resolución 3026/2026",
+   "Resolución PGN 93/26"
+  ],
+  "etiquetas": [
+   "sistema acusatorio",
+   "entre rios",
+   "cppf",
+   "ministerio publico fiscal",
+   "proceso penal"
+  ],
+  "cita_sugerida": "Ministerio de Justicia, Resolución 417/2026; Ministerio Público Fiscal, Resolución PGN 93/26.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T18:30:21+00:00",
+  "ingresado": "2026-12-01T01:47:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e5d86bd407a2",
+  "url_hash": "e5d86bd407a208eb3bf0b2e865459f3644848b2c9133230f86aa4d69d1ca9846",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104995-a-defender-la-decision-de-los-jurados",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Presentan amicus curiae para defender la irrecurribilidad de los veredictos de jurados",
+  "titulo_original": "A defender la decisión de los jurados",
+  "bajada": "Entidades jurídicas y académicos presentaron escritos ante la Corte Suprema para sostener la validez constitucional de los veredictos absolutorios de jurados populares.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 2364-B",
+  "id_legal_norm": "LEY 2364",
+  "holding": "Diversas organizaciones y académicos presentaron un amicus curiae ante la CSJN para sostener el carácter definitivo e irrecurrible de las absoluciones dictadas por jurados populares, argumentando que permitir su revisión vulnera la garantía constitucional del ne bis in idem.",
+  "puntos_clave": [
+   "Presentación de amicus curiae ante la CSJN en una causa proveniente de la provincia del Chaco.",
+   "Se debate si resulta admisible revisar y anular una absolución unánime dictada por un jurado popular.",
+   "Las entidades sostienen que la revisión de una absolución firme vulnera la garantía del ne bis in idem."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los argumentos constitucionales y convencionales sobre los límites de la revisión fiscal frente a veredictos absolutorios de jurados populares.",
+  "normas_citadas": [
+   "Ley 2364-B"
+  ],
+  "etiquetas": [
+   "juicio por jurados",
+   "ne bis in idem",
+   "absolución",
+   "csjn"
+  ],
+  "cita_sugerida": "Diario Judicial, 30/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T17:45:51+00:00",
+  "ingresado": "2026-12-01T01:48:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1390821035e9",
+  "url_hash": "1390821035e9c2fa330cb65231a49f4ebd97fb582776508a43fcacfef968e362",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104993-los-contadores-necesitaran-abogados-para-recurrir",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Exigen patrocinio letrado obligatorio para síndicos en recursos extraordinarios",
+  "titulo_original": "Los contadores necesitarán abogados para recurrir",
+  "bajada": "El Superior Tribunal de Justicia de Corrientes dispuso por acordada que los síndicos contadores deberán actuar con abogado matriculado al interponer o contestar recursos extraordinarios.",
+  "tipo": "Acordada",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Corrientes",
+  "tribunal": "Superior Tribunal de Justicia de Corrientes",
+  "caratula": "",
+  "identificador_legal": "E-2076-2026",
+  "id_legal_norm": "E-2076-2026",
+  "holding": "La intervención de la sindicatura concursal ante la máxima instancia judicial provincial requiere obligatoriamente el patrocinio de un abogado matriculado para garantizar la adecuada articulación técnica en los recursos extraordinarios, limitando esta exigencia exclusivamente a dicha instancia sin alterar el régimen de primera y segunda instancia.",
+  "puntos_clave": [
+   "Es obligatoria la asistencia de abogado matriculado para síndicos en recursos extraordinarios locales.",
+   "La medida no afecta la actuación de la sindicatura en primera instancia ni en cámaras de apelaciones.",
+   "Se prevé un plazo de intimación para subsanar la omisión del patrocinio bajo apercibimiento de tener por no presentado el escrito."
+  ],
+  "impacto_practico": "Los síndicos contadores que litiguen en concursos y quiebras en Corrientes deberán coordinar la contratación de abogados matriculados para formalizar recursos extraordinarios o responder traslados ante el Superior Tribunal provincial.",
+  "normas_citadas": [
+   "Ley 6556",
+   "Ley 24.522"
+  ],
+  "etiquetas": [
+   "concursos y quiebras",
+   "recurso extraordinario",
+   "patrocinio letrado",
+   "sindicatura"
+  ],
+  "cita_sugerida": "Superior Tribunal de Justicia de Corrientes, expediente E-2076-2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T17:25:17+00:00",
+  "ingresado": "2026-12-01T01:48:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "31e9bf10aba6",
+  "url_hash": "31e9bf10aba68a5c390933d05be8781ca5b23e00da06b1ac2b1a3d507c34ab6b",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104992-la-guarda-es-de-quien-cuida",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Otorgan guarda a hermana mayor más allá del plazo legal priorizando el interés superior",
+  "titulo_original": "La guarda es de quién cuida",
+  "bajada": "Un juzgado de familia extendió la guarda de dos adolescentes a su hermana mayor hasta su mayoría de edad, declarando inaplicable el límite temporal del Código Civil y Comercial.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Unidad Procesal Nº 5 (Juzgado de Familia N° 5) - Cipolletti",
+  "caratula": "",
+  "identificador_legal": "Expte. N° CI-01677-F-2026",
+  "id_legal_norm": "EXPTE. CI-01677-F-2026",
+  "holding": "El magistrado resolvió extender la guarda judicial de dos adolescentes a favor de su hermana mayor hasta que alcancen la mayoría de edad, declarando la inaplicabilidad del plazo máximo de un año previsto en el artículo 657 del Código Civil y Comercial de la Nación. Para fundar la decisión, valoró el fallecimiento de la madre, la privación de libertad del progenitor, el silencio del demandado ante la demanda —interpretado como reconocimiento de los hechos—, los informes sociales favorables y la opinión de los propios adolescentes en audiencia, aplicando el diálogo de fuentes para garantizar la protección integral de sus derechos consagrados en la Convención sobre los Derechos del Niño.",
+  "puntos_clave": [
+   "Se declaró la inaplicabilidad del plazo máximo de un año previsto en el artículo 657 del CCyCN para la guarda judicial.",
+   "La guarda se otorgó a favor de la hermana mayor hasta que cada uno de los adolescentes alcance la mayoría de edad.",
+   "El juez fundamentó la decisión en el interés superior del niño, el diálogo de fuentes y la opinión de los adolescentes."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores públicos apartarse del límite temporal estricto del artículo 657 del CCyCN en supuestos excepcionales donde la reunificación familiar con los progenitores resulta imposible y la guarda prolongada resguarda adecuadamente los derechos de niños y adolescentes.",
+  "normas_citadas": [
+   "art. 657 del CCyCN",
+   "art. 12 de la Convención sobre los Derechos del Niño",
+   "art. 707 del CCyCN",
+   "art. 329 inc. I del CPCyC"
+  ],
+  "etiquetas": [
+   "guarda",
+   "derecho de familia",
+   "interes superior del niño",
+   "dialogo de fuentes"
+  ],
+  "cita_sugerida": "Unidad Procesal Nº 5 (Juzgado de Familia N° 5) de Cipolletti, CAROLINA ISABEL C/ [DEMANDADO_1] S/ GUARDA, 26/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063350-original.pdf"
+  },
+  "fecha": "2026-11-30T17:18:49+00:00",
+  "ingresado": "2026-12-01T01:49:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ea9531d797ec",
+  "url_hash": "ea9531d797eced9afc4a3cac8108c7ecdc5e41f3462ec84add2842a41d3e045d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/30/siempre-supimos-que-wagner-no-habia-actuado-solo-la-reaccion-de-una-amiga-de-micaela-garcia-tras-el-fallo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Caso Micaela García: condenan a prisión perpetua a Néstor Pavón como coautor del femicidio",
+  "titulo_original": "“Siempre supimos que Wagner no había actuado solo”: la reacción de una amiga de Micaela García tras el fallo",
+  "bajada": "La Justicia condenó a Néstor Roberto Pavón a prisión perpetua por considerarlo coautor del abuso sexual y femicidio de Micaela García, ocurrido en 2017.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Tribunal de Juicio",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal concluyó que Néstor Roberto Pavón intervino conjuntamente con Sebastián Wagner en el traslado, abuso sexual y homicidio de Micaela García, revirtiendo la condena previa por encubrimiento y sentenciándolo como coautor a prisión perpetua.",
+  "puntos_clave": [
+   "Néstor Roberto Pavón fue condenado a prisión perpetua como coautor del abuso sexual con acceso carnal y homicidio calificado por alevosía, criminis causa y femicidio.",
+   "En un juicio anterior, Pavón había sido responsabilizado únicamente por encubrimiento, pero dicha resolución fue anulada y la Suprema Corte ordenó un nuevo debate.",
+   "El tribunal ordenó la detención inmediata de Pavón y dispuso que continúe con prisión preventiva ante la existencia de riesgo de fuga."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar la revisión de calificaciones legales en delitos complejos de autoría plural y los criterios sobre prisión preventiva ante riesgos procesales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "femicidio",
+   "prisión perpetua",
+   "coautoría",
+   "violencia de género"
+  ],
+  "cita_sugerida": "Tribunal de Juicio, caso Micaela García, sentencia de coautoría y prisión perpetua, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T16:59:48+00:00",
+  "ingresado": "2026-12-01T01:54:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e5706de00012",
+  "url_hash": "e5706de000128d0149208672e956b02b4409d899170060d2296d82aba51ebb05",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104991-el-para-siempre-duro-poco",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Nulidad de modificación unilateral en convenio bancario y condena por daño punitivo",
+  "titulo_original": "El \"para siempre\" duró poco",
+  "bajada": "La Justicia hizo lugar a una acción colectiva por el cobro indebido de cargos de renovación de tarjetas a contadores, declarando nula la cláusula que permitía alteraciones unilaterales y ordenando la restitución de sumas junto con daños punitivos.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Juzgado de Primera Instancia en lo Civil y Comercial de 11.ª Nominación de Córdoba",
+  "caratula": "USUARIOS Y CONSUMIDORES UNIDOS ASOCIACION CIVIL C/ BANCO ITAU ARGENTINA S.A. – ACCION COLECTIVA ORDINARIO",
+  "identificador_legal": "Expte. 6221835",
+  "id_legal_norm": "EXPTE. 6221835",
+  "holding": "El tribunal resolvió que la comunicación institucional dirigida a una entidad colegiada no suplanta el deber de información directa y fehaciente hacia cada consumidor. En consecuencia, declaró la nulidad de la cláusula que habilitaba la modificación unilateral de los beneficios de bonificación de tarjetas de crédito, ordenando el reintegro de lo percibido indebidamente e imponiendo una multa civil en concepto de daño punitivo por la conducta disvaliosa y renuente del proveedor.",
+  "puntos_clave": [
+   "La comunicación institucional a un consejo profesional no exime al banco de cumplir con el deber de información directa y específica a cada consumidor.",
+   "Las cláusulas que permiten la alteración unilateral de contratos de consumo son abusivas, de orden público y no se convalidan por el silencio del usuario.",
+   "Procede el daño punitivo ante la modificación intempestiva de condiciones pactadas que obliga a los consumidores a acudir a la vía judicial para obtener respuestas."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y asociaciones de consumidores en materia de acciones colectivas por modificación unilateral de condiciones en paquetes bancarios y convenios de reciprocidad corporativa.",
+  "normas_citadas": [
+   "arts. 42 y 43 de la Constitución Nacional",
+   "Ley 24.240",
+   "arts. 4, 7, 8, 19, 37 y 52 bis de la Ley 24.240",
+   "arts. 10 y 11 del Código Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "acción colectiva",
+   "derecho del consumidor",
+   "cláusula abusiva",
+   "daño punitivo",
+   "tarjeta de crédito"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Civil y Comercial de 11.ª Nominación de Córdoba, \"Usuarios y Consumidores Unidos c/ Banco Itaú Argentina S.A. s/ acción colectiva ordinario\", 27/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063348-original.pdf"
+  },
+  "fecha": "2026-11-30T16:55:46+00:00",
+  "ingresado": "2026-12-01T01:49:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d1c3541e251f",
+  "url_hash": "d1c3541e251f3b8c9fd91579db08861e3a41757aa274d120958435f0bd435e63",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104990-con-el-recibo-en-rojo",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El STJ de Entre Ríos hizo lugar a la quiebra de una consumidora sobreendeudada",
+  "titulo_original": "Con el recibo en rojo",
+  "bajada": "El Superior Tribunal de Justicia determinó por mayoría que la ausencia de mora formal no desvirtúa el estado de cesación de pagos cuando los descuentos directos de haberes privan al deudor de su subsistencia.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Superior Tribunal de Justicia de Entre Ríos, Sala Civil y Comercial",
+  "caratula": "PEREZ, Melanie Azul S/ PEDIDO DE QUIEBRA",
+  "identificador_legal": "Expte. Nº 9569",
+  "id_legal_norm": "EXPTE. No 9569",
+  "holding": "La Sala Civil y Comercial del Superior Tribunal de Justicia de Entre Ríos resolvió que el estado de cesación de pagos debe analizarse según las circunstancias concretas de cada caso y la protección constitucional de los consumidores, estableciendo que el cumplimiento regular de obligaciones mediante descuentos automáticos en haberes no excluye la insolvencia si estos compromisos privan al deudor de los recursos necesarios para su subsistencia.",
+  "puntos_clave": [
+   "La ausencia de incumplimientos formales o mora no equivale automáticamente a solvencia patrimonial.",
+   "El sobreendeudamiento de los consumidores debe evaluarse con perspectiva constitucional y considerando la realidad económica.",
+   "Los descuentos compulsivos directos en haberes que comprometen la subsistencia configuran el presupuesto objetivo de la quiebra."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores de consumidores encuadrar pedidos de quiebra voluntaria ante situaciones de retención excesiva de haberes por vía de descuentos automáticos, aun sin mora generalizada.",
+  "normas_citadas": [
+   "art. 42 CN",
+   "art. 77 inc. 3 LCQ",
+   "art. 288 LCQ",
+   "art. 79 inc. 1 LCQ",
+   "art. 11 inc. 2 LCQ",
+   "Ley 24522"
+  ],
+  "etiquetas": [
+   "quiebra",
+   "sobreendeudamiento",
+   "consumidor",
+   "cesación de pagos",
+   "derecho concursal"
+  ],
+  "cita_sugerida": "STJ Entre Ríos, Sala Civil y Comercial, \"PEREZ, Melanie Azul S/ PEDIDO DE QUIEBRA\", 26/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063346-original.pdf"
+  },
+  "fecha": "2026-11-30T16:27:32+00:00",
+  "ingresado": "2026-12-01T01:50:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ba6771eb0c56",
+  "url_hash": "ba6771eb0c5645838cbd909580a9ae31f3cde722512c5c29597b8aaee87704c4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/11/30/volvieron-a-rechazar-un-pedido-de-cristina-kirchner-para-dejar-de-usar-tobillera-electronica/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan pedido de Cristina Kirchner para retirar tobillera electrónica y flexibilizar visitas",
+  "titulo_original": "Volvieron a rechazar un pedido de Cristina Kirchner para dejar de usar tobillera electrónica",
+  "bajada": "El Tribunal Oral Federal 2 denegó un nuevo planteo de la defensa para suprimir la tobillera electrónica y autorizar visitas sin permiso previo en su prisión domiciliaria.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 2",
+  "caratula": "",
+  "identificador_legal": "Causa Vialidad",
+  "id_legal_norm": null,
+  "holding": "El juez ratificó la vigencia de las condiciones de la prisión domiciliaria y el uso de la tobillera electrónica, al considerar que la defensa no aportó circunstancias nuevas que justifiquen una excepción a la regla legal.",
+  "puntos_clave": [
+   "El TOF 2 rechazó retirar la tobillera electrónica a la condenada ex presidenta.",
+   "Se mantuvo el régimen de autorización previa para las visitas en su domicilio.",
+   "El magistrado señaló que el transcurso del tiempo y el buen comportamiento no constituyen razones suficientes por sí solos para exceptuar el uso del dispositivo."
+  ],
+  "impacto_practico": "Reafirma los criterios restrictivos sobre los requisitos y controles tecnológicos en la ejecución de condenas bajo la modalidad de prisión domiciliaria.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "tobillera electrónica",
+   "ejecución de la pena",
+   "visitas"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 2, Causa Vialidad",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T15:41:07+00:00",
+  "ingresado": "2026-12-01T01:55:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f4a1afab4677",
+  "url_hash": "f4a1afab4677cf90b46b99e51ec3d2612470f099fb1af45c5c539e1dc23a88d5",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7131/Una-prepaga-debera-indemnizar-a-una-familia-por-obligarla-a-iniciar-reiterados-amparos-para-cubrir-prestaciones-medicas-de-un-menor",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a prepaga a indemnizar por forzar múltiples amparos para cubrir prestaciones de un menor",
+  "titulo_original": "Una prepaga deberá indemnizar a una familia por obligarla a iniciar reiterados amparos para cubrir prestaciones médicas de un menor",
+  "bajada": "El Juzgado en lo Civil y Comercial N° 9 de Mar del Plata ordenó a OSDE pagar una indemnización cercana a los 170 millones de pesos por obligar a una familia a promover once acciones de amparo para obtener cobertura médica para un menor con discapacidad.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial N° 9 de Mar del Plata",
+  "caratula": "C.R.D Y OTROS C/ OSDE ORGANIZACION DE SERVICIOS DIRECTOS EMPRESARIOS S/ RECLAMO CONTRA ACTOS DE PARTICULARES",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó a la empresa de medicina prepaga a indemnizar por daño moral y punitivo a un niño con discapacidad y a sus progenitores, tras acreditarse mediante sentencias firmes de amparos anteriores el obrar arbitrario, reticente e ilegal de la entidad al negarse sistemáticamente a brindar las prestaciones previstas por la ley.",
+  "puntos_clave": [
+   "Se impuso una indemnización cercana a los 170 millones de pesos por daños y perjuicios y daño punitivo.",
+   "El juez ponderó que la prepaga obligó a los progenitores a promover once amparos para garantizar tratamientos esenciales.",
+   "Se aplicó el estándar de diligencia agravado propio de las empresas profesionales y especializadas en el marco de la Ley de Defensa del Consumidor."
+  ],
+  "impacto_practico": "Permite a los litigantes respaldar reclamos indemnizatorios y pedidos de daño punitivo ante incumplimientos reiterados de prepagas que fuercen la vía judicial mediante amparos sucesivos.",
+  "normas_citadas": [
+   "Ley 24.240",
+   "art. 40 bis Ley 24.240",
+   "art. 52 bis Ley 24.240",
+   "Ley 24.901",
+   "Res. SCBA 215/24"
+  ],
+  "etiquetas": [
+   "prepaga",
+   "osde",
+   "amparo de salud",
+   "discapacidad",
+   "daño punitivo"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial N° 9 de Mar del Plata, “C.R.D Y OTROS C/ OSDE ORGANIZACION DE SERVICIOS DIRECTOS EMPRESARIOS S/ RECLAMO CONTRA ACTOS DE PARTICULARES”, 30/11/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:46:25+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f3f6fe6cec4a",
+  "url_hash": "f3f6fe6cec4a22a9fc8805ea8893c4cc8e7427893aa51910e176633331356b51",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432713",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Prórroga para firmar acuerdos de cancelación de deudas de obra pública",
+  "titulo_original": "Obra pública: prorrogaron el plazo para firmar acuerdos de cancelación de deudas",
+  "bajada": "La Secretaría de Coordinación de Infraestructura extendió el plazo para suscribir actas acuerdo del Régimen Simplificado de Extinción de Obligaciones.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Coordinación de Infraestructura",
+  "caratula": "",
+  "identificador_legal": "Resolución 6/26",
+  "id_legal_norm": "RESOLUCION 6/2026",
+  "holding": "Se extiende hasta el 31 de diciembre de 2026 el plazo para suscribir las actas acuerdo correspondientes al Régimen Simplificado de Extinción de Obligaciones de Contratos de Obra.",
+  "puntos_clave": [
+   "Prórroga de plazo hasta el 31 de diciembre de 2026.",
+   "Alcance para contratos de obra pública.",
+   "Suscripción de actas acuerdo de cancelación de deudas."
+  ],
+  "impacto_practico": "Permite a los contratistas y a la administración pública contar con más tiempo para formalizar los acuerdos de cancelación de deudas en el marco del régimen simplificado.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "obra pública",
+   "deuda",
+   "contratación administrativa"
+  ],
+  "cita_sugerida": "Resolución 6/26, Secretaría de Coordinación de Infraestructura, B.O. 30/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "extendió hasta el 31 de diciembre de 2026 el plazo para suscribir las actas acuerdo",
+   "Régimen Simplificado de Extinción de Obligaciones de Contratos de Obra"
+  ],
+  "extracto_oficial": "La Secretaría de Coordinación de Infraestructura del Ministerio de Economía extendió hasta el 31 de diciembre de 2026 el plazo para suscribir las actas acuerdo correspondientes al Régimen Simplificado de Extinción de Obligaciones de Contratos de Obra ...",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:35:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d3f939aae0c8",
+  "url_hash": "d3f939aae0c8821e5cae4faa018cfab71c1722d4126784ac8e8e2e7cec68dead",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432741",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Aprobación de cambios en pliegos de contratación de AMBA I",
+  "titulo_original": "La Secretaría de Energía aprobó nuevos cambios en los pliegos de contratación de AMBA I",
+  "bajada": "La Secretaría de Energía aprobó nuevos cambios mediante la incorporación de la Circular Nro. 5 Modificatoria para la licitación de transporte de energía eléctrica.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Energía",
+  "caratula": "",
+  "identificador_legal": "Resolución 326/26",
+  "id_legal_norm": "RESOLUCION 326/2026",
+  "holding": "Se dispuso la incorporación de la Circular Nro. 5 Modificatoria a los pliegos de la licitación pública nacional e internacional destinada a la construcción, operación y mantenimiento de la obra de ampliación del sistema de transporte de energía eléctrica en alta tensión en el marco de AMBA I.",
+  "puntos_clave": [
+   "Incorporación de la Circular Nro. 5 Modificatoria a los pliegos.",
+   "Afecta a la licitación pública nacional e internacional.",
+   "Obra de ampliación del sistema de transporte de energía eléctrica en alta tensión (AMBA I)."
+  ],
+  "impacto_practico": "Informa a los oferentes y operadores jurídicos involucrados en la licitación sobre las modificaciones introducidas en los pliegos de contratación.",
+  "normas_citadas": [
+   "Resolución 326/26"
+  ],
+  "etiquetas": [
+   "energía eléctrica",
+   "licitación pública",
+   "transporte de energía",
+   "amba i"
+  ],
+  "cita_sugerida": "Secretaría de Energía, Resolución 326/26, 30/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "La Secretaría de Energía aprobó nuevos cambios en los pliegos de contratación de AMBA I",
+   "Incorporaron la Circular Nro. 5 Modificatoria a los pliegos de la licitación pública nacional e internacional"
+  ],
+  "extracto_oficial": "Incorporaron la Circular Nro. 5 Modificatoria a los pliegos de la licitación pública nacional e internacional para la construcción, operación y mantenimiento de la obra de ampliación del sistema de transporte de energía eléctrica en alta tensión.",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:35:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a141ea44dead",
+  "url_hash": "a141ea44dead0d6a227898487105538d1b8a633d3a68d688f27cdb9ae1a160af",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432743",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Actualización de requisitos técnicos para colectivos de transporte de personal",
+  "titulo_original": "Actualizaron los requisitos técnicos para colectivos destinados al transporte de personal",
+  "bajada": "La Secretaría de Transporte modificó los requisitos técnicos para vehículos propulsados a GNC destinados al traslado de personal hacia zonas productivas.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Transporte",
+  "caratula": "",
+  "identificador_legal": "Resolución 90/26",
+  "id_legal_norm": "RESOLUCION 90/2026",
+  "holding": "Se autoriza que los vehículos propulsados a GNC destinados exclusivamente al traslado de personal hacia zonas productivas, mineras e hidrocarburíferas posean motor delantero o trasero, regulando asimismo la instalación de bodegas.",
+  "puntos_clave": [
+   "Modificación de requisitos técnicos para transporte de personal",
+   "Inclusión de vehículos propulsados a GNC con motor delantero o trasero",
+   "Aplicación específica para traslado hacia zonas productivas, mineras e hidrocarburíferas"
+  ],
+  "impacto_practico": "Permite a las empresas del sector operativo adecuar su flota vehicular a GNC con nuevas especificaciones de motorización para el traslado de personal a zonas de explotación.",
+  "normas_citadas": [
+   "Resolución 90/26"
+  ],
+  "etiquetas": [
+   "transporte",
+   "transporte de personal",
+   "gnc",
+   "resolucion 90/26"
+  ],
+  "cita_sugerida": "Secretaría de Transporte, Resolución 90/26, B.O. 30/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "vehículos propulsados a GNC destinados exclusivamente al traslado de personal",
+   "tengan motor delantero o trasero y establece que la instalación de bodegas"
+  ],
+  "extracto_oficial": "La Secretaría de Transporte permite que los vehículos propulsados a GNC destinados exclusivamente al traslado de personal hacia zonas productivas, mineras e hidrocarburíferas tengan motor delantero o trasero y establece que la instalación de bodegas será ...",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:36:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "99b4ef26eed4",
+  "url_hash": "99b4ef26eed4b597964a79acde00b89f49cf5963dde2e99c784ffa41682df4ee",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432738",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Refuerzo extraordinario para beneficiarios de la Tarjeta Alimentar",
+  "titulo_original": "El Ministerio de Capital Humano dispuso un refuerzo extraordinario para beneficiarios de la Tarjeta Alimentar",
+  "bajada": "El Ministerio de Capital Humano estableció un complemento adicional extraordinario para la Prestación Alimentar a abonarse en diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Capital Humano",
+  "caratula": "",
+  "identificador_legal": "Resolución 431/26",
+  "id_legal_norm": "RESOLUCION 431/2026",
+  "holding": "Se dispuso el pago de un refuerzo extraordinario de la Prestación Alimentar para diciembre de 2026, estructurado en tres categorías con montos diferenciados de $21.350, $33.480 y $44.155 según el grupo de beneficiarios.",
+  "puntos_clave": [
+   "Otorgamiento de un complemento adicional extraordinario para la Prestación Alimentar.",
+   "Implementación efectiva para el mes de diciembre de 2026.",
+   "Esquema de distribución en tres categorías con montos específicos de $21.350, $33.480 y $44.155."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y sociales conocer los montos y la estructura de actualización excepcional de la asistencia alimentaria dispuesta por la administración para el cierre del año.",
+  "normas_citadas": [
+   "Resolución 431/26"
+  ],
+  "etiquetas": [
+   "tarjeta alimentar",
+   "ministerio de capital humano",
+   "prestación alimentar",
+   "refuerzo extraordinario"
+  ],
+  "cita_sugerida": "Ministerio de Capital Humano, Resolución 431/26, B.O. 30/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "El Ministerio de Capital Humano dispuso un refuerzo extraordinario para beneficiarios de la Tarjeta Alimentar",
+   "El complemento adicional extraordinario de la Prestación Alimentar para diciembre de 2026 se distribuirá en tres categorías"
+  ],
+  "extracto_oficial": "El complemento adicional extraordinario de la Prestación Alimentar para diciembre de 2026 se distribuirá en tres categorías, con montos de $21.350, $33.480 y $44.155, según corresponda a cada grupo de beneficiarios.",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:34:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "92d45f31813e",
+  "url_hash": "92d45f31813ec9343e9ed72a326b54c1909e91fac25ecca6da8f96e5894ea582",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432742",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Bonificaciones para los usuarios con subsidios focalizados de gas y luz",
+  "titulo_original": "La Secretaría de Energía definió las bonificaciones para los usuarios con subsidios focalizados de gas y luz",
+  "bajada": "La Secretaría de Energía estableció mediante la Resolución 327/26 las bonificaciones correspondientes al régimen de Subsidios Energéticos Focalizados para diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Energía",
+  "caratula": "",
+  "identificador_legal": "Resolución 327/26",
+  "id_legal_norm": "RESOLUCION 327/2026",
+  "holding": "Se fijaron las bonificaciones aplicables al régimen de Subsidios Energéticos Focalizados (SEF) para el mes de diciembre de 2026, disponiendo una bonificación general del 50% sobre gas natural y gas propano por redes para los usuarios beneficiarios.",
+  "puntos_clave": [
+   "Establece las bonificaciones para el régimen de Subsidios Energéticos Focalizados.",
+   "Fija una bonificación general del 50% para usuarios beneficiarios de gas natural y gas propano por redes.",
+   "Rige para el mes de diciembre de 2026."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y usuarios conocer el esquema de bonificaciones tarifarias vigentes en materia de servicios públicos para el período indicado.",
+  "normas_citadas": [
+   "Resolución 327/26"
+  ],
+  "etiquetas": [
+   "subsidios energéticos",
+   "gas natural",
+   "tarifas",
+   "secretaría de energía"
+  ],
+  "cita_sugerida": "Secretaría de Energía, Resolución 327/26, B.O. 30/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Establecieron para diciembre de 2026 las bonificaciones correspondientes al régimen de Subsidios Energéticos Focalizados",
+   "usuarios beneficiarios de gas natural y gas propano por redes se mantendrá una bonificación general del 50%"
+  ],
+  "extracto_oficial": "Establecieron para diciembre de 2026 las bonificaciones correspondientes al régimen de Subsidios Energéticos Focalizados (SEF). Para los usuarios beneficiarios de gas natural y gas propano por redes se mantendrá una bonificación general del 50% sobre ...",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:34:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4c0a91d43f65",
+  "url_hash": "4c0a91d43f650498ca979737d45bf4e277dc9616a23dd4bb351a5e0b14d5a2eb",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7132/El-Caso-Moline-OConnor-Vs.-Argentina-un-paso-atras-de-la-Corte-IDH",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El Caso Moliné O’Connor Vs. Argentina: un análisis crítico sobre el fallo de la Corte IDH",
+  "titulo_original": "El Caso Moliné O’Connor Vs. Argentina: un paso atrás de la Corte IDH",
+  "bajada": "Un análisis jurídico crítico sobre la sentencia de la Corte IDH en el Caso Moliné O’Connor Vs. Argentina y sus estándares sobre juicio político e independencia judicial.",
+  "tipo": "Doctrina",
+  "materia": "Constitucional",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Corte Interamericana de Derechos Humanos",
+  "caratula": "Caso Moliné O’Connor Vs. Argentina",
+  "identificador_legal": "Caso Moliné O’Connor Vs. Argentina",
+  "id_legal_norm": null,
+  "holding": "El autor sostiene que la sentencia de la Corte IDH en el Caso Moliné O’Connor Vs. Argentina resulta desacertada por desconocer el contexto histórico e institucional de la CSJN durante los años noventa, equiparar erróneamente el juicio político con un proceso judicial común y restringir indebidamente la causal de mal desempeño.",
+  "puntos_clave": [
+   "Crítica a la lectura contextual de la Corte IDH sobre el funcionamiento de la Corte Suprema durante la década del noventa.",
+   "Objeción a la asimilación del juicio político a un proceso judicial ordinario y a la restricción de la causal de mal desempeño.",
+   "Cuestionamiento de la transposición de estándares de casos dictados bajo rupturas institucionales a un contexto democrático."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos reflexionar sobre los estándares internacionales aplicables al control de los procesos de destitución de magistrados y la revisión de juicios políticos por parte de tribunales supranacionales.",
+  "normas_citadas": [
+   "Decreto 222/2003"
+  ],
+  "etiquetas": [
+   "corte idh",
+   "juicio político",
+   "independencia judicial",
+   "moliné o'connor"
+  ],
+  "cita_sugerida": "Sebastián Alejandro Rey, El Caso Moliné O’Connor Vs. Argentina: un paso atrás de la Corte IDH, Palabras del Derecho, 30-11-2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:46:55+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3249b579ca99",
+  "url_hash": "3249b579ca99ed17815ffb77d382ae740016c0ec319b32ad026c844acfff3720",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/DN20260001433",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Convocatoria a sesiones extraordinarias del Congreso",
+  "titulo_original": "El PEN convocó al Congreso a sesiones extraordinarias",
+  "bajada": "El Poder Ejecutivo Nacional convocó al Congreso de la Nación a sesiones extraordinarias para el período comprendido entre el 1 y el 31 de diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1433/26",
+  "id_legal_norm": "DECRETO 1433/2026",
+  "holding": "Se dispuso la convocatoria a sesiones extraordinarias del Congreso de la Nación entre el 1 y el 31 de diciembre de 2026 con un temario específico que incluye el Presupuesto, reforma electoral, régimen de incentivos y la Ley de Defensa de la Soberanía.",
+  "puntos_clave": [
+   "Convocatoria a sesiones extraordinarias del Congreso de la Nación.",
+   "Período de sesiones establecido entre el 1 y el 31 de diciembre de 2026.",
+   "Temario prioritario que incluye Presupuesto, reforma electoral y grandes inversiones."
+  ],
+  "impacto_practico": "Permite al Congreso debatir y sancionar proyectos de ley prioritarios durante el receso legislativo ordinario según la agenda fijada por el Poder Ejecutivo.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "sesiones extraordinarias",
+   "congreso de la nacion",
+   "poder ejecutivo",
+   "presupuesto"
+  ],
+  "cita_sugerida": "Decreto 1433/26, B.O. 30/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "El PEN convocó al Congreso a sesiones extraordinarias",
+   "Las sesiones tendrán lugar del 1 y el 31 de diciembre de 2026"
+  ],
+  "extracto_oficial": "Las sesiones tendrán lugar del 1 y el 31 de diciembre de 2026, y la agenda de temas a tratar incluye: el Presupuesto, la reforma electoral integral, el régimen de incentivo para grandes inversiones en nuevas industrias, la Ley de Defensa de la Soberanía ...",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:32:54+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7130/El-Gobierno-convoco-al-Congreso-a-sesiones-extraordinarias-hasta-el-31-de-diciembre",
+    "titulo": "El Gobierno convocó al Congreso a sesiones extraordinarias hasta el 31 de diciembre",
+    "fecha": "2026-11-30T15:00:00+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/11/30/legislacion-honorable-congreso-de-la-nacion-se-convoca-a-sesiones-extraordinarias/",
+    "titulo": "Honorable Congreso de la Nación: Se convoca a sesiones extraordinarias",
+    "fecha": "2026-11-30T08:31:13+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:47:30+00:00"
+ },
+ {
+  "id": "896f0aecdce1",
+  "url_hash": "896f0aecdce1e43b7eaa8f63c8b37ff2daf72d23e59c8ed09fe7caf23adf8ab6",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/violencia-institucional/mendoza-indagaron-a-tres-expolicias-por-la-desaparicion-forzada-de-paulo-christian-guardati-tras-la-anulacion-de-sobreseimientos-dictados-hace-mas-de-30-anos-por-la-justicia-provincial/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Indagan a expolicías por desaparición forzada de Paulo Guardati tras anularse sobreseimientos",
+  "titulo_original": "Indagaron a tres expolicías por la desaparición forzada de Paulo Christian Guardati tras la anulación de sobreseimientos dictados hace más de 30 años",
+  "bajada": "La Cámara Federal de Casación Penal dejó firmes las nulidades de sobreseimientos dictados hace más de 30 años, permitiendo indagar a tres expolicías en Mendoza.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala I",
+  "caratula": "Desaparición forzada de Paulo Christian Guardati",
+  "identificador_legal": "Informe 31/97",
+  "id_legal_norm": "INFORME 31/97",
+  "holding": "La Sala I de la Cámara Federal de Casación Penal declaró inadmisible el recurso de la defensa contra la anulación de sobreseimientos dictados en la década de 1990 en el fuero provincial. Se convalidó que la cosa juzgada formal por vencimiento de plazos procesales cede ante graves violaciones a los derechos humanos como la desaparición forzada, priorizando la obligación estatal de investigar y tutelar los derechos de las víctimas frente a restricciones normativas provinciales previas.",
+  "puntos_clave": [
+   "Se confirmó la anulación de sobreseimientos dictados en 1993 por vencimiento de plazos procesales en la justicia provincial.",
+   "La Casación determinó que la cosa juzgada puede ceder ante graves violaciones de derechos humanos y estándares de la CIDH.",
+   "Se concretaron las indagatorias de tres expolicías y se solicitó la captura internacional de un cuarto imputado."
+  ],
+  "impacto_practico": "Permite a fiscales y querellantes impulsar causas por crímenes aberrantes e institucionalmente encubiertos que habían sido clausurados por meros vencimientos de plazos procesales bajo antiguos códigos provinciales.",
+  "normas_citadas": [
+   "art. 350",
+   "Convención Americana sobre Derechos Humanos"
+  ],
+  "etiquetas": [
+   "desaparición forzada",
+   "cosa juzgada",
+   "violencia institucional",
+   "lesa humanidad",
+   "nulidad"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala I, causa Guardati, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-30T14:48:34+00:00",
+  "ingresado": "2026-12-01T01:45:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "5a07995045d6",
   "url_hash": "5a07995045d6af9cbd63b276f6df1f951fe4cea989900f302f2ade12c95afdc3",
   "fuente": "eldial",
@@ -685,14 +1734,23 @@
   "oficial": {},
   "fecha": "2026-11-30T03:00:00+00:00",
   "ingresado": "2026-11-30T09:48:50+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/DN20260001434",
+    "titulo": "Impuesto a los combustibles: volvieron a postergar los aumentos pendientes",
+    "fecha": "2026-11-30T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:32:47+00:00"
  },
  {
   "id": "b456aa3d444f",
@@ -745,14 +1803,23 @@
   "oficial": {},
   "fecha": "2026-11-30T03:00:00+00:00",
   "ingresado": "2026-11-30T09:51:02+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSREAGW100593020261127",
+    "titulo": "ARCA prorrogó hasta el 18 de diciembre la vigencia de las garantías de operadores de comercio exterior",
+    "fecha": "2026-11-30T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:33:53+00:00"
  },
  {
   "id": "7fe9a26dce2a",
@@ -805,14 +1872,23 @@
   "oficial": {},
   "fecha": "2026-11-30T03:00:00+00:00",
   "ingresado": "2026-11-30T09:49:50+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432739",
+    "titulo": "Trabajo a domicilio: fijan las fechas de vacaciones para los trabajadores de la industria del vestido",
+    "fecha": "2026-11-30T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:35:32+00:00"
  },
  {
   "id": "715e13da68fe",
@@ -867,14 +1943,23 @@
   "oficial": {},
   "fecha": "2026-11-30T03:00:00+00:00",
   "ingresado": "2026-11-30T09:48:20+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/DN20260001432",
+    "titulo": "Jubilados y pensionados cobrarán el bono extraordinario previsional en diciembre",
+    "fecha": "2026-11-30T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:33:24+00:00"
  },
  {
   "id": "411e66b4193d",
@@ -925,14 +2010,23 @@
   "oficial": {},
   "fecha": "2026-11-30T03:00:00+00:00",
   "ingresado": "2026-11-30T09:49:20+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/DN20260001431",
+    "titulo": "El Poder Ejecutivo autorizó un crédito para financiar el programa de Apoyo al Fortalecimiento del Capital Humano",
+    "fecha": "2026-11-30T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:33:32+00:00"
  },
  {
   "id": "7721abb26508",
@@ -975,6 +2069,183 @@
   "oficial": {},
   "fecha": "2026-11-29T22:29:54+00:00",
   "ingresado": "2026-11-30T09:57:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7a4dc01f68b3",
+  "url_hash": "7a4dc01f68b36a0ef2e6ffd5b1a41b55cb100f53407525139c5996ca62577d99",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104987-el-aumento-de-la-prepaga-le-salio-mas-caro-a-la-empresa",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a prepaga a pagar cinco millones de pesos por daño moral tras aumentos amparados en el DNU 70/2023",
+  "titulo_original": "El aumento de la prepaga le salió mas caro a la empresa",
+  "bajada": "Un juez mendocino hizo lugar parcialmente a la demanda de un afiliado hipervulnerable y condenó a Medifé al pago de cinco millones de pesos por daño moral, al rechazar la defensa del hecho del príncipe basada en la desregulación del DNU 70/2023.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Mendoza",
+  "tribunal": "Juzgado de Procesos de Consumo de Mendoza",
+  "caratula": "C/ MEDIFÉ ASOCIACIÓN CIVIL P/ PROCESO DE CONSUMO",
+  "identificador_legal": "CUIJ: 13-07906437-2 (012051-283840)",
+  "id_legal_norm": "CUIJ: 13-07906437-2 (012051-283840)",
+  "holding": "La firmeza de una sentencia federal que declaró la inconstitucionalidad de los artículos del DNU 70/2023 relativos a la medicina prepaga sella con autoridad de cosa juzgada la ilegitimidad del accionar de la empresa. La desregulación normativa no exime de responsabilidad al proveedor de salud frente a un consumidor hipervulnerable con patología grave, configurándose un daño moral resarcible derivado del temor fundado a perder la cobertura y la necesidad de transitar un amparo, aunque se rechaza el daño punitivo por ausencia de dolo o culpa grave en un contexto de incertidumbre normativa.",
+  "puntos_clave": [
+   "La cosa juzgada de un amparo federal previo sella la ilegitimidad objetiva de los aumentos aplicados por la prepaga.",
+   "Se pondera la situación de hipervulnerabilidad de un jubilado con discapacidad para justificar el daño moral por la angustia y el riesgo de pérdida de cobertura.",
+   "Se rechaza el daño punitivo al no acreditarse un factor de atribución agravado (dolo o culpa grave) en el marco de incertidumbre tras la vigencia del DNU 70/2023."
+  ],
+  "impacto_practico": "Permite a los litigantes fundar reclamos indemnizatorios por daño moral basados en la lesión a la salud y el desgaste procesal ante aumentos desmedidos de prepagas ya declarados inconstitucionales, aun cuando la prestataria no haya cortado efectivamente el servicio.",
+  "normas_citadas": [
+   "Art. 42 CN",
+   "DNU 70/2023",
+   "Ley 24.240",
+   "Ley 26.682",
+   "Ley 22.431",
+   "Art. 1741 CCCN"
+  ],
+  "etiquetas": [
+   "medicina prepaga",
+   "daño moral",
+   "dnu 70/2023",
+   "consumidor hipervulnerable",
+   "derecho a la salud"
+  ],
+  "cita_sugerida": "Juzgado de Procesos de Consumo de Mendoza, C/ MEDIFÉ ASOCIACIÓN CIVIL P/ PROCESO DE CONSUMO, 28/07/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063341-original.pdf"
+  },
+  "fecha": "2026-11-29T19:36:36+00:00",
+  "ingresado": "2026-12-01T01:50:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0f571390e465",
+  "url_hash": "0f571390e465a9f360099d8bed5ca3f038d9a0212ef1691921011d4c728c9c84",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104986-el-concurso-preventivo-antes-de-que-sea-tarde",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Apertura de concurso preventivo ante insolvencia inminente y función preventiva del derecho",
+  "titulo_original": "El concurso preventivo antes de que sea tarde",
+  "bajada": "La Cámara Comercial admitió la apertura del concurso preventivo de una empresa ante una situación de insolvencia inminente provocada por embargos, priorizando la función preventiva del Código Civil y Comercial.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial, Sala C",
+  "caratula": "BIO-CLINICA SRL s/CONCURSO PREVENTIVO",
+  "identificador_legal": "Expediente N° / /17136 2026",
+  "id_legal_norm": "EXPEDIENTE / /17136 2026",
+  "holding": "La exigencia de un estado de cesación de pagos consumado como único presupuesto objetivo del concurso preventivo debe ceder cuando una intervención concursal anticipada resulta indispensable para evitar la destrucción de la unidad productiva, en sintonía con el mandato preventivo del daño consagrado en el Código Civil y Comercial de la Nación.",
+  "puntos_clave": [
+   "Se admitió el concurso preventivo ante una situación de insolvencia inminente y no de cesación de pagos consumada.",
+   "Los magistrados integraron la Ley de Concursos y Quiebras con los principios de prevención del daño del Código Civil y Comercial.",
+   "Se ponderó que los embargos preventivos sobre cuentas bancarias afectaban gravemente la liquidez y continuidad de la actividad comercial."
+  ],
+  "impacto_practico": "Permite a los litigantes y asesores de empresas solicitar la apertura de concursos preventivos en etapas de crisis temprana o insolvencia inminente fundamentando la petición en la tutela preventiva del Código Civil y Comercial.",
+  "normas_citadas": [
+   "art. 1708 CCyCN",
+   "art. 1710 CCyCN",
+   "art. 1711 CCyCN",
+   "Ley 24.522"
+  ],
+  "etiquetas": [
+   "concurso preventivo",
+   "cesación de pagos",
+   "insolvencia inminente",
+   "derecho de daños"
+  ],
+  "cita_sugerida": "CNCom, Sala C, \"BIO-CLINICA SRL s/CONCURSO PREVENTIVO\", 18/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063340-original.pdf"
+  },
+  "fecha": "2026-11-29T19:22:56+00:00",
+  "ingresado": "2026-12-01T01:51:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6aeae7f46b45",
+  "url_hash": "6aeae7f46b4501e7db3322a3e4a835c2d4b21f40b8898db1508ed9f6ff60e2c4",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104985-la-casa-no-era-ganancial-pero-el-esfuerzo-si",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reconocen aporte económico en vivienda propia en liquidación de sociedad conyugal",
+  "titulo_original": "La casa no era ganancial, pero el esfuerzo sí",
+  "bajada": "La Cámara modificó parcialmente la sentencia de liquidación de sociedad conyugal y reconoció el aporte de la mujer en la adquisición de un inmueble propio del varón, descartando a su vez la renta compensatoria solicitada.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Sala 2 de la Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa",
+  "caratula": "M. M. A. c/B. S. P. s/ LIQUIDACIÓN DE SOCIEDAD CONYUGAL",
+  "identificador_legal": "Expte. Nº 168593 - Causa Nº 24927 r.C.A.",
+  "id_legal_norm": "EXPTE. No 168593 - CAUSA No 24927 R.C.A",
+  "holding": "La Sala resolvió que, si bien el inmueble conserva su carácter de bien propio por haber sido adquirido antes del matrimonio, el esfuerzo económico de la conviviente en su compra debe ser reconocido en el proceso de liquidación para evitar estereotipos de género y garantizar la tutela judicial efectiva, aplicando herramientas del derecho común más allá de la titularidad registral.",
+  "puntos_clave": [
+   "Se confirma el carácter de bien propio del inmueble adquirido antes de las nupcias por cesión de derechos.",
+   "Se reconoce el aporte económico de la cónyuge en la adquisición del inmueble durante la convivencia previa mediante el producido de su trabajo.",
+   "Se rechaza la renta compensatoria reclamada por el titular del inmueble por no acreditarse un desequilibrio económico manifiesto y ponderarse el interés superior de los hijos."
+  ],
+  "impacto_practico": "Permite a los litigantes reclamar en procesos de liquidación de sociedad conyugal el reconocimiento de aportes económicos sobre bienes propios de su expareja efectuados durante la convivencia previa, superando la mera formalidad registral.",
+  "normas_citadas": [
+   "art. 497 del CCC",
+   "art. 528 del CCC",
+   "art. 35 inciso 5 del CPCC",
+   "art. 721 del CCC",
+   "art. 666 del CCC",
+   "Ley 26.485"
+  ],
+  "etiquetas": [
+   "sociedad conyugal",
+   "bien propio",
+   "aportes económicos",
+   "renta compensatoria",
+   "perspectiva de género"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa, Sala 2, \"M. M. A. c/B. S. P. s/ LIQUIDACIÓN DE SOCIEDAD CONYUGAL\", 24/09/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063338-original.pdf"
+  },
+  "fecha": "2026-11-29T19:13:59+00:00",
+  "ingresado": "2026-12-01T01:51:40+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -1949,14 +3220,23 @@
   "oficial": {},
   "fecha": "2026-11-28T05:02:12+00:00",
   "ingresado": "2026-11-28T19:52:50+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/30/el-juez-rafecas-ordeno-tasar-la-segunda-casaquinta-de-los-presuntos-testaferros-de-tapia-y-toviggino/",
+    "titulo": "El juez Rafecas ordenó tasar la segunda casaquinta de los presuntos testaferros de Tapia y Toviggino",
+    "fecha": "2026-11-30T18:09:12+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:54:44+00:00"
  },
  {
   "id": "e93617e63e75",
@@ -2111,14 +3391,23 @@
   "oficial": {},
   "fecha": "2026-11-27T21:40:25+00:00",
   "ingresado": "2026-11-28T08:53:52+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/30/vuelos-de-la-muerte-comenzo-el-juicio-contra-un-ex-juez-y-otros-ex-funcionarios-por-el-ocultamiento-de-crimenes/",
+    "titulo": "Vuelos de la muerte: comenzó el juicio contra un ex juez y otros ex funcionarios por el ocultamiento de crímenes",
+    "fecha": "2026-11-30T23:27:02+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:52:46+00:00"
  },
  {
   "id": "5ba8ce38812c",
@@ -2274,7 +3563,15 @@
   "oficial": {},
   "fecha": "2026-11-27T20:22:23+00:00",
   "ingresado": "2026-11-28T08:52:52+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/30/condenaron-a-prision-perpetua-a-15-exintegrantes-del-ejercito-la-armada-y-prefectura-por-delitos-de-lesa-humanidad/",
+    "titulo": "Condenaron a prisión perpetua a 15 exintegrantes del Ejército, la Armada y Prefectura por delitos de lesa humanidad",
+    "fecha": "2026-11-30T19:01:59+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
@@ -2283,7 +3580,8 @@
     "caratula descartado: no figura en la fuente"
    ]
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:53:57+00:00"
  },
  {
   "id": "ea4f38c1d41b",
@@ -2326,6 +3624,60 @@
   "oficial": {},
   "fecha": "2026-11-27T19:52:34+00:00",
   "ingresado": "2026-11-28T19:53:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0a5b615e0025",
+  "url_hash": "0a5b615e0025d1f27f42b6e355f64019f966140c0ee5db03fadfbcfd01abdf4f",
+  "fuente": "ijudicial",
+  "fuente_nombre": "iJudicial (Poder Judicial de la Ciudad)",
+  "url": "https://ijudicial.gob.ar/2026/asociacion-civil-sociedad-de-fomento-de-belgrano-r-y-otros-contra-gcba-sobre-amparo-obras-otros/",
+  "prioridad": 82,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Proceso colectivo ambiental contra el GCBA por obras en Belgrano R",
+  "titulo_original": "Asociación Civil Sociedad de Fomento de Belgrano R y otros contra GCBA sobre amparo- obras- otros",
+  "bajada": "Se dio a conocer la existencia de un amparo colectivo ambiental que cuestiona permisos urbanísticos y de demolición en el Distrito U28 de Belgrano R.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario N° 7 de la Ciudad Autónoma de Buenos Aires",
+  "caratula": "Asociación Civil Sociedad de Fomento de Belgrano R y otros contra GCBA sobre amparo - obras - otros",
+  "identificador_legal": "Expte. N° 218876/2026-0",
+  "id_legal_norm": "EXPTE. 218876/2026-0",
+  "holding": "El tribunal dispuso la difusión de un proceso colectivo ambiental promovido contra el Gobierno de la Ciudad de Buenos Aires, otorgando un plazo de diez días a los interesados para presentarse en autos, en el marco de una demanda que cuestiona la fragmentación de evaluaciones urbanísticas y ambientales en el Distrito U28.",
+  "puntos_clave": [
+   "Se tramita un amparo colectivo ambiental en defensa del Distrito U28 – Belgrano R y la Comuna 13.",
+   "La actora cuestiona la legitimidad de permisos urbanísticos y de demolición por supuesta fragmentación en la evaluación de impacto.",
+   "Se abrió un plazo de diez días para la presentación de terceros interesados en el expediente."
+  ],
+  "impacto_practico": "Permite a vecinos y terceros interesados con interés legítimo apersonarse en el proceso colectivo dentro del plazo legal fijado por el tribunal.",
+  "normas_citadas": [
+   "artículos 131, 132 y 133 del CCAyT",
+   "ley N° 189",
+   "artículo 28 de la ley N° 2145"
+  ],
+  "etiquetas": [
+   "proceso colectivo",
+   "amparo ambiental",
+   "belgrano r",
+   "derecho urbanístico"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario N° 7 de CABA, \"Asociación Civil Sociedad de Fomento de Belgrano R y otros contra GCBA sobre amparo - obras - otros\", 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-11-27T18:33:44+00:00",
+  "ingresado": "2026-12-01T01:45:47+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -2653,6 +4005,13 @@
     "url": "https://www.infobae.com/judiciales/2026/10/23/hotesur-y-los-sauces-comenzo-el-juicio-oral-a-cristina-y-maximo-kirchner/",
     "titulo": "Hotesur y Los Sauces: según la acusación, Cristina Kirchner “diseñó, ejecutó y dirigió” un esquema para reciclar fondos “ilícitos”",
     "fecha": "2026-11-27T14:15:16+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/30/juicio-hotesur-los-sauces-en-vivo-cristina-y-maximo-kirchner-escuchan-la-acusacion-por-lavado-de-dinero/",
+    "titulo": "Juicio Hotesur - Los Sauces, en vivo: “Máximo Kirchner vendió tierras fiscales a más de 40 veces su valor original”, acusó la fiscalía",
+    "fecha": "2026-11-30T19:07:20+00:00"
    }
   ],
   "verificacion": {
@@ -2662,7 +4021,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-28T19:56:04+00:00"
+  "actualizado": "2026-12-01T01:53:42+00:00"
  },
  {
   "id": "072cf2e63697",
@@ -2714,6 +4073,117 @@
    "avisos": [
     "caratula descartado: no figura en la fuente"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a6bac45d0b25",
+  "url_hash": "a6bac45d0b253be53fd238a9a990a377d4434a5d0585f15dd9e953a202d76ffe",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/M20260002596",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Mendoza reglamenta la temporada 2026-2027 del Parque Provincial Aconcagua y actualiza aranceles",
+  "titulo_original": "Mendoza reglamenta la temporada 2026-2027 del Parque Provincial Aconcagua y actualiza los aranceles de ingreso",
+  "bajada": "El Poder Ejecutivo de Mendoza fijó el período estival e invernal y actualizó los aranceles de ingreso para el Parque Provincial Aconcagua.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Mendoza",
+  "tribunal": "Poder Ejecutivo de Mendoza",
+  "caratula": "",
+  "identificador_legal": "Decreto 2596/26 de Mendoza",
+  "id_legal_norm": "DECRETO 2596/2026",
+  "holding": "Se estableció la reglamentación para la temporada 2026-2027 del Parque Provincial Aconcagua, determinando los períodos estival e invernal, y actualizando los aranceles de ingreso y los permisos según actividad, ruta y categoría de visitantes.",
+  "puntos_clave": [
+   "Fijación del período estival entre el 1 de diciembre de 2026 y el 30 de abril de 2027.",
+   "Establecimiento del período invernal desde el 1 de mayo hasta el 14 de octubre.",
+   "Actualización de los aranceles de ingreso y regulación de permisos según la actividad, ruta y categoría."
+  ],
+  "impacto_practico": "Permite a operadores turísticos y visitantes conocer el marco normativo, fechas y costos vigentes para el acceso y actividades en el Parque Provincial Aconcagua durante la temporada 2026-2027.",
+  "normas_citadas": [
+   "Decreto 2596/26"
+  ],
+  "etiquetas": [
+   "aconcagua",
+   "mendoza",
+   "parque provincial",
+   "aranceles",
+   "temporada turistica"
+  ],
+  "cita_sugerida": "Decreto 2596/26 de Mendoza, B.O. 27/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Fijaron el período estival entre el 1 de diciembre de 2026 y el 30 de abril de 2027",
+   "Actualizaron los aranceles de ingreso según la actividad, ruta y categoría de los visitantes"
+  ],
+  "extracto_oficial": "Fijaron el período estival entre el 1 de diciembre de 2026 y el 30 de abril de 2027, y el invernal entre el 1 de mayo y el 14 de octubre. Actualizaron los aranceles de ingreso según la actividad, ruta y categoría de los visitantes, regularon los permisos ...",
+  "oficial": {},
+  "fecha": "2026-11-27T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:39:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8d64bd7c4188",
+  "url_hash": "8d64bd7c4188a49da257eed7c286d726a28023774bcaab47620db52cd6712181",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432677",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modifican requisitos de dirección técnica en productos biomédicos",
+  "titulo_original": "Modificaron las condiciones para ser director técnico de establecimientos que comercializan productos biomédicos",
+  "bajada": "El Ministerio de Salud modificó las condiciones exigidas para ejercer la dirección técnica en establecimientos que comercializan productos biomédicos.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Salud",
+  "caratula": "",
+  "identificador_legal": "Resolución 1742/26",
+  "id_legal_norm": "RESOLUCION 1742/2026",
+  "holding": "Se actualizaron y modificaron las condiciones reglamentarias para ser director técnico en establecimientos dedicados a la producción, importación y comercialización de productos biomédicos, según lo dispuesto por el Ministerio de Salud.",
+  "puntos_clave": [
+   "Modificación de requisitos para director técnico.",
+   "Afecta a establecimientos de productos biomédicos.",
+   "Emitido por el Ministerio de Salud."
+  ],
+  "impacto_practico": "Interpela directamente a los establecimientos productores, importadores y comercializadores de productos biomédicos y a los profesionales habilitados para ejercer la dirección técnica.",
+  "normas_citadas": [
+   "Resolución 1742/26"
+  ],
+  "etiquetas": [
+   "productos biomédicos",
+   "dirección técnica",
+   "ministerio de salud",
+   "regulación sanitaria"
+  ],
+  "cita_sugerida": "Ministerio de Salud, Resolución 1742/26, 27/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Modificaron las condiciones para ser director técnico de establecimientos que comercializan productos biomédicos",
+   "El Ministerio de Salud cambió los requisitos para ejercer la dirección técnica de establecimientos dedicados"
+  ],
+  "extracto_oficial": "El Ministerio de Salud cambió los requisitos para ejercer la dirección técnica de establecimientos dedicados a la producción, importación y comercialización mayorista o minorista de productos biomédicos, eliminando la reserva general de esa función a ...",
+  "oficial": {},
+  "fecha": "2026-11-27T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:36:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -2781,6 +4251,172 @@
   "actualizado": "2026-11-28T19:47:26+00:00"
  },
  {
+  "id": "5dd971369bee",
+  "url_hash": "5dd971369bee21cd5c697e1b2de6494760468b152e81c94c0cc55d375c2ad07d",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPM0009748",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Mendoza: beneficios fiscales y facilidades de pago para MiPyMEs",
+  "titulo_original": "Mendoza establece beneficios fiscales y facilidades de pago para contribuyentes con Certificado MiPyME",
+  "bajada": "La provincia estableció beneficios fiscales, planes de pago de hasta 18 cuotas y la suspensión temporal de embargos e inhibiciones para contribuyentes con Certificado MiPyME.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Mendoza",
+  "tribunal": "Legislatura de la Provincia de Mendoza",
+  "caratula": "",
+  "identificador_legal": "Ley 9748 de Mendoza",
+  "id_legal_norm": "LEY 9748",
+  "holding": "Se implementaron medidas de alivio fiscal en Mendoza para contribuyentes con Certificado MiPyME, incluyendo planes de facilidades de pago de hasta 18 cuotas para deudas vencidas y la suspensión de embargos e inhibiciones generales de bienes en juicios monitorios de apremio hasta fin de año.",
+  "puntos_clave": [
+   "Suspensión de embargos e inhibiciones en apremios hasta el 31 de diciembre.",
+   "Planes de facilidades de pago de hasta 18 cuotas para deudas del ejercicio.",
+   "Destinado a contribuyentes que cuenten con Certificado MiPyME."
+  ],
+  "impacto_practico": "Permite a los profesionales del derecho y contribuyentes con Certificado MiPyME en Mendoza acogerse a planes de pago y frenar medidas cautelares en ejecuciones fiscales.",
+  "normas_citadas": [
+   "Ley 9748"
+  ],
+  "etiquetas": [
+   "mipyme",
+   "beneficios fiscales",
+   "facilidades de pago",
+   "apremios",
+   "mendoza"
+  ],
+  "cita_sugerida": "Ley 9748 de Mendoza, B.O. 27/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Suspendieron hasta el 31 de diciembre los embargos",
+   "Autorizaron planes de facilidades de pago de hasta 18 cuotas"
+  ],
+  "extracto_oficial": "Suspendieron hasta el 31 de diciembre los embargos y las inhibiciones generales de bienes en juicios monitorios de apremio. Autorizaron planes de facilidades de pago de hasta 18 cuotas para deudas vencidas durante el presente ejercicio y se podrán compensar ...",
+  "oficial": {},
+  "fecha": "2026-11-27T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:38:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "222e0f0cc564",
+  "url_hash": "222e0f0cc5649b6d83bfd1b7683ad5e43effa5e0296efc4b2fd0e3d43fa141d3",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432645",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Regulación de investigaciones científicas en áreas marinas protegidas",
+  "titulo_original": "Parques Nacionales reguló las investigaciones científicas y las campañas en áreas marinas protegidas",
+  "bajada": "La Administración de Parques Nacionales aprobó el Reglamento de Investigación y el Protocolo para Campañas de Investigación en el Sistema Nacional de Áreas Marinas Protegidas.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración de Parques Nacionales",
+  "caratula": "",
+  "identificador_legal": "Resolución 495/26",
+  "id_legal_norm": "RESOLUCION 495/2026",
+  "holding": "Se establecieron formalmente los procedimientos y requisitos administrativos necesarios para autorizar la realización de proyectos de investigación científica, tanto nacionales como extranjeros, dentro de las áreas marinas protegidas bajo jurisdicción nacional.",
+  "puntos_clave": [
+   "Aprobación del Reglamento de Investigación para áreas marinas protegidas.",
+   "Establecimiento del Protocolo para Campañas de Investigación.",
+   "Fijación de requisitos para investigadores nacionales y extranjeros."
+  ],
+  "impacto_practico": "Otorga el marco normativo específico para que investigadores y organismos tramiten las autorizaciones correspondientes para desarrollar campañas científicas en áreas marinas protegidas.",
+  "normas_citadas": [
+   "Resolución 495/26"
+  ],
+  "etiquetas": [
+   "parques nacionales",
+   "investigación científica",
+   "áreas marinas protegidas",
+   "medio ambiente"
+  ],
+  "cita_sugerida": "Administración de Parques Nacionales, Resolución 495/26, B.O. 27/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Aprobaron el Reglamento de Investigación y el Protocolo para Campañas de Investigación",
+   "estableciendo los procedimientos y requisitos para autorizar proyectos de investigación nacionales y extranjeros"
+  ],
+  "extracto_oficial": "Aprobaron el Reglamento de Investigación y el Protocolo para Campañas de Investigación en el Sistema Nacional de Áreas Marinas Protegidas, estableciendo los procedimientos y requisitos para autorizar proyectos de investigación nacionales y extranjeros, ...",
+  "oficial": {},
+  "fecha": "2026-11-27T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:38:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "18ffcca42937",
+  "url_hash": "18ffcca42937657311ab5605bf7fbf901d1f1c779fc5481bbae40e92c6b60182",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432676",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Nuevo esquema de reserva de confiabilidad para el sistema eléctrico",
+  "titulo_original": "La Secretaría de Energía reglamentó el nuevo esquema de reserva de confiabilidad para el sistema eléctrico",
+  "bajada": "La Secretaría de Energía reglamentó el Servicio de Reserva de Confiabilidad Adicional y estableció un procedimiento para incorporar nueva potencia al SADI.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Energía",
+  "caratula": "",
+  "identificador_legal": "Resolución 325/26",
+  "id_legal_norm": "RESOLUCION 325/2026",
+  "holding": "Se modificó el régimen del Servicio de Reserva de Confiabilidad Adicional y se aprobó un procedimiento para incorporar nueva potencia al Sistema Argentino de Interconexión, abarcando proyectos de generación térmica e hidráulica.",
+  "puntos_clave": [
+   "Modificación del régimen del Servicio de Reserva de Confiabilidad Adicional (SerCA).",
+   "Aprobación de un procedimiento para incorporar nueva potencia al SADI.",
+   "El esquema alcanza a proyectos de generación térmica e hidráulica."
+  ],
+  "impacto_practico": "Permite a los operadores y empresas del sector eléctrico conocer el nuevo marco regulatorio aplicable a la incorporación de potencia y reserva de confiabilidad.",
+  "normas_citadas": [
+   "Resolución 325/26"
+  ],
+  "etiquetas": [
+   "sector eléctrico",
+   "reserva de confiabilidad",
+   "sadi",
+   "energía"
+  ],
+  "cita_sugerida": "Secretaría de Energía, Resolución 325/26, 27/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Modificaron el régimen del Servicio de Reserva de Confiabilidad Adicional",
+   "aprobaron un procedimiento para incorporar nueva potencia al Sistema Argentino de Interconexión"
+  ],
+  "extracto_oficial": "Modificaron el régimen del Servicio de Reserva de Confiabilidad Adicional (SerCA) y aprobaron un procedimiento para incorporar nueva potencia al Sistema Argentino de Interconexión (SADI). El esquema alcanza a proyectos de generación térmica, hidráulica, ...",
+  "oficial": {},
+  "fecha": "2026-11-27T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:37:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "15b773a63177",
   "url_hash": "15b773a63177107dbb1fae053f97dddb6a476bde1f08c37b65d75e991ee1ef27",
   "fuente": "palabras_derecho",
@@ -2827,6 +4463,59 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0cc7c88224e0",
+  "url_hash": "0cc7c88224e06ed39b9aee3329061557f7e974c994b54bcbc51dbf2d85cc1c08",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432658",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del régimen de reemplazo de firmas en Energía y Minería",
+  "titulo_original": "El Ministerio de Economía modificó el régimen de reemplazo de firmas en las secretarías de Energía y Minería",
+  "bajada": "El Ministerio de Economía estableció las reglas para el reemplazo de firmas en las secretarías de Energía y Minería ante ausencias o vacancias.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Economía",
+  "caratula": "",
+  "identificador_legal": "Resolución 2028/26",
+  "id_legal_norm": "RESOLUCION 2028/2026",
+  "holding": "Se dispuso el orden y los mecanismos de reemplazo de firmas entre los titulares de las secretarías de Energía, Minería y la Secretaría de Coordinación de Energía y Minería en casos de ausencia, licencia, impedimento, vacancia, excusación o recusación.",
+  "puntos_clave": [
+   "Establece el régimen de reemplazo para la Secretaría de Coordinación de Energía y Minería.",
+   "Define las causales de reemplazo incluyendo ausencia, licencia e impedimento.",
+   "Organiza las funciones entre las secretarías del área energética y minera."
+  ],
+  "impacto_practico": "Permite conocer quién detenta la autoridad de firma y representación ante vacancias o ausencias temporarias en las secretarías mencionadas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "régimen de reemplazo",
+   "secretaría de energía",
+   "secretaría de minería",
+   "ministerio de economía"
+  ],
+  "cita_sugerida": "Ministerio de Economía, Resolución 2028/26, 27/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "modificó el régimen de reemplazo de firmas en las secretarías de Energía y Minería",
+   "Dispusieron que el Secretario de Energía reemplazará al titular"
+  ],
+  "extracto_oficial": "Dispusieron que el Secretario de Energía reemplazará al titular de la Secretaría de Coordinación de Energía y Minería ante situaciones de ausencia, licencia, impedimento, vacancia, excusación o recusación y el Secretario de Minería reemplazará al Secretario ...",
+  "oficial": {},
+  "fecha": "2026-11-27T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:37:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -5266,6 +6955,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "fdc6a8b038d5",
+  "url_hash": "fdc6a8b038d56e64041f193346188ffbc700b39fa5cf47a7cbc69c63855e4da9",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432615",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ampliación de emisiones de deuda y conversión de títulos del Tesoro",
+  "titulo_original": "Economía amplía emisiones de deuda para convertir vencimientos en nuevos instrumentos",
+  "bajada": "La Secretaría de Finanzas y Hacienda aprobaron una operación de conversión de deuda pública con vencimientos a fines de 2026.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Finanzas",
+  "caratula": "",
+  "identificador_legal": "Resolución 67/26",
+  "id_legal_norm": "RESOLUCION 67/2026",
+  "holding": "Se dispuso aprobar una operación de conversión de deuda con el Banco Central mediante la cual se canjearán títulos del Tesoro con vencimientos en noviembre y diciembre de 2026 por nuevos instrumentos financieros vinculados al dólar.",
+  "puntos_clave": [
+   "Aprobación de operación de conversión de deuda pública.",
+   "Canje de títulos del Tesoro con vencimiento en noviembre y diciembre de 2026.",
+   "Emisión de nuevas letras vinculadas al dólar."
+  ],
+  "impacto_practico": "Permite a los operadores económicos y financieros conocer las condiciones de reestructuración y conversión de los títulos públicos con vencimiento a corto plazo.",
+  "normas_citadas": [
+   "Resolución 67/26"
+  ],
+  "etiquetas": [
+   "deuda pública",
+   "canje de títulos",
+   "secretaría de finanzas",
+   "bonos"
+  ],
+  "cita_sugerida": "Secretaría de Finanzas, Resolución 67/26, 26 de noviembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Economía amplía emisiones de deuda para convertir vencimientos en nuevos instrumentos",
+   "aprobaron una operación de conversión de deuda con el Banco Central"
+  ],
+  "extracto_oficial": "Las Secretaría de Finanzas y Hacienda aprobaron una operación de conversión de deuda con el Banco Central, mediante la cual se canjearán títulos del Tesoro con vencimientos en noviembre y diciembre de 2026 por nuevas letras vinculadas al dólar con vencimientos ...",
+  "oficial": {},
+  "fecha": "2026-11-26T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:41:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "f91ee925077b",
   "url_hash": "f91ee925077bb6d82cf9afa6ca8d50f407ec0bef28650870789195bd172d7fb4",
   "fuente": "palabras_derecho",
@@ -5311,6 +7055,114 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f1d3fb05a1ef",
+  "url_hash": "f1d3fb05a1ef0071b40e9624f42caea2b3d460d796b60a19e21f8047851c089b",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432616",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Emisión de bonos para cancelar deudas con constructoras",
+  "titulo_original": "El Tesoro emitirá nuevos bonos para cancelar obligaciones con empresas constructoras y contratistas",
+  "bajada": "El Ministerio de Economía dispuso la ampliación de tres títulos públicos para cancelar obligaciones con empresas constructoras y contratistas de obras públicas.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Finanzas",
+  "caratula": "",
+  "identificador_legal": "Resolución 68/26",
+  "id_legal_norm": "RESOLUCION 68/2026",
+  "holding": "Se resolvió ampliar las emisiones de tres títulos públicos destinados a cancelar deudas con contratistas de obras públicas y empresas vinculadas a proyectos de infraestructura bajo el Régimen Simplificado.",
+  "puntos_clave": [
+   "Ampliación de emisiones de tres títulos públicos",
+   "Destinado a cancelar deudas con contratistas de obras públicas",
+   "Enmarcado en el Régimen Simplificado"
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y empresas contratistas conocer el mecanismo financiero implementado por el Estado para saldar obligaciones pendientes en materia de infraestructura.",
+  "normas_citadas": [
+   "Resolución 68/26"
+  ],
+  "etiquetas": [
+   "obra pública",
+   "títulos públicos",
+   "deuda del estado",
+   "contratistas"
+  ],
+  "cita_sugerida": "Resolución 68/26 de la Secretaría de Finanzas, B.O. 26/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "El Tesoro emitirá nuevos bonos para cancelar obligaciones con empresas constructoras y contratistas",
+   "El Ministerio de Economía resolvió ampliar las emisiones de tres títulos públicos"
+  ],
+  "extracto_oficial": "El Ministerio de Economía resolvió ampliar las emisiones de tres títulos públicos destinados a cancelar deudas con contratistas de obras públicas y empresas vinculadas a proyectos de infraestructura. La operación se enmarca en el Régimen Simplificado ...",
+  "oficial": {},
+  "fecha": "2026-11-26T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:41:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d4beb60bb90b",
+  "url_hash": "d4beb60bb90b18a07cdac9782e05a18a3bb1db7468996495ba62a860a108ed70",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432607",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Prorrogan la intervención de OSPRERA por 180 días",
+  "titulo_original": "El Ministerio de Salud prorrogó la intervención de la Obra Social del Personal Rural y Estibadores",
+  "bajada": "El Ministerio de Salud dispuso extender la intervención de la Obra Social del Personal Rural y Estibadores por el plazo de 180 días.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Salud",
+  "caratula": "",
+  "identificador_legal": "Resolución 1741/26",
+  "id_legal_norm": "RESOLUCION 1741/2026",
+  "holding": "Se dispuso la prórroga de la intervención de la Obra Social del Personal Rural y Estibadores de la República Argentina (OSPRERA) por 180 días, ratificando al Dr. César Augusto Lococo como interventor debido a que continúan pendientes de consolidación los objetivos del proceso administrativo.",
+  "puntos_clave": [
+   "Prórroga de la intervención por 180 días",
+   "Mantenimiento del Dr. César Augusto Lococo como interventor",
+   "Alcance sobre la Obra Social del Personal Rural y Estibadores de la República Argentina"
+  ],
+  "impacto_practico": "Permite conocer la continuidad de la administración provisoria en la entidad de salud sindical y la vigencia de sus autoridades interventoras.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "obra social",
+   "intervención",
+   "salud",
+   "osprera"
+  ],
+  "cita_sugerida": "Resolución 1741/26, Ministerio de Salud, B.O. 26/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Extendieron por 180 días la intervención de la Obra Social",
+   "manteniendo al Dr. César Augusto Lococo como interventor"
+  ],
+  "extracto_oficial": "Extendieron por 180 días la intervención de la Obra Social del Personal Rural y Estibadores de la República Argentina (OSPRERA), manteniendo al Dr. César Augusto Lococo como interventor. La decisión responde a que, pese a los avances en el proceso de ...",
+  "oficial": {},
+  "fecha": "2026-11-26T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:40:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -5372,6 +7224,61 @@
     "norma descartada: art. 4° del CPCCBA",
     "norma descartada: art. 4° del CPCCN"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b32bfb7a25ab",
+  "url_hash": "b32bfb7a25ab2aec22ee100c6f5d922e9ed6a668e493197b9037397562aaab10",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432596",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Puerto de Buenos Aires: reducción tarifaria para reconversión de areneras",
+  "titulo_original": "En el Puerto de Buenos Aires redujeron un 52% la tarifa para promover la reconversión de la zona de areneras",
+  "bajada": "La Administración General de Puertos estableció una bonificación del 52% sobre la tarifa por superficie para nuevos títulos de ocupación en la zona de areneras.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración General de Puertos S.A.U.",
+  "caratula": "",
+  "identificador_legal": "Resolución 152/26",
+  "id_legal_norm": "RESOLUCION 152/2026",
+  "holding": "Se dispuso una bonificación del 52% en la tarifa por superficie de la categoría comercial para incentivar los nuevos títulos de ocupación orientados a la reconversión de la zona de areneras ubicada en Dársena.",
+  "puntos_clave": [
+   "Bonificación del 52% en la tarifa por superficie comercial.",
+   "Aplicable a los nuevos títulos de ocupación en la zona de areneras.",
+   "Medida orientada a promover la reconversión urbana y portuaria de la zona."
+  ],
+  "impacto_practico": "Otorga previsibilidad y menores costos para operadores e inversores interesados en adjudicarse nuevos espacios dentro de la zona de areneras del Puerto de Buenos Aires.",
+  "normas_citadas": [
+   "Resolución 152/26"
+  ],
+  "etiquetas": [
+   "puerto",
+   "tarifa",
+   "areneras",
+   "reconversión"
+  ],
+  "cita_sugerida": "Administración General de Puertos S.A.U., Resolución 152/26, 26/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "redujeron un 52% la tarifa para promover la reconversión de la zona de areneras",
+   "estableció la bonificación del 52% sobre la tarifa por superficie"
+  ],
+  "extracto_oficial": "La Administración General de Puertos estableció la bonificación del 52% sobre la tarifa por superficie correspondiente a la categoría comercial para los nuevos títulos de ocupación que se otorguen en la denominada zona de areneras, ubicada en Dársena ...",
+  "oficial": {},
+  "fecha": "2026-11-26T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:43:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -5491,6 +7398,115 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-11-28T09:12:32+00:00"
+ },
+ {
+  "id": "4f2ab5fe2228",
+  "url_hash": "4f2ab5fe22288473589668aba048ad7cd9e4060d02abfdb4fc3dbcfaaddc88d8",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432597",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "La ANAC redefine requisitos para designar o suprimir jefes de aeródromo",
+  "titulo_original": "La ANAC redefine los requisitos y el procedimiento para designar o suprimir jefes de aeródromo",
+  "bajada": "Se aprobaron nuevos criterios técnicos para determinar la obligatoriedad de contar con un Jefe de Aeródromo en aeródromos públicos.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración Nacional de Aviación Civil",
+  "caratula": "",
+  "identificador_legal": "Resolución 909/26",
+  "id_legal_norm": "RESOLUCION 909/2026",
+  "holding": "La Administración Nacional de Aviación Civil actualizó el marco normativo que regula la designación y supresión de jefes de aeródromo, estableciendo criterios técnicos basados en el tráfico aéreo, vuelos regulares, tipo de aeronaves y ubicación.",
+  "puntos_clave": [
+   "Actualización de los requisitos para la designación de jefes de aeródromo.",
+   "Establecimiento de criterios basados en la intensidad del tráfico aéreo y tipo de aeronaves.",
+   "Regulación de los supuestos de obligatoriedad y supresión de la figura en aeródromos públicos."
+  ],
+  "impacto_practico": "Permite a los operadores y autoridades aeroportuarias adecuar su estructura organizativa a los nuevos estándares técnicos establecidos por la autoridad aeronáutica.",
+  "normas_citadas": [
+   "Resolución 909/26"
+  ],
+  "etiquetas": [
+   "anac",
+   "aeronautica",
+   "aerodromos",
+   "transporte"
+  ],
+  "cita_sugerida": "Administración Nacional de Aviación Civil, Resolución 909/26, B.O. 26/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "La ANAC redefine los requisitos y el procedimiento para designar o suprimir jefes de aeródromo",
+   "Aprobaron nuevos criterios técnicos para determinar en qué aeródromos públicos"
+  ],
+  "extracto_oficial": "Aprobaron nuevos criterios técnicos para determinar en qué aeródromos públicos será obligatorio contar con un Jefe de Aeródromo, en función de factores como la intensidad del tráfico aéreo, la operación de vuelos regulares, el tipo de aeronaves y la ubicación ...",
+  "oficial": {},
+  "fecha": "2026-11-26T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:42:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2f90385d9894",
+  "url_hash": "2f90385d9894cfef5b116a6bf8f3f957eef618efc520859682be3e4e71bb5108",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/NV52892",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Aprobación del ingreso al RIGI del proyecto Argentina LNG",
+  "titulo_original": "El Ministerio de Economía aprobó el ingreso al RIGI de un proyecto de exportación de gas desde Vaca Muerta",
+  "bajada": "El Ministerio de Economía aprobó el ingreso al RIGI del proyecto de exportación de gas Argentina LNG bajo la categoría de Exportación Estratégica de Largo Plazo.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Economía",
+  "caratula": "",
+  "identificador_legal": "Resolución 2027/26",
+  "id_legal_norm": "RESOLUCION 2027/2026",
+  "holding": "Se resolvió aprobar el ingreso al Régimen de Incentivo para Grandes Inversiones (RIGI) del proyecto Argentina LNG, presentado por MIDCO ARLNG I S.A. y UPCO ARLNG I S.A., encuadrándolo en la categoría de Exportación Estratégica de Largo Plazo con una inversión total prevista de US$ 50.750 millones.",
+  "puntos_clave": [
+   "Aprobación del ingreso al RIGI de un proyecto hidrocarburífero.",
+   "Clasificación bajo la categoría de Exportación Estratégica de Largo Plazo.",
+   "Inversión total proyectada de US$ 50.750 millones para cadena integrada de gas."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y corporativos verificar la aplicación del RIGI a proyectos de gran envergadura en el sector energético.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "rigi",
+   "inversiones",
+   "gas",
+   "vaca muerta",
+   "exportacion"
+  ],
+  "cita_sugerida": "Ministerio de Economía, Resolución 2027/26, 26/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "aprobó el ingreso al RIGI de un proyecto de exportación de gas",
+   "proyecto Argentina LNG, presentado por MIDCO ARLNG I S.A. y UPCO ARLNG I S.A."
+  ],
+  "extracto_oficial": "Aceptaron bajo la categoría de Exportación Estratégica de Largo Plazo, el proyecto Argentina LNG, presentado por MIDCO ARLNG I S.A. y UPCO ARLNG I S.A., que contempla una inversión total de US$ 50.750 millones para desarrollar una cadena integrada de ...",
+  "oficial": {},
+  "fecha": "2026-11-26T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:39:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
  },
  {
   "id": "fc9d5febbfb9",
@@ -6282,6 +8298,13 @@
     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350941/20261127",
     "titulo": "Resolución General 1179/2026 — Comisión Nacional de Valores: Elaboración Participativa de Normas. Aplicación.",
     "fecha": "2026-11-27T03:00:00+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432614",
+    "titulo": "Mercado de capitales: abren una consulta pública para ampliar la transparencia sobre las participaciones accionarias",
+    "fecha": "2026-11-26T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -6291,7 +8314,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-27T18:30:58+00:00"
+  "actualizado": "2026-12-01T01:41:01+00:00"
  },
  {
   "id": "9ed63cab3259",
@@ -6344,14 +8367,23 @@
   "oficial": {},
   "fecha": "2026-11-26T03:00:00+00:00",
   "ingresado": "2026-11-26T20:22:37+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432609",
+    "titulo": "El Ministerio de Seguridad Nacional estableció la distribución de fondos para el sistema de bomberos voluntarios",
+    "fecha": "2026-11-26T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:40:48+00:00"
  },
  {
   "id": "649fe539502a",
@@ -6401,14 +8433,23 @@
   "oficial": {},
   "fecha": "2026-11-26T03:00:00+00:00",
   "ingresado": "2026-11-26T20:23:07+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432610",
+    "titulo": "La Defensoría General de la Nación actualizó el tope para compras y contrataciones",
+    "fecha": "2026-11-26T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:42:09+00:00"
  },
  {
   "id": "5638220a03fd",
@@ -6460,14 +8501,23 @@
   "oficial": {},
   "fecha": "2026-11-26T03:00:00+00:00",
   "ingresado": "2026-11-26T20:21:37+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSRSCGV700056820261124",
+    "titulo": "Remueven al encargado del Registro Automotor de Villa Carlos Paz por un perjuicio fiscal superior a $200 millones",
+    "fecha": "2026-11-26T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:42:54+00:00"
  },
  {
   "id": "260c117bcdba",
@@ -6521,14 +8571,23 @@
   "oficial": {},
   "fecha": "2026-11-26T03:00:00+00:00",
   "ingresado": "2026-11-26T20:22:07+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSRSCGV700057020261124",
+    "titulo": "El Ministerio de Justicia sancionó a la titular del Registro Automotor Nro. 21 por retención de fondos",
+    "fecha": "2026-11-26T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:42:47+00:00"
  },
  {
   "id": "05605411ff1d",
@@ -7021,6 +9080,59 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "b345ecf875e7",
+  "url_hash": "b345ecf875e7e88223ebfd526ca8273068cc7b81d1d5de4765782a3a311009c9",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432527",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Nuevo régimen sancionatorio para organismos certificadores del sector gasífero",
+  "titulo_original": "Actualizan el régimen sancionatorio para los organismos que certifican productos y servicios vinculados al gas",
+  "bajada": "El Ente Nacional Regulador del Gas y la Electricidad fijó las sanciones para organismos que certifican normas de seguridad y calidad en gas natural, GLP y GNC.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ente Nacional Regulador del Gas y la Electricidad",
+  "caratula": "",
+  "identificador_legal": "Resolución 986/26",
+  "id_legal_norm": "RESOLUCION 986/2026",
+  "holding": "Se estableció el nuevo régimen sancionatorio aplicable a los Organismos de Certificación encargados de verificar el cumplimiento de las normas de seguridad y calidad de productos y servicios vinculados al gas natural, GLP y GNC.",
+  "puntos_clave": [
+   "Actualización del régimen sancionatorio para organismos de certificación.",
+   "Alcance sobre productos y servicios de gas natural, GLP y GNC.",
+   "Control de cumplimiento de normas de seguridad y calidad."
+  ],
+  "impacto_practico": "Permite a los operadores y organismos certificadores conocer el marco de penalidades aplicable ante incumplimientos en las normativas de seguridad y calidad del sector gasífero.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "régimen sancionatorio",
+   "organismos de certificación",
+   "gas natural",
+   "seguridad y calidad"
+  ],
+  "cita_sugerida": "Resolución 986/26, Ente Nacional Regulador del Gas y la Electricidad, B.O. 25/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "estableció las sanciones aplicables a los Organismos de Certificación",
+   "productos y servicios vinculados al gas natural, GLP y GNC"
+  ],
+  "extracto_oficial": "El Ente Nacional Regulador del Gas y la Electricidad estableció las sanciones aplicables a los Organismos de Certificación que verifican el cumplimiento de las normas de seguridad y calidad de productos y servicios vinculados al gas natural, GLP y GNC, ...",
+  "oficial": {},
+  "fecha": "2026-11-25T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:44:24+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9e1b49309464",
   "url_hash": "9e1b4930946464a5cdc641a6faa05b8cdee1dbc8da720a5319e05906d4e65df2",
   "fuente": "palabras_derecho",
@@ -7072,6 +9184,62 @@
    "avisos": [
     "caratula descartado: no figura en la fuente"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "322c221904cb",
+  "url_hash": "322c221904cb4fb7311d165a7cd5bde0f06b586dc6ba59b5da0e90a9f8cc6b83",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432550",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Reglamentación de montos y facultades de contratación en la Defensoría General",
+  "titulo_original": "Completan la reglamentación de los nuevos montos y facultades para contratar en la Defensoría General",
+  "bajada": "Se distribuyeron las competencias para formular llamados y aprobar procedimientos de contratación en el ámbito de la Defensoría General de la Nación.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Defensoría General de la Nación",
+  "caratula": "",
+  "identificador_legal": "Resolución 1537/26",
+  "id_legal_norm": "RESOLUCION 1537/2026",
+  "holding": "Se completó la reglamentación de los nuevos montos y facultades para contratar mediante la distribución de competencias para formular llamados y aprobar procedimientos de contratación.",
+  "puntos_clave": [
+   "Distribución de competencias para formular llamados.",
+   "Aprobación de procedimientos de contratación según nueva escala.",
+   "Complementa lo previsto en la Resolución 1484/2026."
+  ],
+  "impacto_practico": "Permite a los operadores administrativos y jurídicos conocer el esquema actualizado de competencias y facultades de contratación en la Defensoría General de la Nación.",
+  "normas_citadas": [
+   "Resolución 1537/26",
+   "Resolución 1484/2026"
+  ],
+  "etiquetas": [
+   "contrataciones",
+   "defensoría general de la nación",
+   "competencias",
+   "resolución"
+  ],
+  "cita_sugerida": "Defensoría General de la Nación, Resolución 1537/26, 25/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Distribuyeron las competencias para formular llamados y aprobar procedimientos de contratación",
+   "dispone la distribución de facultades acorde a la aplicación de la nueva escala"
+  ],
+  "extracto_oficial": "Distribuyeron las competencias para formular llamados y aprobar procedimientos de contratación, previsto en la Resolución 1484/2026. El documento incorporado como anexo dispone la distribución de facultades acorde a la aplicación de la nueva escala de ...",
+  "oficial": {},
+  "fecha": "2026-11-25T15:00:00+00:00",
+  "ingresado": "2026-12-01T01:43:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -8004,14 +10172,23 @@
   "oficial": {},
   "fecha": "2026-11-25T03:00:00+00:00",
   "ingresado": "2026-11-26T01:59:17+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432523",
+    "titulo": "La Agencia de Acceso a la Información Pública adopta estándares internacionales en la transferencia de datos personales",
+    "fecha": "2026-11-25T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-01T01:44:54+00:00"
  },
  {
   "id": "5bd6f2cb07d6",
@@ -8079,6 +10256,13 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38010",
     "titulo": "Modernización laboral: arca adecua el régimen del fondo de asistencia laboral para incluir a cooperativas y entidades sin fines de lucro.",
     "fecha": "2026-11-28T08:52:11+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSREAGW100592820261124",
+    "titulo": "ARCA modifica los requisitos de categorización de empleadores para determinar los aportes al Fondo de Asistencia Laboral",
+    "fecha": "2026-11-25T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -8088,7 +10272,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-28T09:06:56+00:00"
+  "actualizado": "2026-12-01T01:43:38+00:00"
  },
  {
   "id": "2ddfb6d424a9",
