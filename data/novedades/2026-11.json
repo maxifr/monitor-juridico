@@ -1089,6 +1089,13 @@
     "url": "https://aldiaargentina.microjuris.com/2026/11/30/legislacion-honorable-congreso-de-la-nacion-se-convoca-a-sesiones-extraordinarias/",
     "titulo": "Honorable Congreso de la Nación: Se convoca a sesiones extraordinarias",
     "fecha": "2026-11-30T08:31:13+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105000-pliegos-extraordinarios",
+    "titulo": "Pliegos extraordinarios",
+    "fecha": "2026-12-01T14:01:54+00:00"
    }
   ],
   "verificacion": {
@@ -1098,7 +1105,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-01T01:47:30+00:00"
+  "actualizado": "2026-12-02T10:49:38+00:00"
  },
  {
   "id": "896f0aecdce1",
@@ -2194,6 +2201,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "f2ffa1444f52",
+  "url_hash": "f2ffa1444f52dc4226c5bb72880406db8df410e594d347ea3d5a5057dec43384",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-104988-el-tramite-que-le-faltaba-al-corazon",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Tutela anticipada: PAMI debe brindar cobertura de medicamento para insuficiencia cardíaca",
+  "titulo_original": "El trámite que le faltaba al corazón",
+  "bajada": "La Cámara Federal de Resistencia confirmó una medida cautelar que ordena al PAMI proveer un medicamento con cobertura del 100% a un afiliado con insuficiencia cardíaca, descartando exigencias administrativas restrictivas.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Resistencia",
+  "caratula": "Incidente N° 1 - ACTOR: , DEMANDADO: PAMI s/INC APELACION",
+  "identificador_legal": "Expte. N° FRE 9337/2026/1/CA1",
+  "id_legal_norm": "FRE 9337/2026",
+  "holding": "Las exigencias administrativas impuestas unilateralmente por una obra social mediante disposiciones internas no pueden prevalecer sobre la salud y la dignidad de las personas cuando la patología se encuentra debidamente acreditada, siendo improcedente supeditar la dispensa de un medicamento cardíaco a la inclusión en un padrón de otra especialidad.",
+  "puntos_clave": [
+   "La falta de acceso al medicamento prescripto, fundada en exigencias administrativas no justificadas, compromete la salud del afiliado.",
+   "No corresponde extremar el rigor formal al apreciar los recaudos de la tutela anticipada cuando se debaten derechos fundamentales como la salud y la vida.",
+   "La ausencia de incorporación en un padrón específico (como el de diabéticos) no constituye fundamento suficiente para denegar la medicación indicada para otra patología acreditada."
+  ],
+  "impacto_practico": "Permite a los litigantes sostener medidas cautelares contra obras social y prepagas cuando deniegan medicamentos bajo argumentos formales internos o padrones restrictivos ajenos a la patología real del paciente.",
+  "normas_citadas": [
+   "Ley 19.032",
+   "art. 75 inc. 22 CN"
+  ],
+  "etiquetas": [
+   "salud",
+   "medida cautelar",
+   "pami",
+   "medicamentos"
+  ],
+  "cita_sugerida": "Cámara Federal de Resistencia, “Incidente N° 1 - ACTOR: , DEMANDADO: PAMI s/INC APELACION”, 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063343-original.pdf"
+  },
+  "fecha": "2026-11-29T19:50:10+00:00",
+  "ingresado": "2026-12-02T10:50:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "7a4dc01f68b3",
   "url_hash": "7a4dc01f68b36a0ef2e6ffd5b1a41b55cb100f53407525139c5996ca62577d99",
   "fuente": "diario_judicial",
@@ -2769,56 +2831,6 @@
   "oficial": {},
   "fecha": "2026-11-28T08:52:11+00:00",
   "ingresado": "2026-11-28T09:03:06+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "e18c083dded6",
-  "url_hash": "e18c083dded6381cf265fc7620b6a70b595e5c04fc8c294e07d2bdaa2316ad47",
-  "fuente": "eldial",
-  "fuente_nombre": "elDial.com",
-  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67044",
-  "prioridad": 58,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Alimentos: solicitud de cuota provisoria interpuesta por abuela",
-  "titulo_original": "Alimentos (Río Negro / Civil)",
-  "bajada": "Una abuela solicita una cuota alimentaria provisoria del 25 por ciento de los ingresos de cada progenitor con un piso mínimo.",
-  "tipo": "Fallo",
-  "materia": "Familia",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "Río Negro",
-  "tribunal": "",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "Se peticiona judicialmente una cuota de alimentos provisoria equivalente al veinticinco por ciento de los ingresos de cada progenitor, incorporando la ponderación del valor de las tareas de cuidado y fijando un piso mínimo basado en salarios mínimos vitales y móviles.",
-  "puntos_clave": [
-   "Reclamo de alimentos provisorios iniciado por una abuela.",
-   "Petición de un porcentaje sobre los ingresos de ambos progenitores.",
-   "Consideración del valor económico de las tareas de cuidado."
-  ],
-  "impacto_practico": "Permite a los operadores jurídicos analizar los parámetros de fijación de cuotas alimentarias provisorias en el ámbito de la Provincia de Río Negro.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "alimentos",
-   "cuota provisoria",
-   "tareas de cuidado",
-   "derecho de familia"
-  ],
-  "cita_sugerida": "Jurisprudencia de Río Negro, Civil, Alimentos.",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-28T08:52:11+00:00",
-  "ingresado": "2026-11-28T09:04:54+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -4633,14 +4645,23 @@
   "oficial": {},
   "fecha": "2026-11-27T14:25:28+00:00",
   "ingresado": "2026-11-28T19:55:28+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/01/ordenaron-investigar-pagos-billeteras-cripto-y-vuelos-privados-en-la-causa-por-enriquecimiento-contra-tapia/",
+    "titulo": "Ordenaron investigar pagos, billeteras cripto y vuelos privados en la causa por enriquecimiento contra Tapia",
+    "fecha": "2026-12-01T20:03:27+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-02T10:56:01+00:00"
  },
  {
   "id": "0ffde8c8026e",
@@ -14352,59 +14373,6 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-11-27T18:53:04+00:00"
- },
- {
-  "id": "b22e0e8ed249",
-  "url_hash": "b22e0e8ed249ac8057d39b492306f96cf78c636cc7eb40fa6cae9c3bf09cbad1",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-104920-la-cadena-de-custodia-llego-tarde",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Filiación: rechazan planteos sobre cadena de custodia tardíos",
-  "titulo_original": "La cadena de custodia llegó tarde",
-  "bajada": "La Cámara de Apelaciones confirmó el rechazo de una demanda de filiación al considerar extemporánea la objeción sobre la prueba genética y la cadena de custodia.",
-  "tipo": "Fallo",
-  "materia": "Familia",
-  "instancia": "Cámara",
-  "jurisdiccion": "La Pampa",
-  "tribunal": "Cámara de Apelaciones de Santa Rosa, Sala I",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "La Cámara determinó que resulta inadmisible cuestionar la cadena de custodia o la identificación de los restos cadavéricos exhumados una vez conocido el resultado adverso de la pericia genética, operando la preclusión procesal si tales objeciones no se plantearon en el momento oportuno.",
-  "puntos_clave": [
-   "Los cuestionamientos a la cadena de custodia deben realizarse en el acto de obtención o identificación del material.",
-   "Conocer el resultado adverso de la pericia genética purga las objeciones formales extemporáneas por preclusión.",
-   "El derecho a la identidad no se vulnera cuando el interesado no fundamenta adecuadamente sus críticas ni aporta nuevos elementos."
-  ],
-  "impacto_practico": "Advierte a los litigantes sobre la preclusión de las nulidades o cuestionamientos a pericias biológicas, exigiendo la oportuna oposición en el acto de extracción o peritaje bajo pena de inadmisibilidad posterior.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "cadena de custodia",
-   "filiación",
-   "prueba genética",
-   "preclusión procesal",
-   "derecho a la identidad"
-  ],
-  "cita_sugerida": "Cámara de Apelaciones de Santa Rosa, Sala I, 2024",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {
-   "url_fallo": "https://www.diariojudicial.com/uploads/0000063274-original.pdf"
-  },
-  "fecha": "2026-11-19T12:36:38+00:00",
-  "ingresado": "2026-11-28T08:56:37+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
  },
  {
   "id": "92ae746b845e",
