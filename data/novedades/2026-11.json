@@ -1414,64 +1414,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "756ba444f301",
-  "url_hash": "756ba444f301e39df77bf9e7550b6af69db543b17d1eb805c456c0350eb93815",
-  "fuente": "aldia",
-  "fuente_nombre": "Al Día Argentina (Microjuris)",
-  "url": "https://aldiaargentina.microjuris.com/2026/11/30/fallos-contagio-la-prerrogativa-que-tiene-el-portador-de-una-enfermedad-venerea-de-mantener-silencio-sobre-su-diagnostico-no-implica-una-derogacion-del-tipo-penal-del-art-18-de-la-ley-12-331/",
-  "prioridad": 63,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "El derecho a la confidencialidad no deroga el tipo penal de contagio de enfermedad venérea",
-  "titulo_original": "Contagio: La prerrogativa que tiene el portador de una enfermedad venérea de mantener silencio sobre su diagnóstico no implica una derogación del tipo penal del art. 18 de la Ley 12.331",
-  "bajada": "La Cámara determinó que la prerrogativa del portador de guardar silencio sobre su diagnóstico no constituye una dispensa para contagiar a terceros ni deroga el art. 18 de la Ley 12.331.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Cámara",
-  "jurisdiccion": "CABA",
-  "tribunal": "Cámara de Apelaciones en lo Penal, Penal Juvenil, Contravencional y de Faltas de la Ciudad Autónoma de Buenos Aires, Sala II",
-  "caratula": "Incidente de apelación en autos B. E. O. s/ 18 – contagio de enfermedades venéreas",
-  "identificador_legal": "MJ-JU-M-161653-AR",
-  "id_legal_norm": "MJ-JU-M-161653-AR",
-  "holding": "El derecho a no declarar el diagnóstico previsto en la Ley 27.675 apunta a evitar la discriminación y proteger la intimidad del paciente, pero no se extiende a las relaciones interpersonales al punto de autorizar o legitimar el contagio doloso de una enfermedad transmisible, por lo que el tipo penal del art. 18 de la Ley 12.331 mantiene plena vigencia.",
-  "puntos_clave": [
-   "La Ley 27.675 protege la intimidad y busca neutralizar el estigma, mas no otorga dispensa para contagiar a terceros.",
-   "El art. 18 de la Ley 12.331 no ha sido derogado tácita ni expresamente por la normativa posterior.",
-   "La omisión de informar el diagnóstico en la descripción fáctica contextualiza la hipótesis delictiva sin vulnerar el principio de legalidad."
-  ],
-  "impacto_practico": "Permite a los fiscales sostener imputaciones por contagio de enfermedades venéreas aun cuando la defensa invoque el derecho a la confidencialidad e intimidad consagrado en normativas sanitarias recientes.",
-  "normas_citadas": [
-   "art. 18 de la Ley 12.331",
-   "art. 202 del CPen.",
-   "Ley 27.675",
-   "art. 6 inc. d de la Ley 27.675",
-   "art. 208 inc. c del CPPCABA",
-   "Ley 25.326"
-  ],
-  "etiquetas": [
-   "contagio",
-   "enfermedades venéreas",
-   "tipicidad",
-   "confidencialidad",
-   "salud pública"
-  ],
-  "cita_sugerida": "Cámara de Apelaciones en lo Penal, Penal Juvenil, Contravencional y de Faltas de CABA, Sala II, B. E. O. s/ 18 – contagio de enfermedades venéreas, 7/09/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-30T09:00:48+00:00",
-  "ingresado": "2026-11-30T09:52:02+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "0f867aa8c63c",
   "url_hash": "0f867aa8c63c853739fb6329fc1061fad0c8edb233326ef3161b1e035b1c9c14",
   "fuente": "aldia",
@@ -4652,6 +4594,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/01/ordenaron-investigar-pagos-billeteras-cripto-y-vuelos-privados-en-la-causa-por-enriquecimiento-contra-tapia/",
     "titulo": "Ordenaron investigar pagos, billeteras cripto y vuelos privados en la causa por enriquecimiento contra Tapia",
     "fecha": "2026-12-01T20:03:27+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/02/una-fiscalia-administrativa-obtuvo-acceso-a-la-causa-por-el-supuesto-enriquecimiento-ilicito-de-manuel-adorni/",
+    "titulo": "Una fiscalía administrativa obtuvo acceso a la causa por el supuesto enriquecimiento ilícito de Manuel Adorni",
+    "fecha": "2026-12-02T16:58:13+00:00"
    }
   ],
   "verificacion": {
@@ -4661,7 +4610,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-02T10:56:01+00:00"
+  "actualizado": "2026-12-02T22:51:45+00:00"
  },
  {
   "id": "0ffde8c8026e",

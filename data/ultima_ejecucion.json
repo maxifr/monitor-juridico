@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-02T10:28:46+00:00",
- "fin": "2026-12-02T10:57:11+00:00",
- "duracion_s": 1705.0,
+ "inicio": "2026-12-02T22:40:34+00:00",
+ "fin": "2026-12-02T22:52:38+00:00",
+ "duracion_s": 724.4,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 341,
- "ya_vistos": 214,
- "prefiltrados": 72,
+ "candidatos": 370,
+ "ya_vistos": 328,
+ "prefiltrados": 1,
  "antiguos": 0,
- "descartados_triage": 10,
- "curados": 45,
- "descartados_ia": 4,
+ "descartados_triage": 17,
+ "curados": 24,
+ "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 36,
- "fusionados": 5,
+ "publicados": 20,
+ "fusionados": 4,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -23,59 +23,57 @@
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 1,
    "ok": true
   },
   "bora": {
    "candidatos": 79,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
-   "candidatos": 0,
+   "candidatos": 20,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 502 en https://www.saij.gob.ar/busqueda"
+   "ok": true
   },
   "saij_tdf": {
-   "candidatos": 0,
+   "candidatos": 9,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: No se pudo obtener https://www.saij.gob.ar/busqueda: The read operation timed out"
+   "ok": true
   },
   "saij_boletin": {
    "candidatos": 86,
-   "nuevos": 12,
+   "nuevos": 0,
    "ok": true
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 5,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 7,
+   "nuevos": 8,
    "ok": true
   },
   "ijudicial": {
    "candidatos": 10,
-   "nuevos": 0,
+   "nuevos": 1,
    "ok": true
   },
   "palabras_derecho": {
    "candidatos": 18,
-   "nuevos": 0,
+   "nuevos": 2,
    "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 0,
+   "nuevos": 2,
    "ok": true
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 3,
+   "nuevos": 0,
    "ok": true
   },
   "diario_judicial": {
@@ -85,55 +83,36 @@
   },
   "eldial": {
    "candidatos": 10,
-   "nuevos": 6,
+   "nuevos": 2,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 8,
+   "nuevos": 9,
    "ok": true
   }
  },
- "errores": [
-  "saij: ErrorHTTP: HTTP 502 en https://www.saij.gob.ar/busqueda",
-  "saij_tdf: ErrorHTTP: No se pudo obtener https://www.saij.gob.ar/busqueda: The read operation timed out"
- ],
+ "errores": [],
  "nuevas": [
-  "efd0ed40914b",
-  "ddd0ac97de74",
-  "cdb5d8930b06",
-  "a86236dbeb4e",
-  "3b3a7c2f6f79",
-  "7acbad920467",
-  "3494b50ce525",
-  "e85f1d3907a8",
-  "cf2588153579",
-  "b892392626a4",
-  "55e2edb4f09f",
-  "d0dcd787bb0c",
-  "5ff89d9e25ef",
-  "5be3407e3745",
-  "0bb19c86c849",
-  "1ca9dce68bcc",
-  "56f5a2b92ca3",
-  "21ce58c86b92",
-  "4fbfd661dc0b",
-  "8695fbe7c010",
-  "5af932faa001",
-  "d50072c63846",
-  "6bd818443e0b",
-  "fc26b4cf09fd",
-  "f2ffa1444f52",
-  "4eb171a9579c",
-  "b5402f5b3728",
-  "cf1e5170ba94",
-  "ce247ffbc634",
-  "9dbc2ca96a64",
-  "f1174bc97dfc",
-  "494c3e00d9e6",
-  "de5117a9a409",
-  "8a95477dfc46",
-  "5267c06f5b8e",
-  "f5da3a141f4a"
+  "fd22f4c35ccf",
+  "0912e8e0ada7",
+  "a685872ba477",
+  "cd33ca10c36c",
+  "4d23604ed49e",
+  "ba1826fe2ed5",
+  "0ec089fa6cf0",
+  "968ec495ebaa",
+  "05129c7ebed6",
+  "b42ed156f792",
+  "679451c805ed",
+  "c4c20caf6010",
+  "4fe66c34c870",
+  "f8feee9a573f",
+  "ead70b973953",
+  "8f99597f5f91",
+  "bedd7f4b64b6",
+  "cbe40446af06",
+  "993cb0329176",
+  "68b242967b34"
  ]
 }

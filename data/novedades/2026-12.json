@@ -1,5 +1,852 @@
 [
  {
+  "id": "4fe66c34c870",
+  "url_hash": "4fe66c34c870a0db55cc3649a629ed667d6c1dc9f6356123b683d3f111cf9883",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16841",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Ley de compasión: protección animal en la CABA",
+  "titulo_original": "Ley de compasión: un nuevo camino para la protección de los animales.",
+  "bajada": "Análisis doctrinal sobre la Ley 7014 de la CABA que incorpora la sintiencia animal en el ámbito educativo.",
+  "tipo": "Doctrina",
+  "materia": "Derechos Humanos",
+  "instancia": "Otro",
+  "jurisdiccion": "CABA",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Ley 7014",
+  "id_legal_norm": "LEY 7014",
+  "holding": "Se examina la Ley 7014 de la CABA como un hito legislativo que supera el paradigma patrimonialista al incorporar la sintiencia animal, los deberes de cuidado y la prevención del maltrato en las aulas, planteando desafíos en su reglamentación y capacitación docente.",
+  "puntos_clave": [
+   "Incorporación de la compasión y sintiencia animal en las aulas mediante la Ley 7014.",
+   "Superación del tradicional paradigma patrimonialista en la protección de los animales.",
+   "Consagración de deberes jurídicos de cuidado, prevención del maltrato y convivencia."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y académicos comprender el alcance y los desafíos normativos de la Ley 7014 en el derecho público local y la protección animal.",
+  "normas_citadas": [
+   "Ley 7014"
+  ],
+  "etiquetas": [
+   "proteccion animal",
+   "derecho animal",
+   "caba",
+   "sintiencia animal"
+  ],
+  "cita_sugerida": "Ley de compasión: un nuevo camino para la protección de los animales, elDial.com, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T22:41:02+00:00",
+  "ingresado": "2026-12-02T22:48:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f8feee9a573f",
+  "url_hash": "f8feee9a573f02533eafa9cd6cccb3f88adc79b0e2d8769c2bf8e32356ff3bd6",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/02/sobreseyeron-a-un-primo-de-carlos-ruckauf-en-una-causa-por-fraude-al-estado-mediante-subsidios-para-medicamentos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sobreseyeron por prescripción a imputados en causa por subsidios médicos",
+  "titulo_original": "Sobreseyeron a un primo de Carlos Ruckauf en una causa por fraude al Estado mediante subsidios para medicamentos",
+  "bajada": "El Tribunal Oral Federal N.º 3 declaró extinguida la acción penal por prescripción en una causa por fraude mediante subsidios de medicamentos.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N.º 3 de la Capital Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se decretó el sobreseimiento por prescripción de la acción penal por mayoría, ponderando los principios de igualdad ante la ley y seguridad jurídica frente a decisiones previas firmes recaídas en tramos conexos de la misma causa, computándose el cese de la suspensión de la prescripción.",
+  "puntos_clave": [
+   "El Tribunal Oral en lo Criminal Federal N.º 3 dictó el sobreseimiento por prescripción a tres acusados.",
+   "Se valoró la necesidad de mantener un criterio uniforme respecto de tramos previos ya firmes en la misma causa.",
+   "La decisión contó con la disidencia del juez Fernando Machado Pelloni respecto de la continuidad del proceso."
+  ],
+  "impacto_practico": "Permite a las defensas invocar los principios de igualdad y seguridad jurídica ante criterios dispares en tramos divididos de una misma causa penal.",
+  "normas_citadas": [
+   "art. 67 del Código Penal"
+  ],
+  "etiquetas": [
+   "prescripción",
+   "sobreseimiento",
+   "fraude al estado",
+   "subsidios"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal Federal N.º 3 de la Capital Federal, causa por fraude mediante subsidios para medicamentos, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T22:32:57+00:00",
+  "ingresado": "2026-12-02T22:48:53+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ead70b973953",
+  "url_hash": "ead70b973953cb2a689e1a08441fb967f3b2f9b75681d0ee346e8ba0d24d453e",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/02/comienza-el-juicio-contra-un-ex-funcionario-de-mauricio-macri-por-el-presunto-direccionamiento-de-subsidios-deportivos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio a ex funcionario por presunto direccionamiento de subsidios",
+  "titulo_original": "Comienza el juicio contra un ex funcionario de Mauricio Macri por el presunto direccionamiento de subsidios deportivos",
+  "bajada": "Comienza el juicio oral contra el ex subsecretario de Deportes Orlando Oscar Moccagatta y otros acusados por el presunto direccionamiento de subsidios estatales hacia una empresa vinculada a su gestión.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal N.º 8",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se inicia el debate oral ante el Tribunal Oral Federal N.º 8 para juzgar la presunta maniobra de direccionamiento de subsidios para la instalación de piscinas en Misiones, Tucumán y Chubut en favor de una empresa previamente presidida por el ex funcionario imputado.",
+  "puntos_clave": [
+   "Comienza el juicio oral a cargo del Tribunal Oral Federal N.º 8.",
+   "Se investiga el presunto direccionamiento de subsidios para piscinas en 2016.",
+   "El principal acusado es el ex subsecretario de Deportes Orlando Oscar Moccagatta."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos seguir el desarrollo de un juicio oral por presuntos delitos contra la administración pública vinculados al otorgamiento irregular de subsidios.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "subsidios",
+   "corrupción",
+   "juicio oral",
+   "administración pública"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal N.º 8, juicio a Orlando Oscar Moccagatta y otros, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T22:31:10+00:00",
+  "ingresado": "2026-12-02T22:49:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8f99597f5f91",
+  "url_hash": "8f99597f5f916ec1f095c64f01386a335c5263fbf59ec54371f03369fe509239",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/02/la-justicia-homologo-un-acuerdo-millonario-que-evito-un-nuevo-juicio-oral-contra-guillermo-moreno/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Homologan acuerdo millonario que evitó un juicio oral a Guillermo Moreno",
+  "titulo_original": "La justicia homologó un acuerdo millonario que evitó un nuevo juicio oral contra Guillermo Moreno",
+  "bajada": "El Tribunal Oral Federal N.º 2 de San Martín aceptó un acuerdo de reparación integral por 60 millones de pesos en una causa por peculado y administración infiel.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal N.º 2 de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal homologó un acuerdo de reparación integral por 60 millones de pesos entre los imputados y la Corporación del Mercado Central, lo que suspendió el juicio oral previsto, quedando pendiente el sobreseimiento definitivo para el momento en que se complete el pago total.",
+  "puntos_clave": [
+   "Se homologó un acuerdo de reparación integral por 60 millones de pesos.",
+   "La decisión suspendió el juicio oral contra Guillermo Moreno y otros exdirectivos.",
+   "El fiscal general se opuso al entender que el daño excedía lo patrimonial por tratarse de funcionarios públicos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites y requisitos de la reparación integral como modo de extinción de la acción penal en causas de corrupción o delitos contra la administración pública.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "reparación integral",
+   "peculado",
+   "juicio oral",
+   "guillermo moreno"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal N.º 2 de San Martín, acuerdo de reparación integral en causa contra Guillermo Moreno y otros, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T22:28:27+00:00",
+  "ingresado": "2026-12-02T22:49:53+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bedd7f4b64b6",
+  "url_hash": "bedd7f4b64b6378d698d18bc8514aa8bc88a502638e0de8ff6b654ec691def85",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/02/rechazaron-un-recurso-del-cin-en-la-disputa-judicial-por-una-banca-academica-en-el-consejo-de-la-magistratura/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Nacional Electoral rechaza recurso del CIN por banca en el Consejo de la Magistratura",
+  "titulo_original": "Rechazaron un recurso del CIN en la disputa judicial por una banca académica en el Consejo de la Magistratura",
+  "bajada": "La Cámara Nacional Electoral denegó el recurso extraordinario federal presentado por el Consejo Interuniversitario Nacional en la disputa por la competencia sobre la banca académica del Consejo de la Magistratura.",
+  "tipo": "Noticia",
+  "materia": "Institucional",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional Electoral",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Nacional Electoral desestimó el recurso extraordinario interpuesto por el CIN al considerar que no se equipara a una sentencia definitiva el fallo sobre cuestiones de competencia y que el recurrente omitió fundar adecuadamente la cuestión federal invocada.",
+  "puntos_clave": [
+   "La Cámara Nacional Electoral rechazó el recurso extraordinario federal del CIN contra la decisión que fijó la competencia del fuero electoral en la causa iniciada por la UBA.",
+   "El tribunal sostuvo que las decisiones sobre competencia no constituyen sentencia definitiva por regla general, conforme la jurisprudencia de la Corte Suprema.",
+   "El conflicto enfrenta al CIN y a la UBA sobre la legalidad de implementar un colegio electoral indirecto frente al voto directo de profesores titulares de Derecho."
+  ],
+  "impacto_practico": "Orienta a los litigantes sobre los recaudos para interponer recursos extraordinarios en materia de competencia electoral y la necesidad de acreditar agravios de sentencia definitiva o gravedad institucional.",
+  "normas_citadas": [
+   "Ley 24.937"
+  ],
+  "etiquetas": [
+   "consejo de la magistratura",
+   "cámara nacional electoral",
+   "universidad de buenos aires",
+   "consejo interuniversitario nacional"
+  ],
+  "cita_sugerida": "Cámara Nacional Electoral, disputa por banca académica en el Consejo de la Magistratura, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T21:43:33+00:00",
+  "ingresado": "2026-12-02T22:50:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cbe40446af06",
+  "url_hash": "cbe40446af066e02b6afd06d6824d2ef6794bbdbdc6c24839954a550a9ebffab",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/02/citaron-a-indagatoria-a-chocolate-rigau-y-a-exfuncionarios-de-la-plata-por-una-presunta-red-de-empleados-noquis/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Citaron a indagatoria a Julio Rigau y exfuncionarios por red de empleados ñoquis en La Plata",
+  "titulo_original": "Citaron a indagatoria a Chocolate Rigau y a exfuncionarios de La Plata por una presunta red de empleados “ñoquis”",
+  "bajada": "El fiscal Juan Cruz Condomi Alcorta citó a declaración indagatoria a nueve personas en una causa por asociación ilícita y fraude en la Municipalidad de La Plata.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Unidad Funcional de Instrucción (UFI) N.º 16 de La Plata",
+  "caratula": "",
+  "identificador_legal": "UFI N.º 16",
+  "id_legal_norm": "UFI o 16",
+  "holding": "La fiscalía avanzó en una investigación sobre una presunta red de desvío de fondos y cobro irregular de salarios municipales entre 2020 y 2023, imputando a Julio Rigau como presunto jefe de una asociación ilícita agravada y fraude reiterado, junto a exfuncionarios municipales acusados por omisión de controles y de bajas administrativas.",
+  "puntos_clave": [
+   "Se fijaron fechas de declaración indagatoria entre el 10 y el 22 de febrero de 2027 para nueve imputados.",
+   "A Julio Rigau y otros tres implicados se les atribuye el delito de asociación ilícita agravada y fraude reiterado.",
+   "La investigación se originó en una denuncia de la Municipalidad de La Plata tras una auditoría que detectó irregularidades en contrataciones y pagos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el avance de la investigación penal preparatoria sobre presuntas estructuras de retención de salarios y fraude en el ámbito municipal bonaerense.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "asociación ilícita",
+   "fraude",
+   "empleados ñoquis",
+   "la plata",
+   "indagatoria"
+  ],
+  "cita_sugerida": "UFI N.º 16 de La Plata, citación a indagatoria en causa por red de empleados ñoquis, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T21:38:47+00:00",
+  "ingresado": "2026-12-02T22:50:53+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0912e8e0ada7",
+  "url_hash": "0912e8e0ada7eb90b16ce1787ba27554b92d519193214968acb2b699622fc6fa",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/pidieron-llevar-a-juicio-al-joven-cordobes-acusado-por-el-femicidio-de-tatiana-micaela-fernandez-en-retiro/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Pidieron llevar a juicio al acusado por el femicidio de Tatiana Micaela Fernández en Retiro",
+  "titulo_original": "Pidieron llevar a juicio al joven cordobés acusado por el femicidio de Tatiana Micaela Fernández en Retiro",
+  "bajada": "La fiscalía requirió la elevación a juicio de la causa contra Renato Iván Tabella como autor del femicidio y robo en perjuicio de Tatiana Micaela Fernández, ocurrido en octubre de 2025.",
+  "tipo": "Dictamen",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Fiscalía Nacional en lo Criminal y Correccional N°53",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El fiscal requirió la elevación a juicio de la causa al considerar acreditada, mediante peritajes de huellas, cámaras de seguridad y cruce telefónico, la autoría del imputado en el homicidio doblemente agravado criminis causa y por violencia de género, así como en el robo de pertenencias de la víctima.",
+  "puntos_clave": [
+   "Se solicitó la elevación a juicio por homicidio criminis causa, femicidio y robo simple.",
+   "La prueba reunida incluye análisis de telefonía, cámaras de seguridad y huellas en una lata de bebida.",
+   "El acusado también se encuentra imputado por otro femicidio cometido días antes en la ciudad de Córdoba."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los estándares probatorios requeridos en etapas de elevación a juicio por delitos complejos de violencia de género y criminis causa.",
+  "normas_citadas": [
+   "artículos 164 y 80",
+   "incisos 7 y 11 del Código Penal de la Nación"
+  ],
+  "etiquetas": [
+   "femicidio",
+   "criminis causa",
+   "elevación a juicio",
+   "violencia de género"
+  ],
+  "cita_sugerida": "Fiscalía Nacional en lo Criminal y Correccional N°53, requerimiento de elevación a juicio, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T19:33:44+00:00",
+  "ingresado": "2026-12-02T22:42:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a685872ba477",
+  "url_hash": "a685872ba477ee60c4b3e2a79cb9e16c5b538b926b9616327cb3da30418d1373",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/san-juan-condenaron-a-cuatro-hombres-por-el-transporte-y-la-tenencia-de-84-kilos-de-cocaina-ocultos-en-un-cargamento-de-bananas/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "San Juan: condenaron a cuatro hombres por transporte y tenencia de 84 kilos de cocaína",
+  "titulo_original": "San Juan: condenaron a cuatro hombres por el transporte y la tenencia de 84 kilos de cocaína ocultos en un cargamento de bananas",
+  "bajada": "El Tribunal Oral Federal de San Juan condenó a cuatro personas a penas de hasta seis años y medio de prisión por el transporte y tenencia de 84 kilos de cocaína ocultos en un cargamento de bananas procedente de Salta.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal de San Juan",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó a cuatro imputados por delitos vinculados al tráfico de estupefacientes, tras acreditarse su participación en el transporte, coordinación y tenencia de 84 kilos de cocaína de alta pureza ocultos en un cargamento de bananas trasladado desde Salta hacia Mendoza y distribuido parcialmente en San Juan.",
+  "puntos_clave": [
+   "Condenas dictadas por el Tribunal Oral Federal de San Juan tras la acusación del Ministerio Público Fiscal.",
+   "Se acreditó el transporte de 84 kilos de cocaína con más del 80 por ciento de pureza ocultos en cajones de bananas.",
+   "La maniobra incluyó un frustrado ingreso a Mendoza, regreso a San Juan y posterior trasbordo frustrado por una alerta en un depósito."
+  ],
+  "impacto_practico": "Útil para operadores judiciales en causas de narcocriminalidad federal, ilustrando los criterios de valoración probatoria sobre escuchas, geolocalización y despliegue logístico en transporte interprovincial de estupefacientes.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcocriminalidad",
+   "transporte de estupefacientes",
+   "cocaína",
+   "san juan",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, San Juan: condenaron a cuatro hombres por el transporte y la tenencia de 84 kilos de cocaína ocultos en un cargamento de bananas, 2 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T18:48:06+00:00",
+  "ingresado": "2026-12-02T22:42:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fd22f4c35ccf",
+  "url_hash": "fd22f4c35ccf0e5f6965a764ed40e821c3ea0f88ceb1464271edfbe6371a7f5d",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/corrupcion/pidieron-juicio-oral-para-tres-empresarios-acusados-de-pagar-coimas-a-funcionarios-panamenos-a-cambio-de-una-contratacion-de-mas-de-18-millones-de-euros/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Pidieron juicio oral para tres empresarios por soborno transnacional",
+  "titulo_original": "Solicitaron juicio oral para tres empresarios acusados de pagar coimas a funcionarios panameños a cambio de una contratación de 18 millones de euros",
+  "bajada": "El fiscal Franco Picardi solicitó la elevación a juicio de tres directivos de Telespazio Argentina S.A. acusados de pagar coimas a funcionarios panameños.",
+  "tipo": "Dictamen",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Fiscalía Nacional en lo Criminal y Correccional Federal N°5",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se requirió el juicio oral de tres directivos de una empresa argentina por el delito de soborno transnacional, tras acreditarse el uso de sociedades pantalla y contratos de consultoría simulados para canalizar pagos ilícitos a funcionarios panameños a cambio de una contratación directa.",
+  "puntos_clave": [
+   "La fiscalía solicitó el juicio oral para tres empresarios de Telespazio Argentina S.A. por el delito de soborno transnacional.",
+   "La maniobra incluyó contratos de consultoría ficticios y sociedades pantalla en el exterior para canalizar pagos a funcionarios de Panamá.",
+   "La investigación se nutrió de cooperación internacional con la justicia de Italia y Panamá en el marco del grupo de trabajo de la OCDE."
+  ],
+  "impacto_practico": "Ilustra los estándares probatorios y la complejidad de las investigaciones por soborno transnacional, destacando el valor de la cooperación judicial internacional y el uso de sociedades pantalla para simular contratos.",
+  "normas_citadas": [
+   "art. 258 bis del Código Penal"
+  ],
+  "etiquetas": [
+   "soborno transnacional",
+   "corrupción",
+   "juicio oral",
+   "cooperación internacional"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Dictamen del fiscal Franco Picardi, solicitando elevación a juicio en causa sobre Telespazio Argentina S.A., 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T18:32:23+00:00",
+  "ingresado": "2026-12-02T22:41:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0ec089fa6cf0",
+  "url_hash": "0ec089fa6cf05576d7537c87577fe0c6958b80283c55166cc515582178479190",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105019-sin-licencia-ni-celular-hasta-pagar",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Suspensión de licencia de conducir y líneas telefónicas por deuda alimentaria",
+  "titulo_original": "Sin licencia ni celular hasta pagar",
+  "bajada": "Una jueza de familia ordenó la suspensión del carnet de conducir y líneas telefónicas de un progenitor por adeudar cuotas alimentarias.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Unidad Procesal Nº 11 - Cipolletti",
+  "caratula": "[ACTOR_1] S/ HOMOLOGACIÓN DE CONVENIO",
+  "identificador_legal": "Expte. N°CI-00816-F-2023",
+  "id_legal_norm": "EXPTE. CI-00816-F-2023",
+  "holding": "Se impusieron medidas razonables como la suspensión de la licencia de conducir y el bloqueo de líneas telefónicas a un progenitor incumplidor para vencer su resistencia y garantizar el derecho alimentario de los hijos, encuadrando la morosidad como violencia económica.",
+  "puntos_clave": [
+   "Se aplicaron medidas con fundamento en el artículo 553 del Código Civil y Comercial de la Nación para vencer la reticencia del deudor.",
+   "El fallo consideró que el incumplimiento alimentario constituye una forma de violencia económica contra la progenitora.",
+   "Se ordenó oficiar a la Dirección de Tránsito y a las empresas de telefonía celular para hacer efectivas las restricciones hasta la cancelación de la deuda."
+  ],
+  "impacto_practico": "Brinda a los litigantes y magistrados un precedente sobre la aplicación concreta de medidas conminatorias no patrimoniales (retirada de carnet y bloqueo de telefonía) ante incumplimientos reiterados de cuotas alimentarias.",
+  "normas_citadas": [
+   "art. 553 del CCyCN",
+   "art. 14 bis de la CN",
+   "art. 75 inc. 23 de la CN",
+   "art. 3 de la Convención de los Derechos del Niño"
+  ],
+  "etiquetas": [
+   "cuota alimentaria",
+   "violencia económica",
+   "interés superior del niño",
+   "medidas razonables"
+  ],
+  "cita_sugerida": "Unidad Procesal Nº 11 de Cipolletti, [ACTOR_1] S/ HOMOLOGACIÓN DE CONVENIO, 30/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063377-original.pdf"
+  },
+  "fecha": "2026-12-02T17:02:14+00:00",
+  "ingresado": "2026-12-02T22:45:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 5 de la CEDAW"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "968ec495ebaa",
+  "url_hash": "968ec495ebaa29d974fa8aae9039da5b5dc2c2bf67c4c2146c617dfe75d88f67",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105018-mujeres-al-volante",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Acción de amparo: ordenan a empresa de transporte adoptar medidas de acción positiva y cupo femenino",
+  "titulo_original": "Mujeres al volante",
+  "bajada": "El fuero laboral hizo lugar parcialmente a una acción de amparo y ordenó a una empresa de transporte cesar prácticas discriminatorias por género, disponiendo un cupo mínimo de contratación de mujeres y la creación de un registro de aspirantes.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional de Primera Instancia del Trabajo Nº 22",
+  "caratula": "GULDRIS, MARIA DOLORES c/ NUEVA CHEVALIER S.A. s/ACCION DE AMPARO",
+  "identificador_legal": "Expediente Nº 13091/2025",
+  "id_legal_norm": "EXPEDIENTE No 13091/2025",
+  "holding": "Se hizo lugar parcialmente a la acción de amparo tras constatar indicios de discriminación indirecta en el acceso al empleo de conductoras profesionales, aplicando la doctrina de cargas probatorias dinámicas en casos de discriminación y ordenando medidas de acción positiva, incluyendo prioridad de contratación y un cupo mínimo del 30% en la planta de conductores.",
+  "puntos_clave": [
+   "La prohibición de discriminar comprende también las etapas previas a la celebración del contrato de trabajo.",
+   "Acreditados indicios de discriminación por género, recae sobre el empleador la carga de demostrar razones objetivas y ajenas a todo sesgo para justificar la exclusión de las postulantes.",
+   "Ante la persistencia de exclusión histórica, resultan procedentes medidas de acción positiva como la fijación judicial de un cupo mínimo y la creación de protocolos de buenas prácticas."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores jurídicos en materia de tutela contra la discriminación laboral y acciones colectivas, reforzando la operatividad del artículo 75 inciso 23 de la Constitución Nacional en el ámbito privado.",
+  "normas_citadas": [
+   "art. 75 inc. 23 CN",
+   "CEDAW"
+  ],
+  "etiquetas": [
+   "discriminación laboral",
+   "género",
+   "cupo femenino",
+   "acción de amparo",
+   "transporte"
+  ],
+  "cita_sugerida": "Juzgado Nacional de Primera Instancia del Trabajo Nº 22, “Guldris, María Dolores c/ Nueva Chevalier S.A. s/ acción de amparo”, 27/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063376-original.pdf"
+  },
+  "fecha": "2026-12-02T16:49:01+00:00",
+  "ingresado": "2026-12-02T22:45:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cd33ca10c36c",
+  "url_hash": "cd33ca10c36c1c013fcedc7169df58cfae70d9856aba847c1dd5943eaa5d9ee5",
+  "fuente": "ijudicial",
+  "fuente_nombre": "iJudicial (Poder Judicial de la Ciudad)",
+  "url": "https://ijudicial.gob.ar/2026/policia-de-la-ciudad-ordenan-pagar-diferencias-salariales-por-un-adicional-no-remunerativo/",
+  "prioridad": 82,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Policía de la Ciudad: ordenan pagar diferencias salariales por un adicional no remunerativo",
+  "titulo_original": "Policía de la Ciudad: ordenan pagar diferencias salariales por un adicional no remunerativo",
+  "bajada": "La Justicia porteña hizo lugar parcialmente a la demanda de un ex agente y reconoció el carácter remunerativo de la Suma NR 2020, ordenando abonar las diferencias salariales correspondientes.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado en lo Contencioso Administrativo y Tributario nº 7, Secretaría 14",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La magistrada determinó que la Suma NR 2020 reunía condiciones de regularidad, generalidad y significación económica que desvirtuaban su origen no remunerativo, declarando inválidas las resoluciones contrarias y ordenando el pago de las diferencias salariales e incidencia en aguinaldo y suplementos específicos para el período reclamado, aunque rechazó su carácter bonificable.",
+  "puntos_clave": [
+   "Se reconoció la naturaleza remunerativa de la Suma NR 2020 por su permanencia, alcance general e importancia económica.",
+   "Se ordenó al GCBA pagar las diferencias salariales e incidencia en SAC, antigüedad, responsabilidad jerárquica y riesgo profesional entre julio de 2021 y junio de 2023.",
+   "Se rechazó el pedido de incorporar el adicional con carácter bonificable sobre la base de cálculo de otros suplementos."
+  ],
+  "impacto_practico": "Permite a los integrantes y retirados de la Policía de la Ciudad reclamar el reconocimiento remunerativo de sumas análogas abonadas bajo la denominación no remunerativa, exigiendo el recálculo de los rubros salariales afectados.",
+  "normas_citadas": [
+   "Resolución 664/MHFGC/2023"
+  ],
+  "etiquetas": [
+   "policía de la ciudad",
+   "suma no remunerativa",
+   "diferencias salariales",
+   "gcba",
+   "derecho administrativo"
+  ],
+  "cita_sugerida": "Juzgado en lo Contencioso Administrativo y Tributario nº 7 de CABA, Secretaría 14, en autos sobre diferencias salariales, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T16:44:29+00:00",
+  "ingresado": "2026-12-02T22:43:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "993cb0329176",
+  "url_hash": "993cb03291766992535967d573c4761b19dd698643ae8593f63c21c29af82c30",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/02/juicio-hotesur-los-sauces-en-vivo-sigue-la-lectura-de-la-acusacion-por-presunto-lavado-de-dinero/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio Hotesur-Los Sauces: la fiscalía detalló el presunto financiamiento de Lázaro Báez a los Kirchner",
+  "titulo_original": "Juicio Hotesur - Los Sauces, en vivo: la fiscalía mostró cómo Lázaro Báez financió a los Kirchner para que compren sus hoteles",
+  "bajada": "El TOF N° 5 continuó con la lectura del requerimiento de elevación a juicio, exponiendo el supuesto esquema de lavado de dinero y la utilización de Valle Mitre como sociedad pantalla.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal N° 5",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La fiscalía expuso ante el Tribunal Oral Federal N° 5 el detalle de la acusación en la causa Hotesur-Los Sauces, sosteniendo que Lázaro Báez financió la adquisición de la cadena hotelera de la familia Kirchner a través de una ingeniería societaria, contratos de gerenciamiento ficticios mediante la firma Valle Mitre y operaciones inmobiliarias cruzadas para canalizar fondos de la obra pública.",
+  "puntos_clave": [
+   "El Ministerio Público detalló cómo operaba la firma Valle Mitre como nexo financiero y sociedad pantalla entre las empresas de Lázaro Báez y la familia Kirchner.",
+   "Se describieron operaciones cruzadas de compraventa de inmuebles y la constitución de un fideicomiso inmobiliario que capitalizó a los exmandatarios.",
+   "La acusación incluyó el análisis de la operatoria vinculada a los hoteles Alto Calafate, Las Dunas y La Aldea del Chaltén."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los ejes centrales de la acusación fiscal expuesta en la audiencia de lectura de elevación a juicio sobre el presunto reciclaje de fondos públicos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de dinero",
+   "hotesur",
+   "obra publica",
+   "asociacion ilicita"
+  ],
+  "cita_sugerida": "TOF N° 5, Juicio Hotesur-Los Sauces, lectura de requerimiento fiscal, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T16:28:30+00:00",
+  "ingresado": "2026-12-02T22:51:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5af932faa001",
+  "url_hash": "5af932faa001d97eef413440adc99ccdced5d0fb9833fd9d268e3b98506688ab",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7134/Fentanilo-contaminado-la-Camara-Federal-de-La-Plata-confirmo-trece-procesamientos",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Fentanilo contaminado: confirman trece procesamientos con dolo eventual",
+  "titulo_original": "Fentanilo contaminado: la Cámara Federal de La Plata confirmó trece procesamientos",
+  "bajada": "La Cámara Federal de La Plata confirmó trece procesamientos en la causa por el fentanilo contaminado que causó la muerte de al menos veinte pacientes, y avaló la compatibilidad entre el dolo eventual y el dominio funcional del hecho.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de La Plata, Sala III",
+  "caratula": "García, Ariel Fernando y otros s/ infracción art. 201 bis",
+  "identificador_legal": "Expediente FLP 17371/2025/234/CA18",
+  "id_legal_norm": "FLP 17371/2025",
+  "holding": "La Sala III confirmó los trece procesamientos por adulteración de sustancias medicinales seguida de muerte, al considerar acreditado que la contaminación se produjo durante la elaboración y que las deficiencias reiteradas, unidas a las advertencias regulatorias, configuran dolo eventual. Asimismo, respaldó la coautoría basada en el dominio funcional del hecho en estructuras empresariales organizadas mediante división de tareas.",
+  "puntos_clave": [
+   "Se confirmaron trece procesamientos por adulteración de sustancias medicinales seguida de muerte y de un modo peligroso para la salud.",
+   "El tribunal estableció que la coautoría por dominio funcional del hecho es compatible con la figura del dolo eventual.",
+   "Se valoraron informes del Cuerpo Médico Forense, del INAME y del ANLIS-Malbrán para vincular la contaminación con los fallecimientos."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores judiciales sobre la atribución de responsabilidad penal en delitos de peligro y resultado lesivo en estructuras corporativas complejas, delimitando los contornos entre dolo eventual y culpa consciente.",
+  "normas_citadas": [
+   "arts. 55, 200 y 201 bis del Código Penal"
+  ],
+  "etiquetas": [
+   "dolo eventual",
+   "dominio funcional del hecho",
+   "fentanilo contaminado",
+   "cámara federal de la plata",
+   "salud pública"
+  ],
+  "cita_sugerida": "Cámara Federal de La Plata, Sala III, Expediente FLP 17371/2025/234/CA18, resolución del 1/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T15:00:00+00:00",
+  "ingresado": "2026-12-02T10:48:32+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105005-procesamientos-confirmados-por-el-fentanilo-mortal",
+    "titulo": "Procesamientos confirmados por el fentanilo mortal",
+    "fecha": "2026-12-01T18:24:44+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-02T22:44:22+00:00"
+ },
+ {
+  "id": "4d23604ed49e",
+  "url_hash": "4d23604ed49ea5d05ffdf51d3a0a0894eb6f50688b09b3a63d733ffd4a84d760",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7135/La-Camara-Federal-de-Cordoba-revoco-el-alcance-colectivo-de-un-amparo-que-ordenaba-regularizar-pagos-de-prestaciones-asistenciales-a-personas-con-discapacidad-",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Federal de Córdoba revocó alcance colectivo de amparo sobre prestaciones por discapacidad",
+  "titulo_original": "La Cámara Federal de Córdoba revocó el alcance colectivo de un amparo que ordenaba regularizar pagos de prestaciones asistenciales a personas con discapacidad",
+  "bajada": "La Sala B revocó la sentencia de primera instancia que extendía a todo el país la orden de regularizar pagos de prestaciones asistenciales, circunscribiendo la tutela al caso particular.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Apelaciones de Córdoba, Sala B",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Córdoba dejó sin efecto la dimensión colectiva de un amparo por falta de fundamentación inicial de la clase, falta de idoneidad para representar a afiliados de otra jurisdicción u obra social (PAMI), heterogeneidad en las situaciones provinciales del programa Incluir Salud y superposición con otra causa colectiva tramitada en el Juzgado Federal de Campana.",
+  "puntos_clave": [
+   "Se revocó la certificación del colectivo por no haberse fundamentado adecuadamente la clase desde el inicio del proceso.",
+   "Se determinó que la curadora carecía de idoneidad para representar a afiliados de PAMI y de otras provincias dado el esquema de convenios financieros.",
+   "Se advirtió la superposición con una causa colectiva previa radicada en el Juzgado Federal de Campana."
+  ],
+  "impacto_practico": "El fallo resulta de utilidad para litigantes y organismos estatales al delimitar los requisitos de procedencia formal de las acciones colectivas en materia de discapacidad y salud, evitando condenas expansivas sin demostración homogénea de la afectación.",
+  "normas_citadas": [
+   "Ley N° 24.901",
+   "Ley N° 27.793"
+  ],
+  "etiquetas": [
+   "amparo colectivo",
+   "discapacidad",
+   "prestaciones asistenciales",
+   "incluir salud",
+   "cámara federal de córdoba"
+  ],
+  "cita_sugerida": "Cámara Federal de Apelaciones de Córdoba, Sala B, 02-12-2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T15:00:00+00:00",
+  "ingresado": "2026-12-02T22:43:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "68b242967b34",
+  "url_hash": "68b242967b34f29c734984fc2a46a17dac5ae2462158652226e120f403306753",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/02/que-dijo-el-casero-de-las-quintas-de-pilar-sobre-la-compra-de-un-auto-a-una-firma-vinculada-a-toviggino-y-sus-facturas-a-la-afa/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Declaró como testigo el casero en la causa por lavado de activos vinculada a bienes de la AFA",
+  "titulo_original": "Qué dijo el casero de las quintas de Pilar sobre la compra de un auto a una firma vinculada a Toviggino y sus facturas a la AFA",
+  "bajada": "Vicente Emanuel Gómez declaró en Comodoro Py ante el juez Daniel Rafecas en la causa por presunto lavado de activos, y explicó la compra de un vehículo y sus antiguas facturas a la AFA.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal N° 3",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En el marco de una causa penal por presunto lavado de activos instruida por el juez federal Daniel Rafecas sobre inmuebles y vehículos de gran valor, el casero de las propiedades allanadas prestó declaración testimonial bajo juramento, debiendo detallar las circunstancias de la adquisición informal en efectivo de un vehículo a través de su empleador y el origen de sus facturas como monotributista emitidas en su juventud para la Asociación del Fútbol Argentino.",
+  "puntos_clave": [
+   "Declaración testimonial en Comodoro Py del casero de las quintas investigadas en la causa.",
+   "Explicaciones sobre la adquisición en efectivo de un vehículo automotor mediante su empleador e intermediario.",
+   "Aclaración sobre la emisión de facturas como monotributista durante su etapa de formación como árbitro amateur."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los avances y diligencias probatorias en la instrucción por presunto lavado de activos que investiga bienes inmuebles y societarios vinculados al entorno de la AFA.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de activos",
+   "comodoro py",
+   "testimonio",
+   "afa"
+  ],
+  "cita_sugerida": "Juzgado Federal, causa por supuesto lavado de activos, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T13:11:50+00:00",
+  "ingresado": "2026-12-02T22:52:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "21ce58c86b92",
   "url_hash": "21ce58c86b921bc50370f6144cef8643a557e708cf33671a7682e9b4951f6636",
   "fuente": "saij_boletin",
@@ -852,6 +1699,186 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "05129c7ebed6",
+  "url_hash": "05129c7ebed6defb9d9d716a365269b807cdf69e8ba29fc63489d1a1a47d2d91",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105013-14-millones-de-razones-para-no-hacerse-el-chistoso",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman condena por video viralizado en local bailable que afectó los derechos personalísimos",
+  "titulo_original": "14 millones de razones para no hacerse el chistoso",
+  "bajada": "La Cámara confirmó la sentencia que condenó a indemnizar a una mujer por daños y perjuicios tras ser filmada con zoom y ridiculizada en redes sociales.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Cámara de Apelaciones de Gualeguaychú, Sala Primera en lo Civil y Comercial",
+  "caratula": "",
+  "identificador_legal": "Expt. Nº 9410/C",
+  "id_legal_norm": "EXPT. No 9410/C",
+  "holding": "Se confirma la responsabilidad civil por daños y perjuicios, daño moral, psicológico y violencia de género en modalidad psicológica, al acreditarse mediante pericias, testimonios y el reconocimiento del propio demandado en redes sociales que este editó y viralizó un video haciendo foco sobre la actora con expresiones agraviantes, configurando una conducta lesiva de la dignidad e imagen que excede la mera toma general.",
+  "puntos_clave": [
+   "El paneo general de un local no exime de responsabilidad si posteriormente se edita el material para hacer zoom y ridiculizar a una persona específica.",
+   "El reconocimiento de la conducta y las disculpas públicas en redes sociales constituyen elementos convictivos válidos para acreditar el dolo o la culpa grave.",
+   "La cuantificación conjunta del daño extrapatrimonial y psicológico junto al costo de tratamiento médico fue validada ante la gravedad de la viralización."
+  ],
+  "impacto_practico": "Establece un claro precedente sobre los límites de la libertad de expresión en redes sociales y la responsabilidad civil por la viralización de contenidos lesivos de los derechos personalísimos y de la Ley 26.485.",
+  "normas_citadas": [
+   "Ley 26.485",
+   "art. 1770 CCC",
+   "art. 1726 CCC",
+   "Ley 23.592"
+  ],
+  "etiquetas": [
+   "daños y perjuicios",
+   "redes sociales",
+   "violencia de género",
+   "derechos personalísimos",
+   "viralización"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones de Gualeguaychú, Sala Primera en lo Civil y Comercial, C. c/ G. s/ Ordinario Daños y Perjuicios, 01/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063371-original.pdf"
+  },
+  "fecha": "2026-12-02T10:07:19+00:00",
+  "ingresado": "2026-12-02T22:46:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b42ed156f792",
+  "url_hash": "b42ed156f792ce36a2c164f2e8a099f362f6e209bc7a13c8ac9583badbce3b9b",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105012-el-abogado-por-el-escrito-muere",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Improcedencia de regulación de honorarios por manifestación expresa de pago",
+  "titulo_original": "El abogado por el escrito muere",
+  "bajada": "La Cámara confirmó el rechazo de la regulación de honorarios solicitada por un letrado que había manifestado judicialmente que sus estipendios estaban totalmente saldados.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Cámara de Apelaciones de Gualeguaychú, Sala Primera Civil y Comercial",
+  "caratula": "Ronconi Zulema Santa s/ Sucesorio sin testamentar",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La manifestación judicial inequívoca de un letrado afirmando que sus honorarios se encuentran saldados en su totalidad extingue el derecho a requerir una posterior regulación judicial, aplicación que se sustenta en la teoría de los actos propios y en la admisibilidad del pago probado por cualquier medio.",
+  "puntos_clave": [
+   "La manifestación expresa del letrado sobre el cobro total de sus honorarios en un escrito judicial constituye una declaración con plenos efectos extintivos.",
+   "La teoría de los actos propios impide al profesional contradecir su manifestación previa y deliberada en perjuicio de la buena fe procesal.",
+   "El pago de los honorarios puede probarse por cualquier medio, siendo válida la confesión o reconocimiento expreso del acreedor en el expediente sin necesidad de otro instrumento."
+  ],
+  "impacto_practico": "Advierte a los profesionales sobre la contundencia jurídica y los efectos vinculantes de las manifestaciones sobre cobro de honorarios vertidas en escritos judiciales, vedando reclamos regulatorios posteriores contrarios a dichos actos.",
+  "normas_citadas": [
+   "art. 895 CCC",
+   "art. 1067 CCC",
+   "art. 880 CCC",
+   "art. 411 CPCCER",
+   "art. 18 CN",
+   "Ley 7.046"
+  ],
+  "etiquetas": [
+   "honorarios",
+   "teoría de los actos propios",
+   "pago",
+   "sucesión"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones de Gualeguaychú, Sala Primera Civil y Comercial, \"Ronconi Zulema Santa s/ Sucesorio sin testamentar\", 06/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063369-original.pdf"
+  },
+  "fecha": "2026-12-02T09:51:33+00:00",
+  "ingresado": "2026-12-02T22:46:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "679451c805ed",
+  "url_hash": "679451c805edff24263783ea4a02857759b73487ff40c656ee778025e14346c9",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105009-custodios-del-expediente",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Competencia territorial en relaciones de consumo y deber de intervención del MPF",
+  "titulo_original": "Custodios del expediente",
+  "bajada": "El TSJ de Córdoba determinó que la regla de competencia del domicilio del consumidor rige aun en etapas avanzadas de ejecución y exhortó a dar intervención obligatoria al Ministerio Público Fiscal.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Tribunal Superior de Justicia de Córdoba",
+  "caratula": "TARJETA NARANJA S. A. C/ S., P. – ABREVIADO – COBRO DE PESOS – CUESTIÓN DE COMPETENCIA",
+  "identificador_legal": "Res. 190",
+  "id_legal_norm": "RESOLUCION 190",
+  "holding": "El Tribunal Superior de Justicia resolvió que en las relaciones de consumo rige el fuero del domicilio real del consumidor conforme el artículo 36 de la Ley 24.240, prevaleciendo sobre las normas procesales ordinarias y aplicándose incluso en etapas avanzadas como la ejecución de sentencia. Asimismo, formuló una exhortación general para que los tribunales inferiores den intervención obligatoria al Ministerio Público Fiscal en estos planteos por razones de orden público y para evitar desgastes jurisdiccionales.",
+  "puntos_clave": [
+   "La competencia territorial del domicilio real del consumidor es de orden público y prevalece sobre el Código Procesal.",
+   "La regla protectoria se aplica aun cuando el proceso se encuentre avanzado o en etapa de ejecución de sentencia.",
+   "Se impuso una exhortación general a los tribunales provinciales para garantizar la intervención obligatoria previa del Ministerio Público Fiscal."
+  ],
+  "impacto_practico": "Obliga a los jueces de primera instancia a remitir las actuaciones al fuero del consumidor cuando adviertan el vínculo, sin importar el estado avanzado del proceso, y les recuerda la exigencia procesal de dar vista previa al Ministerio Público Fiscal.",
+  "normas_citadas": [
+   "Ley 24240",
+   "art. 36 LDC",
+   "art. 165 CN",
+   "art. 128 CPCC"
+  ],
+  "etiquetas": [
+   "competencia territorial",
+   "relación de consumo",
+   "ejecución de sentencia",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "Tribunal Superior de Justicia de Córdoba, Res. 190, 04/11/2026, \"Tarjeta Naranja S.A. c/ S., P. – Abreviado – Cobro de pesos – Cuestión de competencia\"",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063365-original.pdf"
+  },
+  "fecha": "2026-12-02T09:06:43+00:00",
+  "ingresado": "2026-12-02T22:47:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 1 CPCC"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "e18c083dded6",
   "url_hash": "e18c083dded6381cf265fc7620b6a70b595e5c04fc8c294e07d2bdaa2316ad47",
   "fuente": "aldia",
@@ -910,6 +1937,62 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-12-02T10:46:49+00:00"
+ },
+ {
+  "id": "c4c20caf6010",
+  "url_hash": "c4c20caf6010b5ee58c2f592ae02b34c301b3e22ad65fdd87f423486e1d86a4e",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105008-el-reposo-no-se-poda",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El empleador no puede descontar salarios por licencia médica sin ejercer el control del art. 210 LCT",
+  "titulo_original": "El reposo no se poda",
+  "bajada": "La Cámara confirmó que la falta de control médico patronal impide desconocer la licencia por enfermedad o descontar saberes, aun si el trabajador realizó tareas para terceros.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Neuquén",
+  "tribunal": "Cámara de Apelaciones de Neuquén, Sala III",
+  "caratula": "(…) C/ CONSORCIO DE PROPIETARIOS DE (…) S/COBRO DE HABERES",
+  "identificador_legal": "Expte.: JNQLA1-545747/2024",
+  "id_legal_norm": "EXPTE.: JNQLA1-545747/2024",
+  "holding": "El empleador que omite realizar el control médico previsto en el art. 210 de la Ley de Contrato de Trabajo ante una enfermedad inculpable pierde el derecho a cuestionar posteriormente la validez del certificado médico presentado o a descontar los días de ausencia, dado que la sola constatación de tareas prestadas a un tercero no desvirtúa por sí sola la justificación de la licencia sin la debida verificación profesional.",
+  "puntos_clave": [
+   "La omisión del control médico patronal (art. 210 LCT) sanea y convalida la licencia por enfermedad inculpable notificada.",
+   "Comprobar al trabajador realizando tareas para un tercero no habilita al empleador a descontar haberes en forma directa sin el previo examen profesional.",
+   "La facultad de contralor médico es una carga que debe ejercer oportunamente el empleador, primando en su defecto la protección del salario."
+  ],
+  "impacto_practico": "Obliga a los empleadores a articular tempestivamente los mecanismos de control médico formal ante licencias dudosas, vedando la autotutela de descontar haberes por presunciones de aptitud laboral.",
+  "normas_citadas": [
+   "art. 208 LCT",
+   "art. 210 LCT"
+  ],
+  "etiquetas": [
+   "licencia médica",
+   "enfermedad inculpable",
+   "control médico",
+   "descuento salarial",
+   "ley de contrato de trabajo"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones de Neuquén, Sala III, Expte.: JNQLA1-545747/2024",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063362-original.pdf"
+  },
+  "fecha": "2026-12-02T08:59:25+00:00",
+  "ingresado": "2026-12-02T22:47:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
  },
  {
   "id": "9dbc2ca96a64",
@@ -1236,14 +2319,23 @@
   "oficial": {},
   "fecha": "2026-12-02T03:00:00+00:00",
   "ingresado": "2026-12-02T10:36:13+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38025",
+    "titulo": "Ponen en marcha la coordinación nacional y federal para aplicar el régimen penal juvenil.",
+    "fecha": "2026-12-02T22:41:02+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-02T22:48:46+00:00"
  },
  {
   "id": "a86236dbeb4e",
@@ -1478,6 +2570,129 @@
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "756ba444f301",
+  "url_hash": "756ba444f301e39df77bf9e7550b6af69db543b17d1eb805c456c0350eb93815",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92192-callar-diagnostico-no-es-delito-pero-contagiar-sabiendolo-si-limite-ley-27675",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Callar el diagnóstico no es delito, pero contagiar con dolo sí",
+  "titulo_original": "Callar el diagnóstico no es delito, pero contagiar sabiéndolo sí: el límite de la Ley 27.675",
+  "bajada": "La Cámara de Casación porteña confirmó el rechazo de una excepción de atipicidad en una causa por contagio de sífilis, al sostener que el derecho a no declarar el diagnóstico no ampara el contagio a terceros.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "CABA",
+  "tribunal": "Sala II de la Cámara de Casación porteña",
+  "caratula": "B., E. O. s/ art. 18 – Contagio de enfermedades venéreas”, INC 237638/2025-2 (CUIJ INC J-01-00237638-1/2025-2), Actuación 2053911/2026",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala II de la Cámara de Casación porteña determinó que la omisión de informar un diagnóstico médico de enfermedad venérea no constituye un elemento del tipo penal, sino una circunstancia de contexto. Asimismo, se resolvió que el derecho a la confidencialidad y a no declarar el diagnóstico consagrado en la Ley 27.675 no deroga la figura penal de contagio ni autoriza a transmitir la patología a terceros.",
+  "puntos_clave": [
+   "La falta de información sobre el diagnóstico médico no es un elemento típico, sino una circunstancia contextual.",
+   "El derecho a no declarar el diagnóstico no deroga la figura penal de contagio de enfermedades venéreas.",
+   "Se confirmó el rechazo de la excepción de atipicidad planteada por la defensa en la causa."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales delimitar el alcance protector de la Ley 27.675 frente a conductas de transmisión dolosa de infecciones, ratificando la vigencia de los tipos penales de contagio.",
+  "normas_citadas": [
+   "art. 18 de la Ley 12.331",
+   "art. 6 inc. d de la Ley 27.675"
+  ],
+  "etiquetas": [
+   "delitos contra la salud pública",
+   "enfermedades de transmisión sexual",
+   "ley 27675",
+   "atipicidad"
+  ],
+  "cita_sugerida": "Cámara de Casación porteña, Sala II, B., E. O. s/ art. 18 – Contagio de enfermedades venéreas",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4045.pdf"
+  },
+  "fecha": "2026-12-01T23:38:56+00:00",
+  "ingresado": "2026-11-30T09:52:02+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/11/30/fallos-contagio-la-prerrogativa-que-tiene-el-portador-de-una-enfermedad-venerea-de-mantener-silencio-sobre-su-diagnostico-no-implica-una-derogacion-del-tipo-penal-del-art-18-de-la-ley-12-331/",
+    "titulo": "Contagio: La prerrogativa que tiene el portador de una enfermedad venérea de mantener silencio sobre su diagnóstico no implica una derogación del tipo penal del art. 18 de la Ley 12.331",
+    "fecha": "2026-11-30T09:00:48+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-02T22:44:37+00:00"
+ },
+ {
+  "id": "ba1826fe2ed5",
+  "url_hash": "ba1826fe2ed5cf79a7cea8252876cf23a23eb2343f2be561398f43122edc73df",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/doctrina/92191-victima-nina-nino-o-adolescente-nuevo-regimen-penal-juvenil-paradoja-asimetria",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La víctima NNyA en el nuevo Régimen Penal Juvenil: análisis de la ley 27.801",
+  "titulo_original": "La víctima niña, niño o adolescente en el nuevo Régimen Penal Juvenil La paradoja de la asimetría de derechos en la ley 27.801 y en la ley 10.011 de Tucumán",
+  "bajada": "Análisis doctrinal sobre la participación y los derechos de la víctima niña, niño o adolescente en el marco del nuevo Régimen Penal Juvenil.",
+  "tipo": "Doctrina",
+  "materia": "Penal",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Ley 27.801",
+  "id_legal_norm": "LEY 27801",
+  "holding": "La ley 27.801 de Régimen Penal Juvenil mejora la posición de la víctima NNyA en comparación con el régimen anterior, otorgándole derecho a ser oída, participar en audiencias, controlar el cumplimiento de penas y oponerse a ciertas decisiones fiscales.",
+  "puntos_clave": [
+   "La ley 27.801 reconoce derechos procesales a la víctima que el anterior decreto-ley 22.278 ignoraba.",
+   "Se prevé la obligatoriedad de escuchar a la víctima en decisiones sobre permanencia, penas y libertad anticipada.",
+   "Se otorga la facultad a la víctima de ser informada y oponerse cuando el fiscal prescinde de la acción penal."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos ponderar el rol y los mecanismos de intervención conferidos a las víctimas menores de edad bajo la nueva normativa penal juvenil.",
+  "normas_citadas": [
+   "Ley 27.801",
+   "Decreto-ley 22.278",
+   "ley 10.011 de Tucumán",
+   "art. 9º",
+   "art. 11",
+   "art. 13"
+  ],
+  "etiquetas": [
+   "régimen penal juvenil",
+   "víctima",
+   "derechos de nnyap",
+   "doctrina penal"
+  ],
+  "cita_sugerida": "Valeria Reynoso, La víctima niña, niño o adolescente en el nuevo Régimen Penal Juvenil, Pensamiento Penal, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-01T23:35:45+00:00",
+  "ingresado": "2026-12-02T22:44:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "referencia",
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
@@ -1747,62 +2962,6 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "5af932faa001",
-  "url_hash": "5af932faa001d97eef413440adc99ccdced5d0fb9833fd9d268e3b98506688ab",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-105005-procesamientos-confirmados-por-el-fentanilo-mortal",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Confirmaron procesamientos con prisión preventiva por fentanilo mortal",
-  "titulo_original": "Procesamientos confirmados por el fentanilo mortal",
-  "bajada": "La Cámara Federal de La Plata ratificó los procesamientos de trece integrantes de firmas farmacéuticas por la elaboración y comercialización de fentanilo contaminado que causó la muerte de veinte pacientes.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Federal de Apelaciones de La Plata, Sala III",
-  "caratula": "García, Ariel Fernando y otros s/ infracción art. 201 bis",
-  "identificador_legal": "FLP 17371/2025/234/CA18",
-  "id_legal_norm": "FLP 17371/2025",
-  "holding": "Se confirma el procesamiento de integrantes de laboratorios por la adulteración dolosa de medicamentos inyectables que derivó en muertes y peligro para la salud pública, descartando tanto la fragmentación empresarial para diluir responsabilidades como la imputación puramente objetiva, al comprobarse que conocían las deficiencias críticas de la planta.",
-  "puntos_clave": [
-   "Se ratifica el encuadre legal en los artículos 200 y 201 bis del Código Penal por adulteración de sustancias medicinales que resultaron en muerte y peligro para la salud.",
-   "La Cámara estableció que en estructuras empresariales complejas no se puede diluir la responsabilidad por fragmentación ni atribuirla de forma automática por el cargo formal.",
-   "Se acreditó con elementos probatorios (inspecciones, testimonios y mensajería) que los imputados conocían las graves deficiencias operativas y la falta de esterilidad previa a la distribución de los lotes."
-  ],
-  "impacto_practico": "Constituye un precedente relevante para la persecución penal de delitos contra la salud pública en el ámbito de la industria farmacéutica, delimitando los criterios de imputación penal en estructuras corporativas complejas bajo la modalidad de dolo eventual.",
-  "normas_citadas": [
-   "arts. 45, 55, 200 y 201 bis CP",
-   "arts. 306 y 310 CPPN"
-  ],
-  "etiquetas": [
-   "fentanilo",
-   "salud publica",
-   "responsabilidad penal empresaria",
-   "dolo eventual",
-   "procesamiento"
-  ],
-  "cita_sugerida": "Cámara Federal de Apelaciones de La Plata, Sala III, \"García, Ariel Fernando y otros s/ infracción art. 201 bis\", 1/12/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {
-   "url_fallo": "https://www.diariojudicial.com/uploads/0000063356-original.pdf"
-  },
-  "fecha": "2026-12-01T18:24:44+00:00",
-  "ingresado": "2026-12-02T10:48:32+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },

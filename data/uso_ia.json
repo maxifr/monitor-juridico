@@ -57,12 +57,12 @@
   "reintento:FichaCurada": 2
  },
  "2026-12-02": {
-  "tarea:RespuestaTriage": 2,
-  "texto": 172,
-  "gemini-3.5-flash-lite": 171,
-  "tarea:FichaCurada": 46,
-  "embedding": 41,
-  "tarea:VeredictoDuplicado": 113,
+  "tarea:RespuestaTriage": 4,
+  "texto": 261,
+  "gemini-3.5-flash-lite": 260,
+  "tarea:FichaCurada": 70,
+  "embedding": 65,
+  "tarea:VeredictoDuplicado": 176,
   "error:503": 12,
   "reintento:VeredictoDuplicado": 4,
   "reintento:FichaCurada": 7,
