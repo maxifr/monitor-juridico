@@ -1,5 +1,1026 @@
 [
  {
+  "id": "fc26b4cf09fd",
+  "url_hash": "fc26b4cf09fd67479e467c2ea33a2dd14440885110078c734177f796525fbd78",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7137/Ambiental-una-empresa-debera-pagar-el-alquiler-y-mudanza-de-una-nina-por-presunta-contaminacion",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "SCBA: ordenan a empresa relocalizar a una niña por riesgo ambiental",
+  "titulo_original": "Ambiental: una empresa deberá pagar el alquiler y mudanza de una niña por presunta contaminación",
+  "bajada": "La Suprema Corte bonaerense hizo lugar a una medida cautelar para que una empresa pague el alquiler y mudanza de una familia, alejándola de la planta industrial ante el grave riesgo para la salud de una niña.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de la Provincia de Buenos Aires",
+  "caratula": "M. A. N. y otros c/ SIKA Argentina",
+  "identificador_legal": "Causa C. 139.238",
+  "id_legal_norm": "CAUSA C. 139238",
+  "holding": "El tribunal consideró acreditados el peligro en la demora, la verosimilitud del derecho y la irreparabilidad del perjuicio ante el agravamiento crítico de la salud de una menor —con internaciones en terapia intensiva por broncoespasmos severos derivados de emisiones de sílice—, justificando una medida cautelar anticipada bajo el principio precautorio para relocalizar temporalmente a la familia a expensas de la demandada.",
+  "puntos_clave": [
+   "Se ordenó la relocalización provisoria y urgente de una niña y su familia a una distancia mínima de 2.500 metros de la planta industrial.",
+   "Los gastos de alquiler y mudanza quedaron a cargo de la empresa demandada Sika Argentina bajo contracautela juratoria.",
+   "El fallo ponderó el agravamiento de la salud de la menor y la aplicación del principio precautorio en materia ambiental."
+  ],
+  "impacto_practico": "Brinda a los litigantes un precedente relevante sobre la procedencia de medidas cautelares anticipadas y tutelas urgentes basadas en el principio precautorio ambiental ante daños graves a la salud.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "ambiental",
+   "medida cautelar",
+   "principio precautorio",
+   "suprema corte bonaerense"
+  ],
+  "cita_sugerida": "Suprema Corte de la Provincia de Buenos Aires, Causa C. 139.238, \"M. A. N. y otros c/ SIKA Argentina\", 27/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-02T10:50:17+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-104997-reubicar-para-proteger-la-salud",
+    "titulo": "Reubicar para proteger la salud",
+    "fecha": "2026-12-01T13:46:08+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-03T14:53:39+00:00"
+ },
+ {
+  "id": "9d8b1a7f20d1",
+  "url_hash": "9d8b1a7f20d1ba8333efeabf9f33a6378cbd701394d4fc82bc2f68c17706ed69",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7138/La-Justicia-Federal-de-La-Plata-ordeno-avanzar-con-obras-en-los-tramos-bonaerenses-de-las-Rutas-Nacionales-3-y-5-",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cautelar ordena avanzar con obras viales en las Rutas Nacionales 3 y 5",
+  "titulo_original": "La Justicia Federal de La Plata ordenó avanzar con obras en los tramos bonaerenses de las Rutas Nacionales 3 y 5",
+  "bajada": "La Justicia Federal de La Plata ordenó a Vialidad Nacional, al Ministerio de Economía y al Banco Nación completar obras viales en las Rutas Nacionales 3 y 5.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado en lo Civil, Comercial y Contencioso Administrativo Federal N.º 2 de La Plata, Secretaría N.º 5",
+  "caratula": "Tolosa Paz, Victoria c/ Ministerio de Economía de la Nación y otros s/ amparo colectivo",
+  "identificador_legal": "35671/2026",
+  "id_legal_norm": "35671/2026",
+  "holding": "El juzgado hizo lugar a una medida cautelar en el marco de un amparo colectivo para ordenar la reanudación de obras en tramos de las Rutas Nacionales 3 y 5, al considerar acreditado el peligro en la demora y el riesgo para la integridad física y la vida de los usuarios derivado de la paralización de los trabajos, vinculando tal deber estatal con la protección constitucional de la salud y la seguridad.",
+  "puntos_clave": [
+   "Se admitió la medida cautelar en un amparo colectivo promovido contra la Dirección Nacional de Vialidad, el Ministerio de Economía y el Banco Nación.",
+   "El magistrado fundamentó la decisión en el derecho a la vida, la integridad personal y la seguridad de los usuarios consagrados en el artículo 42 de la Constitución Nacional.",
+   "Se fijaron mandatos específicos de informes mensuales de avance, cronogramas de trabajo y control de desembolsos por un plazo de vigencia de tres meses."
+  ],
+  "impacto_practico": "Permite a los litigantes y usuarios de la red vial exigir judicialmente la ejecución de obras públicas ya presupuestadas y aprobadas cuya paralización genere riesgos ciertos para la seguridad vial y la integridad física.",
+  "normas_citadas": [
+   "art. 42 CN"
+  ],
+  "etiquetas": [
+   "amparo colectivo",
+   "obras públicas",
+   "medida cautelar",
+   "rutas nacionales",
+   "seguridad vial"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil, Comercial y Contencioso Administrativo Federal N.º 2 de La Plata, \"Tolosa Paz, Victoria c/ Ministerio de Economía de la Nación y otros s/ amparo colectivo\", 03/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-03T14:52:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d40b5c657450",
+  "url_hash": "d40b5c6574503860322ffe88e8e55b7ca94e2daae5c31e809fdf0c816093ae82",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67118",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Impacto de la Ley Bases en materia de registración laboral y multas",
+  "titulo_original": "Ley bases (Nacional / Laboral)",
+  "bajada": "Análisis de un caso laboral vinculado a la falta de registración y la derogación de multas tras la Ley 27.742.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la aplicación de las disposiciones sobre falta de registración laboral y la derogación de multas laborales en el marco de la Ley Bases, evaluando la procedencia de la reparación integral por daño material y moral ante la negativa de reconocimiento de la relación.",
+  "puntos_clave": [
+   "Reclamo por falta de registración laboral y negativa de vínculo.",
+   "Derogación de multas laborales introducida por la Ley Bases.",
+   "Petición de reparación integral por daño material y moral."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar el impacto de la Ley 27.742 en reclamos por deficiente o nula registración y su articulación con daños y perjuicios.",
+  "normas_citadas": [
+   "Ley 27.742"
+  ],
+  "etiquetas": [
+   "ley bases",
+   "multas laborales",
+   "registración laboral",
+   "despido indirecto"
+  ],
+  "cita_sugerida": "Jurisprudencia Nacional Laboral, Ley bases, Ley 27.742.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T14:48:00+00:00",
+  "ingresado": "2026-12-03T15:11:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8f3033e5fc80",
+  "url_hash": "8f3033e5fc80188c269790ab9b7d6cd02eb59de95874d4d6db805b423b4c0f97",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67119",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocación de tope a honorarios profesionales en ejecución fiscal",
+  "titulo_original": "Honorarios profesionales (Ciudad de Buenos Aires / Contencioso Administrativo)",
+  "bajada": "Se hace lugar al recurso de apelación y se revoca la decisión que aplicaba un tope a la regulación de honorarios en un juicio de ejecución fiscal.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara de Apelaciones en lo Contencioso Administrativo y Tributario de la Ciudad de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La cámara resolvió hacer lugar al recurso de apelación interpuesto, revocando el fallo de primera instancia que había limitado los honorarios profesionales aplicando el tope previsto en el artículo cuestionado para la ejecución de costas.",
+  "puntos_clave": [
+   "Procedencia del recurso de apelación en materia de regulación de honorarios.",
+   "Inaplicabilidad del tope legal para la ejecución de costas en el caso analizado.",
+   "Revocación de la resolución de primera instancia sobre estipendios profesionales."
+  ],
+  "impacto_practico": "Permite a los profesionales abogados cuestionar con éxito la aplicación de topes restrictivos en la regulación de honorarios dentro de ejecuciones fiscales en el ámbito de la Ciudad de Buenos Aires.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "honorarios profesionales",
+   "ejecución fiscal",
+   "abogado",
+   "costas"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Contencioso Administrativo y Tributario de CABA, honorarios profesionales en ejecución fiscal",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T14:48:00+00:00",
+  "ingresado": "2026-12-03T15:09:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 67119"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "505e2874709e",
+  "url_hash": "505e2874709e89e989692a61dd53dd7be4ed673d175642dfd3a5e7738f772812",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67115",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Guarda de menores solicitada por hermana ante privación de libertad del progenitor y fallecimiento materno",
+  "titulo_original": "Guarda (Río Negro / Civil)",
+  "bajada": "Una hermana solicita que se le otorgue la guarda de sus hermanos menores de edad debido al fallecimiento de la madre y la privación de libertad del progenitor.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Jurisprudencia / Río Negro / Civil",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza la pretensión de otorgar la guarda de menores de edad a su hermana, en un contexto donde la madre ha fallecido y el progenitor se encuentra privado de su libertad.",
+  "puntos_clave": [
+   "Fallecimiento de la madre de los menores de edad.",
+   "Progenitor privado de su libertad al momento del planteo.",
+   "Pretensión de la hermana de asumir la guarda hasta la mayoría de edad."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos evaluar supuestos de guarda en el ámbito familiar cuando los progenitores no pueden ejercer el cuidado personal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "guarda",
+   "derecho de familia",
+   "menores",
+   "responsabilidad parental"
+  ],
+  "cita_sugerida": "Jurisprudencia / Río Negro / Civil, Guarda",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T14:48:00+00:00",
+  "ingresado": "2026-12-03T15:10:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "41b42451adfd",
+  "url_hash": "41b42451adfdc0e8291ba58abee4b8203731c64443b754dac8704010f48fef49",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67117",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Procedencia de recurso de apelación contra archivo en proceso penal",
+  "titulo_original": "Proceso penal (Nacional / Penal)",
+  "bajada": "La cámara resolvió un recurso de apelación interpuesto por la defensa en el marco de una causa penal por violencia y amenazas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analizó la procedencia del recurso de apelación deducido por la defensa contra la disposición de archivo dictada por el juzgado ante la solicitud de sobreseimiento fiscal en una denuncia por violencia y amenazas realizada por una adolescente contra su madre.",
+  "puntos_clave": [
+   "Interposición de recurso de apelación por la defensa contra el archivo de actuaciones.",
+   "Solicitud de sobreseimiento formulada previamente por la fiscalía.",
+   "Causa originada por denuncia de una adolescente contra su progenitora por violencia y amenazas."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos evaluar los carriles recursivos ante el archivo de actuaciones dispuesto pese al requerimiento fiscal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "proceso penal",
+   "violencia familiar",
+   "recurso de apelación",
+   "sobreseimiento"
+  ],
+  "cita_sugerida": "Jurisprudencia / Nacional / Penal",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T14:48:00+00:00",
+  "ingresado": "2026-12-03T15:08:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "01565ea85cd6",
+  "url_hash": "01565ea85cd6c2b3f39c4702784d63dfd9eb326d081be9518eaaa4549d50aa77",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67116",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Contrato de seguro automotor y destrucción total del vehículo",
+  "titulo_original": "Contrato de seguro (Mendoza / Comercial)",
+  "bajada": "Sentencia sobre relación de consumo, destrucción total de vehículo y el principio indemnizatorio en contratos de seguro.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Mendoza",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analizan los alcances del incumplimiento contractual de la aseguradora frente a la destrucción total del automotor, la aplicación del principio indemnizatorio y el cálculo de intereses moratorios sobre valores históricos en el marco de una relación de consumo.",
+  "puntos_clave": [
+   "Tratamiento de la destrucción total del vehículo en el seguro automotor.",
+   "Aplicación de la normativa de defensa del consumidor en la relación de consumo asegurativa.",
+   "Criterios sobre la suma asegurada, intereses moratorios y valores históricos."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer los criterios judiciales aplicables a los reclamos por incumplimiento contractual de aseguradoras en supuestos de destrucción total de automotores.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "seguro automotor",
+   "destrucción total",
+   "relación de consumo",
+   "intereses moratorios"
+  ],
+  "cita_sugerida": "Jurisprudencia de Mendoza, Comercial, Contrato de seguro automotor.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T14:48:00+00:00",
+  "ingresado": "2026-12-03T15:09:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ff8692906556",
+  "url_hash": "ff8692906556bbd429e419fca72c8631c6e2ff64476c3f22222af2e031d677c9",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/procesaron-con-prision-preventiva-al-cuarto-imputado-por-el-homicidio-de-un-jubilado-en-nunez/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Procesamiento con prisión preventiva del cuarto imputado por homicidio en Núñez",
+  "titulo_original": "Procesaron con prisión preventiva al cuarto imputado por el homicidio de un jubilado en Núñez",
+  "bajada": "La Justicia procesó con prisión preventiva y embargo a un cuarto acusado por el homicidio criminis causae de un jubilado cometido en el barrio de Núñez.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado Nacional en lo Criminal y Correccional N°37",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dictó el procesamiento con prisión preventiva de un imputado como coautor de homicidio agravado por ensañamiento, concurso premeditado de dos o más personas y criminis causae, en concurso real con robo, valorando prueba fílmica, antenas de telefonía y su rol en la planificación y seguimiento de la víctima.",
+  "puntos_clave": [
+   "La jueza procesó con prisión preventiva al cuarto implicado en el homicidio de un jubilado en Núñez.",
+   "Se acreditó su participación mediante material fílmico y análisis de impacto de antenas de telefonía celular.",
+   "El delito se calificó como homicidio agravado por ensañamiento, concurso premeditado y criminis causae en concurso real con robo."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos ponderar el valor convictivo de las cámaras de seguridad y el análisis de antenas de telefonía en causas complejas con pluralidad de partícipes.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión preventiva",
+   "homicidio criminis causae",
+   "robo agravado",
+   "investigación penal"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Criminal y Correccional N°37, procesamiento de D.A.M., diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T13:51:43+00:00",
+  "ingresado": "2026-12-03T14:51:51+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "748291bf8151",
+  "url_hash": "748291bf815118c9a2be724748dd761732e9e613737ffae2fb68d50c7b8684f2",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/mato-a-todos-y-me-mato-un-imputado-de-intimidacion-publica-reparara-el-dano-con-dinero-para-el-hospital-de-ninos-y-trabajo-comunitario/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Suspension de juicio a prueba por intimidacion publica en La Plata",
+  "titulo_original": "“Mato a todos y me mato”: un imputado de intimidación pública reparará el daño con dinero para el Hospital de Niños y trabajo comunitario",
+  "bajada": "El juez federal Ernesto Kreplak concedio la probation a un estudiante que publico amenazas en Instagram, tras acordar con la fiscalia una reparacion economica y trabajo comunitario.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Garantías N°3 de La Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se concedio la suspension de juicio a prueba a un imputado por intimidacion publica al valorar la ausencia de antecedentes penales, la posibilidad legal de una condena de ejecucion condicional pese a superar el limite estricto del codigo por interpretacion jurisprudencial, y la satisfaccion de la reparacion del daño mediante una contribucion economica y tareas comunitarias.",
+  "puntos_clave": [
+   "Se otorgo la suspension de juicio a prueba en una causa por intimidacion publica tras un mensaje amenazante en redes sociales.",
+   "La reparacion del daño consistio en cuotas dinerarias para el Hospital de Niños y cuarenta y ocho horas de trabajo comunitario.",
+   "El fiscal y el juez ponderaron la capacidad economica del imputado y la ausencia de antecedentes penales computables."
+  ],
+  "impacto_practico": "Permite a los operadores juridicos advertir los criterios de procedencia y pautas de reparacion economica aceptadas por el Ministerio Publico Fiscal en causas de intimidacion publica vinculadas a publicaciones en redes sociales.",
+  "normas_citadas": [
+   "artículo 211 del Código Penal"
+  ],
+  "etiquetas": [
+   "suspension de juicio a prueba",
+   "intimidacion publica",
+   "redes sociales",
+   "ministerio publico fiscal"
+  ],
+  "cita_sugerida": "Juzgado Federal de Garantías N°3 de La Plata, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T12:24:56+00:00",
+  "ingresado": "2026-12-03T14:52:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8022cbd594bb",
+  "url_hash": "8022cbd594bbd1d650001b8429cc39be222b10bc9d2fb75d2bd98d43a74866ea",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/03/fallos-pandemia-y-riesgos-es-arbitraria-la-decision-del-empleador-de-hacer-retomar-tareas-presenciales-al-trabajador-que-convivia-con-una-persona-en-situacion-de-riesgo-de-salud/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Es arbitraria la orden de retomar tareas presenciales a trabajador que convive con persona de riesgo",
+  "titulo_original": "Pandemia y riesgos: Es arbitraria la decisión del empleador, de hacer retomar tareas presenciales al trabajador, que convivía con una persona en situación de riesgo de salud",
+  "bajada": "La Cámara Nacional de Apelaciones del Trabajo analizó un despido indirecto en pandemia y consideró arbitraria la exigencia de presencialidad cuando el dependiente convivía con una persona en situación de vulnerabilidad sanitaria.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo, Sala V",
+  "caratula": "Ioannoy David Emanuel c/ Administradora Sanatorial Metropolitana S.A. s/ despido",
+  "identificador_legal": "MJ-JU-M-161669-AR",
+  "id_legal_norm": "MJ-JU-M-161669-AR",
+  "holding": "Se juzgó que, a pesar de pertenecer a una actividad declarada esencial, la decisión patronal de exigir el trabajo presencial inmediato sin contemplar la situación de salud del conviviente ni la implementación en curso de un sistema remoto vulneró el deber de previsión y el principio de indemnidad del trabajador.",
+  "puntos_clave": [
+   "El trabajador prestaba tareas administrativas en una institución de salud comprendida en el régimen de excepción de la normativa de emergencia.",
+   "El conviviente del dependiente padecía una patología de riesgo inmunológico frente al COVID-19, justificando la solicitud de modalidad remota.",
+   "La postura inflexible de la empleadora de exigir la presencialidad en pleno aislamiento y en plena implementación de trabajo híbrido configuró injuria laboral."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores invocar el deber de previsión del empleador (arts. 75 y concordantes de la LCT) para cuestionar decisiones de presencialidad rígidas durante emergencias sanitarias cuando existen convivientes en grupos de riesgo.",
+  "normas_citadas": [
+   "art. 75 LCT",
+   "art. 76 LCT",
+   "art. 77 LCT",
+   "art. 9 Ley 23.660",
+   "Decreto 297/20"
+  ],
+  "etiquetas": [
+   "despido indirecto",
+   "pandemia",
+   "grupo de riesgo",
+   "deber de seguridad",
+   "contrato de trabajo"
+  ],
+  "cita_sugerida": "CNAT, Sala V, Ioannoy David Emanuel c/ Administradora Sanatorial Metropolitana S.A. s/ despido, 14/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T09:00:33+00:00",
+  "ingresado": "2026-12-03T14:58:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9bd87b506b36",
+  "url_hash": "9bd87b506b3683c0935bff5b45adbada90a103c39ae81fc060de6b07527883ef",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/03/tips-juridicos-estan-prohibidas-las-sectas/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Constitucionalidad de la ley provincial cordobesa sobre grupos con persuasión coercitiva",
+  "titulo_original": "#Actualidad Tips Jurídicos: ¿Están prohibidas las sectas?",
+  "bajada": "El Tribunal Superior de Justicia de Córdoba rechazó un amparo y avaló la constitucionalidad de una ley provincial que crea un programa de prevención y asistencia a víctimas de grupos con manipulación psicológica.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Tribunal Superior de Justicia de Córdoba",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Superior de Justicia de Córdoba determinó por mayoría que la norma provincial que crea un programa de prevención y asistencia frente a técnicas de persuasión coercitiva es constitucional, dado que su finalidad es preventiva y asistencial para detectar prácticas abusivas y no investigar dogmas religiosos ni vulnerar la libertad de cultos.",
+  "puntos_clave": [
+   "No existe en el derecho argentino un delito autónomo de integrar sectas ni una definición jurídica precisa del término.",
+   "El TSJ de Córdoba convalidó por mayoría la ley provincial 9.891, descartando que vulnere la neutralidad religiosa del Estado.",
+   "La norma cuestionada posee un carácter estrictamente preventivo y asistencial, enfocado en conductas coercitivas y no en la persecución de dogmas."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y litigantes comprender que el derecho argentino no sanciona las creencias ni la pertenencia a agrupaciones espirituales atípicas, sino las conductas concretas de coacción, explotación o reducción a servidumbre que puedan cometerse bajo dicha cobertura.",
+  "normas_citadas": [
+   "art. 19 CN",
+   "Ley provincial 9891"
+  ],
+  "etiquetas": [
+   "sectas",
+   "persuasión coercitiva",
+   "libertad de cultos",
+   "tribunal superior de justicia"
+  ],
+  "cita_sugerida": "TSJ Córdoba, análisis sobre constitucionalidad de la ley 9.891, septiembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T08:12:16+00:00",
+  "ingresado": "2026-12-03T14:59:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "89a0dac03ef7",
+  "url_hash": "89a0dac03ef7984fa02397e95bc7f5faa5bfa890f63f7c7d18f8682ffb074fb9",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/03/podcast-cabana-opanasiuk-frente-a-vizzoti-como-plantear-el-articulo-55-despues-del-fallo-de-la-corte/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Podcast sobre el art. 55 de la Ley 27.802 tras 'Cabana Opanasiuk'",
+  "titulo_original": "#Podcast ‘Cabana Opanasiuk’ frente a ‘Vizzoti’: cómo plantear el artículo 55 después del fallo de la Corte.",
+  "bajada": "Análisis doctrinal y de podcast sobre la aplicación temporal del artículo 55 de la Ley 27.802, el fallo de la Corte en 'Cabana Opanasiuk' y su vinculación con el precedente 'Vizzoti'.",
+  "tipo": "Doctrina",
+  "materia": "Laboral",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Fernández c/ Ozuna",
+  "identificador_legal": "MJ-JU-M-161410-AR",
+  "id_legal_norm": "MJ-JU-M-161410-AR",
+  "holding": "Se analiza el impacto y alcance de la decisión de la Corte Suprema de aplicar la nueva ley a las causas sin sentencia firme, vinculando el artículo 55 con el precedente Vizzoti y la actualización de créditos laborales.",
+  "puntos_clave": [
+   "Análisis del alcance del artículo 55 de la Ley 27.802 en causas sin sentencia firme.",
+   "Examen del precedente 'Cabana Opanasiuk' de la Corte Suprema y su similitud con el caso 'Fernández c/ Ozuna'.",
+   "Relación entre el artículo 55 y la doctrina histórica de 'Vizzoti' sobre porcentajes y créditos."
+  ],
+  "impacto_practico": "Brinda herramientas a los litigantes para plantear y argumentar la aplicación del artículo 55 de la Ley 27.802 y su relación con la jurisprudencia de la Corte según la etapa procesal.",
+  "normas_citadas": [
+   "Ley 27.802"
+  ],
+  "etiquetas": [
+   "creditos laborales",
+   "vizzoti",
+   "ley 27.802",
+   "sentencia firme"
+  ],
+  "cita_sugerida": "Corte Suprema de Justicia de la Nación, Cabana Opanasiuk y Fernández c/ Ozuna (MJ-JU-M-161410-AR)",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T08:02:43+00:00",
+  "ingresado": "2026-12-03T15:07:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fcdf49328e4f",
+  "url_hash": "fcdf49328e4f0975b52aae46ed6c117041228e4619504e47577892e79780cef7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/03/un-alumno-se-fracturo-el-codo-en-la-escuela-su-familia-demando-y-la-justicia-ordeno-indemnizarlo-con-mas-de-23-millones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad escolar: elevan indemnización por lesión en clase de educación física",
+  "titulo_original": "Un alumno se fracturó el codo en la escuela, su familia demandó y la Justicia ordenó indemnizarlo con más de $23 millones",
+  "bajada": "La Cámara de Apelación en lo Contencioso Administrativo de La Plata elevó a más de 23 millones de pesos la indemnización a favor de un alumno que sufrió una fractura de codo durante una clase escolar.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de La Plata, Sala II",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara confirmó la responsabilidad objetiva de la Provincia de Buenos Aires por los daños sufridos por un alumno menor de edad bajo el control de la autoridad escolar, al descartar que una caída en una clase de educación física constituya un caso fortuito, y recalculó los rubros indemnizatorios por incapacidad física y psicológica en base a las pericias médicas.",
+  "puntos_clave": [
+   "Se ratifica la responsabilidad objetiva del Estado provincial por el daño sufrido por un alumno dentro del establecimiento educativo.",
+   "Un resbalón o caída durante una clase de educación física no califica como caso fortuito por tratarse de un riesgo previsible de la actividad.",
+   "Se incrementaron las indemnizaciones por incapacidad física y psicológica ponderando los porcentajes periciales y los parámetros socioeconómicos."
+  ],
+  "impacto_practico": "Permite a los litigantes sostener el criterio de responsabilidad objetiva de los establecimientos educativos ante accidentes en actividades físicas y orienta sobre los parámetros de revisión y actualización de rubros por incapacidad en sede de Cámara.",
+  "normas_citadas": [
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "responsabilidad escolar",
+   "daño y perjuicios",
+   "caso fortuito",
+   "educación física"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de La Plata, Sala II",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T06:04:15+00:00",
+  "ingresado": "2026-12-03T15:12:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1d421e11d5fa",
+  "url_hash": "1d421e11d5faf59ea1c5daaebfffbfb63ad42f14c3d73f458de31a0382c9ad75",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/03/una-cochera-con-maniobras-imposibles-la-justicia-condeno-a-los-responsables-de-un-edificio-de-zona-norte/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a fiduciaria y desarrolladora por cochera con vicios funcionales",
+  "titulo_original": "Una cochera con maniobras imposibles: la Justicia condenó a los responsables de un edificio de Zona Norte",
+  "bajada": "La Cámara de San Isidro confirmó la condena a los responsables de un edificio por los defectos funcionales de una cochera, ajustando la indemnización fijada en primera instancia.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de San Isidro",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara ratificó que existió un defecto que afectaba gravemente la utilidad de la cochera en una relación de consumo, desestimando el argumento de que la compradora conocía el plano. Ajustó la indemnización por desvalorización del departamento y la cochera al 5% del valor de mercado conjunto y fijó el inicio de la privación de uso desde la toma de posesión.",
+  "puntos_clave": [
+   "Se confirmó la responsabilidad concurrente de la fiduciaria, la desarrolladora y el responsable de la obra por vicios funcionales en la construcción.",
+   "En el marco de una relación de consumo, no es oponible a la adquirente que conocía las características de la cochera al adherir al fideicomiso.",
+   "La indemnización por desvalorización se fijó en el 5% del valor de mercado conjunto de la unidad y la cochera, considerando su utilidad remanente para vehículos pequeños."
+  ],
+  "impacto_practico": "Resulta de interés para litigantes en materia inmobiliaria y de consumo, al precisar los alcances de la responsabilidad solidaria o concurrente de los constructores y fiduciarias, así como los criterios de tasación ante vicios redhibitorios o defectos constructivos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "vicios ocultos",
+   "relacion de consumo",
+   "cochera",
+   "responsabilidad civil",
+   "fideicomiso"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de San Isidro, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T06:04:00+00:00",
+  "ingresado": "2026-12-03T15:13:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "562f40e2d553",
+  "url_hash": "562f40e2d5533ebf31c92c34e0d3b60e152a745c5a8cc47eb520a20bfc561105",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/03/tras-30-anos-dedicada-al-hogar-le-reclamo-a-su-exmarido-una-compensacion-y-la-justicia-lo-condeno-a-pagarle-35-millones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Junín: elevan a $35 millones la compensación económica tras matrimonio de 30 años",
+  "titulo_original": "Tras 30 años dedicada al hogar, le reclamó a su exmarido una compensación y la Justicia lo condenó a pagarle $35 millones",
+  "bajada": "La Cámara Civil y Comercial elevó el monto de la compensación económica a favor de una mujer que relegó su inserción laboral para dedicarse al hogar durante tres décadas.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de Junín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara resolvió elevar el monto de la compensación económica al ponderar la duración del vínculo, la postergación laboral de la cónyuge en beneficio del proyecto familiar y la manifiesta disparidad en la capacidad de generación de ingresos tras el divorcio, ajustando además la tasa de interés aplicable para resguardar el poder adquisitivo del crédito.",
+  "puntos_clave": [
+   "Se confirmó la existencia de desequilibrio económico tras casi treinta años de matrimonio con distribución desigual de tareas.",
+   "Se incrementó la compensación económica de 20 a 35 millones de pesos ante la situación de precariedad habitacional y laboral de la demandante.",
+   "Se modificó el régimen de intereses aplicable disponiendo la Tasa de Intereses Moratorios (TIM) para evitar la desvalorización del crédito."
+  ],
+  "impacto_practico": "Permite a los litigantes fundamentar aumentos en las compensaciones económicas demostrando la afectación en la carrera laboral y el perjuicio patrimonial derivado de los roles asumidos durante matrimonios prolongados.",
+  "normas_citadas": [
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "compensación económica",
+   "divorcio",
+   "perspectiva de género",
+   "desequilibrio económico"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de Junín, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T06:03:43+00:00",
+  "ingresado": "2026-12-03T15:14:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cc5f689e4155",
+  "url_hash": "cc5f689e415501ee6215ac6b62dcf9c9c8df34d90f93975d024738726cbb0af3",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351318/20261203",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Créase el Repertorio Nacional del Derecho de Autor y Derechos Conexos",
+  "titulo_original": "Resolución 585/2026 — Ministerio de Justicia",
+  "bajada": "El Ministerio de Justicia creó una publicación oficial digital, libre y gratuita para sistematizar información registral, estadística y jurídica vinculada al derecho de autor.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Justicia",
+  "caratula": "",
+  "identificador_legal": "Resolución 585/2026",
+  "id_legal_norm": "RESOLUCION 585/2026",
+  "holding": "Se dispuso la creación del Repertorio Nacional del Derecho de Autor y Derechos Conexos bajo la órbita de la Dirección Nacional del Derecho de Autor, con el fin de brindar transparencia y difusión sobre inscripciones de obras, contratos, publicaciones periódicas, estadísticas y jurisprudencia, aclarando que dicha publicación tiene carácter complementario y no sustituye los regímenes legales de publicidad obligatoria vigentes.",
+  "puntos_clave": [
+   "Creación del Repertorio Nacional del Derecho de Autor y Derechos Conexos como publicación digital, pública y gratuita.",
+   "La Dirección Nacional del Derecho de Autor estará a cargo de la edición, difusión y establecimiento de normas operativas del repertorio.",
+   "El carácter de la publicación es estrictamente complementario y no altera plazos, efectos constitutivos ni la publicación oficial de la Ley Nº 11.723."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos, creadores e investigadores acceder de forma centralizada a información sobre contratos, registros y estadísticas vinculadas a la propiedad intelectual, optimizando la transparencia sin modificar las exigencias formales de inscripción o plazos de oposición.",
+  "normas_citadas": [
+   "Ley Nº 11.723",
+   "Ley Nº 22.520",
+   "Decreto Nº 70/2023",
+   "Decreto Nº 41223/1934",
+   "Decreto Nº 891/2017"
+  ],
+  "etiquetas": [
+   "derecho de autor",
+   "propiedad intelectual",
+   "registro nacional",
+   "modernización del estado",
+   "transparencia"
+  ],
+  "cita_sugerida": "Ministerio de Justicia, Resolución 585/2026, Boletín Oficial de la Nación, 3 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Créase la publicación oficial digital denominada “REPERTORIO NACIONAL DEL DERECHO DE AUTOR Y DERECHOS CONEXOS”",
+   "la información publicada en el “REPERTORIO NACIONAL DEL DERECHO DE AUTOR Y DERECHOS CONEXOS”, tendrá carácter complementario",
+   "La edición y difusión del Repertorio estarán a cargo de la DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR"
+  ],
+  "extracto_oficial": "ARTÍCULO 1º.-Créase la publicación oficial digital denominada “REPERTORIO NACIONAL DEL DERECHO DE AUTOR Y DERECHOS CONEXOS”, de carácter institucional y periódico y de acceso libre, público y gratuito, destinada a sistematizar y difundir información registral, estadística, económica y jurídica en materia de derecho de autor y derechos conexos. La edición y difusión del Repertorio estarán a cargo de la DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR, dependiente de la SUBSECRETARÍA DE ASUNTOS REGISTRALE",
+  "oficial": {},
+  "fecha": "2026-12-03T03:00:00+00:00",
+  "ingresado": "2026-12-03T14:50:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cbbfac685b3e",
+  "url_hash": "cbbfac685b3ef640e360e14feffc1d088bcd5208a5e5e41600e15104f89349a3",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351294/20261203",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1441/2026: Aprobación de cláusula arbitral con prórroga de jurisdicción para la obra AMBA I",
+  "titulo_original": "Decreto 1441/2026 — Poder Ejecutivo: Disposiciones.",
+  "bajada": "El Poder Ejecutivo aprobó la cláusula arbitral con sede en Montevideo y prórroga de jurisdicción prevista en el contrato de concesión de obra pública para la ampliación del sistema de transporte de energía eléctrica AMBA I.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo",
+  "caratula": "",
+  "identificador_legal": "Decreto 1441/2026",
+  "id_legal_norm": "DECRETO 1441/2026",
+  "holding": "Se aprueba de forma expresa e indelegable la cláusula arbitral con prórroga de jurisdicción internacional con sede en Montevideo, Uruguay, contenida en el modelo de contrato de concesión de la obra AMBA I, bajo la Ley N° 17.520, estableciéndose asimismo resguardos expresos respecto de la inmunidad de ejecución de determinados bienes estatales.",
+  "puntos_clave": [
+   "Se aprueba la cláusula arbitral con prórroga de jurisdicción con sede en Montevideo para controversias de la obra AMBA I.",
+   "La medida busca garantizar la participación de oferentes extranjeros y facilitar el acceso al financiamiento internacional.",
+   "Se excluye expresamente de dicha prórroga cualquier renuncia a la inmunidad de ejecución de bienes del Banco Central, del dominio público y afectados a servicios públicos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y postores de la licitación de la obra AMBA I contar con la habilitación legal de un fuero arbitral internacional bajo ciertos requisitos de monto o radicación societaria extranjera.",
+  "normas_citadas": [
+   "Ley N° 17.520",
+   "Ley N° 27.742",
+   "Ley N° 24.065",
+   "Decreto N° 921/2025",
+   "Constitución Nacional"
+  ],
+  "etiquetas": [
+   "arbitraje",
+   "prórroga de jurisdicción",
+   "obra pública",
+   "transporte de energía eléctrica"
+  ],
+  "cita_sugerida": "Decreto 1441/2026, Boletín Oficial de la República Argentina, 3 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase, en los términos del artículo 12 de la Ley N° 17.520 y sus modificatorias, la cláusula arbitral",
+   "con sede en la ciudad de Montevideo, REPÚBLICA ORIENTAL DEL URUGUAY",
+   "no implica renuncia alguna de la REPÚBLICA ARGENTINA respecto de la ejecución de los bienes"
+  ],
+  "extracto_oficial": "Disposiciones. ARTÍCULO 1°.- Apruébase, en los términos del artículo 12 de la Ley N° 17.520 y sus modificatorias, la cláusula arbitral con prórroga de jurisdicción establecida en la cláusula 27.3 del Modelo de Contrato de Concesión de Obra Pública que como “Anexo 1 - Modelo de Contrato COP y sus Sub-Anexos” integra el Pliego de Bases y Condiciones Particulares (PLIEG-2026-75050384-APN-SSEE#MEC) aprobado por el artículo 3° de la Resolución de la SECRETARÍA DE ENERGÍA del MINISTERIO DE ECONOMÍA N° 202 del 10 de",
+  "oficial": {},
+  "fecha": "2026-12-03T03:00:00+00:00",
+  "ingresado": "2026-12-03T14:49:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7c3dc7fa61df",
+  "url_hash": "7c3dc7fa61dfdec5b9e2184c9186dd7b9ba3e64bfbf05f918083b8357fec9040",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351321/20261203",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CNV: Elaboración Participativa de Normas sobre Préstamo de Valores Negociables",
+  "titulo_original": "Resolución General 1180/2026 — Comisión Nacional de Valores: Elaboración Participativa de Normas. Aplicación.",
+  "bajada": "La Comisión Nacional de Valores dispuso la apertura de un procedimiento de elaboración participativa de normas para modificar la normativa aplicable al préstamo de valores negociables.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Comisión Nacional de Valores",
+  "caratula": "PROYECTO DE RG S/MODIFICACIÓN NORMATIVA CAPÍTULO V, TÍTULO VI Y CAPÍTULO VII TÍTULO VII",
+  "identificador_legal": "Resolución General 1180/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 1180/2026",
+  "holding": "La Comisión Nacional de Valores resolvió establecer la aplicación del procedimiento de Elaboración Participativa de Normas aprobado por el Decreto N° 1172/2003, invitando a la ciudadanía a realizar opiniones o propuestas vinculadas al proyecto de modificación normativa sobre préstamo de valores negociables, con el fin de dotar de mayor dinamismo, liquidez y profundidad al mercado de capitales.",
+  "puntos_clave": [
+   "Se inicia un proceso de Elaboración Participativa de Normas regido por el Decreto N° 1172/2003.",
+   "El proyecto apunta a modificar el régimen de préstamo de valores negociables en el mercado de capitales eliminando finalidades taxativas previas.",
+   "Se fija un plazo de quince días hábiles para la presentación de opiniones y propuestas a través de la web oficial."
+  ],
+  "impacto_practico": "Permite a los agentes del mercado de capitales y al público inversor participar y emitir opiniones sobre la flexibilización de las operaciones de préstamo de valores negociables.",
+  "normas_citadas": [
+   "Decreto N° 1172/2003",
+   "Decreto N° 891/2017"
+  ],
+  "etiquetas": [
+   "mercado de capitales",
+   "comisión nacional de valores",
+   "préstamo de valores",
+   "elaboración participativa de normas"
+  ],
+  "cita_sugerida": "Comisión Nacional de Valores, Resolución General 1180/2026, Boletín Oficial 03/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Establecer la aplicación del procedimiento de “Elaboración Participativa de Normas” aprobado por el Decreto N° 1172/2003",
+   "Fijar un plazo de QUINCE (15) días hábiles para realizar presentaciones de opiniones o propuestas"
+  ],
+  "extracto_oficial": "Elaboración Participativa de Normas. Aplicación. ARTÍCULO 1°.- Establecer la aplicación del procedimiento de “Elaboración Participativa de Normas” aprobado por el Decreto N° 1172/2003, invitando a la ciudadanía a expresar sus opiniones o propuestas respecto de la adopción de una reglamentación sobre “MODIFICACIÓN NORMATIVA CAPÍTULO V, TÍTULO VI Y CAPÍTULO VII TÍTULO VII”, tomando en consideración el texto contenido en el Anexo I (IF-2026-116004463-APN-GAL#CNV) que forma parte integrante de la presente RG. ARTÍCULO 2°.- Designar a Andrea Aleja",
+  "oficial": {},
+  "fecha": "2026-12-03T03:00:00+00:00",
+  "ingresado": "2026-12-03T14:51:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "108f849ed7cb",
+  "url_hash": "108f849ed7cb607bce30bddffebad7e02164b1b2cf35597ac4c0a848900d384e",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351295/20261203",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Amplíase el temario de Sesiones Extraordinarias del Congreso de la Nación",
+  "titulo_original": "Decreto 1442/2026 — Honorable Congreso de la Nación: Amplíase temario de Sesiones Extraordinarias.",
+  "bajada": "El Poder Ejecutivo dispuso la ampliación del temario de asuntos a tratar en el período de Sesiones Extraordinarias convocado previamente.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Honorable Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Decreto 1442/2026",
+  "id_legal_norm": "DECRETO 1442/2026",
+  "holding": "Mediante el dictado del Decreto 1442/2026, el Presidente de la Nación amplió el temario previsto para las Sesiones Extraordinarias del Honorable Congreso de la Nación incorporando los asuntos detallados en el anexo correspondiente.",
+  "puntos_clave": [
+   "Ampliación del temario de sesiones extraordinarias.",
+   "Incorporación de asuntos contenidos en el Anexo IF-2026-116546612-APN-JGM.",
+   "Facultades ejercidas conforme los artículos 63 y 99 inciso 9 de la Constitución Nacional."
+  ],
+  "impacto_practico": "Permite al Congreso de la Nación avocar al tratamiento de nuevos proyectos e iniciativas incluidas por el Poder Ejecutivo durante el período de extraordinarias.",
+  "normas_citadas": [
+   "art. 63 CN",
+   "art. 99 inc. 9 CN",
+   "Decreto N° 1433/2026"
+  ],
+  "etiquetas": [
+   "sesiones extraordinarias",
+   "poder ejecutivo",
+   "congreso de la nación",
+   "decreto"
+  ],
+  "cita_sugerida": "Decreto 1442/2026, Boletín Oficial del 03/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Amplíase temario de Sesiones Extraordinarias",
+   "Inclúyese en el temario a tratar por el H. CONGRESO DE LA NACIÓN"
+  ],
+  "extracto_oficial": "Amplíase temario de Sesiones Extraordinarias. ARTÍCULO 1º.- Inclúyese en el temario a tratar por el H. CONGRESO DE LA NACIÓN, durante el actual período de Sesiones Extraordinarias, convocadas por el Decreto N° 1433 de fecha 27 de noviembre de 2026, la consideración de los asuntos detallados en el Anexo (IF-2026-116546612-APN-JGM) que forma parte integrante del presente decreto. ARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILEI - Diego César Santilli NOTA: El/los Anexo/s que integra/",
+  "oficial": {},
+  "fecha": "2026-12-03T03:00:00+00:00",
+  "ingresado": "2026-12-03T14:49:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "4fe66c34c870",
   "url_hash": "4fe66c34c870a0db55cc3649a629ed667d6c1dc9f6356123b683d3f111cf9883",
   "fuente": "eldial",
@@ -94,14 +1115,23 @@
   "oficial": {},
   "fecha": "2026-12-02T22:32:57+00:00",
   "ingresado": "2026-12-02T22:48:53+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/03/sobreseyeron-a-un-dirigente-sindical-en-una-causa-por-fraude-al-estado-mediante-subsidios-para-medicamentos/",
+    "titulo": "Sobreseyeron a un dirigente sindical en una causa por fraude al Estado mediante subsidios para medicamentos",
+    "fecha": "2026-12-03T11:39:18+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-03T15:12:19+00:00"
  },
  {
   "id": "ead70b973953",
@@ -200,6 +1230,63 @@
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e5ab0a9ce1f3",
+  "url_hash": "e5ab0a9ce1f3467978a0b9200dccfe1b0848b7bb1ce955801190f64456898a96",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92193-jurado-enjuiciamiento-remocion-juez-federal-salmain-omitir-sus-declaraciones-juradas",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Remoción de juez federal Salmain por omitir antecedentes en declaraciones juradas",
+  "titulo_original": "Jurado de Enjuiciamiento: remoción de juez federal Salmain por omitir en sus declaraciones juradas de concursos su cesantía en el Poder Judicial",
+  "bajada": "El Jurado de Enjuiciamiento removió al juez federal Gastón Alberto Salmain por omitir declarar su cesantía previa en el Poder Judicial en diversos concursos.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Jurado de Enjuiciamiento de Magistrados de la Nación",
+  "caratula": "Doctor Gastón Alberto Salmain s/ pedido de enjuiciamiento”, expediente N° 41",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Jurado de Enjuiciamiento de Magistrados de la Nación resolvió la remoción por mal desempeño de un juez federal tras comprobar que omitió informar en 33 concursos del Consejo de la Magistratura su desempeño en el Poder Judicial y una sanción de cesantía aplicada por la Corte Suprema, descartando a su vez un cargo vinculado al dictado de decisiones favorables en una causa penal por falta de prueba firme.",
+  "puntos_clave": [
+   "Se removió al juez federal Gastón Alberto Salmain por mal desempeño.",
+   "Se acreditó la omisión deliberada de antecedentes y cesantía en 33 declaraciones juradas para concursos.",
+   "Se desestimó un cargo por supuestas decisiones favorables en ejecución al fundarse en un auto de procesamiento en instrucción."
+  ],
+  "impacto_practico": "Constituye un precedente relevante sobre la responsabilidad ética y funcional de los magistrados en los procesos de concurso y la obligatoriedad de declarar sanciones y antecedentes de cese en el Estado.",
+  "normas_citadas": [
+   "art. 11 del Reglamento de Concursos"
+  ],
+  "etiquetas": [
+   "jurado de enjuiciamiento",
+   "remoción",
+   "magistrados",
+   "declaración jurada",
+   "cesantía"
+  ],
+  "cita_sugerida": "Jurado de Enjuiciamiento de Magistrados de la Nación, \"Doctor Gastón Alberto Salmain s/ pedido de enjuiciamiento\", expte. N° 41",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4041.pdf"
+  },
+  "fecha": "2026-12-02T22:09:39+00:00",
+  "ingresado": "2026-12-03T14:57:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -3475,14 +4562,23 @@
   "oficial": {},
   "fecha": "2026-12-01T17:34:23+00:00",
   "ingresado": "2026-12-01T17:34:23+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/03/fallos-rechazo-de-la-demanda-indemnizatoria-efectuado-por-el-consumidor-que-no-pudo-viajar-por-tener-prohibida-la-salida-del-pais-y-luego-no-acredito-haber-intentado-reprogramar-el-vuelo/",
+    "titulo": "Rechazo de la demanda indemnizatoria efectuado por el consumidor que no pudo viajar por tener prohibida la salida del país y luego no acreditó haber intentado reprogramar el vuelo",
+    "fecha": "2026-12-03T09:00:51+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-03T14:58:31+00:00"
  },
  {
   "id": "b695108ef70f",
@@ -4404,66 +5500,6 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "fc26b4cf09fd",
-  "url_hash": "fc26b4cf09fd67479e467c2ea33a2dd14440885110078c734177f796525fbd78",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-104997-reubicar-para-proteger-la-salud",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "SCBA ordenó la reubicación urgente de una niña y su familia para proteger su salud ante emisiones industriales",
-  "titulo_original": "Reubicar para proteger la salud",
-  "bajada": "La Suprema Corte bonaerense dispuso de manera urgente la relocalización temporaria de una niña de siete años y su familia a más de 2.500 metros de una planta industrial, luego de sufrir una crisis asmática crítica que requirió su internación en terapia intensiva.",
-  "tipo": "Fallo",
-  "materia": "Constitucional",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "Buenos Aires",
-  "tribunal": "Suprema Corte de Justicia de la Provincia de Buenos Aires",
-  "caratula": "M. A. N. y otros c/ Sika Argentina S.A.I. y C. s/ Materia a categorizar (274) (Medida autosatisfactiva)",
-  "identificador_legal": "C. 139.238",
-  "id_legal_norm": "C. 139238",
-  "holding": "El Máximo Tribunal provincial hizo lugar a una tutela anticipada urgente fundamentada en el principio precautorio y la tutela constitucional efectiva, al acreditarse un grave deterioro en la salud de una menor con discapacidad neurocognitiva expuesta a partículas de sílice cristalina y polvo de una planta industrial cercana, ordenando a la empresa demandada solventar los gastos de locación y mudanza a un radio no menor de 2.500 metros.",
-  "puntos_clave": [
-   "Se otorgó una medida cautelar urgente ante el peligro en la demora y el agravamiento de la salud de la menor, internada en terapia intensiva.",
-   "La Suprema Corte priorizó el interés superior del niño y el principio precautorio ambiental por encima de la falta de conclusión de la etapa pericial.",
-   "Se ordenó a la empresa demandada asumir los costos de locación y mudanza para reubicar al grupo familiar a una distancia no menor de 2.500 metros del establecimiento industrial."
-  ],
-  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores jurídicos sobre la procedencia de medidas cautelares urgentes y tutelas anticipadas en materia ambiental y de salud, cuando se acredita riesgo vital inminente a pesar de la pendencia de pruebas periciales complejas.",
-  "normas_citadas": [
-   "art. 15, Constitución de la Provincia de Buenos Aires",
-   "art. 1.710, Cód. Civ. y Com.",
-   "arts. 202 y 232, CPCC",
-   "art. 4, Ley 25.675"
-  ],
-  "etiquetas": [
-   "medida cautelar",
-   "derecho ambiental",
-   "principio precautorio",
-   "salud pública",
-   "interés superior del niño"
-  ],
-  "cita_sugerida": "SCBA, C. 139.238, \"M. A. N. y otros c/ Sika Argentina S.A.I. y C. s/ Materia a categorizar (274) (Medida autosatisfactiva)\", 2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {
-   "url_fallo": "https://www.diariojudicial.com/uploads/0000063351-original.pdf"
-  },
-  "fecha": "2026-12-01T13:46:08+00:00",
-  "ingresado": "2026-12-02T10:50:17+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": [
-    "norma descartada: art. 3, Convención sobre los Derechos del Niño"
-   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },

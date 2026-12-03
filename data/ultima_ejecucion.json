@@ -1,19 +1,19 @@
 {
- "inicio": "2026-12-02T22:40:34+00:00",
- "fin": "2026-12-02T22:52:38+00:00",
- "duracion_s": 724.4,
+ "inicio": "2026-12-03T14:47:29+00:00",
+ "fin": "2026-12-03T15:15:12+00:00",
+ "duracion_s": 1663.1,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 370,
- "ya_vistos": 328,
- "prefiltrados": 1,
+ "candidatos": 374,
+ "ya_vistos": 266,
+ "prefiltrados": 78,
  "antiguos": 0,
- "descartados_triage": 17,
- "curados": 24,
+ "descartados_triage": 5,
+ "curados": 23,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 20,
+ "publicados": 19,
  "fusionados": 4,
- "pendientes": 0,
+ "pendientes": 2,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
@@ -23,12 +23,12 @@
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "bora": {
-   "candidatos": 79,
-   "nuevos": 0,
+   "candidatos": 84,
+   "nuevos": 7,
    "ok": true
   },
   "saij": {
@@ -48,22 +48,22 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 2,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 8,
+   "nuevos": 0,
    "ok": true
   },
   "ijudicial": {
    "candidatos": 10,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "palabras_derecho": {
    "candidatos": 18,
-   "nuevos": 2,
+   "nuevos": 3,
    "ok": true
   },
   "pensamiento_penal": {
@@ -73,46 +73,48 @@
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 5,
    "ok": true
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
-   "candidatos": 10,
-   "nuevos": 2,
+   "candidatos": 9,
+   "nuevos": 5,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 9,
+   "nuevos": 7,
    "ok": true
   }
  },
- "errores": [],
+ "errores": [
+  "IA en https://www.palabrasdelderecho.com.ar/articulo/7136/Reformaron-el-Codigo-Procesal-Penal-bonaerense: Todos los modelos están saturados: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "IA en https://aldiaargentina.microjuris.com/2026/12/03/legislacion-honorable-congreso-de-la-nacion-se-amplia-el-temario-de-las-sesiones-extraordinarias/: Todos los modelos están saturados: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+ ],
  "nuevas": [
-  "fd22f4c35ccf",
-  "0912e8e0ada7",
-  "a685872ba477",
-  "cd33ca10c36c",
-  "4d23604ed49e",
-  "ba1826fe2ed5",
-  "0ec089fa6cf0",
-  "968ec495ebaa",
-  "05129c7ebed6",
-  "b42ed156f792",
-  "679451c805ed",
-  "c4c20caf6010",
-  "4fe66c34c870",
-  "f8feee9a573f",
-  "ead70b973953",
-  "8f99597f5f91",
-  "bedd7f4b64b6",
-  "cbe40446af06",
-  "993cb0329176",
-  "68b242967b34"
+  "cbbfac685b3e",
+  "108f849ed7cb",
+  "cc5f689e4155",
+  "7c3dc7fa61df",
+  "ff8692906556",
+  "748291bf8151",
+  "9d8b1a7f20d1",
+  "e5ab0a9ce1f3",
+  "8022cbd594bb",
+  "9bd87b506b36",
+  "89a0dac03ef7",
+  "41b42451adfd",
+  "8f3033e5fc80",
+  "01565ea85cd6",
+  "505e2874709e",
+  "d40b5c657450",
+  "fcdf49328e4f",
+  "1d421e11d5fa",
+  "562f40e2d553"
  ]
 }
