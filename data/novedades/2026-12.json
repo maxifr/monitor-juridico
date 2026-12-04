@@ -1,5 +1,577 @@
 [
  {
+  "id": "ef8b7c307c7f",
+  "url_hash": "ef8b7c307c7f0a88d0523845e2da2a3d39c1095bdb8e8471b606d29daac159de",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67152",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aplicación temporal del baremo del Decreto 549/25 y el artículo 7 del CCCN",
+  "titulo_original": "Riesgos del trabajo (Nacional / Laboral)",
+  "bajada": "Análisis sobre la aplicación temporal del Decreto 549/25 en materia de riesgos del trabajo frente a contingencias anteriores.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Decreto 549/25",
+  "id_legal_norm": "DECRETO 549/2025",
+  "holding": "Se debate la aplicación temporal del Decreto 549/25 y la presunta inconstitucionalidad de su artículo 3 en relación con contingencias anteriores a su entrada en vigencia, interpretando los efectos del artículo 7 del Código Civil y Comercial de la Nación.",
+  "puntos_clave": [
+   "Análisis de la literalidad del artículo 3 del Decreto 549/25.",
+   "Cuestionamiento constitucional frente a contingencias anteriores.",
+   "Aplicación del artículo 7 del Código Civil y Comercial sobre retroactividad."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos evaluar la validez temporal de la tabla de evaluación de incapacidades laborales ante siniestros ocurridos antes de la norma.",
+  "normas_citadas": [
+   "Decreto 549/25"
+  ],
+  "etiquetas": [
+   "riesgos del trabajo",
+   "baremo",
+   "aplicacion temporal",
+   "inconstitucionalidad"
+  ],
+  "cita_sugerida": "Jurisprudencia Nacional Laboral - Decreto 549/25",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T01:57:41+00:00",
+  "ingresado": "2026-12-04T02:12:04+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 7 CCCN"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b1aa7153dcb7",
+  "url_hash": "b1aa7153dcb75434e7fe93ff4c0633f89991b89364f4534bbae33d3b6ee94f4b",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67150",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Nulidad de acto jurídico bancario por préstamo no solicitado",
+  "titulo_original": "Nulidad de acto jurídico (Federal / Civil)",
+  "bajada": "Demanda contra entidad bancaria para lograr la nulidad de un préstamo acreditado indebidamente en la cuenta del actor y la restitución de fondos.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la nulidad de un acto jurídico consistente en la acreditación de un préstamo no consentido en la cuenta bancaria del actor, reclamando la restitución de las sumas sustraídas.",
+  "puntos_clave": [
+   "Demanda dirigida contra entidad bancaria",
+   "Objeto orientado a la declaración de nulidad del préstamo acreditado",
+   "Petición de restitución de las sumas de dinero sustraídas"
+  ],
+  "impacto_practico": "Permite analizar los remedios procesales y sustanciales frente a acreditaciones de préstamos no solicitados en cuentas bancarias por parte de entidades financieras.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "nulidad de acto jurídico",
+   "entidad bancaria",
+   "préstamo no solicitado",
+   "derecho civil"
+  ],
+  "cita_sugerida": "Jurisprudencia / Federal / Civil",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T01:57:41+00:00",
+  "ingresado": "2026-12-04T02:12:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "659831c2f0e4",
+  "url_hash": "659831c2f0e4c4bd0a4ea3ce1d70d801055fc095aedc5566a07d83a043d55c79",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67151",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio ejecutivo y contratos de fianza con firma digital y blockchain",
+  "titulo_original": "Juicio ejecutivo (Nacional / Comercial)",
+  "bajada": "Apelación de la actora respecto a un decreto vinculado con la preparación de la vía ejecutiva en contratos de fianza de sociedades de garantía recíproca.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal analiza la preparación de la vía ejecutiva en el marco de contratos de fianza instrumentados con tecnologías de firma electrónica, firma digital y blockchain aplicadas por sociedades de garantía recíproca.",
+  "puntos_clave": [
+   "Revisión de decreto en el marco de juicio ejecutivo.",
+   "Validez de contratos de fianza con nuevas tecnologías.",
+   "Análisis de firma digital y tecnología blockchain."
+  ],
+  "impacto_practico": "Permite a los litigantes evaluar los recaudos para la preparación de la vía ejecutiva en títulos respaldados por firma digital y tecnología blockchain.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "juicio ejecutivo",
+   "firma digital",
+   "blockchain",
+   "fianza"
+  ],
+  "cita_sugerida": "Cámara Nacional en lo Comercial, Juicio ejecutivo, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T01:57:41+00:00",
+  "ingresado": "2026-12-04T02:11:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "43726a8d7d19",
+  "url_hash": "43726a8d7d195ace787ca5661200192f1d4ff6709edea2534c24ddd77f5364a8",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67154",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazo de apelación sobre beneficio de litigar sin gastos",
+  "titulo_original": "Beneficio de litigar sin gastos (Federal / Procesal)",
+  "bajada": "La Cámara confirmó el rechazo del beneficio de litigar sin gastos solicitado por el actor en un juicio por daños y perjuicios.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma la resolución de primera instancia que denegó el beneficio de litigar sin gastos al actor en el marco de un proceso de daños y perjuicios, al rechazar la apelación interpuesta.",
+  "puntos_clave": [
+   "Apelación rechazada contra la denegatoria del beneficio de litigar sin gastos.",
+   "Decisión dictada en el marco de un proceso de daños y perjuicios.",
+   "Se mantiene firme la resolución de primera instancia."
+  ],
+  "impacto_practico": "Permite a los litigantes advertir el criterio restrictivo en la concesión del beneficio de litigar sin gastos en sede federal cuando no se acreditan los extremos legales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "beneficio de litigar sin gastos",
+   "daños y perjuicios",
+   "procesal"
+  ],
+  "cita_sugerida": "Jurisprudencia / Federal / Procesal, Beneficio de litigar sin gastos",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T01:57:41+00:00",
+  "ingresado": "2026-12-04T02:11:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0691da83a5d2",
+  "url_hash": "0691da83a5d253e87f13bec157b316e19e7cc1a9923b2c14a35e657a4f92db06",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16843",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La pena de multa en los delitos de narcotráfico y la inflación",
+  "titulo_original": "La pena de multa en los delitos de narcotráfico: cuantía, inflación y momento de determinación.",
+  "bajada": "Análisis sobre el impacto de la inflación y las unidades fijas en las multas por narcotráfico y su afectación constitucional.",
+  "tipo": "Doctrina",
+  "materia": "Penal",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se examinan las dificultades del sistema de unidades fijas de la ley 27.302 en delitos de narcotráfico, señalando que genera montos desproporcionados que vulneran los principios de legalidad, proporcionalidad e igualdad, y se propone adoptar el sistema de días-multa.",
+  "puntos_clave": [
+   "Análisis de la problemática de la pena de multa en delitos de narcotráfico.",
+   "Crítica al sistema de unidades fijas por generar montos desproporcionados debido a la inflación.",
+   "Propuesta de incorporación del sistema de días-multa vinculado al salario mínimo."
+  ],
+  "impacto_practico": "Brinda elementos críticos y propuestas interpretativas para litigantes y magistrados frente a la desproporción de las multas fijadas por la ley en contextos inflacionarios.",
+  "normas_citadas": [
+   "Ley 27.302"
+  ],
+  "etiquetas": [
+   "multa",
+   "narcotráfico",
+   "inflación",
+   "proporcionalidad",
+   "unidades fijas"
+  ],
+  "cita_sugerida": "Doctrina: La pena de multa en los delitos de narcotráfico: cuantía, inflación y momento de determinación, elDial.com, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T01:57:41+00:00",
+  "ingresado": "2026-12-04T02:13:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "be3a504ce28b",
+  "url_hash": "be3a504ce28b3ed502c49b767d9c524846fc0e01137f07933b485485fac6515b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/03/abrieron-una-investigacion-al-arbitro-de-la-afa-federico-beligoy-por-supuesto-lavado-de-activos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Imputaron a Federico Beligoy por supuesto lavado de activos y levantaron su secreto bancario y fiscal",
+  "titulo_original": "Imputaron al árbitro de la AFA Federico Beligoy por supuesto lavado de activos y levantaron el secreto bancario y fiscal",
+  "bajada": "El fiscal federal Ramiro González imputó al director nacional de Arbitraje de la AFA por presunto enriquecimiento patrimonial injustificado y lavado de dinero. El juez Daniel Rafecas ordenó el levantamiento del secreto fiscal, bancario y bursátil.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Criminal y Correccional Federal N° 3",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juez federal Daniel Rafecas ordenó el levantamiento del secreto bancario, fiscal y bursátil de Federico Beligoy y de su entorno tras un requerimiento de instrucción impulsado por el fiscal Ramiro González, quien investiga un presunto lavado de activos vinculado al desvío de fondos de la AFA y a un incremento patrimonial presuntamente injustificado.",
+  "puntos_clave": [
+   "El fiscal federal Ramiro González imputó a Federico Beligoy y solicitó 19 medidas de prueba.",
+   "El juez Daniel Rafecas ordenó el levantamiento del secreto bancario, fiscal y bursátil del imputado, su esposa y sociedades vinculadas.",
+   "La causa tramita en conexidad con otra investigación sobre supuestos testaferros de dirigentes de la AFA."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y litigantes seguir el desarrollo de una investigación penal compleja por presunto lavado de activos y posible desvío de fondos en el ámbito del fútbol profesional.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de activos",
+   "secreto bancario",
+   "afa",
+   "enriquecimiento patrimonial"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Criminal y Correccional Federal N° 3, investigación por presunto lavado de activos contra Federico Beligoy, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T20:50:51+00:00",
+  "ingresado": "2026-12-04T02:14:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6a4c385b83f1",
+  "url_hash": "6a4c385b83f14a60c6e8b6e135b01bef3f54d258debb76bd355fc44f19f7c972",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/03/ruta-del-dinero-k-la-corte-rechazo-un-planteo-de-la-uif-por-el-destino-de-los-bienes-decomisados-a-los-baez/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Ruta del dinero K: la Corte rechazó un planteo de la UIF por el destino de los bienes decomisados",
+  "titulo_original": "Ruta del dinero K: la Corte rechazó un planteo de la UIF por el destino de los bienes decomisados a los Báez",
+  "bajada": "La Corte Suprema desestimó recursos de la UIF y de Martín Báez mediante el artículo 280, dejando firme la ejecución patrimonial y el decomiso de bienes en la causa de lavado de activos.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Corte Suprema desestimó las impugnaciones interpuestas por la Unidad de Información Financiera y por la defensa de Martín Báez aplicando el artículo 280 del Código Procesal Civil y Comercial de la Nación, con lo cual quedó firme la resolución que ordena avanzar sobre el decomiso de bienes y la repatriación de fondos en el marco de la ejecución de condenas por lavado de activos.",
+  "puntos_clave": [
+   "La Corte Suprema rechazó mediante el artículo 280 los recursos de la UIF y de Martín Báez.",
+   "La controversia giraba en torno a si los bienes decomisados debían integrar los recursos de la Corte (Ley 23.853) o el financiamiento de la UIF (Ley 25.246).",
+   "Se mantiene firme la ejecución patrimonial que incluye la repatriación de fondos en el exterior y el decomiso de más de 61 millones de dólares."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales avanzar definitivamente en la ejecución patrimonial y el destino de los bienes decomisados en grandes causas de corrupción y lavado de activos.",
+  "normas_citadas": [
+   "art. 280 CPCCN",
+   "Ley 23.853",
+   "art. 3 Ley 23.853",
+   "Ley 25.246",
+   "art. 27 Ley 25.246"
+  ],
+  "etiquetas": [
+   "decomiso",
+   "lavado de dinero",
+   "uif",
+   "corte suprema"
+  ],
+  "cita_sugerida": "CSJN, Ruta del dinero K, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T19:45:16+00:00",
+  "ingresado": "2026-12-04T02:15:19+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0b672502b239",
+  "url_hash": "0b672502b239cf5602fbb0753b856d67cc18d095245a1c48e21780d004dbc3ee",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/santiago-del-estero-condenaron-a-siete-anos-de-prision-a-un-comandante-de-gendarmeria-por-transportar-mas-de-cinco-kilos-de-cocaina-en-una-mochila/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Santiago del Estero: condenan a comandante de Gendarmería por transporte de estupefacientes",
+  "titulo_original": "Santiago del Estero: condenaron a siete años de prisión a un comandante de Gendarmería por transportar más de cinco kilos de cocaína en una mochila",
+  "bajada": "El Tribunal Oral Federal de Santiago del Estero condenó a siete años de prisión a un médico con rango de comandante de Gendarmería por transportar más de cinco kilos de cocaína.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal de Santiago del Estero",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal condenó a un funcionario de Gendarmería Nacional a siete años de prisión e inhabilitación perpetua por el delito de transporte de estupefacientes agravado por su condición de funcionario público, tras hallarle más de cinco kilos de cocaína en su vehículo.",
+  "puntos_clave": [
+   "Condena a siete años de prisión para un comandante de Gendarmería Nacional.",
+   "El delito acreditado fue transporte de estupefacientes agravado por la condición de funcionario público.",
+   "Se impuso además la pena de inhabilitación perpetua para ejercer cargos públicos."
+  ],
+  "impacto_practico": "Ilustra el criterio punitivo y los agravantes aplicados en casos de narcotráfico cometidos por funcionarios de fuerzas de seguridad federales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "transporte de estupefacientes",
+   "gendarmería nacional",
+   "funcionario público",
+   "narcocriminalidad"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal de Santiago del Estero, condena a comandante de Gendarmería, diciembre de 2025.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T19:26:20+00:00",
+  "ingresado": "2026-12-04T02:03:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9827f9a630ed",
+  "url_hash": "9827f9a630ed1acb66b82fd49d19bc078a2f5f8baa5423808f12a96a44a9a0d6",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105030-corte-a-las-sad",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Corte Suprema mantiene suspendidas las SAD en el fútbol argentino",
+  "titulo_original": "Corte a las SAD",
+  "bajada": "La Corte Suprema rechazó un recurso de queja del Estado Nacional y ratificó la vigencia de las medidas cautelares que frenan la aplicación de las SAD.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "ASOCIACION DE FUTBOL ARGENTINO c/ ESTADO NACIONAL s/INC APELACION",
+  "identificador_legal": "FSM 22121/2024/1/1/RH1",
+  "id_legal_norm": "FSM 22121/2024",
+  "holding": "La Corte Suprema desestimó la queja interpuesta por el Estado Nacional contra las medidas cautelares que suspenden los artículos 335 y 345 del DNU 70/2023, al considerar que el recurso extraordinario no se dirigía contra una sentencia definitiva o equiparable a tal conforme el art. 14 de la ley 48.",
+  "puntos_clave": [
+   "La Corte Suprema desestimó el recurso de queja presentado por el Estado Nacional por no tratarse de una sentencia definitiva.",
+   "Continúan vigentes las medidas cautelares que frenan la aplicación de los artículos 335 y 345 del DNU 70/2023 sobre sociedades anónimas deportivas.",
+   "El pronunciamiento se limita a cuestiones procesales sin resolver el fondo sobre la constitucionalidad de la normativa."
+  ],
+  "impacto_practico": "Permite a las entidades deportivas mantener suspendida la obligación de adecuar sus estatutos al régimen de sociedades anónimas deportivas hasta que exista sentencia definitiva sobre el fondo.",
+  "normas_citadas": [
+   "art. 14 de la ley 48",
+   "art. 286 del Código Procesal Civil y Comercial de la Nación",
+   "acordada 47/91"
+  ],
+  "etiquetas": [
+   "sociedades anónimas deportivas",
+   "corte suprema",
+   "medida cautelar",
+   "dnu 70/2023",
+   "asociación del fútbol argentino"
+  ],
+  "cita_sugerida": "CSJN, FSM 22121/2024/1/1/RH1, 'ASOCIACION DE FUTBOL ARGENTINO c/ ESTADO NACIONAL s/INC APELACION', 3 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063385-original.pdf"
+  },
+  "fecha": "2026-12-03T17:49:06+00:00",
+  "ingresado": "2026-12-04T02:07:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1eb2ac5e34c4",
+  "url_hash": "1eb2ac5e34c4a04fe9c232f6b0f3cb688bd6cb03aa7c5c1b8fc911b413bbead0",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105027-la-ue-firme-contra-las-deepfakes",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Unión Europea prohíbe las deepfakes sexualizadas y exige informes a grandes tecnológicas",
+  "titulo_original": "La UE firme contra las deepfakes",
+  "bajada": "Entró en vigor la prohibición de sistemas de inteligencia artificial que generan deepfakes sexualizados en la Unión Europea, impulsando controles a plataformas bajo la Ley de Servicios Digitales.",
+  "tipo": "Noticia",
+  "materia": "Derechos Humanos",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Comisión Europea",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Comisión Europea exigió información a Apple, Google y Meta en virtud de la Ley de Servicios Digitales para verificar las medidas de mitigación contra aplicaciones de desnudificación y deepfakes sexualizados tras la entrada en vigor de su prohibición.",
+  "puntos_clave": [
+   "Entró en vigor la prohibición de la Unión Europea sobre sistemas de IA que generan deepfakes sexualizados.",
+   "La Comisión Europea requirió información a Apple, Google y Meta sobre sus medidas de mitigación.",
+   "Las solicitudes se fundamentan en la Ley de Servicios Digitales (DSA) para evitar la difusión de contenido íntimo no consentido."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y reguladores analizar el alcance de la Ley de Servicios Digitales europea en materia de responsabilidad de plataformas y mitigación de riesgos por inteligencia artificial generativa.",
+  "normas_citadas": [
+   "Ley de Servicios Digitales"
+  ],
+  "etiquetas": [
+   "inteligencia artificial",
+   "deepfakes",
+   "union europea",
+   "regulacion digital"
+  ],
+  "cita_sugerida": "Comisión Europea, Ley de Servicios Digitales, prohibición de deepfakes sexualizados.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T16:59:22+00:00",
+  "ingresado": "2026-12-04T02:08:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "35b98e38ddb3",
+  "url_hash": "35b98e38ddb3ea5a1382bd6cf0530b95c9dbdcea578d3b3748f37d8a03f849ba",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/03/la-justicia-avanza-sobre-la-cadena-de-mando-por-el-caso-pablo-grillo-citaron-a-un-nuevo-gendarme-imputado/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Avanzan sobre la cadena de mando en Gendarmería por el caso del fotógrafo Pablo Grillo",
+  "titulo_original": "La Justicia avanza sobre la cadena de mando por el caso Pablo Grillo: citaron a un nuevo gendarme imputado",
+  "bajada": "La jueza federal María Romilda Servini citó a indagatoria a un nuevo gendarme en el marco de la investigación por las lesiones sufridas por el fotógrafo Pablo Grillo durante una protesta.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal N° 1",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La jueza federal María Romilda Servini amplió la investigación sobre la cadena de mando de la Gendarmería Nacional en la causa por el disparo de un cartucho de gas lacrimógeno que hirió al fotógrafo Pablo Grillo, convocando a indagatoria a jefes del área y al alférez superior a cargo del operativo, mientras la causa contra el autor material fue elevada a juicio oral.",
+  "puntos_clave": [
+   "La jueza federal María Romilda Servini investiga la responsabilidad de los mandos medios y superiores de la Gendarmería Nacional.",
+   "El alférez Gonzalo Gabriel Goulart fue citado a prestar declaración indagatoria para el 16 de diciembre en Comodoro Py.",
+   "La causa principal contra el autor material del disparo, el cabo primero Héctor Jesús Guerrero, ya fue elevada a juicio oral ante el TOF N° 6."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y querellantes analizar los criterios de imputación penal sobre la cadena de mando y la responsabilidad de los superiores jerárquicos en operativos de seguridad y uso de la fuerza.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "cadena de mando",
+   "gendarmería nacional",
+   "lesiones gravísimas",
+   "protesta social",
+   "juzgado federal n 1"
+  ],
+  "cita_sugerida": "Juzgado Federal N° 1, investigación sobre cadena de mando en Gendarmería Nacional - Caso Pablo Grillo, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T16:28:11+00:00",
+  "ingresado": "2026-12-04T02:16:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "fc26b4cf09fd",
   "url_hash": "fc26b4cf09fd67479e467c2ea33a2dd14440885110078c734177f796525fbd78",
   "fuente": "palabras_derecho",
@@ -59,6 +631,182 @@
   "actualizado": "2026-12-03T14:53:39+00:00"
  },
  {
+  "id": "f997ca36c6b9",
+  "url_hash": "f997ca36c6b9aae58a1e5ca2b48dfc0de13909d232572ad7bfaee969bafed3c9",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=836157",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: dejar sin efecto tasa de interés que arroja resultado desproporcionado",
+  "titulo_original": "Tasa de interés que arroja un resultado desproporcionado",
+  "bajada": "La Corte Suprema revocó la sentencia de cámara en lo relativo a los intereses por considerar que la tasa pasiva aplicada junto al CER generaba un resultado irrazonable.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "SEGBA S.A EN LIQUIDACION Y OTRO c/ FARADAY SA Y OTROS s/CONTRATO ADMINISTRATIVO",
+  "identificador_legal": "CAF 019591/1996/CS001",
+  "id_legal_norm": "CAF 19591/1996",
+  "holding": "La Corte Suprema dejó sin efecto la sentencia apelada respecto a la tasa de interés fijada por la cámara, por cuanto su aplicación conjunta con el CER derivaba en un resultado desproporcionado y apartado de la realidad económica, equivaliendo a un interés anual del 35% y triplicando la deuda original.",
+  "puntos_clave": [
+   "La CSJN admitió la revisión de la tasa de interés fijada por los jueces de la causa por resultar irrazonable.",
+   "Se advirtió que la combinación de la tasa pasiva del BCRA con el CER arrojaba un resultado desproporcionado.",
+   "El Tribunal destacó que la liquidación se traducía en la imposición de un interés anual del 35%."
+  ],
+  "impacto_practico": "Permite a los litigantes cuestionar aquellas liquidaciones o tasas de interés que, combinadas con mecanismos de ajuste como el CER, conduzcan a montos desproporcionados o desconectados de la realidad económica.",
+  "normas_citadas": [
+   "artículo 8° del decreto 214/2002",
+   "artículo 2° del decreto 214/2002"
+  ],
+  "etiquetas": [
+   "tasa de interés",
+   "cer",
+   "irrazonabilidad",
+   "contrato administrativo"
+  ],
+  "cita_sugerida": "CSJN, CAF 019591/1996/CS001, SEGBA S.A EN LIQUIDACION Y OTRO c/ FARADAY SA Y OTROS s/CONTRATO ADMINISTRATIVO",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la aplicación de la tasa pasiva promedio publicada por el Banco Central de la República Argentina",
+   "se traducía en la imposición sobre esta última de un interés anual del 35%"
+  ],
+  "extracto_oficial": "La cámara hizo lugar a la demanda interpuesta por la actora y condenó a las demandadas y a la citada en garantía por incumplimiento contractual en forma solidaria. Confirmó que los montos debían pesificarse a la relación de un peso por cada dólar estadounidense de acuerdo con el artículo 8° del decreto 214/2002 y ajustarse por el coeficiente de estabilización de referencia previsto en el artículo 2° y dispuso que, a la suma resultante, debía adicionarse intereses a la tasa pasiva promedio mensual publicada por el Banco Central de la República Argentina hasta el efectivo pago. La Corte dejó sin",
+  "oficial": {
+   "materia_oficial": "ADMINISTRATIVO - CIVIL",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8361571"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:01:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f793bdbe3153",
+  "url_hash": "f793bdbe315306a467e61da100d44fe8d9132919cd6c4fd232e4cf092f16ea26",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=834706",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Expulsión de un migrante: indebida sustitución de atribuciones",
+  "titulo_original": "Expulsión de un migrante: indebida sustitución de atribuciones",
+  "bajada": "La Corte Suprema revocó la sentencia que confirmó la expulsión de un ciudadano extranjero al considerar que se creó una causal de cancelación de residencia no prevista por el legislador.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Recurso Queja Nº 2 - YAMPA ESPINOZA, CARLOS ALBERTO c/ EN-M INTERIOR OP Y V-DNM s/RECURSO DIRECTO DNM",
+  "identificador_legal": "CAF 000155/2019/2/RH001",
+  "id_legal_norm": "CAF 155/2019",
+  "holding": "El Tribunal estableció que la Dirección Nacional de Migraciones y los jueces no pueden crear causales de expulsión o cancelación de residencia no contempladas expresamente en la Ley 25.871, incurriendo en una indebida sustitución de atribuciones legislativas cuando aplican criterios ajenos al texto legal.",
+  "puntos_clave": [
+   "La ley 25.871 exige una condena por delito doloso que supere los cinco años de prisión para configurar la causal de cancelación de residencia analizada.",
+   "Los tribunales inferiores no pueden apartarse del texto legal ni crear causales de expulsión basándose en la gravedad del delito si este no alcanza el umbral previsto por el Congreso.",
+   "Los tratados internacionales de protección a la mujer no establecen causales específicas de expulsión migratoria ni habilitan a los jueces a suplir la voluntad del legislador en la materia."
+  ],
+  "impacto_practico": "Constituye un precedente fundamental para los litigantes y defensores en materia migratoria, limitando el margen de discrecionalidad de la administración y de los tribunales en la aplicación de expulsiones basadas en tipos penales que no cumplen con los requisitos legales objetivos.",
+  "normas_citadas": [
+   "ley 25.871"
+  ],
+  "etiquetas": [
+   "expulsión",
+   "derecho migratorio",
+   "ley 25.871",
+   "cancelación de residencia",
+   "corte suprema"
+  ],
+  "cita_sugerida": "CSJN, Recurso Queja Nº 2 - YAMPA ESPINOZA, CARLOS ALBERTO c/ EN-M INTERIOR OP Y V-DNM s/RECURSO DIRECTO DNM, CAF 000155/2019/2/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "al crear una causal de expulsión no prevista normativamente",
+   "la Dirección tenía la obligación de cancelar la residencia",
+   "la ley 25.871 sobre Política Migratoria Argentina"
+  ],
+  "extracto_oficial": "La Dirección Nacional de Migraciones (DNM) declaró irregular la permanencia del actor en el país y ordenó su expulsión al estimar que su situación encuadraba en lo dispuesto en el artículo 62, inciso b, de la ley 25.871 -redacción original- pues había sido condenado a la pena de cinco años de prisión por el delito de abuso sexual con acceso carnal en grado de tentativa. La cámara confirmó el rechazo del recurso judicial interpuesto por el actor lo que originó la presentación de un recurso extraordinario. La Corte dejó sin efecto esta sentencia. Señaló que el texto de la norma era claro y que l",
+  "oficial": {
+   "materia_oficial": "ADMINISTRATIVO",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8347061"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:02:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "aacf5c4135e6",
+  "url_hash": "aacf5c4135e647114eb5a9046eede2644d98e1d2b476364f78a29b8306199e28",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7141/Sobreseyeron-a-Lilia-Lemoine-en-una-causa-por-maltrato-a-Ian-Moche-y-la-querella-apelo",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sobreseyeron a Lilia Lemoine en causa por maltrato y la querella apeló",
+  "titulo_original": "Sobreseyeron a Lilia Lemoine en una causa por maltrato a Ian Moche y la querella apeló",
+  "bajada": "La Justicia porteña sobreseyó a la diputada Lilia Lemoine en una causa por presunto maltrato contravencional, al considerar atípicas sus expresiones, decisión que fue recurrida por la querella y la Asesoría Tutelar.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado de Primera Instancia en lo Penal, Contravencional y de Faltas N.º 1 de la Ciudad Autónoma de Buenos Aires",
+  "caratula": "Bulokalo Lemoine, Lilia Adela sobre 3 - Organización / Propaganda Discriminatoria - LN 23.592 (Penalización de Actos Discriminatorios) y otros",
+  "identificador_legal": "IPP 25858/2026-0",
+  "id_legal_norm": "IPP 25858/2026",
+  "holding": "El magistrado resolvió el sobreseimiento por atipicidad de los hechos al estimar que, bajo una interpretación restrictiva del principio de legalidad, las expresiones vertidas conservaban un vínculo con una crítica a la conducta de la madre y no configuraban la contravención de maltrato, rechazando a su vez la inmunidad parlamentaria invocada por la defensa por falta de acreditación concreta de su vínculo con el mandato.",
+  "puntos_clave": [
+   "Se dictó el sobreseimiento por atipicidad de la conducta bajo el principio de legalidad.",
+   "El juez rechazó la inmunidad parlamentaria por no advertir nexo suficiente con el ejercicio del mandato.",
+   "La querella y la Asesoría Tutelar apelaron el fallo y cuestionaron además la transparencia del sorteo de sala."
+  ],
+  "impacto_practico": "Permite a los litigantes analizar los límites de la tipicidad contravencional frente a expresiones públicas y los recaudos sobre la inmunidad de opinión de los legisladores fuera del recinto.",
+  "normas_citadas": [
+   "art. 68 CN",
+   "arts. 55 y 56 inc. 3° Código Contravencional porteño",
+   "Ley 23.592"
+  ],
+  "etiquetas": [
+   "maltrato",
+   "inmunidad parlamentaria",
+   "contravenciones",
+   "principio de legalidad"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Penal, Contravencional y de Faltas N.º 1 de la CABA, IPP 25858/2026-0, \"Bulokalo Lemoine, Lilia Adela sobre 3 - Organización / Propaganda Discriminatoria\"",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:04:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9d8b1a7f20d1",
   "url_hash": "9d8b1a7f20d1ba8333efeabf9f33a6378cbd701394d4fc82bc2f68c17706ed69",
   "fuente": "palabras_derecho",
@@ -102,6 +850,389 @@
   "oficial": {},
   "fecha": "2026-12-03T15:00:00+00:00",
   "ingresado": "2026-12-03T14:52:58+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/03/la-justicia-ordeno-al-gobierno-adoptar-medidas-para-completar-obras-en-las-rutas-nacionales-3-y-5/",
+    "titulo": "La Justicia ordenó al Gobierno adoptar medidas para completar obras en las rutas nacionales 3 y 5",
+    "fecha": "2026-12-03T22:01:19+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:14:13+00:00"
+ },
+ {
+  "id": "9963525ffe46",
+  "url_hash": "9963525ffe463790b173f9c39d0c4f6f003e41bbcb92137f2280316432df71f6",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=837022",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Alcance de la doctrina Campillay ante la participación de oyentes anónimos en radio",
+  "titulo_original": "Libertad de expresión: doctrina \"Campillay\" y fuente anónima",
+  "bajada": "La Corte Suprema revocó la condena a periodistas por dichos de oyentes anónimos, al considerar que se cumplió con el estándar de fuente identificable.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "INSFRAN, GILDO c/ HERNANDEZ, GABRIEL Y OTROS s/DAÑOS Y PERJUICIOS - JUICIO ORDINARIO",
+  "identificador_legal": "CSJ 001740/2019/RH001",
+  "id_legal_norm": "CSJ 1740/2019",
+  "holding": "La Corte Suprema resolvió que no corresponde atribuir responsabilidad civil a los conductores de un programa radial por las expresiones vertidas por terceros anónimos, toda vez que no asumieron dichos dichos como propios ni los ratificaron. Asimismo, estableció que la fuente anónima cumple con el requisito de fuente identificable exigido por la doctrina Campillay para eximir de responsabilidad, resultando improcedente exigir una censura previa o control sistemático incompatible con la libertad de expresión.",
+  "puntos_clave": [
+   "Los periodistas no incurren en responsabilidad civil si se limitan a permitir la participación de terceros sin adherir a sus dichos.",
+   "La mención o canalización de expresiones de oyentes anónimos satisface el estándar de fuente identificable de la doctrina Campillay.",
+   "Exigir la desarticulación o censura sistemática de opiniones de terceros vulnera la dinámica de los programas abiertos y la libertad de expresión."
+  ],
+  "impacto_practico": "Brinda mayor previsibilidad a conductores y medios de comunicación radiales y televisivos frente a reclamos por daños y perjuicios derivados de declaraciones de terceros o llamadas de oyentes en vivo.",
+  "normas_citadas": [
+   "Fallos: 308:789"
+  ],
+  "etiquetas": [
+   "libertad de expresión",
+   "doctrina campillay",
+   "responsabilidad civil",
+   "periodistas"
+  ],
+  "cita_sugerida": "CSJN, Insfrán, Gildo c/ Hernández, Gabriel y otros s/ daños y perjuicios, CSJ 001740/2019/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la fuente anónima cumple con el requisito de “fuente identificable”",
+   "carecía de todo sustento legal exigir que los conductores de un programa radial desacrediten",
+   "se limitaron a permitir la participación telefónica de terceros"
+  ],
+  "extracto_oficial": "Un gobernador provincial promovió demanda de daños y perjuicios contra los conductores de un programa radial a quienes consideró responsables de la violación de sus derechos al honor, a la intimidad, a la imagen y a la memoria de su hijo fallecido a raíz de que oyentes anónimos lo señalaron como autor de dicha muerte. La cámara admitió esta demanda y el superior tribunal provincial rechazó los recursos interpuestos contra ella, lo que originó la interposición de recursos extraordinarios. La Corte revocó esta sentencia y rechazó la demanda. Consideró que los periodistas no asumieron los dichos ",
+  "oficial": {
+   "materia_oficial": "CIVIL",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8370221"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T01:58:35+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105031-ni-censores-ni-arbitros-de-la-verdad",
+    "titulo": "Ni censores ni árbitros de la verdad",
+    "fecha": "2026-12-03T18:28:19+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:07:29+00:00"
+ },
+ {
+  "id": "862771f541e6",
+  "url_hash": "862771f541e6fff64ac6c650c98d6ad3f64f77dc831df370e06aeaa3ee7bc07b",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=836286",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Migraciones: alcance del control judicial obligatorio en órdenes de expulsión no impugnadas",
+  "titulo_original": "Migraciones: control judicial de la orden de expulsión",
+  "bajada": "La Corte Suprema dispuso que el control judicial de la orden de expulsión previsto en la ley 25.871 solo corresponde si el migrante expresa su voluntad de impugnar el acto.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "DIRECCION NACIONAL DE MIGRACIONES c/ SOLANO VARGAS , BRALLAN ANDRES s/ORDEN DE RETENCION – MIGRACIONES",
+  "identificador_legal": "FMP 000564/2021/CS001",
+  "id_legal_norm": "FMP 564/2021",
+  "holding": "El Tribunal estableció por mayoría que la intervención judicial dispuesta en el artículo 61 de la ley 25.871 procede únicamente cuando el extranjero manifiesta su voluntad de promover una acción judicial de nulidad contra la expulsión. Exigir un control judicial de oficio cuando el acto no fue impugnado pese a estar debidamente notificado vulnera el sistema de plazos perentorios de la ley y genera un dispendio jurisdiccional injustificado.",
+  "puntos_clave": [
+   "La intervención judicial del art. 61 de la ley 25.871 requiere la previa expresión de voluntad del migrante de cuestionar el acto.",
+   "No corresponde exigir un control judicial oficioso de la expulsión si esta no fue impugnada dentro de los plazos legales.",
+   "Una exégesis literal contraria colocaría al inactivo en mejor posición que al tardío y provocaría un dispendio jurisdiccional."
+  ],
+  "impacto_practico": "Brinda certeza a la Dirección Nacional de Migraciones sobre la ejecutoriedad de las medidas de retención y expulsión cuando los ciudadanos extranjeros debidamente notificados no articulan impugnaciones judiciales en tiempo oportuno.",
+  "normas_citadas": [
+   "ley 25.871",
+   "artículo 61"
+  ],
+  "etiquetas": [
+   "migraciones",
+   "expulsión",
+   "control judicial",
+   "retención",
+   "ley 25.871"
+  ],
+  "cita_sugerida": "CSJN, DIRECCION NACIONAL DE MIGRACIONES c/ SOLANO VARGAS , BRALLAN ANDRES s/ORDEN DE RETENCION – MIGRACIONES, FMP 000564/2021/CS001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la intervención judicial a la que se hace referencia en su artículo 61 corresponde solo en el supuesto",
+   "no fue impugnada por el migrante -pese a estar debidamente notificado-, implicaría vaciar de contenido"
+  ],
+  "extracto_oficial": "La Dirección Nacional de Migraciones (DNM) promovió actuaciones con el objeto de solicitar la “retención” de un ciudadano extranjero porque se había ordenado su expulsión del territorio nacional y él no impugnó esa decisión, pese a estar notificado. La cámara revocó la resolución por la cual se había hecho lugar a la retención por considerar que la orden de expulsión no había sido controlada judicialmente y la DNM interpuso contra esta decisión un recurso extraordinario. La Corte, por mayoría, revocó esta decisión. Señaló que según una inteligencia integral y armónica de la totalidad de las pr",
+  "oficial": {
+   "materia_oficial": "ADMINISTRATIVO",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8362861"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:00:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7f89daabf13e",
+  "url_hash": "7f89daabf13e6f59f9527d53b8d4cca50cd3ffed31af5b366b0782bdbefe77b9",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=834672",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: revocan fallo que extendió condena a aseguradora sin póliza vigente",
+  "titulo_original": "Contrato de seguro - Inexistencia de póliza al momento del accidente",
+  "bajada": "La Corte Suprema dejó sin efecto la sentencia que había extendido la condena a la aseguradora mediante argumentos dogmáticos y sin fundamento suficiente frente a la anulación previa de la póliza.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Recurso Queja Nº 1 - CHAVEZ AYALA ANASTACIO c/ MOLINAS CLAUDIO RAMON Y OTRO s/DAÑOS Y PERJUICIOS(ACC.TRAN. C/LES. O MUERTE)",
+  "identificador_legal": "CIV 033231/2012/1/RH001",
+  "id_legal_norm": "CIV 33231/2012",
+  "holding": "La Corte Suprema resolvió dejar sin efecto el pronunciamiento de cámara que había hecho extensiva la condena a la aseguradora, por considerar que se sustentaba en argumentos dogmáticos al desconocer la anulación de la póliza previa al hecho dañoso, descartar arbitrariamente el dictamen pericial contable y omitir la ponderación de elementos dirimentes como el reconocimiento expreso del asegurado acerca de la inexistencia de cobertura al momento del siniestro.",
+  "puntos_clave": [
+   "La CSJN invalidó una sentencia por basarse en argumentos dogmáticos para sostener la vigencia de un seguro.",
+   "Se valoró el dictamen pericial contable y la anulación de la póliza previa al accidente.",
+   "El reconocimiento del asegurado sobre la falta de póliza excluye la responsabilidad de la aseguradora."
+  ],
+  "impacto_practico": "Permite a las aseguradoras y letrados oponer con éxito la inexistencia de cobertura cuando se acredita la anulación de la póliza con anterioridad al siniestro y media reconocimiento expreso del asegurado.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "seguro",
+   "accidente de tránsito",
+   "póliza",
+   "responsabilidad civil"
+  ],
+  "cita_sugerida": "CSJN, Recurso Queja Nº 1 - CHAVEZ AYALA ANASTACIO c/ MOLINAS CLAUDIO RAMON Y OTRO s/DAÑOS Y PERJUICIOS(ACC.TRAN. C/LES. O MUERTE), CIV 033231/2012/1/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "La Corte dejó sin efecto este pronunciamiento al considerar que se sustentaba en argumentos dogmáticos.",
+   "descartando el dictamen pericial contable emitido por la profesional interviniente, sin fundamento idóneo y suficiente."
+  ],
+  "extracto_oficial": "La cámara revocó la admisión de la excepción de falta de legitimación pasiva opuesta por la citada en garantía y le hizo extensiva la condena por los daños y perjuicios producidos en un accidente vial. Expresó que atendiendo a las circunstancias fácticas particulares del caso no resultaría extraño que medie un concierto fraudulento entre el asegurado y el asegurador para que, finalmente, nadie pague las consecuencias y que no se había acreditado el pedido expreso del asegurado a fin de anular la póliza. La Corte dejó sin efecto este pronunciamiento al considerar que se sustentaba en argumentos",
+  "oficial": {
+   "materia_oficial": "CIVIL",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8346721"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:03:01+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7e55549cacd2",
+  "url_hash": "7e55549cacd250bfdc4da6eb5ac4c6172bcfc6fd0eb971230c6d79e18cbfc1dd",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7139/Del-modelo-social-a-la-tutela-judicial-efectiva.-Desafios-de-la-discapacidad-en-el-horizonte-2027-",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Del modelo social a la tutela judicial efectiva en discapacidad",
+  "titulo_original": "Del modelo social a la tutela judicial efectiva. Desafíos de la discapacidad en el horizonte 2027",
+  "bajada": "Un recorrido por los desafíos jurisprudenciales de la discapacidad en el horizonte 2027 y tres fallos emblemáticos del año 2026.",
+  "tipo": "Doctrina",
+  "materia": "Derechos Humanos",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Palabras del Derecho",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El artículo analiza la vigencia de la Convención sobre los Derechos de las Personas con Discapacidad y repasa tres decisiones judiciales dictadas en 2026 en materia de educación inclusiva, amparos contra empresas de medicina prepaga y tutela de adultos mayores.",
+  "puntos_clave": [
+   "Se repasa un fallo de la CSJN sobre educación inclusiva y Proyecto Pedagógico Individual.",
+   "Se destaca una condena millonaria a una prepaga por reiterados incumplimientos prestacionales.",
+   "Se analiza una medida cautelar sobre el acceso al agua potable y la eliminación de boletas en papel para adultos mayores."
+  ],
+  "impacto_practico": "Sirve a los operadores jurídicos como panorama de los estándares jurisprudenciales más relevantes en materia de discapacidad para el año 2027.",
+  "normas_citadas": [
+   "Ley 27.044"
+  ],
+  "etiquetas": [
+   "discapacidad",
+   "fallos clave",
+   "inclusión",
+   "derechos"
+  ],
+  "cita_sugerida": "Pantarotto, Nicolás, Del modelo social a la tutela judicial efectiva. Desafíos de la discapacidad en el horizonte 2027, Palabras del Derecho, 03-12-2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:04:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6c997c561b40",
+  "url_hash": "6c997c561b40431fbe5125b12e91be8576f6f022e2f69409fe335c08d9e146c9",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=835577",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Impuesto a las ganancias sobre jubilaciones y vulnerabilidad",
+  "titulo_original": "Impuesto a las ganancias: haber jubilatorio y condiciones de vulnerabilidad",
+  "bajada": "La Corte Suprema revocó un fallo que rechazaba la inconstitucionalidad del Impuesto a las Ganancias sobre haberes jubilatorios, ponderando la situación de vulnerabilidad y la vigencia de la Convención Interamericana.",
+  "tipo": "Fallo",
+  "materia": "Tributario",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Recurso Queja Nº 1 - ARAMOUNI, ALBERTO c/ AFIP s/ACCION MERE DECLARATIVA DE INCONSTITUCIONALIDAD",
+  "identificador_legal": "FLP 018264/2022/1/RH001",
+  "id_legal_norm": "FLP 18264/2022",
+  "holding": "El Tribunal estableció que la tutela de los jubilados vulnerables adquiere mayor vigor tras la sanción de la ley 27.700 que otorga jerarquía constitucional a la CIPDHPM, por lo que deben ponderarse las circunstancias particulares de vulnerabilidad y salud del contribuyente más allá de su mera capacidad contributiva, manteniendo vigentes los lineamientos del precedente 'García'.",
+  "puntos_clave": [
+   "La Corte revocó la sentencia de cámara que convalidaba la retención del impuesto a las ganancias sobre un haber jubilatorio.",
+   "Se destacó la relevancia de la ley 27.700 que otorga jerarquía constitucional a la Convención Interamericana sobre Protección de los Derechos Humanos de las Personas Mayores.",
+   "Se ponderaron las circunstancias particulares de vulnerabilidad, edad avanzada y patologías acreditadas del actor."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores invocar la Convención Interamericana sobre Protección de los Derechos Humanos de las Personas Mayores (ley 27.700) junto con la doctrina del fallo García para cuestionar retenciones de Impuesto a las Ganancias en casos de jubilados en situación de vulnerabilidad.",
+  "normas_citadas": [
+   "artículo 79, inciso c, de la ley del impuesto a las ganancias 20.628",
+   "ley 27.700",
+   "ley 27.617"
+  ],
+  "etiquetas": [
+   "impuesto a las ganancias",
+   "jubilados",
+   "vulnerabilidad",
+   "derechos humanos",
+   "garcia"
+  ],
+  "cita_sugerida": "CSJN, Recurso Queja Nº 1 - ARAMOUNI, ALBERTO c/ AFIP s/ACCION MERE DECLARATIVA DE INCONSTITUCIONALIDAD, FLP 018264/2022/1/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "sancionó, con posterioridad a dicho fallo, la ley 27.700 que otorga jerarquía constitucional",
+   "estas circunstancias, deben ser ponderadas sin hacer foco únicamente en la capacidad contributiva del actor"
+  ],
+  "extracto_oficial": "La cámara rechazó la acción que tenía por objeto que se declarase la inconstitucionalidad del artículo 79, inciso c, de la ley del impuesto a las ganancias 20.628 (y sus modificatorias) y que se ordenase el cese de la aplicación de ese impuesto sobre el haber jubilatorio del actor, como así también la devolución de los montos retenidos por dicho concepto. La Corte, por mayoría, revocó este pronunciamiento. Señaló que el deber del Estado de adoptar medidas integrales para la tutela de los ancianos vulnerables adquirió mayor vigor normativo por propia decisión del Congreso de la Nación que —haci",
+  "oficial": {
+   "materia_oficial": "TRIBUTARIO/ADUANERO",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8355771"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:01:03+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/03/la-corte-ratifico-que-ganancias-no-puede-aplicarse-a-los-jubilados-sin-considerar-su-situacion-de-vulnerabilidad/",
+    "titulo": "La Corte ratificó que Ganancias no puede aplicarse a los jubilados sin considerar su situación de vulnerabilidad",
+    "fecha": "2026-12-03T20:27:03+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:15:13+00:00"
+ },
+ {
+  "id": "4ef011cb5a02",
+  "url_hash": "4ef011cb5a02123c1d766bc49443ffd37d22d7e31e9416a7198fb048af7364db",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=836162",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Excesivo rigor formal y tutela judicial efectiva en materia migratoria",
+  "titulo_original": "Migraciones: derecho de acceso a la justicia y excesivo rigor formal",
+  "bajada": "La Corte Suprema dejó sin efecto una sentencia que declaró inexistente una apelación por falta de firma del actor, pese a la inequívoca voluntad de continuar el proceso.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Recurso Queja Nº 1 - HUANG, SHOUZHAN c/ DIRECCION NACIONAL DE MIGRACIONES s/RECURSO DIRECTO EN LOS TERMINOS DE LA LEY DE POLITICA MIGRATORIA ARGENTINA - LEY 25871",
+  "identificador_legal": "FMP 037870/2018/1/RH001",
+  "id_legal_norm": "FMP 37870/2018",
+  "holding": "La exigencia de requisitos formales no puede prevalecer sobre el derecho de acceso a la justicia y la defensa en juicio cuando existe una inequívoca voluntad del litigante de cuestionar el acto administrativo de expulsión y se constata la existencia de poder y actuaciones previas que demuestran su voluntad de instar el proceso.",
+  "puntos_clave": [
+   "Se revocó la decisión de la cámara que declaró mal concedida la apelación por no llevar la firma del actor.",
+   "La Corte advirtió que el rigor formal excesivo lesiona la garantía constitucional de defensa en juicio y acceso a la justicia.",
+   "Era deber del tribunal ponderar la voluntad inequívoca del recurrente y las constancias de representación en el expediente."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores invocar este precedente para evitar que defectos formales subsanables o interpretaciones rigurosas de la representación procesal priven a los migrantes de una sentencia útil sobre su expulsión.",
+  "normas_citadas": [
+   "art. 48 del Código Procesal Civil y Comercial de la Nación",
+   "Ley 25.871"
+  ],
+  "etiquetas": [
+   "migraciones",
+   "excesivo rigor formal",
+   "acceso a la justicia",
+   "defensa en juicio",
+   "expulsión"
+  ],
+  "cita_sugerida": "CSJN, Recurso Queja Nº 1 - HUANG, SHOUZHAN c/ DIRECCION NACIONAL DE MIGRACIONES s/RECURSO DIRECTO EN LOS TERMINOS DE LA LEY DE POLITICA MIGRATORIA ARGENTINA - LEY 25871, FMP 037870/2018/1/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la Corte dejó sin efecto este pronunciamiento que revelaba la existencia de un excesivo rigor formal",
+   "el derecho de acceso a la justicia importa la posibilidad de ocurrir ante algún órgano jurisdiccional",
+   "Resultaba, así, manifiesta su inequívoca voluntad de cuestionar judicialmente el acto administrativo"
+  ],
+  "extracto_oficial": "La sentencia de primera instancia rechazó el recurso judicial directo interpuesto por un migrante contra las resoluciones administrativas por medio de las cuales se declaró irregular su permanencia en el país y se ordenó su expulsión. La abogada que patrocinó al actor apeló esa sentencia y la cámara declaró mal concedida la apelación. Indicó que el recurso había sido deducido por la letrada “en su carácter de patrocinante de la parte accionante”, que la presentación únicamente había sido suscripta por ella y que allí no se habían invocado las razones de urgencia previstas en el art. 48 del Cód",
+  "oficial": {
+   "materia_oficial": "PROCESAL",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8361621"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:02:02+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -110,6 +1241,125 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "21f802eb2aa5",
+  "url_hash": "21f802eb2aa52bd2b425229828e6957440deba076cb07d669d0f638fd59d056b",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7060/Sharenting-�Publicar-imagenes-de-los-ninos-esta-mal",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sharenting: límites a la exposición de menores en redes sociales",
+  "titulo_original": "Sharenting: ¿Publicar imágenes de los niños está mal?",
+  "bajada": "Análisis sobre la responsabilidad parental, el interés superior del niño y la protección de su identidad digital frente a la práctica del sharenting.",
+  "tipo": "Doctrina",
+  "materia": "Familia",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Fuero de Familia",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La exposición de niños, niñas y adolescentes en redes sociales por parte de sus progenitores vulnera su interés superior y constituye una apropiación simbólica de su identidad digital, justificando el dictado de medidas judiciales que ordenen la eliminación de publicaciones y la restricción de los perfiles.",
+  "puntos_clave": [
+   "El sharenting afecta la autonomía progresiva de los menores al construirles una identidad digital sin su consentimiento.",
+   "Los tribunales de familia ordenan mediante medidas cautelares la eliminación de fotos de menores y la restricción de perfiles públicos a privados.",
+   "La jurisprudencia advierte sobre los riesgos asociados al grooming y a la pérdida de control sobre los datos biométricos y personales."
+  ],
+  "impacto_practico": "Brinda argumentos a defensores, asesores de menores y litigantes del fuero de familia para solicitar medidas cautelares contra la exposición digital inconsulta de NNyA.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "sharenting",
+   "responsabilidad parental",
+   "interes superior del nino",
+   "identidad digital"
+  ],
+  "cita_sugerida": "Lopez Catervi, Joaquin, Sharenting: ¿Publicar imágenes de los niños está mal?, Palabras del Derecho, 03-12-2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:05:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "11657f5cb8cd",
+  "url_hash": "11657f5cb8cdbac197f4a2d427f3fff99a9b84f40764b644168431fef708ce9a",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=836729",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "La CSJN desestimó amparo colectivo contra Misiones por falta de legitimación activa",
+  "titulo_original": "Proceso colectivo y falta de legitimación activa",
+  "bajada": "La Corte Suprema rechazó la demanda contra la ley provincial de bioinsumos al advertir que las entidades actoras carecían de legitimación activa para promover la acción.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "SOCIEDAD RURAL ARGENTINA Y OTROS c/ MISIONES, PROVINCIA DE s/AMPARO COLECTIVO",
+  "identificador_legal": "CSJ 1864/2023",
+  "id_legal_norm": "CSJ 1864/2023",
+  "holding": "La Corte Suprema desestimó la demanda interpuesta en competencia originaria por falta de legitimación activa, al señalar que las entidades actoras no justificaron un objeto social vinculado a la defensa de bienes colectivos ni acreditaron elementos para la tutela de intereses individuales homogéneos según sus estatutos y exigencias jurisprudenciales.",
+  "puntos_clave": [
+   "Se requiere determinar la existencia de legitimación activa como presupuesto necesario para que exista un caso o controversia.",
+   "Los estatutos de las entidades no preveían la defensa judicial de bienes colectivos ni acreditaban un perjuicio concreto y diferenciado.",
+   "La defensa de intereses individuales homogéneos requiere acreditar el compromiso al acceso a la justicia y un acto de apoderamiento suficiente."
+  ],
+  "impacto_practico": "Establece un estándar estricto sobre la legitimación activa de asociaciones y entidades en procesos colectivos dentro de la competencia originaria de la CSJN.",
+  "normas_citadas": [
+   "ley VIII-103 de Promoción de la Producción de Bioinsumos"
+  ],
+  "etiquetas": [
+   "legitimación activa",
+   "proceso colectivo",
+   "competencia originaria",
+   "amparo",
+   "bienes colectivos"
+  ],
+  "cita_sugerida": "CSJN, \"SOCIEDAD RURAL ARGENTINA Y OTROS c/ MISIONES, PROVINCIA DE s/AMPARO COLECTIVO\", CSJ 1864/2023",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "La Corte desestimó esta demanda",
+   "Señaló que correspondía en primer término determinar si alguna de las entidades que integraban el litisconsorcio estaba legitimada para promover la acción"
+  ],
+  "extracto_oficial": "Las entidades actoras promueven - en el marco de la competencia originaria- proceso colectivo contra la Provincia de Misiones, a fin de que se declare la inconstitucionalidad del artículo 7° de la ley VIII-103 de Promoción de la Producción de Bioinsumos. Señalan que mediante esta norma la provincia impide, en forma absoluta, el uso de un herbicida, el “glifosato”, autorizado para su venta y comercialización por el Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA), interfiriendo, de esta manera, con políticas y regulaciones nacionales en la actividad agrícola. La Corte desestimó e",
+  "oficial": {
+   "materia_oficial": "PROCESAL",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8367291"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T01:59:20+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/03/la-corte-suprema-rechazo-un-reclamo-de-entidades-rurales-contra-la-prohibicion-del-uso-del-glifosato-en-misiones/",
+    "titulo": "La Corte Suprema rechazó un reclamo de entidades rurales contra la prohibición del uso del glifosato en Misiones",
+    "fecha": "2026-12-03T22:08:06+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:13:55+00:00"
  },
  {
   "id": "d40b5c657450",
@@ -460,14 +1710,23 @@
   "oficial": {},
   "fecha": "2026-12-03T12:24:56+00:00",
   "ingresado": "2026-12-03T14:52:27+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105028-a-reparar-el-dano-de-la-publicacion",
+    "titulo": "A reparar el daño de la publicación",
+    "fecha": "2026-12-03T17:20:10+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:08:28+00:00"
  },
  {
   "id": "8022cbd594bb",
@@ -527,6 +1786,120 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "cbfe71753a8c",
+  "url_hash": "cbfe71753a8c82b285fb99fc231a63526d18edd08e7851360d0cf35b8e376242",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105007-con-la-soga-al-cuello",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Deber de seguridad en estacionamientos: indemnizan a motociclista que impactó contra una soga",
+  "titulo_original": "Con la soga al cuello",
+  "bajada": "Un centro comercial fue responsabilizado objetivamente por las lesiones sufridas por un motociclista al chocar contra una soga sin señalización adecuada colocada en el estacionamiento.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Neuquén",
+  "tribunal": "Juzgado Civil N° 1 de Neuquén",
+  "caratula": "(…) C/ (…) S.A. S/ DAÑOS Y PERJUICIOS LEY 24.240",
+  "identificador_legal": "Expte. JNQCI2560718/2025",
+  "id_legal_norm": "JNQCI 2560718/2025",
+  "holding": "El titular de un establecimiento comercial incurre en responsabilidad objetiva por incumplimiento del deber de seguridad (arts. 5 y 40 de la Ley 24.240) cuando utiliza elementos de escasa visibilidad y sin señalización adecuada, como una soga, para restringir el acceso a sectores de la playa de estacionamiento, sin que baste invocar una supuesta falta de atención o exceso de velocidad de la víctima para eximirse de responsabilidad si no se acredita fehacientemente.",
+  "puntos_clave": [
+   "La relación de consumo abarca la utilización de playas de estacionamiento puestas a disposición de los clientes, aun de forma gratuita.",
+   "El deber de seguridad consagrado en la Ley 24.240 es de carácter objetivo, requiriendo una causa ajena acreditada para eximir al proveedor.",
+   "La mera invocación de velocidad excesiva o falta de atención no basta para configurar el hecho de la víctima sin prueba concreta."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y magistrados en materia de daños derivados de accidentes en espacios de circulación vehicular dentro de complejos comerciales, precisando los alcances de la prueba liberatoria y la carga probatoria del proveedor.",
+  "normas_citadas": [
+   "art. 42 CN",
+   "Ley 24.240",
+   "art. 5 Ley 24.240",
+   "art. 40 Ley 24.240",
+   "art. 1729 CCCN"
+  ],
+  "etiquetas": [
+   "deber de seguridad",
+   "relación de consumo",
+   "daños y perjuicios",
+   "hecho de la víctima",
+   "responsabilidad objetiva"
+  ],
+  "cita_sugerida": "Juzgado Civil N° 1 de Neuquén, (…c/ (…) S.A. s/ daños y perjuicios ley 24.240, 16/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063360-original.pdf"
+  },
+  "fecha": "2026-12-03T08:48:37+00:00",
+  "ingresado": "2026-12-04T02:09:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cfc83760eff2",
+  "url_hash": "cfc83760eff256391c2fed3aaadb1fce981c8f312de707af4b601326472160c7",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105022-familia-nueva-reglas-nuevas",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Neuquén aprobó la nueva Ley Procesal de Familia: claves de la reforma",
+  "titulo_original": "Familia nueva, reglas nuevas",
+  "bajada": "La Legislatura de Neuquén sancionó en general la nueva Ley Procesal de Familia que reemplaza un régimen de 50 años, incorporando oralidad, audiencias y un procedimiento urgente.",
+  "tipo": "Norma",
+  "materia": "Familia",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Neuquén",
+  "tribunal": "Legislatura de Neuquén",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Legislatura de Neuquén aprobó un nuevo régimen procesal de familia que moderniza el sistema mediante la incorporación de la oralidad, la inmediación, audiencias preliminares y finales, instancias previas extrajudiciales y un circuito urgente para casos de violencia y medidas de protección, con entrada en vigencia prevista para agosto de 2027.",
+  "puntos_clave": [
+   "Se reemplaza una legislación procesal de más de 50 años por un sistema especializado que abandona las reglas del proceso civil.",
+   "Se implementa un esquema de audiencias inicial y final, y se regulan medios de prueba digitales como mensajes y audios.",
+   "Se incorpora un procedimiento urgente con plazos abreviados y medidas de protección inmediatas para casos de violencia familiar."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos litigar bajo un procedimiento oral, especializado y por audiencias en materia de familia en Neuquén, agilizando divorcios, alimentos y medidas urgentes de protección.",
+  "normas_citadas": [
+   "Ley 3551"
+  ],
+  "etiquetas": [
+   "derecho de familia",
+   "proceso de familia",
+   "neuquen",
+   "violencia familiar",
+   "reforma procesal"
+  ],
+  "cita_sugerida": "Legislatura de Neuquén, Ley Procesal de Familia, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T08:34:54+00:00",
+  "ingresado": "2026-12-04T02:09:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9bd87b506b36",
   "url_hash": "9bd87b506b3683c0935bff5b45adbada90a103c39ae81fc060de6b07527883ef",
   "fuente": "aldia",
@@ -576,6 +1949,64 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0d5e8da35654",
+  "url_hash": "0d5e8da35654c3607457f727e1121d9134b6722b2c00eb1c2ba0791576b27b5c",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/03/legislacion-honorable-congreso-de-la-nacion-se-amplia-el-temario-de-las-sesiones-extraordinarias/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Ampliación del temario de Sesiones Extraordinarias del Congreso",
+  "titulo_original": "Honorable Congreso de la Nación: se amplia el temario de las Sesiones Extraordinarias",
+  "bajada": "El Poder Ejecutivo Nacional amplió mediante decreto el temario de las sesiones extraordinarias del Congreso para incluir proyectos sobre carbono e inversiones.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dispuso la inclusión de dos proyectos de ley en el temario de sesiones extraordinarias convocadas originalmente por el Decreto N° 1433/2026, abarcando el marco regulatorio del mercado de carbono y el régimen de incentivo para inversiones relevantes.",
+  "puntos_clave": [
+   "Modificación del temario de sesiones extraordinarias del Congreso de la Nación.",
+   "Incorporación del proyecto de Ley de Marco Regulatorio del Mercado de Carbono.",
+   "Incorporación del proyecto que crea el Régimen de Incentivo para Inversiones Relevantes (RIIR)."
+  ],
+  "impacto_practico": "Permite al Congreso debatir y sancionar durante el período extraordinario los proyectos económicos y ambientales incorporados por el Poder Ejecutivo.",
+  "normas_citadas": [
+   "art. 63 CN",
+   "art. 99 inc. 9 CN",
+   "Decreto N° 1433/2026",
+   "Decreto N° 1442/2026"
+  ],
+  "etiquetas": [
+   "sesiones extraordinarias",
+   "congreso de la nación",
+   "poder ejecutivo",
+   "inversiones",
+   "mercado de carbono"
+  ],
+  "cita_sugerida": "Poder Ejecutivo Nacional, Decreto N° 1442/2026, 3 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T08:08:39+00:00",
+  "ingresado": "2026-12-04T02:06:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -838,14 +2269,23 @@
   "oficial": {},
   "fecha": "2026-12-03T03:00:00+00:00",
   "ingresado": "2026-12-03T14:50:43+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105029-crean-un-repertorio-publico-de-obras-contratos-y-derechos-conexos",
+    "titulo": "Crean un repertorio público de obras, contratos y derechos conexos",
+    "fecha": "2026-12-03T17:39:49+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:08:16+00:00"
  },
  {
   "id": "cbbfac685b3e",
@@ -1766,6 +3206,68 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a06c10d89b62",
+  "url_hash": "a06c10d89b62bada804a58f14e855ece46fd57386bcc0d6e9d9a46ee5b048bed",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7136/Reformaron-el-Codigo-Procesal-Penal-bonaerense",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reforma del Código Procesal Penal de la Provincia de Buenos Aires",
+  "titulo_original": "Reformaron el Código Procesal Penal bonaerense",
+  "bajada": "La Ley 15.706 modificó los artículos 338, 397 y 404 del Código Procesal Penal bonaerense, introduciendo cambios en la audiencia preliminar, juicio abreviado y probation.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Legislatura de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Ley 15.706",
+  "id_legal_norm": "LEY 15706",
+  "holding": "La sanción de la Ley 15.706 modifica la normativa procesal penal provincial implementando la obligatoriedad de una audiencia preliminar previa al debate, la incorporación de acuerdos probatorios, modificaciones en el trámite del juicio abreviado y una mayor participación de la víctima en la suspensión del proceso a prueba con carácter vinculante para el acuerdo fiscal-defensa salvo ilegalidad o irracionalidad.",
+  "puntos_clave": [
+   "Se establece la obligatoriedad de una audiencia preliminar antes del debate oral para tratar prueba, nulidades y excepciones.",
+   "Se incorporan expresamente los acuerdos probatorios sobre hechos sin controversia sustantiva entre las partes.",
+   "Se amplía la intervención de la víctima en la suspensión del proceso a prueba y se regula la vinculatoriedad del acuerdo."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales de la provincia optimizar la etapa previa al juicio oral mediante la audiencia preliminar obligatoria y utilizar nuevos mecanismos de acuerdos probatorios y salidas alternativas.",
+  "normas_citadas": [
+   "Ley 15.706",
+   "artículos 338, 397 y 404 del Código Procesal Penal de la Provincia de Buenos Aires"
+  ],
+  "etiquetas": [
+   "código procesal penal",
+   "provincia de buenos aires",
+   "proceso penal",
+   "ley 15.706"
+  ],
+  "cita_sugerida": "Legislatura de la Provincia de Buenos Aires, Ley 15.706, Boletín Oficial 02-12-2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-02T15:00:00+00:00",
+  "ingresado": "2026-12-04T02:06:26+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105025-se-renueva-el-codigo-procesal-penal-bonaerense",
+    "titulo": "Se renueva el Código Procesal Penal bonaerense",
+    "fecha": "2026-12-03T16:47:24+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:09:09+00:00"
  },
  {
   "id": "5af932faa001",
@@ -2780,6 +4282,64 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5caf5bb81301",
+  "url_hash": "5caf5bb8130156ddf43d81e4a9bfb15998ec5a8eb38d81441fc636ce45ab7c19",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105014-tutela-blindada-por-el-calendario",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Corte de Salta: rechazan exclusión de tutela sindical por prescripción del poder disciplinario",
+  "titulo_original": "Tutela blindada por el calendario",
+  "bajada": "La Corte de Justicia provincial revocó la sentencia de primera instancia y rechazó la demanda de exclusión de tutela sindical al comprobar que la potestad disciplinaria estatal se encontraba prescripta.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Salta",
+  "tribunal": "Corte de Justicia de Salta, Sala IV",
+  "caratula": "PROVINCIA DE SALTA VS. . - EXCLUSIÓN DE TUTELA SINDICAL",
+  "identificador_legal": "Expte. Nº EXP 940.699/25",
+  "id_legal_norm": "EXPTE. No EXP 940699/25",
+  "holding": "El Tribunal determinó que la acción de exclusión de tutela sindical debe rechazarse cuando se verifica que la potestad disciplinaria de la Administración se encuentra extinguida por prescripción, la cual opera al año según la Ley 5546 y no se suspende por la mera tramitación del sumario administrativo tras la reforma del Decreto 281/18.",
+  "puntos_clave": [
+   "La acción de exclusión de tutela sindical requiere la acreditación de justa causa basada en un poder disciplinario vigente.",
+   "El plazo de prescripción del poder disciplinario en la administración pública provincial es de un año y no se suspende por la mera sustanciación del sumario administrativo.",
+   "Resulta arbitrario diferir el tratamiento de la defensa de prescripción a un pleito posterior cuando resulta dirimente para resolver el litigio."
+  ],
+  "impacto_practico": "Útil para litigantes y asesores letrados estatales o gremiales al delimitar que la prescripción del poder disciplinario constituye un obstáculo insalvable y de tratamiento prioritario en los pleitos de exclusión de tutela sindical.",
+  "normas_citadas": [
+   "art. 52 Ley 23551",
+   "art. 48 Ley 5546",
+   "art. 99 Decreto 2734/07",
+   "Decreto 281/18",
+   "art. 18 CN"
+  ],
+  "etiquetas": [
+   "tutela sindical",
+   "prescripción",
+   "poder disciplinario",
+   "empleado público"
+  ],
+  "cita_sugerida": "Corte de Justicia de Salta, Sala IV, \"PROVINCIA DE SALTA VS. . - EXCLUSIÓN DE TUTELA SINDICAL\", Expte. Nº EXP 940.699/25",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063373-original.pdf"
+  },
+  "fecha": "2026-12-02T10:23:27+00:00",
+  "ingresado": "2026-12-04T02:10:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },

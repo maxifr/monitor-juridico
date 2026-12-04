@@ -3303,6 +3303,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/01/el-casero-de-las-quintas-de-pilar-dijo-que-no-conoce-a-tapia-y-toviggino-y-que-para-el-las-casas-son-del-supuesto-testaferro/",
     "titulo": "El casero de las quintas de Pilar dijo que no conoce a Tapia y Toviggino y afirmó que para él las casas son del supuesto testaferro",
     "fecha": "2026-12-01T15:43:38+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/03/causa-afa-los-peritos-de-la-corte-suprema-tasaran-la-segunda-casaquinta-de-los-presuntos-testaferros/",
+    "titulo": "Causa AFA: los peritos de la Corte Suprema tasarán la segunda casaquinta de los presuntos testaferros",
+    "fecha": "2026-12-03T20:27:57+00:00"
    }
   ],
   "verificacion": {
@@ -3312,7 +3319,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-01T17:43:35+00:00"
+  "actualizado": "2026-12-04T02:14:58+00:00"
  },
  {
   "id": "e93617e63e75",
@@ -10484,14 +10491,23 @@
   "oficial": {},
   "fecha": "2026-11-24T23:01:18+00:00",
   "ingresado": "2026-11-28T09:18:20+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/03/libra-apartaron-a-la-jueza-angela-ledesma-y-no-podra-decidir-sobre-la-reincorporacion-de-los-querellantes/",
+    "titulo": "$LIBRA: apartaron a la jueza Ángela Ledesma y no podrá decidir sobre la reincorporación de los querellantes",
+    "fecha": "2026-12-03T22:13:41+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T02:13:41+00:00"
  },
  {
   "id": "f4def82c1274",

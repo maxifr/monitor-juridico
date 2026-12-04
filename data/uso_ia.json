@@ -69,21 +69,21 @@
   "gemini-3.1-flash-lite": 1
  },
  "2026-12-03": {
-  "tarea:RespuestaTriage": 1,
-  "error:503": 37,
-  "texto": 124,
-  "gemini-3.5-flash-lite": 104,
-  "reintento:RespuestaTriage": 2,
-  "tarea:FichaCurada": 33,
-  "embedding": 23,
-  "tarea:VeredictoDuplicado": 61,
-  "reintento:FichaCurada": 19,
+  "tarea:RespuestaTriage": 3,
+  "error:503": 48,
+  "texto": 263,
+  "gemini-3.5-flash-lite": 243,
+  "reintento:RespuestaTriage": 3,
+  "tarea:FichaCurada": 72,
+  "embedding": 59,
+  "tarea:VeredictoDuplicado": 148,
+  "reintento:FichaCurada": 22,
   "gemini-3.1-flash-lite": 6,
   "gemini-3.6-flash": 6,
   "gemini-3.8-flash": 6,
   "error:404": 2,
   "gemini-2.5-flash-lite": 1,
   "gemini-2.5-flash": 1,
-  "reintento:VeredictoDuplicado": 8
+  "reintento:VeredictoDuplicado": 15
  }
 }
