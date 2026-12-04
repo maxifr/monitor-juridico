@@ -1,5 +1,800 @@
 [
  {
+  "id": "9e498b423047",
+  "url_hash": "9e498b42304742c0fd34ccad87f3d5b877eb26f8e501efe9777c3f5ce802554d",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38028",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reglamentación del blanqueo de armas de fuego y trámite digital",
+  "titulo_original": "Reglamentan el blanqueo de armas de fuego: cómo funcionará el trámite digital y el rol de los mecánicos armeros.",
+  "bajada": "Se reglamentó el régimen de regularización de armas de uso civil y civil condicional, estableciendo el trámite digital y la intervención de mecánicos armeros.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Ley 27.805",
+  "id_legal_norm": "LEY 27805",
+  "holding": "Se estableció la reglamentación para regularizar armas de fuego de uso civil y civil condicional bajo la Ley 27.805, articulando la declaración voluntaria con exención de pena por tenencia ilegal, verificaciones técnicas mediante la plataforma digital MiRENAR y protocolos de control para detectar impedimentos graves como numeración adulterada o pedidos de secuestro.",
+  "puntos_clave": [
+   "Implementación del trámite digital para la regularización de armas de fuego mediante la plataforma MiRENAR.",
+   "Exención de pena por tenencia ilegal para los poseedores que realicen la declaración voluntaria.",
+   "Verificaciones técnicas obligatorias a cargo de mecánicos armeros autorizados y protocolos ante impedimentos graves."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores conocer el alcance de la exención penal por tenencia ilegal en el marco del blanqueo de armas y los procedimientos de control técnico.",
+  "normas_citadas": [
+   "Ley 27.805"
+  ],
+  "etiquetas": [
+   "armas de fuego",
+   "blanqueo",
+   "tenencia ilegal",
+   "mirenar"
+  ],
+  "cita_sugerida": "Ley 27.805, Reglamentación del blanqueo de armas de fuego",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T20:32:15+00:00",
+  "ingresado": "2026-12-04T20:40:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fb707c9f91a1",
+  "url_hash": "fb707c9f91a17573c8ad9e3ab788a8fdea6756c6074d5c415929704681e39966",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/04/la-corte-suprema-intervendra-en-el-conflicto-por-la-impugnacion-de-la-reeleccion-del-gobernador-jaldo-en-tucuman/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema intervino en la impugnación a la reelección en Tucumán",
+  "titulo_original": "La Corte Suprema intervendrá en el conflicto por la impugnación de la reelección del gobernador Jaldo en Tucumán",
+  "bajada": "La Corte Suprema declaró su competencia originaria para resolver el planteo contra la reelección del gobernador Osvaldo Jaldo en Tucumán.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Corte Suprema declaró su competencia originaria en los términos del artículo 117 de la Constitución Nacional para entender en la acción declarativa de inconstitucionalidad promovida contra el artículo 90 de la Constitución de Tucumán y la habilitación de candidaturas consecutivas, adecuando el trámite a la vía del amparo y ordenando correr traslado de la demanda.",
+  "puntos_clave": [
+   "La CSJN asumió competencia originaria en la causa sobre la reelección en Tucumán.",
+   "El tribunal adecuó el procedimiento procesal a la vía del amparo con plazos abreviados.",
+   "Se cuestiona la interpretación combinada de la norma provincial sobre mandatos sucesivos de gobernador y vicegobernador."
+  ],
+  "impacto_practico": "Permite a los litigantes y partidos políticos litigar directamente ante la CSJN cuestiones relativas a la interpretación de cláusulas constitucionales provinciales sobre reelecciones que afecten el sistema republicano.",
+  "normas_citadas": [
+   "art. 90 de la Constitución de Tucumán",
+   "art. 117 de la Constitución Nacional",
+   "art. 8 de la ley 16.986"
+  ],
+  "etiquetas": [
+   "competencia originaria",
+   "reelección",
+   "tucumán",
+   "sistema republicano"
+  ],
+  "cita_sugerida": "CSJN, conflicto sobre reelección en Tucumán, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T19:55:32+00:00",
+  "ingresado": "2026-12-04T20:41:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 5 de la Constitución Nacional"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "173d9074fe16",
+  "url_hash": "173d9074fe16edd53b677f7232adcec6fd498756f9e48a5fb67c4b9462bcf8a1",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/procuracion-general/el-ministerio-publico-fiscal-presento-un-protocolo-para-el-acompanamiento-de-victimas-de-atentados-terroristas-en-el-proceso-penal/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Nuevo protocolo del MPF para el acompañamiento a víctimas de atentados terroristas",
+  "titulo_original": "El Ministerio Público Fiscal presentó el protocolo para el acompañamiento de víctimas de atentados terroristas en el proceso penal",
+  "bajada": "La Procuración General de la Nación aprobó un protocolo de intervención interdisciplinaria elaborado por la DOVIC y la SAIT para asistir a víctimas de atentados terroristas en el proceso penal.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuración General de la Nación",
+  "caratula": "",
+  "identificador_legal": "Resolución PGN 82/2026",
+  "id_legal_norm": "PGN 82/2026",
+  "holding": "Se aprobó mediante resolución un protocolo de actuación para los fiscales y equipos interdisciplinarios del Ministerio Público Fiscal destinado a garantizar el acompañamiento integral, la orientación y la contención jurídica y terapéutica de las víctimas directas, indirectas, secundarias y potenciales de atentados terroristas, con el fin de evitar la revictimización durante el proceso penal.",
+  "puntos_clave": [
+   "Establece pautas obligatorias para que los fiscales requieran la intervención de equipos interdisciplinarios desde el primer contacto con las víctimas.",
+   "Contempla un enfoque integral que abarca tanto el asesoramiento jurídico como el apoyo terapéutico y la traducción de un lenguaje técnico accesible.",
+   "Incorpora medidas de contención específicas para los propios equipos profesionales que prestan asistencia en situaciones de alta complejidad traumática."
+  ],
+  "impacto_practico": "Brinda a los fiscales y equipos de asistencia herramientas procesales y metodológicas para interactuar con víctimas de terrorismo, reduciendo los riesgos de revictimización y articulando el trabajo interdisciplinario en el sistema acusatorio.",
+  "normas_citadas": [
+   "Resolución PGN 82/2026"
+  ],
+  "etiquetas": [
+   "víctimas",
+   "terrorismo",
+   "ministerio público fiscal",
+   "proceso penal",
+   "dovic"
+  ],
+  "cita_sugerida": "Procuración General de la Nación, Resolución PGN 82/2026, 27 de octubre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T19:16:59+00:00",
+  "ingresado": "2026-12-04T20:34:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4c57a1e78f67",
+  "url_hash": "4c57a1e78f67faab0f222f5dd5f8321dba1b820fe94425adb5b29cd1fc6de070",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/04/identificaron-los-restos-de-once-desaparecidos-en-el-centro-clandestino-la-perla/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Identifican restos de once desaparecidos en el centro clandestino La Perla",
+  "titulo_original": "Identificaron los restos de once desaparecidos en el Centro clandestino La Perla",
+  "bajada": "El Equipo Argentino de Antropología Forense identificó los restos de once víctimas del terrorismo de Estado hallados en excavaciones en La Perla, Córdoba, incluyendo al dirigente sindical René Salamanca.",
+  "tipo": "Noticia",
+  "materia": "Derechos Humanos",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal N.º 3 de Córdoba",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Juzgado Federal N.º 3 de Córdoba y el Equipo Argentino de Antropología Forense confirmaron la identificación de once personas desaparecidas cuyos restos óseos fueron hallados en excavaciones arqueológicas en el predio del ex centro clandestino de detención La Perla, en el marco de una causa iniciada en 1998 sobre enterramientos clandestinos.",
+  "puntos_clave": [
+   "El EAAF identificó los restos óseos de once personas desaparecidas en el predio del centro clandestino La Perla.",
+   "Entre las víctimas identificadas se encuentra el dirigente sindical René Salamanca, secretario general de SMATA Córdoba.",
+   "La investigación tramita en el Juzgado Federal N.º 3 de Córdoba y se originó en denuncias de organismos de derechos humanos presentadas en 1998."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y a los familiares avanzar en el cierre procesal y el duelo de las víctimas de delitos de lesa humanidad investigados en la jurisdicción federal de Córdoba.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "delitos de lesa humanidad",
+   "la perla",
+   "eaaf",
+   "desaparecidos",
+   "córdoba"
+  ],
+  "cita_sugerida": "Juzgado Federal N.º 3 de Córdoba, identificación de restos en ex centro clandestino La Perla, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T19:10:31+00:00",
+  "ingresado": "2026-12-04T20:42:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "dc522bf93e1d",
+  "url_hash": "dc522bf93e1d66e68f0692ab44d9cf7105c14d5ba7f70a3b318a3c4d6ac258f2",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/lesa-humanidad/san-martin-juzgan-a-un-exgerente-de-produccion-de-mercedes-benz-por-el-secuestro-de-dos-trabajadores-durante-la-dictadura/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Juicio a exgerente de Mercedes Benz por delitos de lesa humanidad",
+  "titulo_original": "San Martín: juzgan a un exgerente de producción de Mercedes Benz por el secuestro de dos trabajadores durante la dictadura",
+  "bajada": "Comenzó el debate oral ante el TOF N°1 de San Martín contra un exgerente de producción de Mercedes-Benz por el secuestro de dos trabajadores durante la última dictadura.",
+  "tipo": "Noticia",
+  "materia": "Derechos Humanos",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N°1 de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se juzga la presunta responsabilidad penal de un exgerente de producción de una empresa automotriz por facilitar el señalamiento y la privación ilegítima de la libertad de trabajadores en el marco del plan sistemático de represión estatal durante la última dictadura cívico-militar.",
+  "puntos_clave": [
+   "El TOF N°1 de San Martín juzga a un exgerente de producción de Mercedes-Benz por dos hechos de privación ilegítima de la libertad.",
+   "La acusación fiscal sostiene que las autoridades empresariales facilitaron medios y colaboraron en el señalamiento de operarios.",
+   "El debate oral incluye testimonios de sobrevivientes y familiares sobre el funcionamiento represivo y el rol del personal jerárquico."
+  ],
+  "impacto_practico": "Permite analizar los estándares probatorios y criterios de imputación vinculados a la responsabilidad empresarial en delitos de lesa humanidad cometidos contra delegados y trabajadores durante el terrorismo de estado.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lesa humanidad",
+   "responsabilidad empresarial",
+   "secuestro",
+   "dictadura militar"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, San Martín: juzgan a un exgerente de producción de Mercedes Benz por el secuestro de dos trabajadores durante la dictadura, 4 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T18:54:06+00:00",
+  "ingresado": "2026-12-04T20:36:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2d011f64dbae",
+  "url_hash": "2d011f64dbaeb3e38ee7679ec6cb9791648b3a630898cd093310294561c389d8",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/concordia-procesaron-a-seis-ciudadanos-brasilenos-acusados-por-el-transporte-de-mas-de-47-kilos-de-extasis/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Concordia: procesaron a seis ciudadanos brasileños por transporte de más de 47 kilos de éxtasis",
+  "titulo_original": "Concordia: procesaron a seis ciudadanos brasileños acusados por el transporte de más de 47 kilos de éxtasis",
+  "bajada": "La Justicia federal procesó con prisión preventiva a seis ciudadanos de nacionalidad brasileña acusados de integrar una organización narcocriminal transnacional dedicada al transporte de MDMA y éxtasis ocultos en vehículos.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Primera Instancia de Concordia",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La jueza federal dictó el procesamiento y prisión preventiva de cinco coautores y una partícipe secundaria por el transporte de más de 47 kilos de estupefacientes agravado por la intervención de tres o más personas, tras valorar las actas policiales, peritajes orientativos positivos, comunicaciones telefónicas y registros fílmicos que acreditaron una maniobra coordinada mediante tres automóviles.",
+  "puntos_clave": [
+   "Procesamiento de seis ciudadanos brasileños por contrabando y transporte de más de 47 kilos de MDMA y éxtasis.",
+   "Imposición de prisión preventiva efectiva para cinco coautores y modalidad domiciliaria para una partícipe secundaria con estrictas reglas de conducta.",
+   "Embargos millonarios dispuestos por la magistrada y valoración de pruebas que sugieren una organización criminal trasnacional."
+  ],
+  "impacto_practico": "Útil para operadores judiciales en investigaciones sobre narcocriminalidad transnacional, aplicación de prisiones preventivas y valoración de pruebas tecnológicas y actas de prevención en causas de contrabando de estupefacientes sintéticos.",
+  "normas_citadas": [
+   "Ley 24.072"
+  ],
+  "etiquetas": [
+   "narcocriminalidad",
+   "estupefacientes",
+   "prisión preventiva",
+   "transporte agravado",
+   "éxtasis"
+  ],
+  "cita_sugerida": "Juzgado Federal de Primera Instancia de Concordia, causa sobre transporte de estupefacientes sintéticos, septiembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T18:24:12+00:00",
+  "ingresado": "2026-12-04T20:35:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "541733db1a8b",
+  "url_hash": "541733db1a8bec62eb388f61142d34a922909c7ffaf77605de4cdcd44b0e14e7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/04/el-tof-4-coordina-con-rio-gallegos-la-preservacion-de-bienes-de-lazaro-y-martin-baez/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El TOF 4 coordina medidas para preservar bienes de Lázaro y Martín Báez",
+  "titulo_original": "El TOF 4 coordina con Río Gallegos la preservación de bienes de Lázaro y Martín Báez",
+  "bajada": "El Tribunal Oral Federal N.º 4 dispuso coordinar con el Juzgado Federal de Río Gallegos la preservación de activos y campos embargados para garantizar futuros decomisos y multas.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal N.º 4",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal N.º 4 resolvió coordinar acciones con la justicia federal de Río Gallegos con el fin de evitar que medidas cautelares dictadas en una investigación por presunto lavado de activos frustren la ejecución de decomisos y multas firmes pendientes sobre bienes de Lázaro y Martín Báez, encomendando además la intervención de la AABE sobre la firma Austral Agro SA.",
+  "puntos_clave": [
+   "El TOF 4 busca preservar activos destinados a cubrir sanciones económicas y decomisos derivados de la condena por la Ruta del dinero K.",
+   "Se dispuso la intervención de la Agencia de Administración de Bienes del Estado sobre Austral Agro SA para asumir su control operativo.",
+   "Se coordinó con el Juzgado Federal de Río Gallegos la situación de las estancias La Entrerriana y Alquinta, afectadas por una investigación paralela sobre administración irregular de alquileres."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales coordinar jurisdicciones y evitar superposiciones en la administración y conservación de bienes afectados a decomisos millonarios y multas en causas de corrupción y lavado de activos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de activos",
+   "decomiso",
+   "bienes embargados",
+   "ruta del dinero k"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal N.º 4, coordinación sobre preservación de bienes de Lázaro y Martín Báez, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T16:20:10+00:00",
+  "ingresado": "2026-12-04T20:43:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a76b643af91c",
+  "url_hash": "a76b643af91c3b6de9693db7c76b9783b5a942b587fc8d51ba03ff445838d9e5",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7142/La-Corte-Suprema-dejo-firme-una-sentencia-que-dispuso-una-reparacion-economica-por-violencia-de-genero-dispuesta-en-un-proceso-penal-",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema dejó firme una reparación económica por violencia de género en sede penal",
+  "titulo_original": "La Corte Suprema dejó firme una sentencia que dispuso una reparación económica por violencia de género dispuesta en un proceso penal",
+  "bajada": "El máximo tribunal rechazó una queja por incumplimiento formal y dejó firme la sentencia que otorgó una indemnización a la víctima dentro del proceso penal, sin necesidad de iniciar una acción civil.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "PULENTA, OSVALDO NICOLAS s/ABUSO DE AUTORIDAD Y VIOL. DEB.FUNC.PUBL.(ART.248)",
+  "identificador_legal": "FMZ 15549/2020/1/RH1",
+  "id_legal_norm": "FMZ 15549/2020",
+  "holding": "La Corte Suprema desestimó por defectos formales la queja de la defensa, dejando firme el criterio de la Cámara de Casación que, en virtud del artículo 29 del Código Penal y los tratados internacionales de derechos humanos, avaló la procedencia de fijar una reparación económica por daños dentro del proceso penal por violencia de género para evitar la revictimización.",
+  "puntos_clave": [
+   "Se confirmó la condena por abuso de autoridad en contexto de violencia de género cometido por un agente público.",
+   "Se validó la procedencia de ordenar la reparación económica directamente en el proceso penal sin requerir demanda civil previa.",
+   "El rechazo de la Corte Suprema se basó en el incumplimiento de los requisitos formales de la Acordada 4/2007."
+  ],
+  "impacto_practico": "Permite a los fiscales y querellantes reclamar la reparación patrimonial por daños y perjuicios directamente dentro del proceso penal en casos de violencia de género, evitando someter a la víctima a un nuevo juicio civil.",
+  "normas_citadas": [
+   "art. 248 del Código Penal",
+   "art. 29 del Código Penal",
+   "art. 7°, incisos a) y c), Acordada 4/2007"
+  ],
+  "etiquetas": [
+   "violencia de género",
+   "reparación económica",
+   "proceso penal",
+   "daño material y moral"
+  ],
+  "cita_sugerida": "CSJN, FMZ 15549/2020/1/RH1, PULENTA, OSVALDO NICOLAS s/ABUSO DE AUTORIDAD Y VIOL. DEB.FUNC.PUBL.(ART.248)",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T15:00:00+00:00",
+  "ingresado": "2026-12-04T20:37:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5d77331941aa",
+  "url_hash": "5d77331941aa22ba1b26c0608d826cdff0a67594e70c6a492b69c458c0f3e21a",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7144/La-Corte-Suprema-dejo-firme-la-suspension-de-las-normas-que-habilitan-las-SAD",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema dejó firme la suspensión de las normas del DNU 70/2023 que habilitan las SAD",
+  "titulo_original": "La Corte Suprema dejó firme la suspensión de las normas que habilitan las SAD",
+  "bajada": "El máximo tribunal rechazó los recursos del Estado Nacional y mantuvo vigentes las medidas cautelares que frenaron la aplicación de los artículos que permiten la incorporación de Sociedades Anónimas Deportivas.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "LIGA DE FUTBOL DE SALTO ASOCIACION CIVIL c/ ESTADO NACIONAL s/INC APELACION",
+  "identificador_legal": "FSM 121/2024/1/1/RH1",
+  "id_legal_norm": "FSM 121/2024",
+  "holding": "La Corte Suprema desestimó las quejas del Estado Nacional contra las medidas cautelares que suspendieron los artículos 335 y 345 del DNU 70/2023, al considerar que los recursos no estaban dirigidos contra una sentencia definitiva ni equiparable, manteniendo así la vigencia de la suspensión.",
+  "puntos_clave": [
+   "La CSJN rechazó los recursos del Estado Nacional contra las medidas cautelares sobre las SAD.",
+   "Se confirmó la inaplicabilidad temporal de los artículos 335 y 345 del DNU 70/2023.",
+   "Los jueces consideraron que las resoluciones recurridas no revisten carácter definitivo."
+  ],
+  "impacto_practico": "Permite a los litigantes y entidades deportivas mantener vigente la suspensión cautelar de las normas sobre SAD hasta tanto se dicte sentencia definitiva sobre el fondo de la cuestión.",
+  "normas_citadas": [
+   "art. 335 del DNU 70/2023",
+   "art. 345 del DNU 70/2023",
+   "art. 99 inc. 3 de la Constitución Nacional"
+  ],
+  "etiquetas": [
+   "sociedades anonimas deportivas",
+   "sad",
+   "fallo corte suprema",
+   "suspension dnu",
+   "medida cautelar"
+  ],
+  "cita_sugerida": "CSJN, LIGA DE FUTBOL DE SALTO ASOCIACION CIVIL c/ ESTADO NACIONAL s/INC APELACION, FSM 121/2024/1/1/RH1",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T15:00:00+00:00",
+  "ingresado": "2026-12-04T20:37:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7192dea1a5c4",
+  "url_hash": "7192dea1a5c442c8cb81f054ba67b992fcaa8458de5b7c6091f41e92c6005c2d",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/04/fallos-ausencias-reiteradas-despido-avisado-despido-justificado-del-trabajador-que-incurrio-en-una-nueva-inasistencia-injustificada-a-escasos-dias-de-una-anterior-suspension/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Despido justificado por inasistencias reiteradas y antecedentes disciplinarios",
+  "titulo_original": "Ausencias reiteradas, despido avisado: Despido justificado del trabajador que incurrió en una nueva inasistencia injustificada a escasos días de una anterior suspensión",
+  "bajada": "La Cámara del Trabajo convalidó el despido con causa de un trabajador que incurrió en una nueva inasistencia injustificada poco después de sufrir suspensiones previas, valorando la conducta gradual y correctiva del empleador.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo, Sala I",
+  "caratula": "A. E. I. M. c/ El Jumillano S.A. y otros s/ despido",
+  "identificador_legal": "MJ-JU-M-161670-AR",
+  "id_legal_norm": "MJ-JU-M-161670-AR",
+  "holding": "La inasistencia incausada e inavisada, producida a escasos días de una suspensión previa y en el marco de una progresión de medidas disciplinarias antecedentes, constituye una injuria laboral de gravedad suficiente que justifica el despido directo por aplicación del art. 242 de la LCT, habiendo agotado el empleador las respuestas disciplinarias menores en honor al principio de conservación del vínculo.",
+  "puntos_clave": [
+   "La inasistencia injustificada y sin aviso no debe evaluarse de forma aislada, sino en el marco de la progresión de los antecedentes disciplinarios del dependiente.",
+   "Reconocer la materialidad de la inasistencia en la demanda releva a la empleadora de probar dicho extremo, desplazando el eje al análisis del aviso y la proporcionalidad.",
+   "El despido resulta proporcionado cuando la patronal respetó una conducta gradual y correctiva, agotando apercibimientos y suspensiones previas sin lograr modificar la conducta del trabajador."
+  ],
+  "impacto_practico": "Útil para litigantes y empleadores al delimitar el valor de los hechos reconocidos en la demanda y la ponderación conglobada de los antecedentes disciplinarios para justificar la ruptura del vínculo laboral por injuria.",
+  "normas_citadas": [
+   "art. 10 LCT",
+   "art. 84 LCT",
+   "art. 209 LCT",
+   "art. 210 LCT",
+   "art. 242 LCT",
+   "art. 377 Cód. Procesal"
+  ],
+  "etiquetas": [
+   "despido con causa",
+   "injuria laboral",
+   "inasistencia injustificada",
+   "antecedentes disciplinarios"
+  ],
+  "cita_sugerida": "CNAT, Sala I, A. E. I. M. c/ El Jumillano S.A. y otros s/ despido, 02/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T09:00:54+00:00",
+  "ingresado": "2026-12-04T20:39:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a0ae1768f251",
+  "url_hash": "a0ae1768f2519f7d686ea4e65dd365a9251e9cae2c72da85a9bbd694eca60c56",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/04/permitio-que-un-supuesto-comprador-probara-la-moto-y-se-la-llevo-la-camara-ratifico-que-el-seguro-no-debe-pagar/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Cámara confirmó que el seguro no debe pagar por el robo de una moto tras una prueba de manejo",
+  "titulo_original": "Permitió que un supuesto comprador probara la moto y se la llevó: la Cámara ratificó que el seguro no debe pagar",
+  "bajada": "La Justicia ratificó el rechazo de una demanda contra una aseguradora al determinar que la entrega voluntaria de la moto a un supuesto comprador para una prueba configuró una defraudación excluida de la póliza.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara Segunda de Apelación en lo Civil y Comercial de La Plata, Sala III",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal resolvió que la entrega voluntaria del vehículo a un tercero que fingió ser comprador para realizar una prueba de manejo encuadra en una defraudación o estafa y en la exclusión de cobertura prevista en la póliza para casos de apropiación por parte de quien recibió autorización para usarlo, y no en un robo o hurto.",
+  "puntos_clave": [
+   "La entrega voluntaria del rodado para una prueba de manejo excluye la figura del robo o hurto.",
+   "Se configuró una causal de exclusión contractual al haber autorizado el uso de la moto al tercero.",
+   "El principio de favor consumitoris no resulta aplicable cuando los términos de la cláusula de exclusión son claros y no generan duda."
+  ],
+  "impacto_practico": "Permite a las aseguradoras rechazar siniestros donde el asegurado entrega voluntariamente la posesión del vehículo a terceros bajo engaño o ardid, consolidando el criterio sobre los límites de la cobertura por robo y hurto.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "seguros",
+   "exclusión de cobertura",
+   "robo",
+   "estafa",
+   "relación de consumo"
+  ],
+  "cita_sugerida": "Cámara Segunda de Apelación en lo Civil y Comercial de La Plata, Sala III, 04/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T05:24:46+00:00",
+  "ingresado": "2026-12-04T20:44:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b704bda17a6a",
+  "url_hash": "b704bda17a6a3d53a8c09e754371492f4d6750978309c53ae61bb632b4f89391",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/04/le-perdieron-la-valija-en-un-vuelo-a-bariloche-demando-por-mas-de-38-millones-y-la-justicia-le-reconocio-apenas-el-6-por-ciento/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Pérdida de equipaje: condenan a aerolínea a pagar una indemnización limitada",
+  "titulo_original": "Le perdieron la valija en un vuelo a Bariloche, demandó por más de $38 millones y la Justicia le reconoció apenas el 6 por ciento",
+  "bajada": "La Justicia federal condenó a una aerolínea a pagar $2,3 millones a un pasajero por la pérdida de su valija en un vuelo a Bariloche, aplicando los límites del Código Aeronáutico.",
+  "tipo": "Noticia",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil y Comercial Federal n.° 6",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juzgado determinó la responsabilidad de la aerolínea por la pérdida definitiva de una valija en un vuelo de cabotaje, encuadrando el caso principalmente bajo el Código Aeronáutico y de manera complementaria con la ley de defensa del consumidor. Al no haberse probado el valor exacto del contenido, se fijó una indemnización por daño material e imprevistos, sumada a una reparación por daño moral, quedando el monto total sujeto al límite legal previsto para el equipaje despachado.",
+  "puntos_clave": [
+   "Se estableció la responsabilidad contractual de la aerolínea por la pérdida definitiva del equipaje bajo su custodia.",
+   "Se aplicó de forma principal el Código Aeronáutico y de manera complementaria la Ley de Defensa del Consumidor.",
+   "El monto indemnizatorio total fue limitado normativamente en función del peso de la valija despachada."
+  ],
+  "impacto_practico": "Permite a los litigantes ponderar los límites indemnizatorios aplicables a reclamos por pérdida de equipaje en vuelos de cabotaje frente a la falta de declaración especial de valor.",
+  "normas_citadas": [
+   "Código Aeronáutico",
+   "Ley de Defensa del Consumidor"
+  ],
+  "etiquetas": [
+   "pérdida de equipaje",
+   "código aeronáutico",
+   "daño moral",
+   "derecho del consumidor"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil y Comercial Federal n.° 6, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T05:21:46+00:00",
+  "ingresado": "2026-12-04T20:44:41+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cef6a3b772d1",
+  "url_hash": "cef6a3b772d1f0919eeadf4aebbfcd16230ad603e227ca0caff8624656c8cba1",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/04/demandaron-a-sus-abogados-porque-tuvieron-que-vender-una-casa-por-usd-50000-menos-la-camara-revirtio-el-fallo-y-rechazo-el-reclamo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad profesional: Cámara rechaza demanda contra abogados por venta de inmueble",
+  "titulo_original": "Demandaron a sus abogados porque tuvieron que vender una casa por USD 50.000 menos: la Cámara revirtió el fallo y rechazó el reclamo",
+  "bajada": "La Cámara de Apelación en lo Civil y Comercial de San Isidro revocó una condena por mala praxis contra dos abogados al considerar que no se acreditó un perjuicio patrimonial cierto.",
+  "tipo": "Noticia",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de San Isidro (Sala II)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Para admitir la demanda por responsabilidad profesional de los letrados resulta indispensable probar fehacientemente la existencia de un perjuicio patrimonial cierto y su nexo causal con la conducta reprochada. La falta de certificación fehaciente de la fecha de un boleto previo y la declaración del COTI por un valor menor debilitan la prueba sobre la pérdida económica alegada por los clientes.",
+  "puntos_clave": [
+   "La responsabilidad civil de los profesionales requiere acreditar negligencia, daño y relación causal cierta.",
+   "Un boleto de compraventa sin firmas certificadas en su fecha carece de eficacia probatoria suficiente para demostrar un precio anterior mayor.",
+   "La registración previa del COTI por el monto menor cuestiona la supuesta reducción del precio motivada por el error sucesorio."
+  ],
+  "impacto_practico": "Útil para abogados y litigantes en acciones de responsabilidad civil profesional, destacando la carga probatoria rigurosa exigida para demostrar el daño y la relación causal en supuestos de supuesta mala praxis.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mala praxis",
+   "responsabilidad profesional",
+   "abogados",
+   "perjuicio patrimonial",
+   "compraventa inmobiliaria"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de San Isidro, Sala II, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T05:21:01+00:00",
+  "ingresado": "2026-12-04T20:45:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d8ffd04e607b",
+  "url_hash": "d8ffd04e607ba8df160441352e03c33c3da89b373f1bb36e4bb04f6c37e3ac7c",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351378/20261204",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1443/2026: Autorización de salida de fuerzas nacionales para el ejercicio PASSEX",
+  "titulo_original": "Decreto 1443/2026 — Poder Ejecutivo: Ejercicio “PASSEX”. Autorización.",
+  "bajada": "El Poder Ejecutivo dispuso por DNU autorizar la salida del territorio nacional de personal militar para participar en el Ejercicio PASSEX en Estados Unidos.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo",
+  "caratula": "",
+  "identificador_legal": "Decreto 1443/2026",
+  "id_legal_norm": "DECRETO 1443/2026",
+  "holding": "Se autoriza mediante Decreto de Necesidad y Urgencia la salida del país de personal de las fuerzas nacionales para participar en el Ejercicio PASSEX junto a la Armada de los Estados Unidos entre el 8 y el 13 de diciembre de 2026, ante la urgencia derivada de la falta de tratamiento parlamentario del plan anual de ejercicios combinados y la invitación recibida.",
+  "puntos_clave": [
+   "Autorización excepcional por DNU de salida de tropas nacionales fuera del país.",
+   "Participación en el Ejercicio PASSEX en áreas adyacentes a Florida y Puerto Rico.",
+   "Vigencia a partir del día de su publicación en el Boletín Oficial."
+  ],
+  "impacto_practico": "Permite el adiestramiento naval combinado y la interoperabilidad de la Armada Argentina con fuerzas extranjeras en el marco del traslado de una aeronave adquirida.",
+  "normas_citadas": [
+   "Ley N° 25.880",
+   "Ley Nº 26.122",
+   "artículo 99, inciso 3 de la CONSTITUCIÓN NACIONAL"
+  ],
+  "etiquetas": [
+   "fuerzas armadas",
+   "ejercicio passex",
+   "decreto de necesidad y urgencia",
+   "ministerio de defensa"
+  ],
+  "cita_sugerida": "Decreto 1443/2026, Poder Ejecutivo Nacional, 3 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Autorízase la salida del territorio nacional del personal de fuerzas nacionales para la participación en el Ejercicio “PASSEX”",
+   "El presente decreto entrará en vigencia el día de su publicación en el BOLETÍN OFICIAL."
+  ],
+  "extracto_oficial": "Ejercicio “PASSEX”. Autorización. ARTÍCULO 1°.- Autorízase la salida del territorio nacional del personal de fuerzas nacionales para la participación en el Ejercicio “PASSEX”, a llevarse a cabo en el espacio aéreo sobre aguas jurisdiccionales de los ESTADOS UNIDOS DE AMÉRICA, en áreas adyacentes al Estado de FLORIDA y al ESTADO LIBRE ASOCIADO DE PUERTO RICO, entre los días 8 y 13 de diciembre de 2026, conforme se detalla en el ANEXO I (IF-2026-116370583-APN-EMGA#ARA), que forma parte integrante de la presente medida. ARTÍCULO 2",
+  "oficial": {},
+  "fecha": "2026-12-04T03:00:00+00:00",
+  "ingresado": "2026-12-04T20:33:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2e121c7f3ffb",
+  "url_hash": "2e121c7f3ffb2a545717eeffc31ebfbbbeaddda3bc9792fba7b843967d054c91",
+  "fuente": "justicia_ar",
+  "fuente_nombre": "Justicia.ar",
+  "url": "https://www.justicia.ar/novedades/6681/2026/12/convocatoria-publica-nacional",
+  "prioridad": 84,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Convocatoria pública nacional de adopción para un niño de 11 años en Corrientes",
+  "titulo_original": "Convocatoria pública nacional",
+  "bajada": "El Juzgado de Familia, Niñez y Adolescencia de Curuzú Cuatiá lanzó una convocatoria nacional para hallar una familia adoptiva para un niño de 11 años.",
+  "tipo": "Noticia",
+  "materia": "Familia",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Corrientes",
+  "tribunal": "Juzgado de Familia, Niñez y Adolescencia de Curuzú Cuatiá",
+  "caratula": "",
+  "identificador_legal": "CXP N.º 20913/25",
+  "id_legal_norm": "CXP o 20913/25",
+  "holding": "El Juzgado de Familia, Niñez y Adolescencia de Curuzú Cuatiá dispuso una convocatoria pública de alcance nacional, en el marco del expediente CXP N.º 20913/25, con la intervención del Registro Único de Aspirantes a Guarda con Fines Adoptivos de Corrientes, a fin de garantizar el derecho de un niño de 11 años a vivir en un entorno familiar estable.",
+  "puntos_clave": [
+   "Convocatoria pública de alcance nacional dirigida a aspirantes de todo el país.",
+   "Intervención del Registro Único de Aspirantes a Guarda con Fines Adoptivos de Corrientes (RUACtes).",
+   "Trámite radicado en el Juzgado de Familia, Niñez y Adolescencia de Curuzú Cuatiá bajo el expediente CXP N.º 20913/25."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos, profesionales del derecho y particulares conocer los canales oficiales de postulación y los datos de contacto para participar en procesos de guarda con fines adoptivos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "adopción",
+   "convocatoria pública",
+   "derecho de familia",
+   "niñez y adolescencia"
+  ],
+  "cita_sugerida": "Juzgado de Familia, Niñez y Adolescencia de Curuzú Cuatiá, expediente CXP N.º 20913/25",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T03:00:00+00:00",
+  "ingresado": "2026-12-04T20:36:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "ef8b7c307c7f",
   "url_hash": "ef8b7c307c7f0a88d0523845e2da2a3d39c1095bdb8e8471b606d29daac159de",
   "fuente": "eldial",
@@ -256,6 +1051,120 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "6fad59242ef8",
+  "url_hash": "6fad59242ef8627c3e3503fc87ad8ceb167eb1c81ebe08a28e80a872dc0cc32d",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/doctrina/92197-juicio-jurados-bahia-blanca-1deg-diciembre-nueva-gestion-cargo-oficina-gestion",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio por jurados en Bahía Blanca: nueva gestión de la OGA",
+  "titulo_original": "Juicio por jurados en Bahía Blanca: desde el 1° de diciembre, nueva gestión a cargo de la Oficina de Gestión de Audiencias",
+  "bajada": "La Suprema Corte bonaerense extendió al Departamento Judicial Bahía Blanca las nuevas funciones de gestión de juicios por jurados previstas en el Acuerdo 4211 y la Resolución 1889/26.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Resolución SC 3492/26",
+  "id_legal_norm": "RESOLUCION SC 3492/26",
+  "holding": "Se dispuso extender al Departamento Judicial Bahía Blanca las funciones de gestión de juicios por jurados a cargo de la Oficina de Gestión de Audiencias, aplicable a los juicios sin candidatos sorteados desde el 1 de diciembre de 2026.",
+  "puntos_clave": [
+   "Extensión de la nueva gestión de juicios por jurados al Departamento Judicial Bahía Blanca.",
+   "Alcance temporal para juicios sin candidatos sorteados desde el 1 de diciembre de 2026.",
+   "Intervención de la Secretaría de Personal y adecuación de espacios físicos y tecnológicos."
+  ],
+  "impacto_practico": "Modifica la órbita de intervención procesal administrativa en los juicios por jurados del Departamento Judicial Bahía Blanca.",
+  "normas_citadas": [
+   "Acuerdo 4211",
+   "Resolución 1889/26",
+   "Resolución SC 3492/26"
+  ],
+  "etiquetas": [
+   "juicio por jurados",
+   "bahía blanca",
+   "suprema corte ba",
+   "gestión judicial"
+  ],
+  "cita_sugerida": "SCBA, Resolución SC 3492/26, 29/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4124.pdf"
+  },
+  "fecha": "2026-12-03T23:54:00+00:00",
+  "ingresado": "2026-12-04T20:38:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "referencia",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e3312c33c76e",
+  "url_hash": "e3312c33c76e788e84828de3543d1c57b5eb30985ee1aef1ee0de85ac4435a79",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/doctrina/92196-entre-libertad-y-internacion-decisiones-judiciales-frente-al-imputado-inimputable",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Entre la libertad y la internación: decisiones judiciales frente al imputado inimputable",
+  "titulo_original": "ENTRE LA LIBERTAD Y LA INTERNACIÓN: DECISIONES JUDICIALES FRENTE AL IMPUTADO INIMPUTABLE EN EL PROCESO PENAL BONAERENSE",
+  "bajada": "Análisis sobre las diferencias jurídicas y procesales entre el sobreseimiento y la absolución por inimputabilidad en el proceso penal bonaerense.",
+  "tipo": "Doctrina",
+  "materia": "Penal",
+  "instancia": "Otro",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El trabajo analiza las diferencias jurídicas, procesales y funcionales entre el sobreseimiento por inimputabilidad sin medida de seguridad y la absolución con imposición de la misma en el sistema penal de la Provincia de Buenos Aires, examinando su articulación con la Ley Nacional de Salud Mental.",
+  "puntos_clave": [
+   "Diferencia entre sobreseimiento por inimputabilidad sin medida de seguridad y absolución con medida de seguridad.",
+   "Articulación del Código Procesal Penal bonaerense con la Ley Nacional de Salud Mental N.º 26.657.",
+   "Propuesta de un procedimiento adaptado para resolver la tensión entre las reglas del juicio y la vulnerabilidad del inimputable."
+  ],
+  "impacto_practico": "Ofrece a los operadores jurídicos herramientas de análisis sobre el tratamiento procesal de los inimputables y la aplicación de medidas de seguridad en la Provincia de Buenos Aires.",
+  "normas_citadas": [
+   "art. 34, inc. 1, CP",
+   "art. 62 CPPBA",
+   "art. 63 CPPBA",
+   "art. 64 CPPBA",
+   "Ley N.º 26.657"
+  ],
+  "etiquetas": [
+   "inimputabilidad",
+   "medida de seguridad",
+   "salud mental",
+   "proceso penal"
+  ],
+  "cita_sugerida": "Pensamiento Penal, Doctrina, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-03T23:43:24+00:00",
+  "ingresado": "2026-12-04T20:38:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "referencia",
+   "avisos": [
+    "norma descartada: art. 1 CPPBA"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "be3a504ce28b",
   "url_hash": "be3a504ce28b3ed502c49b767d9c524846fc0e01137f07933b485485fac6515b",
   "fuente": "infobae",
@@ -296,14 +1205,23 @@
   "oficial": {},
   "fecha": "2026-12-03T20:50:51+00:00",
   "ingresado": "2026-12-04T02:14:20+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/04/ordenaron-que-la-afa-informe-sobre-todos-los-pagos-al-jefe-de-los-arbitros-federico-beligoy-desde-2019/",
+    "titulo": "Ordenaron que la AFA informe sobre todos los pagos al jefe de los árbitros Federico Beligoy desde 2019",
+    "fecha": "2026-12-04T18:14:25+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T20:42:56+00:00"
  },
  {
   "id": "6a4c385b83f1",
@@ -743,6 +1661,65 @@
   },
   "fecha": "2026-12-03T15:00:00+00:00",
   "ingresado": "2026-12-04T02:02:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ade198e49b24",
+  "url_hash": "ade198e49b24aec226e210c7a9bf86a85865a8fbd06af7e62f8fe67cdcda6640",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=833235",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: revocan fallo que rechazó demanda por daños y perjuicios contra la CNEA",
+  "titulo_original": "Nexo causal entre actividad laboral y enfermedad",
+  "bajada": "La Corte Suprema revocó la sentencia que había rechazado la demanda por daños y perjuicios tras omitir el análisis de pruebas periciales y planteos subsidiarios sobre el nexo causal.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "GALARZA DELIA BEATRIZ Y OTROS c/ CNEA Y OTROS s/DAÑOS Y PERJUICIOS",
+  "identificador_legal": "CAF 046795/2010/CS001",
+  "id_legal_norm": "CAF 46795/2010",
+  "holding": "La Corte Suprema determinó que la cámara incurrió en omisión al no examinar el informe del perito ingeniero laboral ni el planteo subsidiario de pérdida de chance, elementos conducentes para establecer la existencia o inexistencia de relación causal entre la actividad con radiaciones ionizantes y el cáncer que causó el deceso.",
+  "puntos_clave": [
+   "Se cuestionó el nexo causal entre la exposición a radiaciones ionizantes y la enfermedad oncológica mortal.",
+   "La Corte advirtió la omisión judicial en la valoración de la prueba pericial de ingeniería laboral.",
+   "Se ordenó revisar la causa contemplando los planteos subsidiarios oportunamente introducidos, como la pérdida de chance."
+  ],
+  "impacto_practico": "Obliga a los tribunales inferiores a valorar de manera integral la prueba pericial técnica y los planteos subsidiarios vinculados al nexo causal en demandas de responsabilidad por enfermedades profesionales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "nexo causal",
+   "daños y perjuicios",
+   "responsabilidad patronal",
+   "prueba pericial"
+  ],
+  "cita_sugerida": "CSJN, \"GALARZA DELIA BEATRIZ Y OTROS c/ CNEA Y OTROS s/DAÑOS Y PERJUICIOS\", CAF 046795/2010/CS001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "La Corte revocó este pronunciamiento.",
+   "Señaló que la cámara debió examinar, a fin de determinar la existencia o inexistencia de relación causal",
+   "el informe elaborado por el perito ingeniero laboral, así como su planteo subsidiario de pérdida de chance."
+  ],
+  "extracto_oficial": "La cámara rechazó la demanda entablada contra la Comisión Nacional de Energía Atómica (CNEA) con el objeto de obtener el resarcimiento de los daños y perjuicios que les habría ocasionado la muerte del esposo y padre de los actores, respectivamente, ocurrida a raíz del cáncer de colon padecido por este último, cuya causa adecuada atribuyeron a las actividades que desempeñaba la víctima para la demandada por estar sujeta a exposiciones a radiaciones ionizantes y al incumplimiento por parte de la CNEA de sus deberes y obligaciones en calidad de empleadora. La Corte revocó este pronunciamiento. Se",
+  "oficial": {
+   "materia_oficial": "ADMINISTRATIVO",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8332351"
+  },
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-04T20:32:44+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -2394,14 +3371,23 @@
   "oficial": {},
   "fecha": "2026-12-03T03:00:00+00:00",
   "ingresado": "2026-12-03T14:51:20+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "bora",
+    "fuente_nombre": "Boletín Oficial (1.ª sección)",
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351450/20261204",
+    "titulo": "Resolución General 1180/2026 — Comisión Nacional de Valores: Elaboración Participativa de Normas. Aplicación.",
+    "fecha": "2026-12-04T03:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T20:34:20+00:00"
  },
  {
   "id": "108f849ed7cb",

@@ -3310,6 +3310,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/03/causa-afa-los-peritos-de-la-corte-suprema-tasaran-la-segunda-casaquinta-de-los-presuntos-testaferros/",
     "titulo": "Causa AFA: los peritos de la Corte Suprema tasarán la segunda casaquinta de los presuntos testaferros",
     "fecha": "2026-12-03T20:27:57+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/04/comenzo-a-ser-tasada-la-segunda-mansion-de-pilar-vinculada-a-supuestos-testaferros-de-dirigentes-de-la-afa/",
+    "titulo": "Terminó la recorrida de los tasadores de la segunda mansión de Pilar vinculada a supuestos testaferros de dirigentes de la AFA",
+    "fecha": "2026-12-04T17:39:07+00:00"
    }
   ],
   "verificacion": {
@@ -3319,7 +3326,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T02:14:58+00:00"
+  "actualizado": "2026-12-04T20:43:17+00:00"
  },
  {
   "id": "e93617e63e75",
@@ -10498,6 +10505,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/03/libra-apartaron-a-la-jueza-angela-ledesma-y-no-podra-decidir-sobre-la-reincorporacion-de-los-querellantes/",
     "titulo": "$LIBRA: apartaron a la jueza Ángela Ledesma y no podrá decidir sobre la reincorporación de los querellantes",
     "fecha": "2026-12-03T22:13:41+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/04/libra-se-definio-que-jueces-de-casacion-decidiran-si-reponen-a-las-querellas/",
+    "titulo": "$LIBRA: se definió qué jueces de Casación decidirán si reponen a las querellas",
+    "fecha": "2026-12-04T16:58:47+00:00"
    }
   ],
   "verificacion": {
@@ -10507,7 +10521,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T02:13:41+00:00"
+  "actualizado": "2026-12-04T20:43:32+00:00"
  },
  {
   "id": "f4def82c1274",
@@ -14337,6 +14351,13 @@
     "url": "https://aldiaargentina.microjuris.com/2026/11/19/fallos-csjn-inconstitucionalidad-de-los-arts-267-y-269-del-dnu-70-2023-que-modificaron-el-control-estatal-respecto-de-los-valores-de-las-cuotas-de-los-planes-prestacionales-de-los-servicios-de-sal/",
     "titulo": "CSJN: Inconstitucionalidad de los arts. 267 y 269 del DNU 70/2023, que modificaron el control estatal respecto de los valores de las cuotas de los planes prestacionales de los servicios de salud",
     "fecha": "2026-11-19T19:00:27+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/04/doctrina-el-ministerio-de-salud-debe-volver-a-asumir-sus-funciones-de-control-en-el-contrato-de-medicina-prepaga-la-corte-confirmo-la-inconstitucionalidad-del-decreto-70-2023/",
+    "titulo": "#Doctrina: El Ministerio de Salud debe volver a asumir sus funciones de control en el contrato de medicina prepaga: la Corte confirmó la inconstitucionalidad del Decreto 70/2023",
+    "fecha": "2026-12-04T11:01:54+00:00"
    }
   ],
   "verificacion": {
@@ -14346,7 +14367,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-27T18:53:04+00:00"
+  "actualizado": "2026-12-04T20:39:20+00:00"
  },
  {
   "id": "92ae746b845e",
@@ -15915,14 +15936,23 @@
   },
   "fecha": "2026-11-12T15:00:00+00:00",
   "ingresado": "2026-11-26T01:50:11+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/04/fallos-csjn-vulneracion-del-derecho-a-una-tutela-judicial-efectiva-en-una-accion-de-amparo-iniciada-para-una-persona-con-discapacidad/",
+    "titulo": "CSJN: Vulneración del derecho a una tutela judicial efectiva en una acción de amparo iniciada para una persona con discapacidad",
+    "fecha": "2026-12-04T09:00:08+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-04T20:40:29+00:00"
  },
  {
   "id": "4d1e40931d2c",

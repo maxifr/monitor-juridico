@@ -85,5 +85,17 @@
   "gemini-2.5-flash-lite": 1,
   "gemini-2.5-flash": 1,
   "reintento:VeredictoDuplicado": 15
+ },
+ "2026-12-04": {
+  "tarea:RespuestaTriage": 2,
+  "texto": 101,
+  "gemini-3.5-flash-lite": 100,
+  "tarea:FichaCurada": 25,
+  "embedding": 24,
+  "tarea:VeredictoDuplicado": 61,
+  "error:503": 14,
+  "reintento:VeredictoDuplicado": 9,
+  "gemini-3.1-flash-lite": 1,
+  "reintento:FichaCurada": 4
  }
 }
