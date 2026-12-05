@@ -1,5 +1,207 @@
 [
  {
+  "id": "e7110931b37e",
+  "url_hash": "e7110931b37efcb35b3d3a2cbacf517ca0fccda42281705c25d890b7214bf70a",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/05/fue-a-sacar-la-basura-cayo-en-una-alcantarilla-y-demando-al-municipio-la-camara-dio-vuelta-el-fallo-y-ordeno-indemnizarlo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad municipal: revocan rechazo y ordenan indemnizar caída en alcantarilla",
+  "titulo_original": "Fue a sacar la basura, cayó en una alcantarilla y demandó al municipio: la Cámara dio vuelta el fallo y ordenó indemnizarlo",
+  "bajada": "La Cámara de Apelación en lo Contencioso Administrativo de San Martín revocó un fallo de primera instancia y condenó al municipio a indemnizar a un vecino que cayó en una boca de tormenta sin protección.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal de alzada concluyó que la valoración de la prueba debe ser conjunta y no aislada. Determinó que la omisión de mantenimiento de una boca de tormenta ubicada junto a un contenedor de residuos configura responsabilidad de la comuna por el deficiente estado de los bienes de uso público bajo su órbita.",
+  "puntos_clave": [
+   "La prueba debe ponderarse de manera conjunta: testimonio presencial inmediato, atención médica oportuna, fotografías e inspección ocular.",
+   "Corresponde la responsabilidad estatal ante la falta de conservación y seguridad en bienes de uso público como bocas de tormenta junto a contenedores.",
+   "Se admitieron indemnizaciones por daño moral y gastos médicos, descartando rubros por incapacidad o secuelas psicológicas permanentes al no haberse acreditado."
+  ],
+  "impacto_practico": "Útil para litigantes que demandan a municipios por responsabilidad extracontractual por deficiente mantenimiento vial, resaltando la importancia de la prueba presunta y conjunta ante la falta de registros de reparación comunales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad municipal",
+   "daños y perjuicios",
+   "falta de servicio",
+   "boca de tormenta"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de San Martín",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T05:51:28+00:00",
+  "ingresado": "2026-12-05T09:02:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "77a665711df7",
+  "url_hash": "77a665711df74ce895b3e517a4fa0a6e9324c981a364817d6d27df1893ed2f34",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/05/se-le-rompio-la-silla-en-un-complejo-de-futbol-5-se-lastimo-y-demando-al-lugar-cerro-un-acuerdo-por-10-millones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Homologan acuerdo por $10 millones tras caída por rotura de silla en complejo deportivo",
+  "titulo_original": "Se le rompió la silla en un complejo de fútbol 5, se lastimó y demandó al lugar: cerró un acuerdo por $10 millones",
+  "bajada": "Un juzgado civil de La Plata aprobó un convenio de indemnización por daños y perjuicios a raíz de un accidente en el buffet de un predio de fútbol 5.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 16 de La Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se homologó el acuerdo transaccional por diez millones de pesos celebrado entre el demandante, el establecimiento deportivo y la aseguradora, tras determinarse la responsabilidad del complejo por falta de condiciones de seguridad en sus instalaciones, disponiendo el pago de capital, costas y honorarios.",
+  "puntos_clave": [
+   "Un juzgado civil de La Plata homologó un acuerdo por daños y perjuicios de diez millones de pesos.",
+   "El reclamo se originó por la caída sufrida por un cliente tras romperse una silla en el buffet de un complejo de fútbol 5.",
+   "La aseguradora asumió el pago de la indemnización, las costas, la tasa de justicia y los honorarios regulados."
+  ],
+  "impacto_practico": "Ejemplifica los parámetros indemnizatorios y la resolución por vía de homologación de acuerdos transaccionales en reclamos por daños derivados de deficiencias en la seguridad de establecimientos comerciales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "daños y perjuicios",
+   "responsabilidad civil",
+   "accidente",
+   "homologación de acuerdo"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 16 de La Plata, daños y perjuicios, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T05:51:05+00:00",
+  "ingresado": "2026-12-05T09:04:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f3dbb9ecbcd9",
+  "url_hash": "f3dbb9ecbcd92fd105704c8b3f8359c040edb0d8bcc8b5904b3056f369992715",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/05/fue-operada-hace-16-anos-de-una-hernia-de-disco-y-termino-con-dolor-cronico-por-que-la-justicia-rechazo-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan demanda por mala praxis médica ante cuadro de síndrome de columna fallida",
+  "titulo_original": "Fue operada hace 16 años de una hernia de disco y terminó con dolor crónico: por qué la Justicia rechazó la demanda",
+  "bajada": "Un juzgado civil y comercial de Mar del Plata desestimó una acción por presunta mala praxis al considerar que la intervención quirúrgica y los tratamientos posteriores se ajustaron a la lex artis y que el dolor crónico constituye un riesgo propio de la patología.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 9 de Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La demanda por mala praxis y falta de consentimiento informado fue rechazada porque la pericia médica acreditó que la indicación quirúrgica por hernia de disco fue correcta ante el déficit neurológico de la paciente, y que el síndrome de columna fallida es un riesgo estadístico conocido que no deriva per se de una conducta negligente o imperita, teniéndose además por válidos los registros médicos y de consentimiento.",
+  "puntos_clave": [
+   "Se convalidó la historia clínica y los formularios de consentimiento informado ante la falta de prueba pericial que demostrara su falsedad.",
+   "La pericia médica determinó que la cirugía se ajustaba al cuadro clínico y que se habían agotado instancias conservadoras previas.",
+   "El síndrome de columna fallida fue considerado un riesgo propio y conocido de las intervenciones lumbares, eximiendo de responsabilidad a los profesionales y a la institución."
+  ],
+  "impacto_practico": "Útil para litigantes y profesionales de la salud al delimitar los criterios de valoración pericial sobre el consentimiento informado, la validez de la historia clínica digital y papel, y la imprevisibilidad del síndrome de columna fallida en materia de responsabilidad médica.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mala praxis",
+   "responsabilidad civil",
+   "historia clinica",
+   "consentimiento informado"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 9 de Mar del Plata, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T05:48:28+00:00",
+  "ingresado": "2026-12-05T09:04:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "188e4067f878",
+  "url_hash": "188e4067f8789cbd571b9646a6382285f797502f592188015cd89bd6402a0084",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/05/la-camara-federal-confirmo-el-archivo-de-la-causa-que-investigo-las-caidas-de-de-la-rua-y-rodriguez-saa-en-2001/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Federal confirmó el archivo de la causa por las caídas de De la Rúa y Rodríguez Saá en 2001",
+  "titulo_original": "La Cámara Federal confirmó el archivo de la causa que investigó las caídas de De la Rúa y Rodríguez Saá en 2001",
+  "bajada": "La Sala II ratificó el cierre del expediente al considerar que los elementos aportados por la fiscalía no justificaban reabrir una investigación archivada hace más de doce años.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña, Sala II",
+  "caratula": "NN s/Otros y Posible Infracción Ley 23.077",
+  "identificador_legal": "Expediente N.º 348/2002",
+  "id_legal_norm": "EXPEDIENTE o 348/2002",
+  "holding": "La Cámara Federal confirmó el archivo de la causa por entender que las diligencias propuestas por el fiscal federal no constituían elementos nuevos idóneos para justificar la reactivación de una pesquisa que ya había agotado su instrucción sobre acontecimientos de naturaleza sociopolítica, sin aportar datos que no hubieran sido objeto de análisis previo.",
+  "puntos_clave": [
+   "La Sala II ratificó la resolución que dispuso el cierre de las actuaciones iniciadas para investigar las renuncias presidenciales de 2001.",
+   "Se rechazó la apelación del fiscal Carlos Stornelli, quien pretendía reabrir la investigación y producir nuevas medidas de prueba.",
+   "El tribunal sostuvo que las declaraciones públicas invocadas por la fiscalía no aportaban elementos nuevos respecto a la hipótesis denunciada."
+  ],
+  "impacto_practico": "Establece un límite para la revisión de causas archivadas de larga data cuando los elementos propuestos para la reapertura se basan en interpretaciones o declaraciones ya tratadas o ajenas a hechos nuevos concretos.",
+  "normas_citadas": [
+   "Ley 23.077"
+  ],
+  "etiquetas": [
+   "orden constitucional",
+   "archivo",
+   "camara federal",
+   "crisis 2001"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, Sala II, Expediente N.º 348/2002, \"NN s/Otros y Posible Infracción Ley 23.077\", 3 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T05:48:03+00:00",
+  "ingresado": "2026-12-05T09:05:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9e498b423047",
   "url_hash": "9e498b42304742c0fd34ccad87f3d5b877eb26f8e501efe9777c3f5ce802554d",
   "fuente": "eldial",
@@ -262,6 +464,66 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "2528307d1e84",
+  "url_hash": "2528307d1e849477eff8114c78e282f97d86dcffa9451a0ad1800368171a2324",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105041-senor-fiscal-no-use-chatgpt",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan pedido de nulidad contra fiscalía por presunto uso de ChatGPT",
+  "titulo_original": "Señor Fiscal, no use ChatGPT",
+  "bajada": "La Cámara Nacional de Apelaciones en lo Criminal y Correccional rechazó un planteo de nulidad formulado por la defensa contra la réplica del Ministerio Público Fiscal, que alegaba la utilización de inteligencia artificial generativa sin control humano.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional, Sala VI",
+  "caratula": "",
+  "identificador_legal": "CCC 49353/2024",
+  "id_legal_norm": "CCC 49353/2024",
+  "holding": "El tribunal determinó que la alegada utilización de inteligencia artificial en la redacción de un dictamen fiscal no constituye una causal autónoma de nulidad procesal, en tanto se acreditó el control humano y la defensa no demostró un perjuicio concreto e irreparable exigido por el principio de trascendencia.",
+  "puntos_clave": [
+   "La nulidad procesal requiere indefectiblemente la acreditación de un perjuicio concreto y actual, bajo el principio de trascendencia (pas de nullité sans grief).",
+   "Los sistemas de detección automática de texto generado por IA carecen de la solidez técnica necesaria para erigirse como prueba suficiente de autoría artificial en sede judicial.",
+   "El recaudo fundamental para la validez de un acto procesal radica en el control humano efectivo sobre su contenido y la decisión profesional que lo sustenta."
+  ],
+  "impacto_practico": "Establece un precedente relevante sobre los límites y exigencias probatorias al cuestionar escritos judiciales bajo la presunción de haber sido elaborados mediante herramientas de inteligencia artificial.",
+  "normas_citadas": [
+   "artículos 42, 45 y 255 del Código Penal",
+   "artículo 204 del Código Procesal Penal de la Nación",
+   "artículos 2 y 166 del Código Procesal Penal",
+   "Resolución PGN 64/2026",
+   "Ley 25.326"
+  ],
+  "etiquetas": [
+   "inteligencia artificial",
+   "nulidad procesal",
+   "ministerio público fiscal",
+   "tentativa de sustracción"
+  ],
+  "cita_sugerida": "CNCrim y Correc, Sala VI, CCC 49353/2024, \"R., I. M. y otro s/ procesamientos - embargo - nulidades\", 18 de noviembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063395-original.pdf"
+  },
+  "fecha": "2026-12-04T18:43:57+00:00",
+  "ingresado": "2026-12-05T08:59:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "2d011f64dbae",
   "url_hash": "2d011f64dbaeb3e38ee7679ec6cb9791648b3a630898cd093310294561c389d8",
   "fuente": "mpf",
@@ -359,6 +621,108 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2fcddf52743b",
+  "url_hash": "2fcddf52743bbfc30d574973577ccca0a12547bee1b2e5f517754385c0939bc0",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105040-la-mediacion-no-se-toma-vacaciones",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Corrientes: mediación obligatoria en feria judicial",
+  "titulo_original": "La mediación no se toma vacaciones",
+  "bajada": "El Superior Tribunal de Justicia de Corrientes autorizó al Centro Judicial de Mediación a brindar servicios durante la feria de verano.",
+  "tipo": "Noticia",
+  "materia": "Familia",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Corrientes",
+  "tribunal": "Superior Tribunal de Justicia de Corrientes",
+  "caratula": "",
+  "identificador_legal": "Resolución Nº 4879",
+  "id_legal_norm": "RESOLUCION No 4879",
+  "holding": "El Superior Tribunal de Justicia dispuso mediante la Resolución Nº 4879 la continuidad del servicio institucional de mediación durante la feria judicial de verano de 2026-2027 por 10 días hábiles, implementando guardias mínimas para atender cuestiones urgentes de familia, niñez y adolescencia.",
+  "puntos_clave": [
+   "Se habilitó el servicio de mediación por 10 días hábiles entre el 28 de diciembre de 2026 y el 12 de enero de 2027.",
+   "La medida abarca la sede Capital y las dependencias de Goya, Esquina, Paso de los Libres y Santo Tomé.",
+   "Se prioriza la resolución de conflictos vinculados con relaciones familiares, niñez y adolescencia durante el receso."
+  ],
+  "impacto_practico": "Permite a los letrados y justiciables gestionar conflictos urgentes de familia mediante acuerdos durante el receso estival, evitando la dilación de cuestiones sensibles.",
+  "normas_citadas": [
+   "Resolución Nº 4879"
+  ],
+  "etiquetas": [
+   "mediación",
+   "feria judicial",
+   "derecho de familia",
+   "corrientes"
+  ],
+  "cita_sugerida": "Superior Tribunal de Justicia de Corrientes, Resolución Nº 4879",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T16:08:31+00:00",
+  "ingresado": "2026-12-05T08:59:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "efb236dd33d9",
+  "url_hash": "efb236dd33d99623658d8b9ba4b40156f6889ac266c61471008c2da795c0ab42",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105039-los-numeros-pasan-por-la-ia",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Río Negro: incorporan inteligencia artificial para el control de títulos ejecutivos",
+  "titulo_original": "Los números pasan por la IA",
+  "bajada": "El Poder Judicial rionegrino sumó una función de inteligencia artificial al sistema Puma para automatizar el primer control de títulos ejecutivos en procesos monitorios.",
+  "tipo": "Noticia",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Superior Tribunal de Justicia de Río Negro",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Superior Tribunal de Justicia de Río Negro implementó una herramienta de inteligencia artificial en el sistema de gestión Puma para realizar el control preliminar de títulos ejecutivos en procesos monitorios y de ejecución prendaria, automatizando la lectura de documentos, la extracción de datos y la emisión de informes mediante un sistema de semáforo.",
+  "puntos_clave": [
+   "Incorporación de la función 'Control de Títulos Ejecutivos' en el sistema Puma del fuero Civil de Río Negro.",
+   "La herramienta lee archivos PDF, extrae datos esenciales y aplica reglas para verificar montos, partes y tasas.",
+   "Utiliza un sistema de semáforo (verde, amarillo y rojo) para alertar sobre inconsistencias y agilizar la redacción de sentencias monitorias."
+  ],
+  "impacto_practico": "Permite al personal judicial agilizar la revisión repetitiva de documentos en ejecuciones cambiarias y prendarias, reduciendo tiempos de tramitación sin reemplazar la decisión final del operador.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "inteligencia artificial",
+   "ejecucion de titulos",
+   "proceso monitorio",
+   "gestion judicial"
+  ],
+  "cita_sugerida": "Poder Judicial de Río Negro, 'Los números pasan por la IA', 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T16:03:29+00:00",
+  "ingresado": "2026-12-05T09:00:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -470,6 +834,121 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "32bc981388e1",
+  "url_hash": "32bc981388e1a346c7085e909fddf72b5f850cb1b3a89429a7fd8b813a66737b",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105037-alimentos-provisorios-la-proteccion-de-los-derechos-desde-la-gestacion",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Alimentos provisorios durante la gestación fijados en base al 76% de la CBT",
+  "titulo_original": "Alimentos provisorios. La protección de los derechos desde la gestación",
+  "bajada": "Un juzgado de familia admitió una medida cautelar alimentaria durante el embarazo, fijando la cuota en un 76% de la Canasta Básica Total del INDEC para atender las necesidades de la mujer y del por nacer.",
+  "tipo": "Noticia",
+  "materia": "Familia",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Juzgado de Familia N.º 1 de Pehuajó",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La obligación alimentaria durante la gestación procede con la prueba sumaria de la filiación y busca garantizar la protección integral de la persona por nacer y de la mujer embarazada, adoptando un criterio de cuantificación basado en la unidad de adulto equivalente de la Canasta Básica Total del INDEC.",
+  "puntos_clave": [
+   "Se reconoce la procedencia de alimentos provisorios durante la gestación mediante prueba sumaria de la filiación alegada.",
+   "La cuota se fijó en el 76% de la Canasta Básica Total (CBT) del INDEC tomando la unidad de adulto equivalente de la mujer.",
+   "La decisión destaca la función preventiva de la tutela alimentaria para evitar perjuicios durante el desarrollo del embarazo."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos fundamentar medidas cautelares alimentarias durante el embarazo utilizando parámetros objetivos como la CBT y vinculando la protección del por nacer con los derechos de la mujer gestante.",
+  "normas_citadas": [
+   "art. 19 CCCN",
+   "art. 21 CCCN",
+   "art. 544 CCCN",
+   "art. 665 CCCN",
+   "art. 1710 CCCN",
+   "Ley 23.849"
+  ],
+  "etiquetas": [
+   "alimentos provisorios",
+   "gestación",
+   "persona por nacer",
+   "responsabilidad parental"
+  ],
+  "cita_sugerida": "Juzgado de Familia N.º 1 de Pehuajó, 29/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T11:16:39+00:00",
+  "ingresado": "2026-12-05T09:01:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "23cc8d221c7c",
+  "url_hash": "23cc8d221c7c4cdc488d1afbb10a76b83aa68d5de27ac95ece46ecd858e4119a",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105036-que-protege-el-derecho-de-autor-cuando-una-ia-utiliza-una-noticia",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Derecho de autor e inteligencia artificial: uso de noticias por plataformas",
+  "titulo_original": "¿Qué protege el derecho de autor cuando una IA utiliza una noticia?",
+  "bajada": "Análisis jurídico sobre el uso de contenidos periodísticos por parte de herramientas de inteligencia artificial y los límites del derecho de autor.",
+  "tipo": "Noticia",
+  "materia": "Constitucional",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Tribunal de Justicia de la Unión Europea",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El derecho de autor protege la forma original en que se narran los hechos y sucesos de actualidad, mas no los hechos en sí mismos. La utilización de contenidos periodísticos por inteligencias artificiales para elaborar respuestas a los usuarios debe analizarse bajo las normas de reproducción, puesta a disposición y las excepciones o límites legales vigentes, tales como el derecho de cita o las reglas específicas sobre minería de textos y datos.",
+  "puntos_clave": [
+   "Los hechos de actualidad son de libre comunicación, pero la expresión original de una crónica periodística se encuentra protegida por la Ley 11.723 y el Convenio de Berna.",
+   "La sola mención de la fuente por parte de una inteligencia artificial no suple la autorización exigida para la reproducción de obras protegidas.",
+   "El análisis sobre la licitud del uso incluye distinguir entre la fase de entrenamiento de los modelos y la recuperación en tiempo real de contenidos para responder consultas."
+  ],
+  "impacto_practico": "Brinda a editores, medios de comunicación y operadores jurídicos parámetros doctrinales y comparados para evaluar reclamos por infracción de propiedad intelectual frente a sistemas de generación de respuestas mediante inteligencia artificial.",
+  "normas_citadas": [
+   "Ley 11.723",
+   "Convenio de Berna",
+   "Ley 25.036",
+   "Directiva (UE) 2019/790",
+   "Directiva 2001/29/CE"
+  ],
+  "etiquetas": [
+   "derecho de autor",
+   "inteligencia artificial",
+   "noticias",
+   "propiedad intelectual"
+  ],
+  "cita_sugerida": "Diario Judicial, ¿Qué protege el derecho de autor cuando una IA utiliza una noticia?, 4 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-04T11:08:24+00:00",
+  "ingresado": "2026-12-05T09:01:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -1600,14 +2079,23 @@
   },
   "fecha": "2026-12-03T15:00:00+00:00",
   "ingresado": "2026-12-04T02:01:33+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105033-intereses-de-alto-voltaje",
+    "titulo": "Intereses de alto voltaje",
+    "fecha": "2026-12-04T08:04:39+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-05T09:02:26+00:00"
  },
  {
   "id": "f793bdbe3153",
@@ -2145,6 +2633,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/03/la-corte-ratifico-que-ganancias-no-puede-aplicarse-a-los-jubilados-sin-considerar-su-situacion-de-vulnerabilidad/",
     "titulo": "La Corte ratificó que Ganancias no puede aplicarse a los jubilados sin considerar su situación de vulnerabilidad",
     "fecha": "2026-12-03T20:27:03+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105032-ganancias-no-siempre-gana",
+    "titulo": "Ganancias no siempre gana",
+    "fecha": "2026-12-04T07:55:58+00:00"
    }
   ],
   "verificacion": {
@@ -2154,7 +2649,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T02:15:13+00:00"
+  "actualizado": "2026-12-05T09:02:40+00:00"
  },
  {
   "id": "4ef011cb5a02",
@@ -2327,6 +2822,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/03/la-corte-suprema-rechazo-un-reclamo-de-entidades-rurales-contra-la-prohibicion-del-uso-del-glifosato-en-misiones/",
     "titulo": "La Corte Suprema rechazó un reclamo de entidades rurales contra la prohibición del uso del glifosato en Misiones",
     "fecha": "2026-12-03T22:08:06+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105038-limite-supremo-al-glifosato",
+    "titulo": "Límite supremo al glifosato",
+    "fecha": "2026-12-04T15:55:20+00:00"
    }
   ],
   "verificacion": {
@@ -2336,7 +2838,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T02:13:55+00:00"
+  "actualizado": "2026-12-05T09:01:05+00:00"
  },
  {
   "id": "d40b5c657450",
@@ -4184,14 +4686,23 @@
   "oficial": {},
   "fecha": "2026-12-02T16:28:30+00:00",
   "ingresado": "2026-12-02T22:51:47+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/05/hotesur-el-juicio-la-hipotesis-sobre-como-se-reorganizo-el-esquema-de-lavado-de-dinero-tras-la-muerte-de-nestor-kirchner/",
+    "titulo": "Hotesur, el juicio: la hipótesis sobre cómo se reorganizó el esquema de lavado de dinero tras la muerte de Néstor Kirchner",
+    "fecha": "2026-12-05T05:47:37+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-05T09:06:20+00:00"
  },
  {
   "id": "a06c10d89b62",

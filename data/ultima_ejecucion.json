@@ -1,34 +1,34 @@
 {
- "inicio": "2026-12-04T20:31:48+00:00",
- "fin": "2026-12-04T20:45:43+00:00",
- "duracion_s": 834.7,
+ "inicio": "2026-12-05T08:57:59+00:00",
+ "fin": "2026-12-05T09:06:20+00:00",
+ "duracion_s": 501.3,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 378,
- "ya_vistos": 254,
- "prefiltrados": 84,
+ "ya_vistos": 361,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 15,
- "curados": 25,
- "descartados_ia": 1,
+ "descartados_triage": 4,
+ "curados": 13,
+ "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 18,
- "fusionados": 6,
+ "publicados": 9,
+ "fusionados": 4,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "bora": {
    "candidatos": 87,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -48,12 +48,12 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 8,
+   "nuevos": 0,
    "ok": true
   },
   "ijudicial": {
@@ -63,54 +63,45 @@
   },
   "palabras_derecho": {
    "candidatos": 19,
-   "nuevos": 2,
+   "nuevos": 0,
    "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 2,
+   "nuevos": 0,
    "ok": true
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 11,
    "ok": true
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 2,
+   "nuevos": 0,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 10,
+   "nuevos": 6,
    "ok": true
   }
  },
  "errores": [],
  "nuevas": [
-  "ade198e49b24",
-  "d8ffd04e607b",
-  "173d9074fe16",
-  "2d011f64dbae",
-  "dc522bf93e1d",
-  "2e121c7f3ffb",
-  "a76b643af91c",
-  "5d77331941aa",
-  "6fad59242ef8",
-  "e3312c33c76e",
-  "7192dea1a5c4",
-  "9e498b423047",
-  "fb707c9f91a1",
-  "4c57a1e78f67",
-  "541733db1a8b",
-  "a0ae1768f251",
-  "b704bda17a6a",
-  "cef6a3b772d1"
+  "2528307d1e84",
+  "2fcddf52743b",
+  "efb236dd33d9",
+  "32bc981388e1",
+  "23cc8d221c7c",
+  "e7110931b37e",
+  "77a665711df7",
+  "f3dbb9ecbcd9",
+  "188e4067f878"
  ]
 }
