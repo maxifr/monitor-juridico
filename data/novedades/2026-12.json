@@ -1,5 +1,257 @@
 [
  {
+  "id": "a66c8ff5c568",
+  "url_hash": "a66c8ff5c568222622ae1c47291263769d91c98814b0413c14287be8d405b769",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67155",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Daños y perjuicios: libertad de expresión y doctrina Campillay",
+  "titulo_original": "Daños y perjuicios (Nacional / Civil)",
+  "bajada": "Análisis sobre la acción de daños y perjuicios por violación al honor e intimidad en informes periodísticos bajo la doctrina Campillay.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se evalúa la responsabilidad civil derivada de un informe periodístico y la afectación al honor o intimidad, ponderando los límites de la libertad de expresión y los recaudos de la doctrina Campillay frente al uso de fuentes anónimas.",
+  "puntos_clave": [
+   "Análisis de la acción de daños y perjuicios por violación al honor.",
+   "Aplicación de la doctrina Campillay en informes periodísticos.",
+   "Implicancias jurídicas del anonimato como fuente de información."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos ponderar los límites de la responsabilidad civil de los medios de comunicación y periodistas frente a reclamos por daños al honor.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "daños y perjuicios",
+   "libertad de expresión",
+   "derecho al honor",
+   "doctrina campillay"
+  ],
+  "cita_sugerida": "Jurisprudencia / Nacional / Civil - Daños y perjuicios",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T20:08:12+00:00",
+  "ingresado": "2026-12-05T20:13:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "928a829c82ad",
+  "url_hash": "928a829c82adadd8ef98e9226e0f11577bbbdf477e6629b89eeb60a28997fc95",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67158",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Levantamiento del secreto fiscal en procesos de quiebra y facultades del juez concursal",
+  "titulo_original": "Quiebra (Nacional / Comercial)",
+  "bajada": "La justicia comercial analizó los límites del secreto fiscal en el marco de una quiebra, destacando las facultades de investigación del juez concursal.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se examinó la aplicación del artículo 101 de la ley 11.683 sobre el secreto fiscal, ponderando la interpretación restrictiva de las excepciones legales frente a las facultades de investigación del juez concursal y la actuación de la sindicatura.",
+  "puntos_clave": [
+   "Interpretación restrictiva de las excepciones al secreto fiscal.",
+   "Alcance de las facultades de investigación del juez concursal en la quiebra.",
+   "Intervención de la sindicatura en relación con la información fiscal."
+  ],
+  "impacto_practico": "Permite a los magistrados y síndicos concursales dimensionar el alcance de las facultades investigativas para acceder a información protegida bajo el secreto fiscal en beneficio del proceso falencial.",
+  "normas_citadas": [
+   "art. 101 Ley 11.683"
+  ],
+  "etiquetas": [
+   "secreto fiscal",
+   "quiebra",
+   "sindicatura",
+   "proceso concursal"
+  ],
+  "cita_sugerida": "CNCom, Quiebra, secreto fiscal y facultades del juez concursal.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T20:08:12+00:00",
+  "ingresado": "2026-12-05T20:11:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "52aec4fb74fa",
+  "url_hash": "52aec4fb74fadbc7f2925d31d297a8b405dcd2c90906132b29f50cebcfb3439a",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67156",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Competencia en causa por estafa mediante falsa atención al cliente",
+  "titulo_original": "Competencia (Nacional / Procesal Penal)",
+  "bajada": "Conflicto de competencia en una denuncia por estafa donde autores se hicieron pasar por atención al cliente de una tarjeta de crédito.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza la determinación de la competencia territorial o material ante un hecho de estafa cometido mediante ardid telefónico o digital vinculado a operaciones bancarias.",
+  "puntos_clave": [
+   "Denuncia por estafa bajo modalidad de suplantación de identidad de atención al cliente.",
+   "Realización de operaciones bancarias fraudulentas indicadas por los falsos operadores.",
+   "Determinación del tribunal competente para entender en las actuaciones."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales orientar la radicación de denuncias por ciberdelitos y estafas virtuales según el criterio aplicable de competencia.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "competencia",
+   "estafa",
+   "procesal penal",
+   "tarjeta de credito"
+  ],
+  "cita_sugerida": "Jurisprudencia / Nacional / Procesal Penal - Competencia",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T20:08:12+00:00",
+  "ingresado": "2026-12-05T20:12:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "31b77c69ad7d",
+  "url_hash": "31b77c69ad7dff9294922071e26fe3f17b476d2f96b4ea1d5c25218d2ec46843",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67159",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Improcedencia del despido por pérdida de confianza ante viaje en licencia",
+  "titulo_original": "Despido con causa (Nacional / Laboral)",
+  "bajada": "Se determinó la improcedencia de un despido con causa fundado en pérdida de confianza tras un viaje al exterior durante una licencia por estudio.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal consideró improcedente el despido con causa basado en la pérdida de confianza, al analizar la conducta de la trabajadora que realizó un viaje al exterior durante los días solicitados en concepto de licencia por estudio para rendir exámenes.",
+  "puntos_clave": [
+   "Análisis de la causal de despido por pérdida de confianza.",
+   "Evaluación de la conducta durante la licencia por estudio.",
+   "Examen de la legitimidad de la medida rescisoria."
+  ],
+  "impacto_practico": "Permite a los litigantes y asesores laborales ponderar la justificación de los despidos por pérdida de confianza vinculados al uso de licencias legales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "despido con causa",
+   "pérdida de confianza",
+   "licencia por estudio",
+   "derecho laboral"
+  ],
+  "cita_sugerida": "Jurisprudencia Nacional del Trabajo",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T20:08:12+00:00",
+  "ingresado": "2026-12-05T20:11:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2374317b55aa",
+  "url_hash": "2374317b55aa3b6d8ba6d06dc1fc479f53cc2516e0c39cc52cfbac03d045ad09",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67157",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan acción declarativa contra Impuesto a las Ganancias en jubilaciones",
+  "titulo_original": "Jubilaciones y pensiones (Nacional / Seguridad Social)",
+  "bajada": "La Cámara rechazó una acción meramente declarativa de inconstitucionalidad promovida por un jubilado contra la AFIP.",
+  "tipo": "Fallo",
+  "materia": "Previsional",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara resolvió rechazar la acción meramente declarativa de inconstitucionalidad promovida por un jubilado de avanzada edad y con patologías frente al régimen del impuesto a las ganancias en materia previsional.",
+  "puntos_clave": [
+   "Acción meramente declarativa de inconstitucionalidad rechazada",
+   "Demandante jubilado de 87 años con patologías cardíacas",
+   "Litigio vinculado a la AFIP y el impuesto a las ganancias"
+  ],
+  "impacto_practico": "Orienta a los litigantes sobre el criterio de la Cámara respecto a las acciones declarativas de inconstitucionalidad en materia de retenciones previsionales por impuesto a las ganancias.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "impuesto a las ganancias",
+   "jubilados",
+   "accion declarativa",
+   "seguridad social"
+  ],
+  "cita_sugerida": "Cámara Federal, Jurisprudencia en materia previsional sobre Impuesto a las Ganancias.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-05T20:08:12+00:00",
+  "ingresado": "2026-12-05T20:12:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "e7110931b37e",
   "url_hash": "e7110931b37efcb35b3d3a2cbacf517ca0fccda42281705c25d890b7214bf70a",
   "fuente": "infobae",
@@ -197,6 +449,279 @@
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "31043ef611bc",
+  "url_hash": "31043ef611bcfcd63c2f3ea5c3dcaa246abbae6afa66e1c5e574f53baa99c811",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/doctrina/92207-reprocannes-regulaciones-provinciales-cannabis-argentina",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "REPROCANN y regulaciones provinciales de cannabis en Argentina",
+  "titulo_original": "REPROCANNES. Regulaciones provinciales de cannabis en Argentina.",
+  "bajada": "Análisis sobre la evolución del marco regulatorio del cannabis medicinal en Argentina tras las leyes 27.350 y 27.669, y el impacto de las respuestas provinciales frente a las demoras del REPROCANN.",
+  "tipo": "Doctrina",
+  "materia": "Penal",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La obra analiza el desarrollo normativo argentino en materia de cannabis medicinal a partir de las leyes 27.350 y 27.669, examinando cómo las provincias respondieron de manera heterogénea ante las limitaciones y dificultades administrativas del Registro del Programa de Cannabis (REPROCANN).",
+  "puntos_clave": [
+   "Reconstrucción del marco regulatorio nacional a partir de las leyes 27.350 y 27.669.",
+   "Estudio de las diversas respuestas normativas adoptadas por las jurisdicciones provinciales.",
+   "Evaluación del rol central del REPROCANN y las dificultades administrativas en el acceso terapéutico."
+  ],
+  "impacto_practico": "Aporta doctrina especializada para comprender la interacción entre la legislación federal sobre cannabis medicinal, el funcionamiento del REPROCANN y las regulaciones provinciales vigentes.",
+  "normas_citadas": [
+   "Ley 27.350",
+   "Ley 27.669"
+  ],
+  "etiquetas": [
+   "cannabis medicinal",
+   "reprocann",
+   "legislación",
+   "doctrina"
+  ],
+  "cita_sugerida": "Pensamiento Penal, REPROCANNES. Regulaciones provinciales de cannabis en Argentina, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento4057.pdf"
+  },
+  "fecha": "2026-12-05T01:08:55+00:00",
+  "ingresado": "2026-12-05T20:08:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "referencia",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "143e959ecf2c",
+  "url_hash": "143e959ecf2c4adfc1f91b4f64b84f2a13641e5ccea8b8eb5fbde53762ac9471",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92201-casacion-cierra-causa-prestamo-del-fmi-sin-fiscal-sostenga-queja-ciudadano-adhiere-no",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación cierra la causa por el préstamo del FMI",
+  "titulo_original": "Casación cierra la causa por el préstamo del FMI: sin fiscal que sostenga la queja, un ciudadano que adhiere no puede seguir solo",
+  "bajada": "La Cámara Federal de Casación Penal determinó el cierre de la causa vinculada al préstamo del FMI al no sostener el fiscal la queja y considerar que un ciudadano adherente no puede continuar de forma autónoma.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal. Sala IV",
+  "caratula": "CFP 3561/2019/6/1/RH1 (Registro Nº 1322/26.4)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se decretó el cierre de la causa por el préstamo del FMI tras establecerse que, ante la falta de mantenimiento de la queja por parte del ministerio público fiscal, la mera adhesión de un ciudadano no habilita la prosecución unilateral de la acción.",
+  "puntos_clave": [
+   "Cierre de la causa por el préstamo del FMI dispuesto por la Cámara Federal de Casación Penal.",
+   "Ausencia de mantenimiento de la queja por parte de la fiscalía.",
+   "Imposibilidad procesal de que un ciudadano adherente continúe la acción en soledad."
+  ],
+  "impacto_practico": "Limita la legitimación procesal de los ciudadanos particulares para sostener recursos o quejas penales de manera autónoma cuando el fiscal declina hacerlo.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "casación penal",
+   "préstamo fmi",
+   "acción penal",
+   "legitimación"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, CFP 3561/2019/6/1/RH1",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4050.pdf"
+  },
+  "fecha": "2026-12-05T00:18:22+00:00",
+  "ingresado": "2026-12-05T20:09:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e423deb704bc",
+  "url_hash": "e423deb704bc5828c7fed564fa494e41203390fecbce038195690f2fe7d64e60",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92200-revision-penal-no-es-tercera-instancia-pericia-sobre-camara-gesell-no-alcanza-si",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revisión penal: pericia sobre Cámara Gesell no basta si hay otros fundamentos",
+  "titulo_original": "Revisión penal no es tercera instancia: una pericia sobre la Cámara Gesell no alcanza si la condena tiene otros fundamentos",
+  "bajada": "El Superior Tribunal de Justicia de Río Negro determinó que la revisión penal no constituye una tercera instancia y que una pericia sobre la Cámara Gesell resulta insuficiente para desvirtuar una condena sustentada en otros fundamentos.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Superior Tribunal de Justicia (Río Negro)",
+  "caratula": "[L.M.P.] C/ [V.N.L.] Y [S.C.] S/ ABUSO SEXUAL” – REVISIÓN (Legajo MPF-BA-00687-2017)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal estableció que la vía de revisión penal no puede asimilarse a una tercera instancia ordinaria. Asimismo, determinó que la presentación de una pericia sobre la diligencia de Cámara Gesell no alcanza para invalidar una sentencia condenatoria cuando esta se apoya en un plexo probatorio más amplio y diversos fundamentos autónomos.",
+  "puntos_clave": [
+   "La revisión penal no constituye una tercera instancia de revisión ordinaria.",
+   "Una pericia sobre la Cámara Gesell es insuficiente si la condena posee otros fundamentos.",
+   "Se ratifica la necesidad de cuestionar integralmente el plexo probatorio para prosperar en la revisión."
+  ],
+  "impacto_practico": "Limita las posibilidades de éxito de los recursos de revisión basados en cuestionamientos parciales a la prueba pericial de Cámara Gesell, exigiendo una refutación de todo el fundamento de la condena.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "revisión penal",
+   "cámara gesell",
+   "abuso sexual",
+   "prueba pericial"
+  ],
+  "cita_sugerida": "Superior Tribunal de Justicia de Río Negro, [L.M.P.] C/ [V.N.L.] Y [S.C.] S/ ABUSO SEXUAL",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4049.pdf"
+  },
+  "fecha": "2026-12-05T00:04:21+00:00",
+  "ingresado": "2026-12-05T20:09:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ef3962f0ebdd",
+  "url_hash": "ef3962f0ebddbd48ff12c75edcbceaa8a8840f8fc108c1d36df7bb75ed70ee6e",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92199-absuelven-legitima-defensa-conductor-acusado-homicidio-preterintencional-tras",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Absuelven por legítima defensa a conductor tras persecución vial y homicidio preterintencional",
+  "titulo_original": "Absuelven por legítima defensa a un conductor acusado de homicidio preterintencional tras una persecución vial",
+  "bajada": "La Cámara en lo Criminal y Correccional de Córdoba absolvió a un automovilista que aplicó un único golpe en el marco de una legítima defensa durante una discusión de tránsito.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Sala Unipersonal N° 2 de la Cámara en lo Criminal y Correccional de Tercera Nominación de Córdoba",
+  "caratula": "Gómez, Javier Alfredo p.s.a. lesiones gravísimas” (EE N° 12901381)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó que un único golpe de puño propinado para repeler una agresión ilegítima, actual e inminente tras una persecución vehicular constituye un medio racional y necesario, configurando la causa de justificación de legítima defensa a pesar del trágico desenlace.",
+  "puntos_clave": [
+   "Se absolvió al acusado por encuadrar su conducta en legítima defensa.",
+   "El hecho ocurrió tras una discusión y persecución de tránsito en Villa Carlos Paz.",
+   "El tribunal valoró que el golpe único fue un medio racional para repeler una agresión no provocada."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para la defensa en causas por delitos contra las personas derivados de incidentes viales y situaciones de agresión en la vía pública.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "legítima defensa",
+   "homicidio preterintencional",
+   "violencia vial",
+   "causa de justificación"
+  ],
+  "cita_sugerida": "Sala Unipersonal N° 2 de la Cámara en lo Criminal y Correccional de Tercera Nominación de Córdoba, Gómez, Javier Alfredo p.s.a. lesiones gravísimas",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4113.pdf"
+  },
+  "fecha": "2026-12-04T22:10:37+00:00",
+  "ingresado": "2026-12-05T20:10:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c9712d39d977",
+  "url_hash": "c9712d39d9770bf1daea0a67d09f8d2b75ba81c69f5c85547a55048f4d0eeb81",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/legislacion/92198-ley-14494-santa-fe-unidades-especiales-defensa-publica-defensa-del-personal",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Santa Fe: creación de Unidades Especiales de la Defensa Pública y nuevos cargos",
+  "titulo_original": "Ley 14494 (Santa Fe): Unidades Especiales de la Defensa Pública, defensa del personal de las fuerzas de seguridad y creación de ocho cargos de Defensor Público",
+  "bajada": "La norma habilita a la Defensoría General santafesina a crear Unidades Especiales para casos complejos y la defensa de integrantes de fuerzas de seguridad.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Santa Fe",
+  "tribunal": "Legislatura de la Provincia de Santa Fe",
+  "caratula": "",
+  "identificador_legal": "Ley 14494",
+  "id_legal_norm": "LEY 14494",
+  "holding": "Se sancionó la Ley 14494 que modifica la Ley 13.014 incorporando el artículo 21 bis, facultando a la Defensoría General a conformar Unidades Especiales de la Defensa Pública con competencia provincial, regional o interregional destinadas a causas complejas o de gran trascendencia institucional, incluyendo expresamente la representación legal de miembros de fuerzas de seguridad investigados por hechos vinculados a violencia institucional. Asimismo, se crean ocho cargos de Defensor Público bajo dependencia de la Defensoría General.",
+  "puntos_clave": [
+   "Incorporación del artículo 21 bis a la Ley 13.014 de la provincia de Santa Fe.",
+   "Creación de Unidades Especiales de la Defensa Pública para casos complejos y defensa de fuerzas de seguridad ante acusaciones de violencia institucional.",
+   "Creación de ocho nuevos cargos de Defensor Público dependientes de la Defensoría General."
+  ],
+  "impacto_practico": "Permite a los operadores del sistema penal santafesino contar con una estructura especializada dentro de la Defensa Pública para abordar causas complejas y otorga cobertura técnica específica al personal de seguridad en supuestos de violencia institucional.",
+  "normas_citadas": [
+   "Ley 14494",
+   "Ley 13.014",
+   "Decreto 2355/2026"
+  ],
+  "etiquetas": [
+   "defensa pública",
+   "fuerzas de seguridad",
+   "violencia institucional",
+   "santa fe"
+  ],
+  "cita_sugerida": "Ley 14494 de la Provincia de Santa Fe, B.O. 06/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4121.pdf"
+  },
+  "fecha": "2026-12-04T21:58:28+00:00",
+  "ingresado": "2026-12-05T20:10:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "referencia",
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"

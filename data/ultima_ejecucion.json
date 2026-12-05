@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-05T08:57:59+00:00",
- "fin": "2026-12-05T09:06:20+00:00",
- "duracion_s": 501.3,
+ "inicio": "2026-12-05T20:07:30+00:00",
+ "fin": "2026-12-05T20:13:34+00:00",
+ "duracion_s": 363.2,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 378,
- "ya_vistos": 361,
+ "ya_vistos": 368,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 4,
- "curados": 13,
+ "descartados_triage": 0,
+ "curados": 10,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 9,
- "fusionados": 4,
+ "publicados": 10,
+ "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -68,7 +68,7 @@
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 0,
+   "nuevos": 5,
    "ok": true
   },
   "aldia": {
@@ -78,30 +78,31 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 0,
+   "nuevos": 5,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 6,
+   "nuevos": 0,
    "ok": true
   }
  },
  "errores": [],
  "nuevas": [
-  "2528307d1e84",
-  "2fcddf52743b",
-  "efb236dd33d9",
-  "32bc981388e1",
-  "23cc8d221c7c",
-  "e7110931b37e",
-  "77a665711df7",
-  "f3dbb9ecbcd9",
-  "188e4067f878"
+  "31043ef611bc",
+  "143e959ecf2c",
+  "e423deb704bc",
+  "ef3962f0ebdd",
+  "c9712d39d977",
+  "31b77c69ad7d",
+  "928a829c82ad",
+  "2374317b55aa",
+  "52aec4fb74fa",
+  "a66c8ff5c568"
  ]
 }
