@@ -2799,6 +2799,13 @@
     "url": "https://www.diariojudicial.com/news-104997-reubicar-para-proteger-la-salud",
     "titulo": "Reubicar para proteger la salud",
     "fecha": "2026-12-01T13:46:08+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/06/la-justicia-ordeno-mudar-de-urgencia-a-una-nina-afectada-por-la-contaminacion-de-una-fabrica-en-la-matanza/",
+    "titulo": "La Justicia ordenó mudar de urgencia a una niña afectada por la contaminación de una fábrica en La Matanza",
+    "fecha": "2026-12-06T17:30:21+00:00"
    }
   ],
   "verificacion": {
@@ -2808,7 +2815,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-03T14:53:39+00:00"
+  "actualizado": "2026-12-06T20:11:31+00:00"
  },
  {
   "id": "f997ca36c6b9",

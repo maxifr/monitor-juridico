@@ -110,11 +110,11 @@
   "reintento:VeredictoDuplicado": 1
  },
  "2026-12-06": {
-  "tarea:RespuestaTriage": 1,
-  "texto": 21,
-  "gemini-3.5-flash-lite": 21,
-  "tarea:FichaCurada": 5,
-  "embedding": 5,
-  "tarea:VeredictoDuplicado": 15
+  "tarea:RespuestaTriage": 2,
+  "texto": 24,
+  "gemini-3.5-flash-lite": 24,
+  "tarea:FichaCurada": 6,
+  "embedding": 6,
+  "tarea:VeredictoDuplicado": 16
  }
 }

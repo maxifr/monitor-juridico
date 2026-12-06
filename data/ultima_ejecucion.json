@@ -1,25 +1,26 @@
 {
- "inicio": "2026-12-06T08:46:45+00:00",
- "fin": "2026-12-06T08:50:21+00:00",
- "duracion_s": 216.0,
+ "inicio": "2026-12-06T20:07:06+00:00",
+ "fin": "2026-12-06T20:11:31+00:00",
+ "duracion_s": 264.3,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 378,
- "ya_vistos": 373,
+ "ya_vistos": 375,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 0,
- "curados": 5,
+ "descartados_triage": 2,
+ "curados": 1,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 5,
- "fusionados": 0,
+ "publicados": 0,
+ "fusionados": 1,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
    "candidatos": 20,
    "nuevos": 0,
-   "ok": true
+   "ok": true,
+   "reintento": true
   },
   "csjn_noticias": {
    "candidatos": 20,
@@ -88,16 +89,10 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 3,
    "ok": true
   }
  },
  "errores": [],
- "nuevas": [
-  "b8f1ebfd70ca",
-  "0972b7506b12",
-  "9d3537e7c5ed",
-  "2628d8ee518a",
-  "49b4314ababa"
- ]
+ "nuevas": []
 }

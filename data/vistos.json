@@ -7774,5 +7774,21 @@
   "fecha": "2026-12-06T08:50:21+00:00",
   "novedad": "49b4314ababa",
   "fuente": "infobae"
+ },
+ "664b7b2eab263b164c4889a245cbbfd4d770aeec399795e75d47f2d36bc3ff75": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-06T20:11:16+00:00",
+  "fuente": "infobae"
+ },
+ "b12e7842ab88b215abb8b7460ea8c0d6ef9f87aa558a6d194c3cafcfac5f6cd3": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-06T20:11:16+00:00",
+  "fuente": "infobae"
+ },
+ "186fbb73a449480e6eed33c5154f9dab7b80c23d140657f690b4f5c3327933b5": {
+  "estado": "fusionado",
+  "fecha": "2026-12-06T20:11:31+00:00",
+  "novedad": "fc26b4cf09fd",
+  "fuente": "infobae"
  }
 }
