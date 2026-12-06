@@ -1,17 +1,17 @@
 {
- "inicio": "2026-12-05T20:07:30+00:00",
- "fin": "2026-12-05T20:13:34+00:00",
- "duracion_s": 363.2,
+ "inicio": "2026-12-06T08:46:45+00:00",
+ "fin": "2026-12-06T08:50:21+00:00",
+ "duracion_s": 216.0,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 378,
- "ya_vistos": 368,
+ "ya_vistos": 373,
  "prefiltrados": 0,
  "antiguos": 0,
  "descartados_triage": 0,
- "curados": 10,
+ "curados": 5,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 10,
+ "publicados": 5,
  "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
@@ -68,7 +68,7 @@
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "aldia": {
@@ -83,26 +83,21 @@
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 5,
    "ok": true
   }
  },
  "errores": [],
  "nuevas": [
-  "31043ef611bc",
-  "143e959ecf2c",
-  "e423deb704bc",
-  "ef3962f0ebdd",
-  "c9712d39d977",
-  "31b77c69ad7d",
-  "928a829c82ad",
-  "2374317b55aa",
-  "52aec4fb74fa",
-  "a66c8ff5c568"
+  "b8f1ebfd70ca",
+  "0972b7506b12",
+  "9d3537e7c5ed",
+  "2628d8ee518a",
+  "49b4314ababa"
  ]
 }
