@@ -116,5 +116,15 @@
   "tarea:FichaCurada": 6,
   "embedding": 6,
   "tarea:VeredictoDuplicado": 16
+ },
+ "2026-12-07": {
+  "tarea:RespuestaTriage": 1,
+  "texto": 15,
+  "gemini-3.5-flash-lite": 15,
+  "tarea:FichaCurada": 3,
+  "embedding": 3,
+  "tarea:VeredictoDuplicado": 9,
+  "error:503": 2,
+  "reintento:VeredictoDuplicado": 2
  }
 }
