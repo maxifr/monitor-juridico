@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-08T01:37:38+00:00",
- "fin": "2026-12-08T01:40:17+00:00",
- "duracion_s": 158.9,
+ "inicio": "2026-12-08T11:49:24+00:00",
+ "fin": "2026-12-08T11:53:01+00:00",
+ "duracion_s": 217.4,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 358,
- "ya_vistos": 354,
+ "ya_vistos": 355,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 2,
- "curados": 2,
+ "descartados_triage": 0,
+ "curados": 3,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 1,
- "fusionados": 1,
+ "publicados": 3,
+ "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -79,7 +79,7 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
@@ -97,6 +97,8 @@
   "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
  ],
  "nuevas": [
-  "142a010f621d"
+  "c7cef9b2861b",
+  "ff60bdddc4b5",
+  "ca07e09f665d"
  ]
 }
