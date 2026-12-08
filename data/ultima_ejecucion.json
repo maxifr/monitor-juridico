@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-08T11:49:24+00:00",
- "fin": "2026-12-08T11:53:01+00:00",
- "duracion_s": 217.4,
+ "inicio": "2026-12-08T23:20:39+00:00",
+ "fin": "2026-12-08T23:23:27+00:00",
+ "duracion_s": 168.7,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 358,
- "ya_vistos": 355,
+ "candidatos": 339,
+ "ya_vistos": 332,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 0,
- "curados": 3,
- "descartados_ia": 0,
+ "descartados_triage": 2,
+ "curados": 5,
+ "descartados_ia": 1,
  "cuarentena": 0,
  "publicados": 3,
- "fusionados": 0,
+ "fusionados": 1,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -63,13 +63,14 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 19,
+   "candidatos": 0,
    "nuevos": 0,
-   "ok": true
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 0,
+   "nuevos": 4,
    "ok": true
   },
   "aldia": {
@@ -94,11 +95,12 @@
   }
  },
  "errores": [
-  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
+  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html",
+  "palabras_derecho: ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
  ],
  "nuevas": [
-  "c7cef9b2861b",
-  "ff60bdddc4b5",
-  "ca07e09f665d"
+  "a37e502339d3",
+  "a22cd93bbd39",
+  "ae8144b3e6ef"
  ]
 }

@@ -1,5 +1,55 @@
 [
  {
+  "id": "ae8144b3e6ef",
+  "url_hash": "ae8144b3e6ef8389818bff6f0e22e250e8660fdd49eb8cc51b533540b6c51b7f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/08/apunalo-a-un-amigo-de-su-madre-lo-dejo-ciego-y-cuadriplejico-y-casacion-confirmo-su-condena-a-dos-anos-de-prision-en-suspenso/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación confirmó condena de dos años en suspenso por tentativa de homicidio en emoción violenta",
+  "titulo_original": "Apuñaló a un amigo de su madre, lo dejó ciego y cuadripléjico y Casación confirmó su condena a dos años de prisión en suspenso",
+  "bajada": "La Cámara de Casación ratificó la pena impuesta a un hombre que atacó a puñaladas al amigo de su madre, dejándolo ciego y cuadripléjico, al considerar que actuó bajo emoción violenta en un contexto de extrema vulnerabilidad.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Casación en lo Criminal y Correccional, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala I de la Cámara Nacional de Casación en lo Criminal y Correccional confirmó la condena al rechazar tanto el pedido fiscal de elevar la pena como la solicitud defensista de absolución por inimputabilidad, convalidando que el autor obró en estado de emoción violenta mediando una disminuida capacidad de autodeterminación derivada de su condición y entorno.",
+  "puntos_clave": [
+   "Se confirmó la condena por homicidio en estado de emoción violenta en grado de tentativa.",
+   "El tribunal descartó la inimputabilidad solicitada por la defensa y la agravación de pena pretendida por la fiscalía.",
+   "Se valoró el contexto de violencia familiar, adicciones y hostigamiento prolongado sufrido por el acusado."
+  ],
+  "impacto_practico": "Útil para litigantes y magistrados al ponderar pericias sobre trastornos del espectro autista y estrés postraumático en relación con la merma de la capacidad de autodeterminación y la figura de la emoción violenta.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "emoción violenta",
+   "tentativa de homicidio",
+   "casación penal",
+   "trastorno del espectro autista"
+  ],
+  "cita_sugerida": "Cámara Nacional de Casación en lo Criminal y Correccional, Sala I, 8 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-08T19:10:47+00:00",
+  "ingresado": "2026-12-08T23:23:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "c7cef9b2861b",
   "url_hash": "c7cef9b2861b42aa80bf52cfc57c516d2eb02cabd32bec00ee8201b13c35a96f",
   "fuente": "infobae",
@@ -1075,6 +1125,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "a37e502339d3",
+  "url_hash": "a37e502339d3a96ce6343b147eab7a54df565fc5edb1d80f8383efe65fecb607",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92212-gas-pimienta-nina-y-su-madre-protesta-jubilados-condenan-policia-federal",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a un policía federal por gas pimienta a niña y madre",
+  "titulo_original": "Gas pimienta a una niña y su madre en la protesta de jubilados: condenan a un policía federal por incumplimiento de deberes de funcionario público y lesiones leves",
+  "bajada": "Un efectivo de la Policía Federal fue condenado por incumplimiento de deberes de funcionario público y lesiones leves tras reprimir con gas pimienta a una niña y su madre durante una protesta de jubilados.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "JUZGADO CRIMINAL Y CORRECCIONAL FEDERAL 3",
+  "caratula": "R., C. M. s/ abuso de autoridad y violación de deberes de funcionario público (art. 248)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dictó condena contra un integrante de la fuerza de seguridad por los delitos de lesiones leves e incumplimiento de los deberes de funcionario público, al acreditarse su responsabilidad en el uso desproporcionado de gas pimienta contra una niña y su madre en el marco de una manifestación social.",
+  "puntos_clave": [
+   "Condena a un efectivo de la Policía Federal.",
+   "Delitos imputados: incumplimiento de deberes de funcionario público y lesiones leves.",
+   "Hechos vinculados al uso de gas pimienta contra una niña y su madre durante una protesta."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites del uso de la fuerza pública en manifestaciones y la subsunción legal de la conducta policial en figuras penales como lesiones e incumplimiento de deberes.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "policía federal",
+   "lesiones leves",
+   "abuso de autoridad",
+   "protesta social",
+   "gas pimienta"
+  ],
+  "cita_sugerida": "Juzgado Criminal y Correccional Federal 3, R., C. M. s/ abuso de autoridad y violación de deberes de funcionario público",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4139.pdf"
+  },
+  "fecha": "2026-12-05T01:45:18+00:00",
+  "ingresado": "2026-12-08T23:21:45+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "norma descartada: art. 248"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "31043ef611bc",
   "url_hash": "31043ef611bcfcd63c2f3ea5c3dcaa246abbae6afa66e1c5e574f53baa99c811",
   "fuente": "pensamiento_penal",
@@ -1126,6 +1231,60 @@
    "citas_total": 3,
    "modo": "referencia",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a22cd93bbd39",
+  "url_hash": "a22cd93bbd395c69892004ba8111c737f8710bee31568800779c11a6968268bd",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92206-estupefacientes-insuficiencia-del-test-orientativo-y-exigencia-prueba-quimica-condenar",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Estupefacientes: insuficiencia del test orientativo y exigencia de prueba química para condenar",
+  "titulo_original": "Estupefacientes: insuficiencia del test orientativo y exigencia de prueba química para condenar",
+  "bajada": "La Sala V del Tribunal de Casación Penal bonaerense analizó un recurso de casación contra una condena por comercialización y tenencia de estupefacientes con fines de comercialización.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Tribunal de Casación Penal de la Provincia de Buenos Aires, Sala V",
+  "caratula": "Causa N° 138.922 caratulada “C., S. I. S/ RECURSO DE CASACIÓN",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se examinó la condena dictada en juicio abreviado por comercialización y tenencia de estupefacientes con fines de comercialización, cuestionándose la suficiencia probatoria en relación con las sustancias incautadas.",
+  "puntos_clave": [
+   "Intervención de la Sala V del Tribunal de Casación Penal de la Provincia de Buenos Aires.",
+   "Revision de condena impuesta en juicio abreviado por delitos de estupefacientes.",
+   "Cuestionamiento sobre la suficiencia probatoria del test orientativo frente a la prueba química."
+  ],
+  "impacto_practico": "Permite a los defensores técnicos cuestionar condenas basadas únicamente en test orientativos preliminares sin la debida confirmación mediante pericia química definitiva.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "estupefacientes",
+   "prueba química",
+   "juicio abreviado",
+   "casación penal"
+  ],
+  "cita_sugerida": "Tribunal de Casación Penal de la Provincia de Buenos Aires, Sala V, Causa N° 138.922, \"C., S. I. S/ RECURSO DE CASACIÓN\"",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4076.pdf"
+  },
+  "fecha": "2026-12-05T00:52:12+00:00",
+  "ingresado": "2026-12-08T23:22:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -10286,14 +10445,23 @@
   "oficial": {},
   "fecha": "2026-12-01T03:00:00+00:00",
   "ingresado": "2026-12-01T17:22:09+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "pensamiento_penal",
+    "fuente_nombre": "Pensamiento Penal",
+    "url": "https://www.pensamientopenal.com.ar/legislacion/92202-resolucion-12392026-del-ministerio-seguridad-nacional-creacion-del-sistema",
+    "titulo": "Resolución 1239/2026 del Ministerio de Seguridad Nacional: creación del Sistema Integrado de Logotipos, Isotipos y Marcas de Estupefacientes (SILOME) y aprobación del instructivo de registro fotográfico de evidencia",
+    "fecha": "2026-12-05T00:24:50+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-08T23:22:59+00:00"
  },
  {
   "id": "3c238c5b3c7b",

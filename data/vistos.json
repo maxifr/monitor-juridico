@@ -7848,5 +7848,44 @@
   "fecha": "2026-12-08T11:53:01+00:00",
   "novedad": "ca07e09f665d",
   "fuente": "infobae"
+ },
+ "54b108aa38c7d8a0124a5514b7f6d40652426545e87c6ce6cd6aedafcf6e6dc2": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-08T23:21:33+00:00",
+  "fuente": "infobae"
+ },
+ "2cd02cee31fe3f17afde608f7213497da617e80ee6da0d749bef989893085542": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-08T23:21:33+00:00",
+  "fuente": "infobae"
+ },
+ "a37e502339d3a96ce6343b147eab7a54df565fc5edb1d80f8383efe65fecb607": {
+  "estado": "publicado",
+  "fecha": "2026-12-08T23:22:01+00:00",
+  "novedad": "a37e502339d3",
+  "fuente": "pensamiento_penal"
+ },
+ "a22cd93bbd395c69892004ba8111c737f8710bee31568800779c11a6968268bd": {
+  "estado": "publicado",
+  "fecha": "2026-12-08T23:22:35+00:00",
+  "novedad": "a22cd93bbd39",
+  "fuente": "pensamiento_penal"
+ },
+ "dc4b64a540fbf6b50c8422c57e90c4a8a086420a677d820395319ee8ebed2903": {
+  "estado": "descartado_ia",
+  "fecha": "2026-12-08T23:22:39+00:00",
+  "fuente": "pensamiento_penal"
+ },
+ "d36ed5398166865a6e76263078f3aa04ec07ce73c959363e59d9b390e5f88b4d": {
+  "estado": "fusionado",
+  "fecha": "2026-12-08T23:22:59+00:00",
+  "novedad": "7bcc58d1a8a4",
+  "fuente": "pensamiento_penal"
+ },
+ "ae8144b3e6ef8389818bff6f0e22e250e8660fdd49eb8cc51b533540b6c51b7f": {
+  "estado": "publicado",
+  "fecha": "2026-12-08T23:23:27+00:00",
+  "novedad": "ae8144b3e6ef",
+  "fuente": "infobae"
  }
 }
