@@ -7808,5 +7808,27 @@
   "fecha": "2026-12-07T09:46:51+00:00",
   "novedad": "89d20e6fe390",
   "fuente": "infobae"
+ },
+ "706f1a590a4367c842571fc08df1b71a7527af86c7fcc94690b9170d0a5c1146": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-08T01:39:33+00:00",
+  "fuente": "infobae"
+ },
+ "fceeb590b5a858024735c8a72083494459b14180189614cf28ec9820c5a38ea2": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-08T01:39:33+00:00",
+  "fuente": "infobae"
+ },
+ "142a010f621dfb8cc25acc1dc8115a49081ed7484a45803096b807d110c51826": {
+  "estado": "publicado",
+  "fecha": "2026-12-08T01:40:02+00:00",
+  "novedad": "142a010f621d",
+  "fuente": "diario_judicial"
+ },
+ "f335c94d238965f38a10e3d1e805b290c64e173fc0a26ba63469349f7ed2aebd": {
+  "estado": "fusionado",
+  "fecha": "2026-12-08T01:40:17+00:00",
+  "novedad": "173d9074fe16",
+  "fuente": "infobae"
  }
 }

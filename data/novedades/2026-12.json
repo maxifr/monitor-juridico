@@ -1,5 +1,65 @@
 [
  {
+  "id": "142a010f621d",
+  "url_hash": "142a010f621dfb8cc25acc1dc8115a49081ed7484a45803096b807d110c51826",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105024-el-tiempo-no-puede-jugar-en-contra-de-la-victima",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Declaran inconstitucional la prescripción en abuso infantil por vulnerabilidad de la víctima",
+  "titulo_original": "El tiempo no puede jugar en contra de la víctima",
+  "bajada": "El juez José María Estigarribia rechazó el archivo de una denuncia por abuso sexual infantil de 2007, al considerar que el cómputo de la prescripción vulneraba los derechos de la víctima menor de edad.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Juzgado de Control de Villa Cura Brochero",
+  "caratula": "V., L. D. psa Desobediencia a la autoridad",
+  "identificador_legal": "Auto Número: Cincuenta y Ocho",
+  "id_legal_norm": null,
+  "holding": "El régimen de prescripción vigente al momento de los hechos resulta incompatible con la Constitución Nacional y la Convención sobre los Derechos del Niño cuando omite contemplar las barreras de los menores para denunciar abusos intrafamiliares; por lo tanto, corresponde declarar su inconstitucionalidad e integrar el plazo computándolo desde la mayoría de edad de la víctima.",
+  "puntos_clave": [
+   "Declaración de inconstitucionalidad e inconvencionalidad de los artículos 63 y 67 del Código Penal según la redacción de 2007.",
+   "El plazo de prescripción en delitos de abuso sexual infantil cometidos en el ámbito familiar no puede comenzar a correr mientras subsista la situación de vulnerabilidad y dependencia de la víctima.",
+   "Integración del ordenamiento jurídico computando el plazo de prescripción desde que la víctima alcanzó la mayoría de edad, manteniendo vigente la acción penal."
+  ],
+  "impacto_practico": "Permite a los magistrados y querellantes sortear la prescripción en casos de abusos sexuales infantiles antiguos sufridos en entornos familiares, evitando que el transcurso del tiempo juegue en contra de la víctima debido a las barreras psicológicas y de dependencia.",
+  "normas_citadas": [
+   "Constitución Nacional",
+   "Convención sobre los Derechos del Niño",
+   "Ley 26.705",
+   "Ley 27.206",
+   "artículo 63 del Código Penal",
+   "artículo 67 del Código Penal"
+  ],
+  "etiquetas": [
+   "prescripción",
+   "abuso sexual infantil",
+   "inconstitucionalidad",
+   "derechos del niño",
+   "violencia familiar"
+  ],
+  "cita_sugerida": "Juzgado de Control de Villa Cura Brochero, Auto N° 58, 22/09/2026, \"V., L. D. psa Desobediencia a la autoridad\"",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063382-original.pdf"
+  },
+  "fecha": "2026-12-07T12:04:54+00:00",
+  "ingresado": "2026-12-08T01:39:41+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "d847f8143897",
   "url_hash": "d847f814389730b8abe7241d0d07e99eda78c6db6930e02032344f7364cad071",
   "fuente": "infobae",
@@ -1287,14 +1347,23 @@
   "oficial": {},
   "fecha": "2026-12-04T19:16:59+00:00",
   "ingresado": "2026-12-04T20:34:30+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/07/la-procuracion-presento-un-protocolo-para-asistir-a-las-victimas-de-atentados-terroristas-durante-el-proceso-penal/",
+    "titulo": "La Procuración presentó un protocolo para asistir a las víctimas de atentados terroristas durante el proceso penal",
+    "fecha": "2026-12-07T20:38:19+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-08T01:40:17+00:00"
  },
  {
   "id": "4c57a1e78f67",
