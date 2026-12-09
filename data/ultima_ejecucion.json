@@ -1,26 +1,25 @@
 {
- "inicio": "2026-12-08T23:20:39+00:00",
- "fin": "2026-12-08T23:23:27+00:00",
- "duracion_s": 168.7,
+ "inicio": "2026-12-09T12:39:21+00:00",
+ "fin": "2026-12-09T12:47:34+00:00",
+ "duracion_s": 492.2,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 339,
- "ya_vistos": 332,
- "prefiltrados": 0,
+ "candidatos": 366,
+ "ya_vistos": 277,
+ "prefiltrados": 70,
  "antiguos": 0,
- "descartados_triage": 2,
- "curados": 5,
+ "descartados_triage": 1,
+ "curados": 18,
  "descartados_ia": 1,
  "cuarentena": 0,
- "publicados": 3,
- "fusionados": 1,
+ "publicados": 13,
+ "fusionados": 4,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
-   "candidatos": 0,
+   "candidatos": 20,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
+   "ok": true
   },
   "csjn_noticias": {
    "candidatos": 20,
@@ -28,13 +27,13 @@
    "ok": true
   },
   "bora": {
-   "candidatos": 87,
-   "nuevos": 0,
+   "candidatos": 76,
+   "nuevos": 6,
    "ok": true
   },
   "saij": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 1,
    "ok": true
   },
   "saij_tdf": {
@@ -63,19 +62,18 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 0,
-   "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
+   "candidatos": 18,
+   "nuevos": 2,
+   "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 4,
+   "nuevos": 0,
    "ok": true
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 6,
    "ok": true
   },
   "diario_judicial": {
@@ -85,7 +83,7 @@
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 0,
+   "nuevos": 1,
    "ok": true
   },
   "infobae": {
@@ -94,13 +92,20 @@
    "ok": true
   }
  },
- "errores": [
-  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html",
-  "palabras_derecho: ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
- ],
+ "errores": [],
  "nuevas": [
-  "a37e502339d3",
-  "a22cd93bbd39",
-  "ae8144b3e6ef"
+  "ff16f090d327",
+  "48400d13e000",
+  "81eeb6d738b4",
+  "6f95abd88319",
+  "26ddc5adcb1d",
+  "2a9ad58cbb74",
+  "3f761ef92a6d",
+  "61de3622c07e",
+  "d00aafa5177b",
+  "01e1a4811e5e",
+  "c270ff2c01f9",
+  "cd05d32935ff",
+  "b6af5b5d8043"
  ]
 }

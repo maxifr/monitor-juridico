@@ -1,5 +1,723 @@
 [
  {
+  "id": "61de3622c07e",
+  "url_hash": "61de3622c07ead1a920771c54d0c80ad6623dad1e2d863d8cba0404e0d96cc4a",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/09/fallos-salud-danos-contra-proveedora-de-implantes-mamarios-por-la-rotura-de-una-protesis-se-rechaza-demanda-contra-el-medico-y-la-clinica/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad por implantes mamarios: admiten demanda contra proveedora y rechazan contra médica y clínica",
+  "titulo_original": "Salud: Daños contra proveedora de implantes mamarios por la rotura de una prótesis, se rechaza demanda contra el médico y la clínica",
+  "bajada": "La Cámara Civil admitió la demanda contra la proveedora de implantes por la rotura de una prótesis, pero confirmó el rechazo respecto de la cirujana y el sanatorio al descartar mala praxis.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala G",
+  "caratula": "S. I., V. c/ C., A. T. y otros s/ daños y perjuicios – Resp. Prof. Médicos y Aux.",
+  "identificador_legal": "Expte. nro. 62.141/2020",
+  "id_legal_norm": "EXPTE. . 62141/2020",
+  "holding": "Se atribuye responsabilidad objetiva a la proveedora de los implantes mamarios por la rotura de la prótesis, al no haberse acreditado que el daño derivara de una mala práctica médica. A su vez, se rechaza la demanda por mala praxis contra la médica y la clínica tras concluirse pericialmente que la rotura y el encapsulamiento son complicaciones posibles de la mastoplastía y que no medió culpa de la profesional, receptándose además una cuota de responsabilidad del 10% a la actora por su pasividad en la ejecución de cláusulas de garantía.",
+  "puntos_clave": [
+   "La responsabilidad del proveedor de productos (implantes mamarios) es de naturaleza objetiva bajo las normas de protección al consumidor.",
+   "Se rechaza la demanda por mala praxis médica al no probarse culpa de la cirujana ni nexo causal entre su accionar y la rotura de la prótesis.",
+   "Se pondera una cuota de responsabilidad de la paciente por su pasividad en la ejecución de la garantía contractual para la sustitución del implante."
+  ],
+  "impacto_practico": "Resulta de utilidad para litigantes en materia de responsabilidad civil médica y de consumo, delimitando el régimen objetivo de los proveedores de prótesis frente a la obligación de medios de los profesionales de la salud.",
+  "normas_citadas": [
+   "art. 68 del Código Procesal Civil y Comercial",
+   "art. 512 del Código Civil",
+   "art. 902 del Código Civil",
+   "art. 909 del Código Civil",
+   "art. 1724 del Código Civil y Comercial",
+   "art. 1725 del Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "mala praxis",
+   "implantes mamarios",
+   "responsabilidad objetiva",
+   "defensa del consumidor",
+   "responsabilidad médica"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala G, \"S. I., V. c/ C., A. T. y otros s/ daños y perjuicios\", 07/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T09:00:43+00:00",
+  "ingresado": "2026-12-09T12:44:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d00aafa5177b",
+  "url_hash": "d00aafa5177b8f39ae4e27a027a0d472a09b9103b7a4b1d1cb0a3ac44f6fe75e",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/09/fallos-prohibicion-de-acercamiento-de-un-menor-inimputable-en-una-causa-por-abuso-sexual-de-un-nino-de-9-anos/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prohibición de acercamiento de menor inimputable en causa por abuso sexual",
+  "titulo_original": "Prohibición de acercamiento de un menor inimputable en una causa por abuso sexual de un niño de 9 años",
+  "bajada": "La Cámara de Apelación y Garantías en lo Penal de Bahía Blanca revocó un fallo de primera instancia y admitió una prohibición de acercamiento en favor de la víctima menor de edad, al señalar que la intervención del Servicio Local no excluye ni reemplaza las medidas cautelares en el fuero penal juvenil.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación y Garantías en lo Penal de Bahía Blanca, Sala I",
+  "caratula": "A. S. s/ incidente de apelación (prohibición de acercamiento)",
+  "identificador_legal": "IPP n° M-28.299/I",
+  "id_legal_norm": "IPP M-28299/I",
+  "holding": "Corresponde admitir una medida cautelar de prohibición de acercamiento solicitada en el marco de una investigación penal juvenil respecto de un menor inimputable, dado que la intervención administrativa del Servicio Local de Promoción y Protección de Derechos no sustituye ni se contrapone con las medidas de resguardo urgentes requeridas en el ámbito jurisdiccional penal.",
+  "puntos_clave": [
+   "La intervención de los organismos administrativos de protección de derechos no excluye la procedencia de medidas cautelares penales.",
+   "El rechazo infundado de una medida de protección a la víctima causa gravamen irreparable que habilita la apelación.",
+   "Las medidas cautelares en el fuero de responsabilidad penal juvenil son idóneas para resguardar tanto a la víctima como el desarrollo de la investigación."
+  ],
+  "impacto_practico": "Permite a los fiscales y litigantes del fuero penal juvenil fundar la procedencia de medidas cautelares urgentes frente a menores inimputables, desestimando el argumento de la exclusividad de la vía administrativa de protección.",
+  "normas_citadas": [
+   "art. 168 de la Constitución de la Provincia",
+   "art. 41 de la ley 5.827",
+   "ley 12.060",
+   "art. 439 del CPP",
+   "Ley de Víctimas N° 15.232",
+   "art. 64 de la Ley 13.634"
+  ],
+  "etiquetas": [
+   "prohibición de acercamiento",
+   "penal juvenil",
+   "menores inimputables",
+   "abuso sexual",
+   "medidas cautelares"
+  ],
+  "cita_sugerida": "Cámara de Apelación y Garantías en lo Penal de Bahía Blanca, Sala I, \"A. S. s/ incidente de apelación (prohibición de acercamiento)\", 12 de noviembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T09:00:12+00:00",
+  "ingresado": "2026-12-09T12:44:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "01e1a4811e5e",
+  "url_hash": "01e1a4811e5e935ee2b8b1ef24cbaf7eda1d2a8e85461e8841b85b51dc162d4e",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/09/legislacion-incendios-forestales-se-declara-la-emergencia-ignea-en-la-patagonia/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Declárase la emergencia ígnea en las Áreas Protegidas de la Patagonia",
+  "titulo_original": "Incendios forestales: Se declara la emergencia ígnea en la Patagonia",
+  "bajada": "Se declara la emergencia ígnea y se prohíbe el uso del fuego en los Parques y Reservas Nacionales de la Región Patagónica hasta el 30 de abril de 2027.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración de Parques Nacionales",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se establece la emergencia ígnea en las Áreas Protegidas de la Región Patagónica y el Parque Nacional Lihué Calel, prohibiendo el uso del fuego hasta el 30 de abril de 2027 debido a las condiciones meteorológicas adversas y al alto riesgo de incendios forestales, con excepciones específicas para cocción de alimentos en campamentos autorizados.",
+  "puntos_clave": [
+   "Declaración de emergencia ígnea en toda la región patagónica y Parque Nacional Lihué Calel hasta el 30 de abril de 2027.",
+   "Prohibición general del uso del fuego, con excepción de instalaciones habilitadas para cocción en campamentos autorizados, pobladores y prestadores.",
+   "Aplicación de sanciones máximas y denuncia penal ante la constatación de infracciones vinculadas al uso del fuego durante la vigencia de la medida."
+  ],
+  "impacto_practico": "Obliga a prestadores turísticos, visitantes y pobladores de las áreas protegidas patagónicas a cesar cualquier uso no autorizado del fuego y extremar recaudos bajo apercibimiento de sanciones máximas y denuncias penales.",
+  "normas_citadas": [
+   "Ley Nº 22.351",
+   "Decreto N° 300/2022",
+   "Resolución del Directorio Nº 210/2006",
+   "Decreto N° 1.729/2026 de Chubut",
+   "Decreto N° 526/2026 de Neuquén"
+  ],
+  "etiquetas": [
+   "emergencia ignea",
+   "incendios forestales",
+   "parques nacionales",
+   "patagonia"
+  ],
+  "cita_sugerida": "Administración de Parques Nacionales, Resolución N° 510/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T08:11:03+00:00",
+  "ingresado": "2026-12-09T12:45:25+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c270ff2c01f9",
+  "url_hash": "c270ff2c01f96569ac0bffd8af192da4a956b5053e3b4ed92dfd381bf3c6290f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/le-entregaron-el-resultado-de-otro-paciente-y-durante-meses-temio-tener-un-tumor-la-justicia-ordeno-indemnizarlo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad médica por error en biopsia: confirman condena a clínica y patólogo",
+  "titulo_original": "Le entregaron el resultado de otro paciente y durante meses temió tener un tumor: la Justicia ordenó indemnizarlo",
+  "bajada": "La Cámara de Mercedes confirmó la responsabilidad de un centro médico y un patólogo por entregar un informe erróneo que atribuyó a un paciente una lesión tumoral. Modificó la indemnización por daño moral y gastos, y ordenó revisar protocolos.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de Mercedes (Sala I)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma la responsabilidad contractual de un centro médico y un especialista en patología por la entrega errónea de un informe de biopsia perteneciente a otro paciente, lo cual generó temor infundido de padecer un tumor neuroendocrino. El tribunal determinó que existe daño moral indemnizable por la angustia y el impacto emocional sufridos, aun cuando el diagnóstico equivocado fue posteriormente descartado mediante nuevos estudios y no derivó en un tratamiento oncológico. Asimismo, se modificaron los rubros indemnizatorios al dejar sin efecto la partida autónoma por daño psicológico y tratamiento ante la falta de acreditación de afectación en la capacidad productiva, concentrando la reparación en el daño moral y los gastos médicos.",
+  "puntos_clave": [
+   "Se atribuyó responsabilidad a la clínica y al patólogo por error administrativo en la transcripción de muestras que derivó en la asignación de un diagnóstico ajeno.",
+   "El tribunal ratificó que el error médico genera daño moral resarcible por la zozobra y angustia provocadas, aun cuando la patología haya sido descartada posteriormente.",
+   "Se eliminó el rubro autónomo por daño psicológico y tratamiento por falta de acreditación precisa de afectación en la capacidad laboral o productiva del paciente."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos que intervienen en demandas por mala praxis médica y responsabilidad civil contractual, delimitando criterios sobre la procedencia del daño moral ante falsos diagnósticos graves y la prueba necesaria para fundar el daño psicológico.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mala praxis",
+   "daño moral",
+   "responsabilidad médica",
+   "patología",
+   "daño psicológico"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de Mercedes, Sala I",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T05:15:18+00:00",
+  "ingresado": "2026-12-09T12:46:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cd05d32935ff",
+  "url_hash": "cd05d32935ff451b26fa968c4c43d5edda2c612b760209711de918c8a0cb6037",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/choque-insolito-en-mar-del-plata-un-caballo-embistio-un-auto-y-la-justicia-condeno-a-la-aseguradora/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a aseguradora por silencio ante siniestro provocado por un caballo",
+  "titulo_original": "Choque insólito en Mar del Plata: un caballo embistió un auto y la Justicia condenó a la aseguradora",
+  "bajada": "La Justicia de Mar del Plata condenó a una aseguradora en liquidación forzosa a pagar más de 8 millones de pesos por no responder en plazo la denuncia de un choque insólito.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 1 de Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal resolvió que la inercia de la aseguradora al no expedirse dentro del plazo legal previsto por la Ley de Seguros implica la aceptación tácita de la cobertura, debiendo responder por los daños materiales acreditados mediante pericia, privación de uso, daño moral y daños punitivos bajo el marco de la relación de consumo.",
+  "puntos_clave": [
+   "El silencio de la aseguradora frente a la denuncia del siniestro dentro del plazo legal se interpreta como aceptación de la cobertura.",
+   "Se admitieron los rubros de reparación material descontando la franquicia contractual, privación de uso y daño moral.",
+   "Se aplicó una multa civil por daños punitivos debido a la conducta reticente de la compañía durante el proceso."
+  ],
+  "impacto_practico": "Permite a los litigantes invocar los efectos del silencio de las aseguradoras ante la falta de respuesta en término a las denuncias de siniestros, reafirmando la aplicación de la ley de defensa del consumidor en materia de seguros.",
+  "normas_citadas": [
+   "Ley de Seguros"
+  ],
+  "etiquetas": [
+   "seguros",
+   "silencio de la aseguradora",
+   "daños punitivos",
+   "relación de consumo"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 1 de Mar del Plata, Mar del Plata, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T05:14:45+00:00",
+  "ingresado": "2026-12-09T12:46:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Ley de Defensa del Consumidor"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b6af5b5d8043",
+  "url_hash": "b6af5b5d804322a06c5bccf1fc2dc3648494f23a82f91844eaa67d88e5b12be0",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/pesificaron-el-limite-de-sus-tarjetas-black-y-le-hizo-juicio-al-banco-la-justicia-ratifico-el-rechazo-a-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Pesificación de tarjetas Black: rechazan demanda por falta de perjuicio concreto",
+  "titulo_original": "Pesificaron el límite de sus tarjetas Black y le hizo juicio al banco: la Justicia ratificó el rechazo a la demanda",
+  "bajada": "La Cámara confirmó el rechazo a una demanda contra un banco por la pesificación de límites en tarjetas de crédito, al determinar que el cliente no acreditó un daño indemnizable.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelaciones en lo Civil y Comercial de Azul (Sala I)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La falta de comunicación fehaciente sobre la pesificación de los límites de una tarjeta de crédito no genera automáticamente el derecho a una indemnización si el usuario no logra demostrar la existencia de un perjuicio económico o extrapatrimonial concreto derivado de dicha modificación.",
+  "puntos_clave": [
+   "La entidad bancaria pesificó de manera unilateral los límites de compra en moneda extranjera de tarjetas Black sin acreditar una notificación fehaciente.",
+   "El tribunal ratificó que el deber de información incumplido por el proveedor no exime al consumidor de demostrar el daño invocado para obtener una reparación.",
+   "No se consideraron probados los perjuicios alegados ante la ausencia de compras rechazadas, resúmenes con consumos cercanos al límite o comprobantes de operaciones frustradas."
+  ],
+  "impacto_practico": "Útil para litigantes en derecho del consumidor y asesores bancarios, ya que ratifica que la responsabilidad por incumplimiento informativo requiere la acreditación fehaciente de un daño material o moral específico para que prospere un reclamo indemnizatorio.",
+  "normas_citadas": [
+   "normas de defensa del consumidor"
+  ],
+  "etiquetas": [
+   "tarjeta de crédito",
+   "pesificación",
+   "daño indemnizable",
+   "defensa del consumidor",
+   "deber de información"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil y Comercial de Azul, Sala I, 30/09/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T05:14:26+00:00",
+  "ingresado": "2026-12-09T12:47:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ff16f090d327",
+  "url_hash": "ff16f090d327655eb58780f76cd43ae5ebffb09c51e7048de2fba8906f3ec545",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351465/20261209",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27833: Reforma de la Carta Orgánica del Banco Central",
+  "titulo_original": "Ley 27833 — Reforma de la Carta Orgánica del Banco Central de la República Argentina: Modificación de la Ley Nº 24.144.",
+  "bajada": "Se sancionó la modificación integral de la Ley Nº 24.144, redefiniendo las misiones, funciones, el régimen de utilidades y la gobernanza del Banco Central.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Honorable Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27833",
+  "id_legal_norm": "LEY 27833",
+  "holding": "La ley establece que es misión primaria y fundamental del Banco Central preservar el valor de la moneda, modificando diversos aspectos operativos, de control, de encajes, de auditoría y de distribución de utilidades de la entidad.",
+  "puntos_clave": [
+   "Se redefinieron las misiones y funciones del Banco Central, estableciendo como misión primaria preservar el valor de la moneda.",
+   "Se modificaron las normas relativas a las operaciones financieras, la regulación de sistemas de pago y la prohibición y excepción en la concesión de préstamos.",
+   "Se fijó un nuevo régimen para la distribución y transferencia de utilidades del Banco al Tesoro Nacional."
+  ],
+  "impacto_practico": "Permite a los operadores económicos y jurídicos conocer el nuevo marco legal de actuación y potestades regulatorias del Banco Central de la República Argentina.",
+  "normas_citadas": [
+   "Ley 24.144",
+   "artículo 75, inciso 6, de la Constitución Nacional",
+   "Ley de Entidades Financieras",
+   "Ley 22.016"
+  ],
+  "etiquetas": [
+   "banco central",
+   "carta organica",
+   "reforma financiera",
+   "ley 27833"
+  ],
+  "cita_sugerida": "Ley 27.833, Boletín Oficial de la República Argentina, 9 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda.",
+   "Los bienes que integran las reservas son inembargables.",
+   "Las utilidades del Banco Central de la República Argentina no están sujetas al impuesto a las ganancias."
+  ],
+  "extracto_oficial": "Modificación de la Ley Nº 24.144.",
+  "oficial": {},
+  "fecha": "2026-12-09T03:00:00+00:00",
+  "ingresado": "2026-12-09T12:40:10+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij",
+    "fuente_nombre": "SAIJ — Leyes nacionales",
+    "url": "https://www.saij.gob.ar/27833-nacional-reforma-carta-organica-banco-central-republica-argentina-lns0007891-2026-11-26/123456789-0abc-defg-g19-87000scanyel",
+    "titulo": "LEY 27.833: Reforma de la Carta Orgánica del Banco Central de la República Argentina",
+    "fecha": "2026-11-26T03:00:00+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7147/Se-publico-la-ley-que-reforma-la-carta-organica-del-Banco-Central",
+    "titulo": "Se publicó la ley que reforma la carta orgánica del Banco Central",
+    "fecha": "2026-12-09T15:00:00+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/09/legislacion-bcra-es-promulgada-la-ley-de-modificacion-de-la-carta-organica/",
+    "titulo": "BCRA: Es promulgada la ley de modificación de la Carta Orgánica",
+    "fecha": "2026-12-09T08:12:54+00:00"
+   },
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38029",
+    "titulo": "Reforma de la carta orgánica del banco central de la república argentina.",
+    "fecha": "2026-12-09T12:39:48+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-09T12:45:55+00:00"
+ },
+ {
+  "id": "81eeb6d738b4",
+  "url_hash": "81eeb6d738b4b1cb7bfb3aa8bb99418e3d8870122c3a2e5ce6d8243030c946de",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351489/20261209",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Creación del Plan Nacional de Fortalecimiento Estratégico del Sistema Registral de Aspirantes a Guarda",
+  "titulo_original": "Resolución 590/2026 — Ministerio de Justicia",
+  "bajada": "Se crea el Plan Nacional de Fortalecimiento Estratégico del Sistema Registral de Aspirantes a Guarda con Fines Adoptivos para modernizar el sistema y articular acciones entre Nación y provincias.",
+  "tipo": "Norma",
+  "materia": "Familia",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Justicia",
+  "caratula": "",
+  "identificador_legal": "Resolución 590/2026",
+  "id_legal_norm": "RESOLUCION 590/2026",
+  "holding": "El Ministerio de Justicia creó el Plan Nacional de Fortalecimiento Estratégico del Sistema Registral de Aspirantes a Guarda con Fines Adoptivos con el objeto de modernizar los procedimientos, digitalizar legajos, unificar criterios registrales y superar la brecha crítica entre niños institucionalizados y postulantes disponibles.",
+  "puntos_clave": [
+   "Creación del Plan Nacional de Fortalecimiento Estratégico del Sistema Registral de Aspirantes a Guarda con Fines Adoptivos.",
+   "Aprobación de los lineamientos generales orientados a la transformación digital y la gobernanza federal.",
+   "Designación de la Secretaría de Políticas de Vinculación Ciudadana como Autoridad de Aplicación."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y administrativos contar con herramientas de articulación federal y un sistema registral digitalizado para mejorar la tramitación de guardas con fines adoptivos.",
+  "normas_citadas": [
+   "Ley N° 25.854",
+   "Decreto N° 1328/2009",
+   "Ley N° 22.520"
+  ],
+  "etiquetas": [
+   "adopcion",
+   "dnrua",
+   "sistema registral",
+   "ministerio de justicia"
+  ],
+  "cita_sugerida": "Ministerio de Justicia, Resolución 590/2026, Boletín Oficial 09/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Créase el “PLAN NACIONAL DE FORTALECIMIENTO ESTRATÉGICO DEL SISTEMA REGISTRAL DE ASPIRANTES A GUARDA CON FINES ADOPTIVOS”",
+   "la SECRETARÍA DE POLÍTICAS DE VINCULACIÓN CIUDADANA de este Ministerio será la Autoridad de Aplicación de la presente medida"
+  ],
+  "extracto_oficial": "ARTÍCULO 1º.- Créase el “PLAN NACIONAL DE FORTALECIMIENTO ESTRATÉGICO DEL SISTEMA REGISTRAL DE ASPIRANTES A GUARDA CON FINES ADOPTIVOS”, como marco institucional para guiar la implementación ordenada y efectiva de las acciones orientadas a la modernización del sistema registral y al fortalecimiento de la articulación interinstitucional entre la Nación, las provincias y la CIUDAD AUTÓNOMA DE BUENOS AIRES. ARTÍCULO 2°.- Apruébanse los lineamientos generales del “PLAN NACIONAL DE FORTALECIMIENTO E",
+  "oficial": {},
+  "fecha": "2026-12-09T03:00:00+00:00",
+  "ingresado": "2026-12-09T12:41:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6f95abd88319",
+  "url_hash": "6f95abd883194029743d848a2e92c53cd8a31565979436b0806c6d36a92af2d2",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351494/20261209",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ARCA: Ampliación de la Zona Franca Minorista de Puerto Iguazú en Posadas y Delimitación Aduanera",
+  "titulo_original": "Resolución General 5931/2026 — Agencia de Recaudación y Control Aduanero: Ampliación de la Zona Franca Minorista de Puerto Iguazú. Delimitación de Zona Primaria Aduanera Centro de Frontera. Reso...",
+  "bajada": "Se habilita la ampliación de la Zona Franca Minorista de Puerto Iguazú en la ciudad de Posadas y se establecen los límites de la Zona Primaria de Control Aduanero.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5931/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5931/2026",
+  "holding": "La Agencia de Recaudación y Control Aduanero dispuso la habilitación y los límites de la Zona Franca Minorista (Tienda Libre) y la Zona Primaria de Control Aduanero en la ciudad de Posadas, provincia de Misiones, modificando la normativa aplicable para adecuarla a la expansión autorizada por el Ministerio de Economía.",
+  "puntos_clave": [
+   "Se autoriza el funcionamiento de la ampliación de la Zona Franca Minorista en la ciudad de Posadas con una superficie de 21.388,44 m².",
+   "Se determinan los límites de la Zona Primaria de Control Aduanero Posadas correspondiente a dicha ampliación.",
+   "Se instruye a las Aduanas de Posadas y de Iguazú a dictar un acto de firma conjunta para fijar las condiciones operativas."
+  ],
+  "impacto_practico": "Permite a los operadores comerciales y turistas operar en la nueva zona franca minorista habilitada en Posadas bajo el control aduanero correspondiente.",
+  "normas_citadas": [
+   "Ley N° 24.331",
+   "Decreto N° 963/1998",
+   "Decreto N° 1.882/2002",
+   "Resolución General N° 1.230",
+   "Resolución General N° 270",
+   "Resolución General N° 4.660"
+  ],
+  "etiquetas": [
+   "zona franca",
+   "aduanas",
+   "arca",
+   "posadas",
+   "tienda libre"
+  ],
+  "cita_sugerida": "Resolución General 5931/2026, Agencia de Recaudación y Control Aduanero, 04/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Autorizar el funcionamiento de la Ampliación - Zona Franca Minorista Puerto Iguazú",
+   "Determinar los límites de la Zona Primaria de Control Aduanero Posadas"
+  ],
+  "extracto_oficial": "Ampliación de la Zona Franca Minorista de Puerto Iguazú. Delimitación de Zona Primaria Aduanera Centro de Frontera. Reso... ARTÍCULO 1°.- Modificar la Resolución General N° 1.230, sus modificatorias y complementarias, en la forma que se indica a continuación: a) Incorporar como artículo 2° bis, el siguiente: “ARTÍCULO 2° bis.- Determinar los límites de la Zona Primaria de Control Aduanero Posadas (ZPCA) de la Ampliación - Zona Franca Minorista Puerto Iguazú (Tienda Libre) en la ciudad de Posadas, con una superficie de CUARENTA Y UNO COMA SESENTA Y CUATRO METROS CUADRADOS (41,64 m²).”. b) Incor",
+  "oficial": {},
+  "fecha": "2026-12-09T03:00:00+00:00",
+  "ingresado": "2026-12-09T12:41:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "48400d13e000",
+  "url_hash": "48400d13e000c84c8ff0cc6abe80c9a064a85a75f2dfc61677ff9335e7498411",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351466/20261209",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Promulgación de la Ley N° 27.833",
+  "titulo_original": "Decreto 1446/2026 — : Promúlgase la Ley N° 27.833.",
+  "bajada": "El Poder Ejecutivo Nacional promulgó la Ley N° 27.833, sancionada por el Honorable Congreso de la Nación.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1446/2026",
+  "id_legal_norm": "DECRETO 1446/2026",
+  "holding": "Se dispone la promulgación oficial de la Ley N° 27.833 en ejercicio de las atribuciones conferidas por el artículo 78 de la Constitución Nacional.",
+  "puntos_clave": [
+   "Promulgación formal de la Ley N° 27.833 por parte del Poder Ejecutivo.",
+   "Sanción previa efectuada por el Congreso de la Nación el 26 de noviembre de 2026.",
+   "Instrucción de publicación en el Boletín Oficial y comunicación a los organismos competentes."
+  ],
+  "impacto_practico": "Permite la entrada en vigencia formal de la norma sancionada por el Poder Legislativo conforme a los procedimientos constitucionales.",
+  "normas_citadas": [
+   "art. 78 CN",
+   "Ley N° 27.833"
+  ],
+  "etiquetas": [
+   "promulgación",
+   "ley",
+   "poder ejecutivo",
+   "congreso de la nación"
+  ],
+  "cita_sugerida": "Decreto 1446/2026, Boletín Oficial de la República Argentina, 9 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "promúlgase la Ley Nº 27.833",
+   "sancionada por el H. CONGRESO DE LA NACIÓN"
+  ],
+  "extracto_oficial": "Promúlgase la Ley N° 27.833.",
+  "oficial": {},
+  "fecha": "2026-12-09T03:00:00+00:00",
+  "ingresado": "2026-12-09T12:40:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2a9ad58cbb74",
+  "url_hash": "2a9ad58cbb74fc1ff9da928579da80f875f208ba2090ddae0a2d45f5b4fa106f",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351496/20261209",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ARCA: Modificación sobre Solicitud de Disposición de Créditos Aduaneros",
+  "titulo_original": "Resolución General 5933/2026 — Agencia de Recaudación y Control Aduanero: Solicitud de Disposición de Créditos Aduaneros. Resolución General N° 3.962 y su modificatoria. Su modificación.",
+  "bajada": "Se modifica la Resolución General N° 3.962 para permitir a los exportadores utilizar créditos por beneficios e IVA en operaciones de comercio exterior mediante el módulo Cuenta Corriente Aduanera.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5933/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5933/2026",
+  "holding": "Se actualiza el régimen de la Solicitud de Disposición de Créditos Aduaneros para incluir saldos de devoluciones de IVA y beneficios a la exportación pendientes de pago, permitiendo su afectación a la Cuenta Única de Recaudación Aduanera a Afectar del Sistema Informático MALVINA, con porcentajes y plazos escalonados para contribuyentes que no revistan el carácter de MiPyME.",
+  "puntos_clave": [
+   "Incorpora la solicitud de devolución del Impuesto al Valor Agregado por operaciones de exportación al módulo Cuenta Corriente Aduanera.",
+   "Establece un mecanismo de afectación de créditos a la Cuenta Única de Recaudación Aduanera en el Sistema Informático MALVINA (SIM).",
+   "Fija porcentajes de afectación escalonados (20%, 30% y 40%) para aquellos exportadores que no posean certificado MiPyME vigente."
+  ],
+  "impacto_practico": "Permite a los operadores de comercio exterior y exportadores gestionar y utilizar de manera más ágil sus créditos fiscales y aduaneros para la cancelación de obligaciones tributarias.",
+  "normas_citadas": [
+   "Resolución General N° 3.962",
+   "Resolución General N° 3.360",
+   "Resolución General N° 2.000",
+   "Resolución General N° 5.173",
+   "Resolución General N° 1.921",
+   "Resolución N° 220/19"
+  ],
+  "etiquetas": [
+   "créditos aduaneros",
+   "exportaciones",
+   "impuesto al valor agregado",
+   "arca",
+   "comercio exterior"
+  ],
+  "cita_sugerida": "Agencia de Recaudación y Control Aduanero, Resolución General 5933/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Incorpórase la aplicación denominada “Solicitud Disposición de Créditos Aduaneros” al módulo “Cuenta Corriente Aduanera”",
+   "Esta resolución general entrará en vigencia el día 11 de enero del año 2027.",
+   "El equivalente al VEINTE POR CIENTO (20%) cuando la solicitud del crédito se realice entre el primer y segundo mes"
+  ],
+  "extracto_oficial": "Solicitud de Disposición de Créditos Aduaneros. Resolución General N° 3.962 y su modificatoria. Su modificación. ARTÍCULO 1°.- Modificar la Resolución General N° 3.962 y su modificatoria, en la forma que se indica a continuación: a) Sustituir el artículo 1° por el siguiente: “ARTÍCULO 1º.- Incorpórase la aplicación denominada “Solicitud Disposición de Créditos Aduaneros” al módulo “Cuenta Corriente Aduanera”, creado por la Resolución General N° 3.360 y su modificatoria. Dicha aplicación permitirá a los exportadores utilizar los créditos en concepto de beneficios a la exportación, los importes ",
+  "oficial": {},
+  "fecha": "2026-12-09T03:00:00+00:00",
+  "ingresado": "2026-12-09T12:42:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "26ddc5adcb1d",
+  "url_hash": "26ddc5adcb1d8a1e034d45569a2ba4143fb087cc91406ef2a99c00f28f287d5c",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351495/20261209",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ARCA: afectación del IVA de exportación para cancelar obligaciones aduaneras e impositivas",
+  "titulo_original": "Resolución General 5932/2026 — Agencia de Recaudación y Control Aduanero: Procedimiento. IVA. Recupero del impuesto facturado atribuible a las operaciones de exportación. Resolución General N° 2...",
+  "bajada": "Se faculta a los exportadores a utilizar los saldos de devolución del IVA de exportación para cancelar obligaciones impositivas y aduaneras de importación definitiva.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5932/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5932/2026",
+  "holding": "La Agencia de Recaudación y Control Aduanero dispuso que los exportadores podrán optar por afectar los importes correspondientes a solicitudes de devolución del impuesto al valor agregado por operaciones de exportación a la Cuenta Única de Recaudación Aduanera a Afectar del Sistema Informático MALVINA, con el fin de cancelar obligaciones impositivas y percepciones del IVA y del impuesto a las ganancias originadas en importaciones definitivas para consumo.",
+  "puntos_clave": [
+   "Permite afectar devoluciones de IVA de exportación a la Cuenta Única de Recaudación Aduanera.",
+   "Aplica a la cancelación de IVA, percepciones de IVA y de impuesto a las ganancias por importación definitiva para consumo.",
+   "Entra en vigencia el 11 de enero de 2027 y se rige por las condiciones de la Resolución General N° 3.962."
+  ],
+  "impacto_practico": "Facilita la disponibilidad financiera de los exportadores al permitirles compensar obligaciones de importación con créditos fiscales por exportación mediante el Sistema Informático MALVINA.",
+  "normas_citadas": [
+   "artículo 43 de la Ley de Impuesto al Valor Agregado",
+   "Resolución General N° 2.000",
+   "Resolución General N° 5.173",
+   "Resolución General N° 3.962",
+   "artículo 7° del Decreto N° 618",
+   "Decreto N° 953"
+  ],
+  "etiquetas": [
+   "arca",
+   "iva",
+   "exportacion",
+   "importacion",
+   "sistema malvina"
+  ],
+  "cita_sugerida": "Agencia de Recaudación y Control Aduanero, Resolución General 5932/2026, 4 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Los exportadores podrán optar por solicitar la afectación de los importes correspondientes a solicitudes de devolución del impuesto al valor agregado",
+   "la presente resolución general entrará en vigencia el día 11 de enero de 2027"
+  ],
+  "extracto_oficial": "Procedimiento. IVA. Recupero del impuesto facturado atribuible a las operaciones de exportación. Resolución General N° 2... ARTÍCULO 1°.- Los exportadores podrán optar por solicitar la afectación de los importes correspondientes a solicitudes de devolución del impuesto al valor agregado atribuible a operaciones de exportación, cuya procedencia hubiera sido autorizada conforme el régimen establecido por la Resolución General N° 2.000 y sus modificatorias, o el Anexo I de la Resolución General N° 5.173, sus modificatorias y complementarias, a la “Cuenta Única de Recaudación Aduanera a Afectar” d",
+  "oficial": {},
+  "fecha": "2026-12-09T03:00:00+00:00",
+  "ingresado": "2026-12-09T12:42:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "ae8144b3e6ef",
   "url_hash": "ae8144b3e6ef8389818bff6f0e22e250e8660fdd49eb8cc51b533540b6c51b7f",
   "fuente": "infobae",
@@ -40,6 +758,60 @@
   "oficial": {},
   "fecha": "2026-12-08T19:10:47+00:00",
   "ingresado": "2026-12-08T23:23:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3f761ef92a6d",
+  "url_hash": "3f761ef92a6d098923916c3bf121244f445d5163dc2d0d0a7e12a6dc8737a60c",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7145/Rechazaron-la-impugnacion-contra-la-ampliacion-de-profesionales-que-pueden-dirigir-una-empresa-de-productos-biomedicos",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazaron impugnación contra ampliación de profesionales para dirigir empresas de productos biomédicos",
+  "titulo_original": "Rechazaron la impugnación contra la ampliación de profesionales que pueden dirigir una empresa de productos biomédicos",
+  "bajada": "La Cámara revocó la sentencia de primera instancia y convalidó las resoluciones ministeriales que habilitan a ingenieros biomédicos y bioingenieros a ejercer la dirección técnica en establecimientos de productos médicos.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Sala II de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal",
+  "caratula": "CONFEDERACION FARMACEUTICA ARGENTINA Y OTROS c/ EN-M EDUCACION s/PROCESO DE CONOCIMIENTO",
+  "identificador_legal": "CAF 023243/2015",
+  "id_legal_norm": "CAF 23243/2015",
+  "holding": "La determinación de actividades profesionales reservadas es facultad del Ministerio de Educación en acuerdo con el Consejo de Universidades, sin exigencia legal de intervención previa de autoridades sanitarias. No existe derecho adquirido a mantener la exclusividad profesional a perpetuidad y la parte actora no acreditó perjuicio concreto ni afectación a la salud pública.",
+  "puntos_clave": [
+   "La fijación de títulos y actividades reservadas corresponde al Ministerio de Educación junto al Consejo de Universidades según la Ley 24.521.",
+   "No existe un derecho adquirido a mantener regímenes de exclusividad profesional frente al avance científico y tecnológico.",
+   "La declaración de nulidad procesal requiere la acreditación de un perjuicio concreto y no procede sobre meras afirmaciones abstractas."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y entidades del sector comprender el alcance de las facultades del Poder Ejecutivo y del Ministerio de Educación en materia de incumbencias profesionales, ratificando la validez de la habilitación de ingenieros biomédicos para la dirección técnica.",
+  "normas_citadas": [
+   "art. 43 de la Ley 24.521",
+   "art. 12 de la Ley 19.549",
+   "art. 377 del Código Procesal Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "incumbencias profesionales",
+   "productos biomédicos",
+   "derechos adquiridos",
+   "contencioso administrativo"
+  ],
+  "cita_sugerida": "Sala II de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal, \"CONFEDERACION FARMACEUTICA ARGENTINA Y OTROS c/ EN-M EDUCACION s/PROCESO DE CONOCIMIENTO\", 20 de noviembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-08T15:00:00+00:00",
+  "ingresado": "2026-12-09T12:43:32+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
