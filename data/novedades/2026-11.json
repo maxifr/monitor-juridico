@@ -5043,14 +5043,23 @@
   "oficial": {},
   "fecha": "2026-11-27T09:49:15+00:00",
   "ingresado": "2026-11-27T09:49:15+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "pensamiento_penal",
+    "fuente_nombre": "Pensamiento Penal",
+    "url": "https://www.pensamientopenal.com.ar/fallos/92233-victima-tambien-tiene-derecho-ser-oida-camara-portena-anulo-rechazo-audiencia-pedir",
+    "titulo": "La víctima también tiene derecho a ser oída: la Cámara porteña anuló el rechazo de una audiencia para pedir el cese de las restricciones al imputado",
+    "fecha": "2026-12-05T23:19:25+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:55:58+00:00"
  },
  {
   "id": "cadf85dd5529",
@@ -10717,14 +10726,23 @@
   "oficial": {},
   "fecha": "2026-11-24T19:06:22+00:00",
   "ingresado": "2026-11-27T09:55:13+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "pensamiento_penal",
+    "fuente_nombre": "Pensamiento Penal",
+    "url": "https://www.pensamientopenal.com.ar/fallos/92235-trafico-estupefacientes-y-corrupcion-policial-participacion-necesaria-agentes",
+    "titulo": "Tráfico de estupefacientes y corrupción policial: participación necesaria de agentes de seguridad, protección de puntos de venta y agravantes de la Ley 23.737",
+    "fecha": "2026-12-05T23:29:22+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:55:13+00:00"
  },
  {
   "id": "c42f512dc83f",

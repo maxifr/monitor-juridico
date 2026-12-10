@@ -1,5 +1,1136 @@
 [
  {
+  "id": "ea6675622d57",
+  "url_hash": "ea6675622d5792755702eb3bd3ca231534d20e5c9359fe703b61076def09b136",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67189",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Disolución societaria y prescripción: apelación rechazada",
+  "titulo_original": "Sociedades comerciales (Nacional / Comercial)",
+  "bajada": "La cámara comercial evaluó la resolución sobre disolución y liquidación societaria junto con la excepción de prescripción.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analizó la procedencia de la excepción de prescripción en el marco de un litigio sobre disolución y liquidación societaria, discutiendo la aplicación del artículo 2560 del Código Civil y Comercial y el carácter de orden público de las causales de disolución.",
+  "puntos_clave": [
+   "Tratamiento de la excepción de prescripción en litigios societarios.",
+   "Discusión sobre las causales de disolución y su vinculación con el orden público.",
+   "Evaluación de la aplicación temporal y normativa del artículo 2560 del CCYC."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer el criterio sobre la prescripción aplicable a las acciones derivadas de la disolución y liquidación de sociedades comerciales.",
+  "normas_citadas": [
+   "art. 2560 del CCYC"
+  ],
+  "etiquetas": [
+   "sociedades comerciales",
+   "disolución",
+   "prescripción",
+   "orden público"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Comercial",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-10T02:41:35+00:00",
+  "ingresado": "2026-12-10T03:00:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9589a6ddad21",
+  "url_hash": "9589a6ddad21e5b11c54c37b367ff272fd5c660fcd1b7f44d91dae50fc37def4",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67160",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reconocimiento de vínculo socio-afectivo y régimen de comunicación de animales",
+  "titulo_original": "Régimen de comunicación (Buenos Aires / Civil)",
+  "bajada": "Se confirma la demanda orientada al reconocimiento de un vínculo socio-afectivo respecto de dos perros, fijando un sistema de cuidado compartido y régimen de comunicación.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma la procedencia de una demanda destinada al reconocimiento de un vínculo socio-afectivo con dos animales de compañía (perros), estableciendo un sistema de cuidado compartido y un régimen de comunicación para el actor.",
+  "puntos_clave": [
+   "Reconocimiento judicial de vínculo socio-afectivo respecto de animales de compañía.",
+   "Establecimiento de un sistema de cuidado compartido.",
+   "Fijación de un régimen de comunicación para el actor."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes en materia de familia y civil que pretendan el reconocimiento de derechos y obligaciones vinculados a animales de compañía tras el quiebre de la convivencia.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "animales de compañía",
+   "régimen de comunicación",
+   "cuidado compartido",
+   "vínculo socio-afectivo"
+  ],
+  "cita_sugerida": "Jurisprudencia de Buenos Aires sobre régimen de comunicación de animales de compañía.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-10T02:41:35+00:00",
+  "ingresado": "2026-12-10T03:01:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7c9f864470ec",
+  "url_hash": "7c9f864470ec7b9d3f99180afc4127221c95e37035ad919458218744403ea869",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67190",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación hizo lugar al recurso fiscal contra la prescripción en lavado de dinero",
+  "titulo_original": "Lavado de dinero (Federal / Penal)",
+  "bajada": "La Cámara Federal de Casación Penal hizo lugar al recurso de la fiscalía y revocó la declaración de extinción de la acción penal por prescripción en una causa por lavado de activos.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se revoca la decisión de primera instancia que había declarado la prescripción de la acción penal en una causa por lavado de dinero, al estimar procedente el recurso de casación interpuesto por el Ministerio Público Fiscal.",
+  "puntos_clave": [
+   "Procedencia del recurso de casación interpuesto por la fiscalía.",
+   "Revocación de la extinción de la acción penal por prescripción.",
+   "Investigación por el delito de lavado de activos."
+  ],
+  "impacto_practico": "Permite a los fiscales sostener la persecución penal en delitos de lavado de activos evitando sobreseimientos prematuros por prescripción.",
+  "normas_citadas": [
+   "art. 303"
+  ],
+  "etiquetas": [
+   "lavado de activos",
+   "prescripción",
+   "recurso de casación"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Jurisprudencia Federal Penal",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-10T02:41:35+00:00",
+  "ingresado": "2026-12-10T03:00:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "64d3ea6cf389",
+  "url_hash": "64d3ea6cf389644c7dcc16bd88efbca9c5008085733240c4da3c947404409411",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67188",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aplicación de la Ley 27802 sobre caducidad de instancia en procesos laborales en trámite",
+  "titulo_original": "Reforma laboral (Nacional / Laboral)",
+  "bajada": "Las modificaciones introducidas por la Ley 27.802 a la Ley 18.345 rigen para todos los procesos judiciales en trámite.",
+  "tipo": "Noticia",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Ley 27802",
+  "id_legal_norm": "LEY 27802",
+  "holding": "Se determinó que las reformas implementadas en materia de caducidad de instancia por la ley 27802 resultan aplicables a la totalidad de las causas judiciales laborales que se encuentren en curso desde su entrada en vigor.",
+  "puntos_clave": [
+   "Aplicación inmediata de la Ley 27802 a procesos en trámite.",
+   "Modificaciones sobre la caducidad de instancia en el fuero laboral.",
+   "Impacto procesal directo sobre las causas regidas por la Ley 18345."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores jurídicos dimensionar el alcance temporal de las nuevas reglas de caducidad de instancia en los expedientes laborales pendientes.",
+  "normas_citadas": [
+   "Ley 27802",
+   "Ley 18345"
+  ],
+  "etiquetas": [
+   "reforma laboral",
+   "caducidad de instancia",
+   "proceso laboral"
+  ],
+  "cita_sugerida": "elDial.com - Reforma laboral, LEY 27802",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-10T02:41:35+00:00",
+  "ingresado": "2026-12-10T03:01:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "27deecfa83ab",
+  "url_hash": "27deecfa83abb997b5a093d14f5f06d47d283819650a3f81c1d8f9a7825d742e",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67191",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Corte Suprema deja sin efecto sentencia por excesivo rigor formal en migraciones",
+  "titulo_original": "Migraciones (Nacional / Contencioso Administrativo)",
+  "bajada": "La Corte Suprema dejó sin efecto un fallo de Cámara que había declarado mal concedida una apelación, al advertir un criterio de excesivo rigor formal.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se deja sin efecto la sentencia de Cámara que declaró mal concedida la apelación por incurrir en un excesivo rigor formal que afecta el derecho de defensa.",
+  "puntos_clave": [
+   "Recurso de hecho deducido por la parte actora.",
+   "Impugnación de sentencia de Cámara sobre apelación mal concedida.",
+   "Revocación por excesivo rigor formal."
+  ],
+  "impacto_practico": "Permite a los litigantes cuestionar criterios restrictivos de admisibilidad recursiva basados en rigorismos formales excesivos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "excesivo rigor formal",
+   "migraciones",
+   "recurso de hecho",
+   "apelación"
+  ],
+  "cita_sugerida": "CSJN, Migraciones, recurso de hecho deducido por la parte actora.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-10T02:41:35+00:00",
+  "ingresado": "2026-12-10T02:59:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "18db7582ac15",
+  "url_hash": "18db7582ac15a8eae67edd240ab9778e9bb26427a096af69fb44e7e0dabfb91e",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/causa-vialidad-la-justicia-limito-el-decomiso-de-una-propiedad-de-maximo-y-florencia-kirchner-en-el-calafate/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa Vialidad: la Justicia limitó el decomiso de una propiedad en El Calafate",
+  "titulo_original": "Causa Vialidad: la Justicia limitó el decomiso de una propiedad de Máximo y Florencia Kirchner en El Calafate",
+  "bajada": "El TOF 2 resolvió que el decomiso en la causa Vialidad sobre un inmueble en El Calafate debe limitarse al 50% de Máximo y Florencia Kirchner, respetando la mitad adquirida de buena fe por un tercero en una subasta judicial.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N.º 2",
+  "caratula": "",
+  "identificador_legal": "Causa Vialidad",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal determinó que el decomiso dispuesto en la causa Vialidad no puede alcanzar la porción de un inmueble adquirida a título oneroso y de buena fe en subasta judicial por un tercero ajeno al proceso, con anterioridad a la afectación del bien, limitando la medida al 50% restante titularidad de terceros no acusados pero alcanzados por el artículo 23 del Código Penal.",
+  "puntos_clave": [
+   "El decomiso del 50% de la propiedad quedó firme respecto de Máximo y Florencia Kirchner.",
+   "Se excluyó de la medida al empresario Oscar Marcos Barylka por haber adquirido su porcentaje de buena fe y a título oneroso en subasta judicial.",
+   "El tribunal rechazó por prematuro el pedido del co-propietario para ofertar por la parte de los hermanos Kirchner antes de una eventual subasta."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos dimensionar los límites del decomiso sobre bienes adquiridos de buena fe en subastas judiciales frente a procesos de ejecución patrimonial de condenas penales.",
+  "normas_citadas": [
+   "artículo 23 del Código Penal"
+  ],
+  "etiquetas": [
+   "decomiso",
+   "causa vialidad",
+   "subasta judicial",
+   "ejecución penal"
+  ],
+  "cita_sugerida": "TOF 2, Causa Vialidad, limitación de decomiso de inmueble, diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T21:37:01+00:00",
+  "ingresado": "2026-12-10T03:02:41+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b1a23518d003",
+  "url_hash": "b1a23518d00385dcd86b53398e8403d007440c60949db38614098b2c714b887d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/casacion-rechazo-el-recurso-de-un-ex-gerente-de-puertos-que-busca-cerrar-una-causa-por-contrataciones-directas-durante-el-macrismo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación rechazó recurso de exgerente de Puertos para cerrar causa",
+  "titulo_original": "Casación rechazó el recurso de un ex gerente de Puertos que busca cerrar una causa por contrataciones directas durante el macrismo",
+  "bajada": "La Cámara Federal de Casación Penal declaró inadmisible un recurso extraordinario presentado por la defensa de un exfuncionario de la AGP que buscaba declarar la prescripción en una causa por contrataciones directas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala IV de la Cámara Federal de Casación Penal declaró inadmisible el recurso extraordinario interpuesto por la defensa, al considerar que la resolución impugnada no era sentencia definitiva ni equiparable a tal conforme el artículo 14 de la Ley 48, manteniendo vigente la continuidad de la causa penal por contrataciones directas.",
+  "puntos_clave": [
+   "Se rechazó el recurso extraordinario de la defensa por no tratarse de una sentencia definitiva.",
+   "La investigación involucra presuntas irregularidades en contrataciones directas realizadas entre 2016 y 2017.",
+   "La decisión mantiene firme el rechazo al pedido de prescripción y dispone la continuidad de la causa."
+  ],
+  "impacto_practico": "Permite a los fiscales y querellantes continuar con la instrucción y juzgamiento de la causa penal por presuntas irregularidades en contrataciones públicas.",
+  "normas_citadas": [
+   "artículo 14 de la Ley 48",
+   "artículo 59 del Código Penal",
+   "Decreto de Necesidad y Urgencia 3/2025"
+  ],
+  "etiquetas": [
+   "casación penal",
+   "contrataciones directas",
+   "prescripción",
+   "recurso extraordinario"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, recurso de Alejandro Daniel Ok, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T19:44:03+00:00",
+  "ingresado": "2026-12-10T03:03:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8916db895284",
+  "url_hash": "8916db8952844a909562e892a9aff4f0877e2d335925ca2e22fba6a584a5b03f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/condenaron-a-dos-hackers-que-entraron-a-las-cuentas-de-patricia-bullrich-y-del-ministerio-de-seguridad/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a dos hackers por infiltrarse en cuentas de Patricia Bullrich y del Ministerio de Seguridad",
+  "titulo_original": "Condenaron a dos hackers que entraron a las cuentas de Patricia Bullrich y del Ministerio de Seguridad",
+  "bajada": "Dos hackers fueron condenados mediante un juicio abreviado por vulnerar sistemas informáticos del Ministerio de Seguridad, tomar el control de la cuenta de Twitter de la entonces ministra Patricia Bullrich y enviar una falsa amenaza de bomba firmada por el Estado Islámico.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N° 7",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral en lo Criminal Federal N° 7 condenó a dos imputados como coautores de los delitos de intimidación pública en concurso ideal con amenazas coactivas tras determinar su responsabilidad en el hackeo de cuentas institucionales y personales de funcionarios públicos mediante técnicas de phishing y el posterior envío de amenazas.",
+  "puntos_clave": [
+   "Los acusados fueron condenados en juicio abreviado por intimidación pública y amenazas coactivas.",
+   "Utilizaron la técnica de phishing mediante correos falsos simulando ser una embajada para obtener credenciales de acceso.",
+   "Uno de los condenados recibió pena condicional y el otro una pena única unificada de seis años de prisión."
+  ],
+  "impacto_practico": "Establece un precedente relevante en materia de ciberdelincuencia y persecución penal de ataques informáticos a infraestructura estatal y funcionarios de alto rango.",
+  "normas_citadas": [
+   "artículos 149 bis y 211 del Código Penal"
+  ],
+  "etiquetas": [
+   "ciberdelito",
+   "phishing",
+   "amenazas coactivas",
+   "intimidación pública",
+   "juicio abreviado"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal Federal N° 7, condena a hackers por vulneración de sistemas del Ministerio de Seguridad, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T19:38:47+00:00",
+  "ingresado": "2026-12-10T03:03:41+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "59be6ada8919",
+  "url_hash": "59be6ada89193923f5613873089998cf61693c0eed3d18f187d02bac0d2f41b5",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/vialidad-ii-un-exgerente-imputado-nego-su-intervencion-en-contratos-con-lazaro-baez/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Vialidad II: exgerente negó intervención en contratos con Báez",
+  "titulo_original": "Vialidad II: un exgerente imputado negó su intervención en contratos con Lázaro Báez",
+  "bajada": "Durante el juicio por el segundo tramo de la causa Vialidad, un exgerente de Vialidad Nacional declaró que su área no decidía la asignación de obras.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 2",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En el marco del juicio oral por el segundo tramo de la causa Vialidad, el exgerente Fernando Abrate negó su responsabilidad en el direccionamiento de contratos viales a favor de empresas de Lázaro Báez, argumentando que su área integraba el circuito administrativo pero no tomaba decisiones de adjudicación ni poseía facultades para rechazar ofertas o detener expedientes.",
+  "puntos_clave": [
+   "El exgerente Fernando Abrate declaró en la causa Vialidad II y rechazó haber intervenido en la asignación de contratos a Lázaro Báez.",
+   "Sostuvo que las decisiones sobre los convenios correspondían al administrador general de Vialidad y no a las gerencias.",
+   "El debate se tramita ante el Tribunal Oral Federal 2 contra tres imputados por administración fraudulenta agravada."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los argumentos defensivos de los funcionarios imputados respecto al circuito administrativo y la toma de decisiones en Vialidad Nacional.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "vialidad",
+   "corrupción",
+   "juicio oral",
+   "administración fraudulenta"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 2, Causa Vialidad II, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T19:00:20+00:00",
+  "ingresado": "2026-12-10T03:04:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4f31be35652a",
+  "url_hash": "4f31be35652a9fd63b15c924cf2bd418d70663d08be1ee86ee9644f663c2aed3",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105053-la-firma-pegada-dividio-a-casacion",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Disidencia en Casación por la validez de una firma digitalizada en un recurso",
+  "titulo_original": "La firma pegada dividió a Casación",
+  "bajada": "La Sala 2 de la Cámara de Casación analizó si la presentación de un recurso con la imagen de la firma de la querellante constituye un acto inexistente, prevaleciendo el criterio de evitar un rigorismo formal excesivo ante la voluntad ratificada de la víctima.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Casación en lo Criminal y Correccional - Sala 2",
+  "caratula": "P., G. s/recurso de casación",
+  "identificador_legal": "CCC 25913/2025/3/CNC1",
+  "id_legal_norm": "CCC 25913/2025",
+  "holding": "La mayoría del tribunal resolvió que rechazar un recurso de casación por haberse incorporado la firma de la querellante mediante la inserción de una imagen digital en lugar de una firma ológrafa previa configura un rigorismo formal excesivo, máxime cuando la voluntad recursiva fue ratificada posteriormente en el expediente.",
+  "puntos_clave": [
+   "Se discutió la aplicación del precedente 'Perkin' de la CSJN sobre la prohibición de incorporar firmas escaneadas en escritos de patrocinados.",
+   "El voto en disidencia propuso declarar inadmisible el recurso por falta de firma ológrafa previa y ausencia de poder especial o gestoría.",
+   "La mayoría valoró que la posterior presentación firmada por la propia víctima despejó cualquier duda sobre su inequívoca voluntad recursiva."
+  ],
+  "impacto_practico": "Permite a los litigantes sostener la validez de recursos en casos donde surjan cuestionamientos sobre la materialidad de la firma digitalizada, priorizando el acceso a la justicia y la tutela judicial efectiva frente a defectos formales subsanables.",
+  "normas_citadas": [
+   "art. 336, inc. 2°, CPPN",
+   "art. 48 del Código Procesal Civil y Comercial de la Nación",
+   "Acordada 31/2020 de la CSJN",
+   "art. 465, CPPN",
+   "art. 463, CPPN"
+  ],
+  "etiquetas": [
+   "firma digital",
+   "rigorismo formal",
+   "violencia de género",
+   "recurso de casación"
+  ],
+  "cita_sugerida": "Cámara Nacional de Casación en lo Criminal y Correccional, Sala 2, \"P., G. s/recurso de casación\", causa n° CCC 25913/2025/3/CNC1",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063407-original.pdf"
+  },
+  "fecha": "2026-12-09T18:33:07+00:00",
+  "ingresado": "2026-12-10T02:56:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "70496a1b1ffd",
+  "url_hash": "70496a1b1ffdea43a0f3e2a58f000ff512ffe80efa0b102d38b93a6367786f91",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/genero/bell-ville-homologaron-un-acuerdo-de-reparacion-integral-con-duenos-y-empleados-de-una-estacion-de-servicio-por-difundir-un-video-que-promovia-la-violencia-de-genero/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Homologan acuerdo de reparación por difundir video con violencia de género",
+  "titulo_original": "Homologan un acuerdo de reparación con dueños y empleados de una estación de servicio por difundir un video que promovía la violencia de género",
+  "bajada": "La Justicia Federal de Bell Ville homologó un acuerdo de reparación integral que impone el pago de tres millones de pesos y capacitación obligatoria a cinco personas tras difundir un video publicitario con contenido de violencia simbólica.",
+  "tipo": "Fallo",
+  "materia": "Derechos Humanos",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Bell Ville",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se homologó un acuerdo de reparación integral propuesto por la fiscalía que obliga a los imputados a abonar resarcimientos económicos a una fundación, realizar cursos de género y difundir material preventivo de ONU Mujeres, al considerar que la difusión de un video con estereotipos de violencia contra la mujer configura una conducta lesiva que trasciende el mero contenido humorístico y amerita una respuesta orientada a la prevención y transformación cultural.",
+  "puntos_clave": [
+   "Se homologó un acuerdo de reparación integral para cinco imputados por la difusión de un video publicitario con contenido violento hacia las mujeres.",
+   "Las medidas incluyen el pago total de tres millones de pesos a una fundación especializada y la realización del curso de género de la Universidad Nacional de Córdoba.",
+   "Se impuso además la obligación de difundir material de sensibilización de ONU Mujeres en redes sociales personales por un plazo determinado."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales visualizar criterios de resolución alternativa de conflictos en casos de violencia simbólica y mediática en entornos digitales, priorizando la formación y la reparación comunitaria.",
+  "normas_citadas": [
+   "artículo 75 inciso 22 de la Constitución Nacional",
+   "Ley N° 24.632"
+  ],
+  "etiquetas": [
+   "violencia de género",
+   "reparación integral",
+   "violencia simbólica",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "Juzgado Federal de Bell Ville, acuerdo de reparación integral impulsado por la Fiscalía Federal de Bell Ville, 2025.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T18:18:06+00:00",
+  "ingresado": "2026-12-10T02:50:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "82f6e26c3444",
+  "url_hash": "82f6e26c34442f7ba69b0f2324cb41f45884069fea95f93b1476afbcc497578b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/09/declaro-el-titular-de-usem-la-firma-que-integra-la-vecina-de-cfk-y-defendio-la-legitimidad-de-los-contratos-con-la-uom/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Declaró el titular de USEM en la causa por supuesta defraudación a la UOM",
+  "titulo_original": "Declaró el titular de USEM, la firma que integra la vecina de CFK, y defendió la legitimidad de los contratos con la UOM",
+  "bajada": "Adalberto Braconi presentó un escrito ante el juez Julián Ercolini en el que defendió la legitimidad de los contratos de administración financiera con la UOM y cuestionó las auditorías.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal 12",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El presidente de USEM declaró en indagatoria y sostuvo que la empresa prestó servicios reales de administración financiera y gestión de pagos para la Unión Obrera Metalúrgica y su obra social, objetando las conclusiones de las auditorías de la intervención judicial y solicitando nuevas medidas de prueba.",
+  "puntos_clave": [
+   "Adalberto Braconi se presentó a indagatoria ante el juez Julián Ercolini y entregó un escrito sin responder preguntas.",
+   "Defendió la legitimidad de los servicios prestados por USEM a la UOM y su obra social desde febrero de 2023.",
+   "Cuestionó los informes de auditoría incorporados por la intervención y pidió nuevas medidas de prueba y pericias contables."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los argumentos defensivos y planteos probatorios en la causa por presunta defraudación contra autoridades de la UOM y empresas vinculadas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "uom",
+   "defraudacion",
+   "indagatoria",
+   "juzgado federal 12"
+  ],
+  "cita_sugerida": "Juzgado Federal 12, causa por contratos UOM-USEM, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T16:14:56+00:00",
+  "ingresado": "2026-12-10T03:05:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9ec93eb6f1e1",
+  "url_hash": "9ec93eb6f1e1baa717f9676573fb52ff8c4155aac859b83b29fe7cd2760672c3",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/corrupcion/la-procuraduria-de-investigaciones-administrativas-presento-dos-recursos-en-el-marco-de-la-causa-libra/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "La PIA presentó recursos tras el rechazo a su intervención en la causa “$LIBRA”",
+  "titulo_original": "La Procuraduría de Investigaciones Administrativas presentó dos recursos en el marco de la causa “$LIBRA”",
+  "bajada": "La Procuraduría de Investigaciones Administrativas apeló y presentó un recurso de queja luego de que el juez federal Marcelo Martínez De Giorgi rechazara su pretensión de asumir la acción penal y su apelación contra los sobreseimientos.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuraduría de Investigaciones Administrativas",
+  "caratula": "CAUSA “$LIBRA”",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Procuraduría de Investigaciones Administrativas interpuso una apelación y un recurso de queja contra la resolución del Juzgado Nacional en lo Criminal y Correccional Federal N°8 que rechazó su pretensión de asumir el ejercicio de la acción penal y desestimó su apelación previa, al considerar que se afectan las facultades constitucionales del organismo del Ministerio Público Fiscal.",
+  "puntos_clave": [
+   "La PIA solicitó asumir el ejercicio de la acción penal y la reapertura de la causa tras los sobreseimientos dictados.",
+   "El juez federal Marcelo Martínez De Giorgi rechazó la pretensión de la PIA y no hizo lugar al recurso de apelación interpuesto.",
+   "La PIA interpuso una apelación y un recurso de queja por considerar que la resolución vulnera el mandato constitucional del artículo 120 de la Constitución Nacional."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos advertir el conflicto procesal en torno a las atribuciones de la Procuraduría de Investigaciones Administrativas para asumir la acción penal pública y recurrir sobreseimientos cuando se investigan presuntos hechos de corrupción.",
+  "normas_citadas": [
+   "artículo 120 de la Constitución Nacional"
+  ],
+  "etiquetas": [
+   "acción penal",
+   "sobreseimiento",
+   "ministerio público fiscal",
+   "recurso de queja"
+  ],
+  "cita_sugerida": "Procuraduría de Investigaciones Administrativas, causa “$LIBRA”, 9 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T15:33:55+00:00",
+  "ingresado": "2026-12-10T02:50:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f1b87875b121",
+  "url_hash": "f1b87875b121cf0a70883f917e8eb30dc08179eb223b9fc880ada43b639390b3",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=433079",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Nuevas tarifas aeroportuarias del Grupo A del SNA",
+  "titulo_original": "El ORSNA dispuso la aplicación de las nuevas tarifas aeroportuarias desde el 9 de diciembre",
+  "bajada": "El ORSNA dispuso la aplicación de modificaciones y aclaraciones al cuadro tarifario de los aeropuertos del Grupo A desde el 9 de diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Organismo Regulador del Sistema Nacional de Aeropuertos",
+  "caratula": "",
+  "identificador_legal": "Resolución 87/26",
+  "id_legal_norm": "RESOLUCION 87/2026",
+  "holding": "El Organismo Regulador del Sistema Nacional de Aeropuertos aprobó nuevas modificaciones y aclaraciones al cuadro tarifario aplicable a los aeropuertos del Grupo A del Sistema Nacional de Aeropuertos mediante la Resolución 87/26.",
+  "puntos_clave": [
+   "Modificación y aclaración del cuadro tarifario",
+   "Aplicación desde el 9 de diciembre de 2026",
+   "Alcance sobre los aeropuertos del Grupo A del SNA"
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos, concesionarios y usuarios conocer la vigencia y alcance de las nuevas tarifas aeroportuarias dispuestas por el organismo regulador.",
+  "normas_citadas": [
+   "Resolución 87/26"
+  ],
+  "etiquetas": [
+   "tarifas aeroportuarias",
+   "orsna",
+   "aeropuertos",
+   "derecho administrativo"
+  ],
+  "cita_sugerida": "Organismo Regulador del Sistema Nacional de Aeropuertos, Resolución 87/26, B.O. 09/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "El ORSNA dispuso la aplicación de las nuevas tarifas aeroportuarias desde el 9 de diciembre",
+   "El Organismo Regulador del Sistema Nacional de Aeropuertos aprobó, una serie de aclaraciones y modificaciones"
+  ],
+  "extracto_oficial": "El Organismo Regulador del Sistema Nacional de Aeropuertos aprobó, una serie de aclaraciones y modificaciones al nuevo cuadro tarifario de los aeropuertos del Grupo A del Sistema Nacional de Aeropuertos, cuya concesión está a cargo de Aeropuertos Argentina ...",
+  "oficial": {},
+  "fecha": "2026-12-09T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:44:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e8e7dc5a6c3e",
+  "url_hash": "e8e7dc5a6c3e9710ae178c03195e2cddb8f1e2ac6287cfeb9ee09060d8ee32eb",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7151/Malvinas-los-fundamentos-del-Tribunal-del-Derecho-del-Mar-para-rechazar-el-pedido-argentino-de-frenar-la-explotacion-petrolera",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Tribunal del Derecho del Mar rechazó pedido argentino contra explotación petrolera en Malvinas",
+  "titulo_original": "Malvinas: los fundamentos del Tribunal del Derecho del Mar para rechazar el pedido argentino de frenar la explotación petrolera",
+  "bajada": "El Tribunal Internacional del Derecho del Mar desestimó una medida cautelar argentina contra el Reino Unido por considerar que la controversia excede su competencia al involucrar una disputa de soberanía territorial.",
+  "tipo": "Fallo",
+  "materia": "Derechos Humanos",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Tribunal Internacional del Derecho del Mar",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Internacional del Derecho del Mar determinó por 18 votos contra 3 que no es competente para dictar las medidas cautelares solicitadas por Argentina, ya que los planteos formulados exigen resolver previamente la disputa de soberanía territorial sobre las Islas Malvinas, materia ajena al ámbito de aplicación de la CONVEMAR.",
+  "puntos_clave": [
+   "El Tribunal del Derecho del Mar rechazó la solicitud de medidas cautelares de Argentina contra el Reino Unido.",
+   "Se consideró que los planteos exceden la CONVEMAR porque dependen de una previa disputa de soberanía territorial.",
+   "El organismo destacó los compromisos británicos de no iniciar perforaciones antes de marzo de 2027."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos e internacionalistas analizar los límites competenciales del Tribunal Internacional del Derecho del Mar frente a conflictos sobre recursos naturales condicionados por disputas territoriales de soberanía.",
+  "normas_citadas": [
+   "art. 290, apartado 5, CONVEMAR",
+   "Anexo VII de la CONVEMAR"
+  ],
+  "etiquetas": [
+   "convemar",
+   "islas malvinas",
+   "medida cautelar",
+   "competencia"
+  ],
+  "cita_sugerida": "Tribunal Internacional del Derecho del Mar, decisión sobre medidas cautelares relativas a la explotación de hidrocarburos en el área de las Islas Malvinas, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:53:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "14f629a3d14d",
+  "url_hash": "14f629a3d14d4f55ff5452d107f96fa5ed7ec8c7f85be33ac83ba1cb85fda88c",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7150/El-Comite-de-Derechos-Humanos-de-la-ONU-determino-que-Ecuador-vulnero-las-garantias-judiciales-y-los-derechos-politicos-de-Rafael-Correa",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "ONU: Ecuador vulneró garantías judiciales y derechos políticos de Rafael Correa",
+  "titulo_original": "El Comité de Derechos Humanos de la ONU determinó que Ecuador vulneró las garantías judiciales y los derechos políticos de Rafael Correa",
+  "bajada": "El Comité de Derechos Humanos determinó que la condena en el caso Sobornos infringió el debido proceso e instó al Estado a reparar las violaciones.",
+  "tipo": "Dictamen",
+  "materia": "Derechos Humanos",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Comité de Derechos Humanos de las Naciones Unidas",
+  "caratula": "Rafael Vicente Correa Delgado c. Ecuador",
+  "identificador_legal": "Comunicación núm. 3776/2020",
+  "id_legal_norm": "COMUNICACION NUM. 3776/2020",
+  "holding": "El Comité de Derechos Humanos de la ONU concluyó que el Estado ecuatoriano violó el Pacto Internacional de Derechos Civiles y Políticos al condenar a Rafael Correa sin un tribunal imparcial, vulnerar sus derechos políticos de manera desproporcionada y aplicar retroactivamente una norma para quitarle la pensión vitalicia.",
+  "puntos_clave": [
+   "Se declaró la violación al artículo 14.1 del PIDCP por falta de un tribunal competente, independiente e imparcial.",
+   "Se determinó que la proscripción electoral vulneró el artículo 25 del Pacto al derivar de un proceso sin garantías suficientes.",
+   "Se consideró violado el principio de irretroactividad de la pena (art. 15.1 PIDCP) por la supresión retroactiva de la pensión vitalicia."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores de derechos humanos invocar precedentes sobre la exigencia de tribunales independientes y los límites a la restricción retroactiva de derechos accesorios tras condenas penales.",
+  "normas_citadas": [
+   "artículo 14.1 del PIDCP",
+   "artículo 25 del PIDCP",
+   "artículo 15.1 del PIDCP",
+   "artículo 2.3.a del PIDCP"
+  ],
+  "etiquetas": [
+   "derechos humanos",
+   "garantías judiciales",
+   "debido proceso",
+   "derechos políticos"
+  ],
+  "cita_sugerida": "Comité de Derechos Humanos de la ONU, Comunicación núm. 3776/2020, Rafael Vicente Correa Delgado c. Ecuador, 02/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:53:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "05e246f02aa3",
+  "url_hash": "05e246f02aa3f05419c37ba71734093804ec61c63e1aa0067b0f35dc96c9ad68",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/NV53076",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Identificación obligatoria de pasajeros de ómnibus internacionales",
+  "titulo_original": "Economía estableció la identificación obligatoria de pasajeros de ómnibus internacionales de bandera argentina",
+  "bajada": "El Ministerio de Economía dispuso la obligatoriedad de identificar a los pasajeros de ómnibus internacionales de bandera argentina mediante declaración anticipada.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Economía",
+  "caratula": "",
+  "identificador_legal": "Resolución 2121/26",
+  "id_legal_norm": "RESOLUCION 2121/2026",
+  "holding": "Se incorporaron los servicios regulares internacionales prestados por empresas de bandera argentina al Régimen de Control de Identificación de Pasajeros con el fin de reforzar la seguridad y la fiscalización.",
+  "puntos_clave": [
+   "Incorporación de servicios regulares internacionales al régimen de control.",
+   "Obligación aplicable a empresas de transporte de bandera argentina.",
+   "Implementación mediante la declaración anticipada de las listas de pasajeros."
+  ],
+  "impacto_practico": "Obliga a las empresas de transporte internacional de bandera argentina a cumplir con nuevos recaudos de fiscalización y presentación anticipada de listas de pasajeros.",
+  "normas_citadas": [
+   "Resolución 2121/26"
+  ],
+  "etiquetas": [
+   "transporte internacional",
+   "identificación de pasajeros",
+   "ministerio de economía",
+   "fiscalización"
+  ],
+  "cita_sugerida": "Ministerio de Economía, Resolución 2121/26, 09/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Economía estableció la identificación obligatoria de pasajeros de ómnibus internacionales de bandera argentina",
+   "La medida incorpora al Régimen de Control de Identificación de Pasajeros los servicios regulares internacionales"
+  ],
+  "extracto_oficial": "La medida incorpora al Régimen de Control de Identificación de Pasajeros los servicios regulares internacionales prestados por empresas de bandera argentina. Procura reforzar la seguridad y la fiscalización mediante la declaración anticipada de las listas ...",
+  "oficial": {},
+  "fecha": "2026-12-09T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:45:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "01e1a4811e5e",
+  "url_hash": "01e1a4811e5e935ee2b8b1ef24cbaf7eda1d2a8e85461e8841b85b51dc162d4e",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=433056",
+  "prioridad": 93,
+  "fuente_oficial": false,
+  "dominio_publico": true,
+  "titulo": "Emergencia ígnea en áreas protegidas de la región patagónica",
+  "titulo_original": "Parques Nacionales declara la emergencia ígnea en las áreas protegidas de toda la región patagónica",
+  "bajada": "La Administración de Parques Nacionales declaró la emergencia ígnea en toda la región patagónica y prohibió el uso del fuego hasta el 30 de abril de 2027.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración de Parques Nacionales",
+  "caratula": "",
+  "identificador_legal": "Resolución 510/26",
+  "id_legal_norm": "RESOLUCION 510/2026",
+  "holding": "Se declara la emergencia ígnea en las áreas protegidas de la región patagónica y se prohíbe el uso del fuego hasta el 30 de abril de 2027 debido al incremento del riesgo de incendios forestales por condiciones climáticas adversas.",
+  "puntos_clave": [
+   "Declaración de emergencia ígnea en la región patagónica.",
+   "Prohibición total del uso del fuego en las áreas protegidas afectadas.",
+   "Medida vigente hasta el 30 de abril de 2027 por alto riesgo de incendios."
+  ],
+  "impacto_practico": "Obliga a extremar las medidas de prevención y restringe actividades que involucren fuego en los parques nacionales de la región patagónica durante la temporada de verano.",
+  "normas_citadas": [
+   "Resolución 510/26"
+  ],
+  "etiquetas": [
+   "emergencia ígnea",
+   "parques nacionales",
+   "patagonia",
+   "incendios forestales"
+  ],
+  "cita_sugerida": "Administración de Parques Nacionales, Resolución 510/26, B.O. 09/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Parques Nacionales declara la emergencia ígnea en las áreas protegidas de toda la región patagónica",
+   "prohibe el uso del fuego hasta el 30 de abril de 2027"
+  ],
+  "extracto_oficial": "La declaración incluye el Parque Nacional Lihué Calel, y prohibe el uso del fuego hasta el 30 de abril de 2027, ante el incremento del riesgo de incendios forestales por las condiciones climáticas y ambientales previstas para la temporada de verano.",
+  "oficial": {},
+  "fecha": "2026-12-09T15:00:00+00:00",
+  "ingresado": "2026-12-09T12:45:25+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/09/legislacion-incendios-forestales-se-declara-la-emergencia-ignea-en-la-patagonia/",
+    "titulo": "Incendios forestales: Se declara la emergencia ígnea en la Patagonia",
+    "fecha": "2026-12-09T08:11:03+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=433073",
+    "titulo": "Nueva modalidad simplificada para determinar los créditos fiscales de fabricantes industriales",
+    "fecha": "2026-12-09T15:00:00+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:44:30+00:00"
+ },
+ {
+  "id": "7f9b5a130ab7",
+  "url_hash": "7f9b5a130ab78419cc942c3ae4917bb3197fcf7b740ed33ca28043b617aaf1b9",
+  "fuente": "ijudicial",
+  "fuente_nombre": "iJudicial (Poder Judicial de la Ciudad)",
+  "url": "https://ijudicial.gob.ar/2026/ordenan-a-coca-cola-femsa-pagar-una-deuda-por-ocupar-el-espacio-publico-con-toldos/",
+  "prioridad": 82,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Rechazan defensa de Coca-Cola FEMSA y ordenan seguir ejecución fiscal por toldos",
+  "titulo_original": "Ordenan a Coca-Cola FEMSA pagar una deuda por ocupar el espacio público con toldos",
+  "bajada": "La Justicia porteña desestimó la inhabilidad de título planteada por la empresa y ordenó continuar el cobro de una deuda por ocupación del espacio público con toldos.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado en lo Contencioso Administrativo y Tributario nº 15",
+  "caratula": "",
+  "identificador_legal": "Permiso N° 92765",
+  "id_legal_norm": "PERMISO 92765",
+  "holding": "Se rechazó la defensa de inhabilidad de título porque los registros de la AGIP demostraron que el permiso de ocupación del espacio público permaneció vigente hasta 2017 y la empresa no acreditó que sus pedidos de baja administrativa hubieran sido aprobados favorablemente.",
+  "puntos_clave": [
+   "La ejecución fiscal por ocupación del espacio aéreo con toldos prosigue ante la falta de prueba fehaciente de la baja administrativa del permiso.",
+   "Los padrones de la AGIP acreditaron la vigencia del permiso N° 92765 desde noviembre de 1998 hasta diciembre de 2017.",
+   "La inexistencia de deuda en los procesos de apremio exige prueba manifiesta que no requiera un debate complejo ajeno a esta vía."
+  ],
+  "impacto_practico": "Establece límites para la defensa de inhabilidad de título en ejecuciones fiscales del GCBA, ratificando la validez de los padrones administrativos frente a alegaciones de bajas no formalizadas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "ejecución fiscal",
+   "espacio público",
+   "inhabilidad de título",
+   "gcba",
+   "tributario"
+  ],
+  "cita_sugerida": "Juzgado en lo Contencioso Administrativo y Tributario nº 15 de la CABA, Gobierno de la Ciudad c/ Coca-Cola FEMSA de Buenos Aires S.A., 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T14:50:19+00:00",
+  "ingresado": "2026-12-10T02:52:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6a292fe99747",
+  "url_hash": "6a292fe99747a446b81952ed5b96808d8b2e538624c4a94dcf07157335be2484",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/trata/mar-del-plata-dos-hombres-iran-a-juicio-acusados-de-captar-y-explotar-sexualmente-a-ocho-jovenes/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Mar del Plata: dos hombres irán a juicio por trata de personas y explotación sexual",
+  "titulo_original": "Mar del Plata: dos hombres irán a juicio acusados de captar y explotar sexualmente a ocho jóvenes",
+  "bajada": "El juez federal Alejandro Tazza admitió la acusación del Ministerio Público Fiscal y elevó a juicio oral la causa contra dos imputados por captar y explotar sexualmente a ocho jóvenes.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La justicia federal rechazó los planteos defensivos de sobreseimiento e incompetencia, ratificando que el delito de trata de personas tutela un bien jurídico pluriofensivo que comprende la dignidad y la autodeterminación, y que el consentimiento de las víctimas mayores de edad no exime de responsabilidad a los explotadores.",
+  "puntos_clave": [
+   "Se admitió la acusación del MPF para un juicio oral contra dos hombres acusados de trata de personas.",
+   "El magistrado rechazó los planteos de incompetencia territorial y sobreseimiento promovidos por las defensas.",
+   "Se reafirmó que el consentimiento de las víctimas adultas no quita responsabilidad penal conforme a la ley específica."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y fiscales sobre la interpretación del bien jurídico protegido en casos de trata y la irrelevancia del supuesto consentimiento de las víctimas en contextos de vulnerabilidad.",
+  "normas_citadas": [
+   "art. 279 del Código Procesal Penal Federal",
+   "ley 26.842"
+  ],
+  "etiquetas": [
+   "trata de personas",
+   "explotación sexual",
+   "juicio oral",
+   "ministerio público fiscal",
+   "vulnerabilidad"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Mar del Plata: dos hombres irán a juicio acusados de captar y explotar sexualmente a ocho jóvenes, 9 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T13:05:54+00:00",
+  "ingresado": "2026-12-10T02:51:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "62524e299b57",
+  "url_hash": "62524e299b575074b654a2ed1657cfda8ee8b5bbd0f3f56765420439b826af1d",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105010-libertad-de-expresion-o-falta-de-respeto-al-mando",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Validez de la cesantía de un policía retirado por cuestionar al mando",
+  "titulo_original": "¿Libertad de expresión o falta de respeto al mando?",
+  "bajada": "La Justicia de Entre Ríos convalidó la cesantía de un exoficial principal en pasividad que cuestionó públicamente a la cúpula policial, al determinar que el retiro no extingue el vínculo estatutario ni el deber de respetar la jerarquía.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Cámara en lo Contencioso Administrativo N° 1 de Paraná",
+  "caratula": "C/ Estado Provincial s/ Contencioso Administrativo",
+  "identificador_legal": "Expte. N° 2078",
+  "id_legal_norm": "EXPTE. 2078",
+  "holding": "El pase a retiro de un efectivo policial no extingue el vínculo estatutario ni el estado policial, por lo que subsiste la potestad disciplinaria de la administración para sancionar conductas que quiebren la disciplina vertical y el respeto a la jerarquía, aun cuando se invoque la libertad de expresión.",
+  "puntos_clave": [
+   "El pase a retiro no suprime el vínculo funcional con la fuerza, sino que lo ubica en situación de pasividad.",
+   "El derecho a la libertad de expresión de los funcionarios de seguridad admite restricciones razonables vinculadas a la disciplina y la jerarquía institucional.",
+   "Solicitar la renuncia de superiores y atribuirles falsedades constituye una falta grave incompatible con la estructura vertical policial."
+  ],
+  "impacto_practico": "Delimita el alcance de la potestad disciplinaria sobre el personal policial retirado y fija criterio sobre los límites a la libertad de expresión en los integrantes de fuerzas de seguridad.",
+  "normas_citadas": [
+   "art. 155 del Reglamento General de Policía",
+   "art. 160 del Reglamento General de Policía",
+   "art. 161 del Reglamento General de Policía",
+   "art. 239 del Reglamento General de Policía"
+  ],
+  "etiquetas": [
+   "estado policial",
+   "potestad disciplinaria",
+   "libertad de expresión",
+   "personal retirado",
+   "fuerzas de seguridad"
+  ],
+  "cita_sugerida": "Cámara en lo Contencioso Administrativo N° 1 de Paraná, Expte. N° 2078, 30/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063367-original.pdf"
+  },
+  "fecha": "2026-12-09T09:34:28+00:00",
+  "ingresado": "2026-12-10T02:57:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "61de3622c07e",
   "url_hash": "61de3622c07ead1a920771c54d0c80ad6623dad1e2d863d8cba0404e0d96cc4a",
   "fuente": "aldia",
@@ -116,60 +1247,167 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "01e1a4811e5e",
-  "url_hash": "01e1a4811e5e935ee2b8b1ef24cbaf7eda1d2a8e85461e8841b85b51dc162d4e",
-  "fuente": "aldia",
-  "fuente_nombre": "Al Día Argentina (Microjuris)",
-  "url": "https://aldiaargentina.microjuris.com/2026/12/09/legislacion-incendios-forestales-se-declara-la-emergencia-ignea-en-la-patagonia/",
-  "prioridad": 63,
+  "id": "b3ddd42de208",
+  "url_hash": "b3ddd42de20853567d8c68943cd4781a99529392fa20f7d5f2954a4bc4fa9b1a",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105047-de-ushuaia-a-la-quiaca",
+  "prioridad": 60,
   "fuente_oficial": false,
   "dominio_publico": false,
-  "titulo": "Declárase la emergencia ígnea en las Áreas Protegidas de la Patagonia",
-  "titulo_original": "Incendios forestales: Se declara la emergencia ígnea en la Patagonia",
-  "bajada": "Se declara la emergencia ígnea y se prohíbe el uso del fuego en los Parques y Reservas Nacionales de la Región Patagónica hasta el 30 de abril de 2027.",
-  "tipo": "Norma",
-  "materia": "Contencioso Administrativo",
-  "instancia": "Poder Ejecutivo",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Administración de Parques Nacionales",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "Se establece la emergencia ígnea en las Áreas Protegidas de la Región Patagónica y el Parque Nacional Lihué Calel, prohibiendo el uso del fuego hasta el 30 de abril de 2027 debido a las condiciones meteorológicas adversas y al alto riesgo de incendios forestales, con excepciones específicas para cocción de alimentos en campamentos autorizados.",
+  "titulo": "Procesos colectivos de consumo: la competencia territorial no limita el alcance nacional de la clase",
+  "titulo_original": "De Ushuaia a La Quiaca",
+  "bajada": "La Cámara revocó la resolución de primera instancia que había restringido a los consumidores domiciliados en la Ciudad el alcance de una demanda colectiva.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara de Apelaciones en lo Contencioso Administrativo, Tributario y de Relaciones de Consumo de la Ciudad de Buenos Aires, Sala I",
+  "caratula": "ADDUC Y OTROS CONTRA BARSATEX S.A. Y OTROS SOBRE CONTRATOS Y DAÑOS",
+  "identificador_legal": "EXP 297449/2022-0",
+  "id_legal_norm": "EXP 297449/2022",
+  "holding": "La competencia territorial de un tribunal local en un proceso colectivo de consumo no exige que todos los integrantes del grupo demandante posean domicilio dentro de su jurisdicción, siempre que existan otros puntos de conexión legales válidos y que las medidas de publicidad se adecuen a la extensión nacional de la clase.",
   "puntos_clave": [
-   "Declaración de emergencia ígnea en toda la región patagónica y Parque Nacional Lihué Calel hasta el 30 de abril de 2027.",
-   "Prohibición general del uso del fuego, con excepción de instalaciones habilitadas para cocción en campamentos autorizados, pobladores y prestadores.",
-   "Aplicación de sanciones máximas y denuncia penal ante la constatación de infracciones vinculadas al uso del fuego durante la vigencia de la medida."
+   "La competencia territorial del juzgado y la delimitación de la clase o colectivo son cuestiones procesales diferenciables.",
+   "La falta de presentaciones individuales de consumidores no justifica por sí sola reducir el alcance geográfico de la demanda colectiva.",
+   "Las dificultades de notificación y publicidad deben resolverse reforzando los mecanismos de difusión y no excluyendo a los consumidores de otras jurisdicciones."
   ],
-  "impacto_practico": "Obliga a prestadores turísticos, visitantes y pobladores de las áreas protegidas patagónicas a cesar cualquier uso no autorizado del fuego y extremar recaudos bajo apercibimiento de sanciones máximas y denuncias penales.",
+  "impacto_practico": "Permite a los litigantes y asociaciones de consumidores sostener la validez de demandas colectivas de alcance nacional ante tribunales locales, evitando restricciones domiciliarias arbitrarias.",
   "normas_citadas": [
-   "Ley Nº 22.351",
-   "Decreto N° 300/2022",
-   "Resolución del Directorio Nº 210/2006",
-   "Decreto N° 1.729/2026 de Chubut",
-   "Decreto N° 526/2026 de Neuquén"
+   "Art. 37 Ley N° 24.240",
+   "Art. 54 Ley N° 24.240",
+   "Art. 964 inc. a CCyCN",
+   "Art. 1388 CCyCN",
+   "Art. 257 CPJRC"
   ],
   "etiquetas": [
-   "emergencia ignea",
-   "incendios forestales",
-   "parques nacionales",
-   "patagonia"
+   "proceso colectivo",
+   "derecho del consumidor",
+   "competencia territorial",
+   "clase"
   ],
-  "cita_sugerida": "Administración de Parques Nacionales, Resolución N° 510/2026",
+  "cita_sugerida": "Cámara de Apelaciones en lo Contencioso Administrativo, Tributario y de Relaciones de Consumo de la Ciudad de Buenos Aires, Sala I, 'ADDUC c/ Barsatex S.A. y otros s/ contratos y daños', 2026",
   "alto_impacto": true,
   "citas_textuales": [],
   "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-09T08:11:03+00:00",
-  "ingresado": "2026-12-09T12:45:25+00:00",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063401-original.pdf"
+  },
+  "fecha": "2026-12-09T08:12:49+00:00",
+  "ingresado": "2026-12-10T02:57:59+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
-   "avisos": [
-    "identificador_legal descartado: no figura en la fuente"
-   ]
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e125592b57b8",
+  "url_hash": "e125592b57b8f1bb9eed1bda040631aaf6cea74a09c4faac6178d4cf5c3abae0",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105046-la-caducidad-de-instancia-laboral-llego-para-quedarse",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aplicación de la caducidad de instancia laboral tras la reforma de la Ley 27.802",
+  "titulo_original": "La caducidad de instancia laboral llegó para quedarse",
+  "bajada": "El Juzgado Nacional del Trabajo Nro. 48 declaró la caducidad de instancia en un proceso por despido aplicando el artículo 46 de la Ley 27.802, señalando que el plazo de seis meses de inactividad comenzó a computarse desde la entrada en vigencia de la norma sin vulnerar garantías constitucionales.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional de 1ra Instancia del Trabajo Nro. 48",
+  "caratula": "CORONEL, CINTHIA CELESTE c/ ASEGURADORA DE CREDITOS Y GARANTIAS S.A. Y OTROS s/DESPIDO",
+  "identificador_legal": "33547/2018",
+  "id_legal_norm": "33547/2018",
+  "holding": "La jueza resolvió declarar la caducidad de instancia al constatar que, a partir de la entrada en vigencia de la Ley 27.802 el 07/03/2026, recayó sobre las partes la carga de impulsar el proceso y transcurrió el plazo legal de seis meses de inactividad de la parte actora, sin que la actividad procesal de las demandadas purgue dicha omisión respecto del avance general de la causa.",
+  "puntos_clave": [
+   "La caducidad de instancia laboral se produce a los seis meses de inactividad sin necesidad de intimación previa conforme al art. 46 de la Ley 27.802.",
+   "El cómputo del plazo de caducidad para los procesos en trámite rige a partir del 07/03/2026, sin que ello configure una aplicación retroactiva prohibida.",
+   "El impulso procesal llevado a cabo por la parte demandada no suple la inactividad de la actora en el cumplimiento de su propia carga de instar."
+  ],
+  "impacto_practico": "Permite a los litigantes en el fuero laboral invocar la caducidad de instancia en expedientes paralizados bajo el nuevo régimen procesal, computando el plazo desde marzo de 2026.",
+  "normas_citadas": [
+   "art. 46 L.O.",
+   "Ley 27.802",
+   "art. 18 de la Constitución Nacional",
+   "art. 29 L.O."
+  ],
+  "etiquetas": [
+   "caducidad de instancia",
+   "derecho laboral",
+   "ley 27.802",
+   "impulso procesal"
+  ],
+  "cita_sugerida": "Juzgado Nacional de 1ra Instancia del Trabajo Nro. 48, \"CORONEL, CINTHIA CELESTE c/ ASEGURADORA DE CREDITOS Y GARANTIAS S.A. Y OTROS s/DESPIDO\", expte. 33547/2018",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063399-original.pdf"
+  },
+  "fecha": "2026-12-09T07:51:29+00:00",
+  "ingresado": "2026-12-10T02:58:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a28e84195e6f",
+  "url_hash": "a28e84195e6f18f0a212eae376b45e119ca0ca78c1cb375bee1262edcbe4d833",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105045-judiciales-recibiran-compensacion-extraordinaria",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Judiciales de Neuquén recibirán una compensación extraordinaria",
+  "titulo_original": "Judiciales recibirán compensación extraordinaria",
+  "bajada": "El Tribunal Superior de Justicia dispuso el pago de una suma no remunerativa de $160.000 para el personal durante diciembre.",
+  "tipo": "Noticia",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Neuquén",
+  "tribunal": "Tribunal Superior de Justicia de Neuquén",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Superior de Justicia de Neuquén resolvió otorgar una compensación extraordinaria de $160.000, no remunerativa y no bonificable, destinada a reforzar los ingresos del personal judicial en diciembre y reconocer su labor anual, excluyendo expresamente a las categorías superiores.",
+  "puntos_clave": [
+   "Se otorgó una compensación extraordinaria de $160.000 al personal judicial de Neuquén.",
+   "El pago es de carácter no remunerativo, no bonificable y por única vez a abonarse en diciembre.",
+   "Se excluye de la medida a las categorías superiores de la escala salarial y a quienes estén afectados a ellas."
+  ],
+  "impacto_practico": "Informa sobre la política salarial y beneficios extraordinarios dispuestos para el personal del Poder Judicial provincial de Neuquén.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "judiciales",
+   "compensacion",
+   "neuquen",
+   "remuneracion"
+  ],
+  "cita_sugerida": "Tribunal Superior de Justicia de Neuquén, compensación extraordinaria al personal judicial, diciembre 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T07:45:32+00:00",
+  "ingresado": "2026-12-10T02:58:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -409,6 +1647,20 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38029",
     "titulo": "Reforma de la carta orgánica del banco central de la república argentina.",
     "fecha": "2026-12-09T12:39:48+00:00"
+   },
+   {
+    "fuente": "saij",
+    "fuente_nombre": "SAIJ — Leyes nacionales",
+    "url": "https://www.saij.gob.ar/congreso-reformo-carta-organica-banco-central-prohibio-financiamiento-directo-al-estado-congreso-reformo-carta-organica-banco-central-prohibio-financiamiento-directo-al-estado-nv53074-2026-11-26/123456789-0abc-470-35ti-lpssedadevon",
+    "titulo": "El Congreso reformó la Carta Orgánica del Banco Central y prohibió el financiamiento directo al Estado",
+    "fecha": "2026-11-26T03:00:00+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/LNS0007891",
+    "titulo": "El Congreso reformó la Carta Orgánica del Banco Central y prohibió el financiamiento directo al Estado",
+    "fecha": "2026-12-09T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -418,7 +1670,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-09T12:45:55+00:00"
+  "actualizado": "2026-12-10T02:43:20+00:00"
  },
  {
   "id": "81eeb6d738b4",
@@ -468,14 +1720,30 @@
   "oficial": {},
   "fecha": "2026-12-09T03:00:00+00:00",
   "ingresado": "2026-12-09T12:41:10+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSRSCV700059020261203",
+    "titulo": "El Ministerio de Justicia creó un plan nacional para fortalecer el registro de aspirantes a guarda con fines adoptivos",
+    "fecha": "2026-12-09T15:00:00+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105054-impulsan-la-digitalizacion-del-registro-nacional-de-aspirantes-a-guarda-con-fines-adoptivos",
+    "titulo": "Impulsan la digitalización del registro nacional de aspirantes a guarda con fines adoptivos",
+    "fecha": "2026-12-09T19:18:49+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:56:44+00:00"
  },
  {
   "id": "6f95abd88319",
@@ -529,6 +1797,68 @@
   "oficial": {},
   "fecha": "2026-12-09T03:00:00+00:00",
   "ingresado": "2026-12-09T12:41:40+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSREAGW100593120261204",
+    "titulo": "Habilitan la expansión de la Zona Franca Minorista de Puerto Iguazú al Centro de Frontera Posadas-Encarnación",
+    "fecha": "2026-12-09T15:00:00+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:44:14+00:00"
+ },
+ {
+  "id": "6e5f12a88361",
+  "url_hash": "6e5f12a883615a3decc15c8f456fe457d522fa439cedad68436874c6b5ce3435",
+  "fuente": "justicia_ar",
+  "fuente_nombre": "Justicia.ar",
+  "url": "https://www.justicia.ar/novedades/6716/2026/12/la-ministra-veronica-campo-presidira-el-stj-en-2027",
+  "prioridad": 84,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Verónica Campo presidirá el Superior Tribunal de Justicia de La Pampa en 2027",
+  "titulo_original": "La ministra Verónica Campo presidirá el STJ en 2027",
+  "bajada": "El STJ designó a la ministra María Verónica Campo como presidenta para el período 2027 y estableció la integración de sus salas mediante el acuerdo 33/2026.",
+  "tipo": "Acordada",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Tribunal Superior de Justicia de La Pampa",
+  "caratula": "",
+  "identificador_legal": "Acuerdo 33/2026",
+  "id_legal_norm": "ACUERDO 33/2026",
+  "holding": "Mediante el acuerdo 33/2026, el Superior Tribunal de Justicia de La Pampa designó a la ministra María Verónica Campo para ejercer la presidencia del cuerpo desde el 1 de enero hasta el 31 de diciembre de 2027, conforme a la Ley Orgánica del Poder Judicial, y estableció el orden de subrogancias y la conformación de las salas Civil, Penal, de Demandas Originarias y Cuestiones Institucionales, y Administrativa.",
+  "puntos_clave": [
+   "Designación de la ministra María Verónica Campo como presidenta del STJ para el año 2027.",
+   "Establecimiento del orden de subrogancia presidencial con los ministros Fabricio Luis Losi, José Roberto Sappa y Eduardo Fernández Mendía.",
+   "Determinación de la conformación de las salas Civil, Penal, Demandas Originarias y Cuestiones Institucionales, y Administrativa para el próximo período mediante el acuerdo 33/2026."
+  ],
+  "impacto_practico": "Informa a los operadores jurídicos sobre las autoridades institucionales y la conformación de las salas del máximo tribunal provincial para el año 2027 a los fines de la presentación y trámite de las causas.",
+  "normas_citadas": [
+   "artículo 40 de la ley 2.574",
+   "Acuerdo 33/2026"
+  ],
+  "etiquetas": [
+   "tribunal superior de justicia",
+   "la pampa",
+   "autoridades",
+   "acuerdo"
+  ],
+  "cita_sugerida": "Tribunal Superior de Justicia de La Pampa, Acuerdo 33/2026, 9 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-09T03:00:00+00:00",
+  "ingresado": "2026-12-10T02:51:37+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -647,14 +1977,23 @@
   "oficial": {},
   "fecha": "2026-12-09T03:00:00+00:00",
   "ingresado": "2026-12-09T12:42:40+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSREAGW100593320261204",
+    "titulo": "Devoluciones de IVA por exportaciones: nuevos mecanismos para cancelar impuestos de importación",
+    "fecha": "2026-12-09T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:43:33+00:00"
  },
  {
   "id": "26ddc5adcb1d",
@@ -708,14 +2047,23 @@
   "oficial": {},
   "fecha": "2026-12-09T03:00:00+00:00",
   "ingresado": "2026-12-09T12:42:10+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSREAGW100593220261204",
+    "titulo": "ARCA permitirá utilizar devoluciones de IVA por exportaciones para pagar impuestos de importación",
+    "fecha": "2026-12-09T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:43:48+00:00"
  },
  {
   "id": "ae8144b3e6ef",
@@ -1443,6 +2791,114 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "f1cd46416acb",
+  "url_hash": "f1cd46416acb0dbfb97d8f14dcae5e1d6cad13729e9f2d37a13ce2524dea77e8",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92236-progresividad-derechos-humanos-limite-al-poder-punitivo-estatal-materia-penal-juvenil",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La progresividad de los derechos humanos en materia penal juvenil",
+  "titulo_original": "La progresividad de los derechos humanos como límite al poder punitivo estatal en materia penal juvenil",
+  "bajada": "Análisis sobre la progresividad de los derechos humanos como límite al poder punitivo estatal en el ámbito penal juvenil.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Penal y Juvenil de Colegio de Jueces 1° instancia (V. Constitución)",
+  "caratula": "Resolucion nro. 132 T° V F° 423/441",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se examina la aplicación del principio de progresividad de los derechos humanos operando como límite al ejercicio del poder punitivo estatal dentro de la materia penal juvenil, conforme a los parámetros de la resolución dictada.",
+  "puntos_clave": [
+   "Aplicación del principio de progresividad en derechos humanos.",
+   "Límite al poder punitivo estatal en el fuero penal juvenil.",
+   "Análisis de garantías fundamentales en la resolución judicial."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores invocar el principio de progresividad como valla constitucional y convencional frente al ejercicio de la potestad punitiva en causas de menores.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "derechos humanos",
+   "penal juvenil",
+   "poder punitivo",
+   "progresividad"
+  ],
+  "cita_sugerida": "Juzgado Penal y Juvenil de Colegio de Jueces 1° instancia (V. Constitución), Resolucion nro. 132 T° V F° 423/441",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/inconstit villa constitucion.pdf"
+  },
+  "fecha": "2026-12-05T23:36:35+00:00",
+  "ingresado": "2026-12-10T02:54:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "32551ae1adc6",
+  "url_hash": "32551ae1adc6232905a09887e1a4b8ea909d64ea59ad6cc56c00cea60b78f492",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92234-balance-falso-y-administracion-fraudulenta-corte-define-juzgado-investiga-causa-afa",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Competencia en causa AFA-Tourprodenter sobre balance falso y administración fraudulenta",
+  "titulo_original": "Balance falso y administración fraudulenta: la Corte define qué juzgado investiga la causa AFA–Tourprodenter",
+  "bajada": "La Corte Suprema define qué juzgado debe investigar la causa vinculada a balance falso y administración fraudulenta en el caso AFA-Tourprodenter.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "CPE 286/2026/1/CS1",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Corte Suprema de Justicia de la Nación interviene para determinar la competencia territorial o material del juzgado encargado de investigar los delitos de balance falso y administración fraudulenta en la causa AFA-Tourprodenter.",
+  "puntos_clave": [
+   "Intervención de la Corte Suprema para dirimir competencia.",
+   "Investigación por los delitos de balance falso y administración fraudulenta.",
+   "Causa vinculada al caso AFA-Tourprodenter."
+  ],
+  "impacto_practico": "Permite determinar el tribunal competente para continuar con la investigación penal en curso.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "competencia",
+   "administracion fraudulenta",
+   "balance falso",
+   "csjn"
+  ],
+  "cita_sugerida": "CSJN, CPE 286/2026/1/CS1",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/afa2.pdf"
+  },
+  "fecha": "2026-12-05T23:24:58+00:00",
+  "ingresado": "2026-12-10T02:55:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "a66c8ff5c568",
   "url_hash": "a66c8ff5c568222622ae1c47291263769d91c98814b0413c14287be8d405b769",
   "fuente": "eldial",
@@ -1947,6 +3403,62 @@
    "modo": "referencia",
    "avisos": [
     "norma descartada: art. 248"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "01ad812294fd",
+  "url_hash": "01ad812294fd2b9214441782f7018867571409cc23f4af80c45f6b6480837cac",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92209-examenes-psiquiatricos-compulsivos-limites-penales-investigacion-penal-y-prohibicion",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Límites a exámenes psiquiátricos compulsivos y prohibición de autoincriminación",
+  "titulo_original": "Exámenes psiquiátricos compulsivos: límites penales de la investigación penal y prohibición de la autoincriminación",
+  "bajada": "El Juzgado Federal de Goya resolvió una controversia sobre la realización de exámenes médicos y psiquiátricos compulsivos a imputados.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Goya",
+  "caratula": "FCT 695/2023, «Imputado: O. y otro s/ infracción Ley 23.737».",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analizan los límites constitucionales de la investigación penal respecto a la realización de exámenes médicos y psiquiátricos compulsivos para determinar adicciones tras dictarse la falta de mérito.",
+  "puntos_clave": [
+   "Se investigaba una presunta infracción a la Ley 23.737 por tenencia simple de estupefacientes.",
+   "El juzgado había dispuesto la falta de mérito de los imputados por insuficiencia probatoria.",
+   "Se ordenaron exámenes médicos y psiquiátricos para determinar posible existencia de adicciones."
+  ],
+  "impacto_practico": "Permite a los defensores cuestionar medidas de prueba invasivas dispuestas tras dictarse la falta de mérito en causas por estupefacientes.",
+  "normas_citadas": [
+   "Ley 23.737"
+  ],
+  "etiquetas": [
+   "autoincriminación",
+   "estupefacientes",
+   "falta de mérito",
+   "derechos constitucionales"
+  ],
+  "cita_sugerida": "Juzgado Federal de Goya, FCT 695/2023, 06/07/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4078.pdf"
+  },
+  "fecha": "2026-12-05T01:24:08+00:00",
+  "ingresado": "2026-12-10T02:56:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
    ]
   },
   "modelo": "gemini-3.5-flash-lite"
@@ -2815,6 +4327,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "f200653133bf",
+  "url_hash": "f200653133bf613f758e353db17925163ff6d60cbb3a9e8477c0ec17bf955de9",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=433049",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Régimen de regularización registral de armas de fuego",
+  "titulo_original": "El Registro Nacional de Armas reglamentó el procedimiento para regularizar armas de fuego no registradas",
+  "bajada": "Se estableció un procedimiento especial para regularizar la situación de armas de fuego no registradas o con inscripción irregular.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Registro Nacional de Armas",
+  "caratula": "",
+  "identificador_legal": "Resolución 79/26",
+  "id_legal_norm": "RESOLUCION 79/2026",
+  "holding": "Se dispuso un régimen especial de regularización registral para armas de fuego de uso civil y uso civil condicional que no cuenten con inscripción o se encuentren en situación irregular, permitiendo a personas humanas su declaración.",
+  "puntos_clave": [
+   "Creación de un régimen especial de regularización registral.",
+   "Alcance para armas de uso civil y uso civil condicional.",
+   "Habilitación para que personas humanas declaren armas no registradas."
+  ],
+  "impacto_practico": "Permite a los tenedores de armas de fuego en condiciones irregulares o no registradas adecuar su situación legal ante el organismo competente mediante un procedimiento específico.",
+  "normas_citadas": [
+   "Resolución 79/26"
+  ],
+  "etiquetas": [
+   "armas de fuego",
+   "regularización registral",
+   "registro nacional de armas",
+   "resolución"
+  ],
+  "cita_sugerida": "Registro Nacional de Armas, Resolución 79/26, 4 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "El Registro Nacional de Armas reglamentó el procedimiento para regularizar armas de fuego no registradas",
+   "Dispusieron un régimen especial de regularización registral de armas de fuego"
+  ],
+  "extracto_oficial": "Dispusieron un régimen especial de regularización registral de armas de fuego de uso civil y uso civil condicional que no cuenten con inscripción o tengan su situación registral irregular. El procedimiento permitirá a personas humanas declarar armas no ...",
+  "oficial": {},
+  "fecha": "2026-12-04T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:46:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "a76b643af91c",
   "url_hash": "a76b643af91c3b6de9693db7c76b9783b5a942b587fc8d51ba03ff445838d9e5",
   "fuente": "palabras_derecho",
@@ -2867,6 +4434,71 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9ad3982dc55d",
+  "url_hash": "9ad3982dc55dfab21942d50549d17069cec6f56ed413dc1cdb9b8701d4061dd7",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/NV53046",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Nuevo reglamento de medicamentos para personas sin cobertura médica",
+  "titulo_original": "El Ministerio de Salud modificó el reglamento para otorgar medicamentos a personas sin cobertura médica",
+  "bajada": "El Ministerio de Salud aprobó un nuevo procedimiento para la cobertura de tratamientos farmacológicos destinados a personas en situación de vulnerabilidad.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Salud",
+  "caratula": "",
+  "identificador_legal": "Resolución 1758/26",
+  "id_legal_norm": "RESOLUCION 1758/2026",
+  "holding": "Se modificó el reglamento para otorgar medicamentos a personas sin cobertura médica mediante la actualización de los mecanismos de solicitud, evaluación y autorización para tratamientos farmacológicos en población vulnerable con cobertura pública exclusiva.",
+  "puntos_clave": [
+   "Aprobación de nuevo procedimiento para cobertura de tratamientos farmacológicos.",
+   "Destinado a personas en situación de vulnerabilidad con cobertura pública exclusiva.",
+   "Actualización de mecanismos de solicitud, evaluación y autorización."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y agentes de salud conocer el nuevo marco regulatorio para el acceso a medicamentos de sectores vulnerables sin cobertura prepaga u obra social.",
+  "normas_citadas": [
+   "Resolución 1758/26"
+  ],
+  "etiquetas": [
+   "medicamentos",
+   "salud pública",
+   "vulnerabilidad",
+   "procedimiento"
+  ],
+  "cita_sugerida": "Ministerio de Salud, Resolución 1758/26, 04/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "El Ministerio de Salud modificó el reglamento para otorgar medicamentos a personas sin cobertura médica",
+   "Aprobaron un nuevo procedimiento para la cobertura de tratamientos farmacológicos destinados a personas en situación de vulnerabilidad",
+   "Actualizaron los mecanismos de solicitud, evaluación y autorización"
+  ],
+  "extracto_oficial": "Aprobaron un nuevo procedimiento para la cobertura de tratamientos farmacológicos destinados a personas en situación de vulnerabilidad que cuentan exclusivamente con cobertura pública de salud. Actualizaron los mecanismos de solicitud, evaluación y autorización ...",
+  "oficial": {},
+  "fecha": "2026-12-04T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:46:03+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7149/El-Ministerio-de-Salud-aprobo-un-nuevo-reglamento-para-la-provision-de-medicamentos-de-alto-costo",
+    "titulo": "El Ministerio de Salud aprobó un nuevo reglamento para la provisión de medicamentos de alto costo",
+    "fecha": "2026-12-09T15:00:00+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:54:13+00:00"
  },
  {
   "id": "5d77331941aa",
@@ -3300,14 +4932,23 @@
   "oficial": {},
   "fecha": "2026-12-04T03:00:00+00:00",
   "ingresado": "2026-12-04T20:33:16+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/DN20260001443",
+    "titulo": "El PEN autorizó la participación de la Armada Argentina en un ejercicio militar con Estados Unidos",
+    "fecha": "2026-12-04T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:45:56+00:00"
  },
  {
   "id": "2e121c7f3ffb",
@@ -4252,6 +5893,62 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "b537d0731d75",
+  "url_hash": "b537d0731d7522d2648393db5d6f8816ed4de98e739a60b1fd960478fbd93016",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432964",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Implementación del Agente de Cálculo y consejo asesor en transparencia fiscal",
+  "titulo_original": "Implementaron la figura del Agente de Cálculo para determinar la incidencia de los impuestos en los precios",
+  "bajada": "Se creó un consejo asesor en el ámbito de la Subsecretaría de Defensa del Consumidor y Lealtad Comercial para determinar la incidencia de los impuestos en los precios.",
+  "tipo": "Norma",
+  "materia": "Consumo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Industria, Comercio y de la Pequeña y Mediana Empresa",
+  "caratula": "",
+  "identificador_legal": "Resolución 506/26",
+  "id_legal_norm": "RESOLUCION 506/2026",
+  "holding": "Se dispuso la creación de la figura del Agente de Cálculo y un consejo asesor en el ámbito de la Subsecretaría de Defensa del Consumidor y Lealtad Comercial, con el propósito de determinar y transparentar la incidencia de los tributos en los precios de los bienes y servicios, en el marco del Régimen de Transparencia Fiscal al Consumidor.",
+  "puntos_clave": [
+   "Creación del Agente de Cálculo y un consejo asesor.",
+   "Ámbito de actuación en la Subsecretaría de Defensa del Consumidor y Lealtad Comercial.",
+   "Implementación en el marco del Régimen de Transparencia Fiscal al Consumidor de la Ley 27.743."
+  ],
+  "impacto_practico": "Permite a los operadores económicos y consumidores contar con pautas claras sobre la incidencia impositiva en la formación de precios según la normativa de transparencia fiscal.",
+  "normas_citadas": [
+   "Ley 27.743",
+   "Resolución 506/26"
+  ],
+  "etiquetas": [
+   "transparencia fiscal",
+   "defensa del consumidor",
+   "impuestos",
+   "precios"
+  ],
+  "cita_sugerida": "Secretaría de Industria, Comercio y de la Pequeña y Mediana Empresa, Resolución 506/26, 3 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Implementaron la figura del Agente de Cálculo para determinar la incidencia de los impuestos en los precios",
+   "Se creó en el ámbito de la Subsecretaría de Defensa del Consumidor y Lealtad Comercial"
+  ],
+  "extracto_oficial": "Se creó en el ámbito de la Subsecretaría de Defensa del Consumidor y Lealtad Comercial, un consejo asesor, en el marco del Régimen de Transparencia Fiscal al Consumidor de la Ley 27.743. Su objetivo será determinar y transparentar la incidencia de los ...",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:48:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "ade198e49b24",
   "url_hash": "ade198e49b24aec226e210c7a9bf86a85865a8fbd06af7e62f8fe67cdcda6640",
   "fuente": "csjn",
@@ -4484,6 +6181,13 @@
     "url": "https://www.diariojudicial.com/news-105031-ni-censores-ni-arbitros-de-la-verdad",
     "titulo": "Ni censores ni árbitros de la verdad",
     "fecha": "2026-12-03T18:28:19+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7148/La-Corte-revoco-la-condena-a-dos-periodistas-por-una-acusacion-contra-Gildo-Insfran-que-hizo-una-oyente-al-aire",
+    "titulo": "La Corte revocó la condena a dos periodistas por una acusación contra Gildo Insfrán que hizo una oyente al aire",
+    "fecha": "2026-12-09T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -4493,7 +6197,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T02:07:29+00:00"
+  "actualizado": "2026-12-10T02:52:58+00:00"
  },
  {
   "id": "862771f541e6",
@@ -4667,6 +6371,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "7091f0c6d4a5",
+  "url_hash": "7091f0c6d4a5cdcce06386326ea62a36365e7f9d4b913eb35e12c3ddcd372e48",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432939",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del régimen de Declaraciones Juradas de Venta al Exterior",
+  "titulo_original": "El Ministerio de Economía modificó el régimen de Declaraciones Juradas de Venta al Exterior de productos agrícolas",
+  "bajada": "El Ministerio de Economía estableció nuevas condiciones para embarques, pago de derechos de exportación e importación temporaria mediante la Resolución 2101/26.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Economía",
+  "caratula": "",
+  "identificador_legal": "Resolución 2101/26",
+  "id_legal_norm": "RESOLUCION 2101/2026",
+  "holding": "Se modificó el régimen de Declaraciones Juradas de Venta al Exterior de productos agrícolas fijando un nuevo plazo de oficialización y estableciendo condiciones para los embarques, derechos de exportación e importación temporaria.",
+  "puntos_clave": [
+   "Modificación del régimen de Declaraciones Juradas de Venta al Exterior.",
+   "Establecimiento de nuevas condiciones para embarques y derechos de exportación.",
+   "Fijación del plazo de oficialización de las declaraciones juradas hasta las 11 horas del día hábil siguiente."
+  ],
+  "impacto_practico": "Obliga a los operadores del sector agrícola a readecuar los tiempos de oficialización de sus declaraciones juradas de venta al exterior conforme al nuevo plazo establecido.",
+  "normas_citadas": [
+   "Resolución 2101/26"
+  ],
+  "etiquetas": [
+   "exportación",
+   "derechos de exportación",
+   "productos agrícolas",
+   "declaraciones juradas"
+  ],
+  "cita_sugerida": "Ministerio de Economía, Resolución 2101/26, B.O. 03/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "El Ministerio de Economía modificó el régimen de Declaraciones Juradas de Venta al Exterior",
+   "Establecieron nuevas condiciones para los embarques, el pago de derechos de exportación y la importación temporaria"
+  ],
+  "extracto_oficial": "Establecieron nuevas condiciones para los embarques, el pago de derechos de exportación y la importación temporaria. Las Declaraciones Juradas de Venta al Exterior deberán oficializarse hasta las 11 hs del día hábil siguiente al cierre de la venta. Además, ...",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:47:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "6c997c561b40",
   "url_hash": "6c997c561b40431fbe5125b12e91be8576f6f022e2f69409fe335c08d9e146c9",
   "fuente": "csjn",
@@ -4745,6 +6504,61 @@
   "actualizado": "2026-12-05T09:02:40+00:00"
  },
  {
+  "id": "52d683f54124",
+  "url_hash": "52d683f54124409dbdd6ef7c59f25792500b90428816716b04744bda72008b49",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432943",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Creación del Registro de Créditos Incobrables en la ANAC",
+  "titulo_original": "La Administración Nacional de Aviación Civil creó un Registro de Créditos Incobrables",
+  "bajada": "Se aprobó un procedimiento específico en la ANAC para declarar la incobrabilidad de deudas cuando resulte antieconómico o inviable su cobro judicial.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración Nacional de Aviación Civil",
+  "caratula": "",
+  "identificador_legal": "Resolución 941/26",
+  "id_legal_norm": "RESOLUCION 941/2026",
+  "holding": "La Administración Nacional de Aviación Civil dispuso la creación de un Registro de Créditos Incobrables y aprobó un procedimiento para formalizar la baja de deudas incobrables bajo criterios de razonabilidad y economía procesal cuando las acciones judiciales sean antieconómicas o inviables.",
+  "puntos_clave": [
+   "Creación del Registro de Créditos Incobrables en el ámbito de la ANAC.",
+   "Aprobación de un procedimiento específico para la declaración de incobrabilidad.",
+   "Se contemplan supuestos donde iniciar o continuar gestiones judiciales resulta antieconómico."
+  ],
+  "impacto_practico": "Permite a la administración optimizar la gestión de cobro y sanear su cartera de créditos mediante un marco normativo específico para deudas incobrables.",
+  "normas_citadas": [
+   "Resolución 941/26"
+  ],
+  "etiquetas": [
+   "créditos incobrables",
+   "anac",
+   "procedimiento administrativo",
+   "deudas"
+  ],
+  "cita_sugerida": "Administración Nacional de Aviación Civil, Resolución 941/26, B.O. 03/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "La Administración Nacional de Aviación Civil creó un Registro de Créditos Incobrables",
+   "Aprobaron un procedimiento específico para tramitar la declaración de incobrabilidad de las deudas"
+  ],
+  "extracto_oficial": "Aprobaron un procedimiento específico para tramitar la declaración de incobrabilidad de las deudas para los casos en que iniciar o continuar acciones judiciales resulte antieconómico o no sea posible recuperar los créditos. Se aclara que la declaración ...",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:47:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "4ef011cb5a02",
   "url_hash": "4ef011cb5a02123c1d766bc49443ffd37d22d7e31e9416a7198fb048af7364db",
   "fuente": "csjn",
@@ -4802,6 +6616,61 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2a40ba835c52",
+  "url_hash": "2a40ba835c52543abd7cc35cc96d46424ed70d55aabe6c7f5d0fcf9d83cbd7cd",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPB0015692",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Expropiación de inmueble en San Vicente para sitio de memoria",
+  "titulo_original": "Expropian un inmueble en San Vicente para preservar la memoria de Rodolfo Walsh",
+  "bajada": "La Legislatura bonaerense declaró de utilidad pública y sujeto a expropiación un inmueble en San Vicente para crear un Sitio por la Memoria en homenaje a Rodolfo Walsh.",
+  "tipo": "Norma",
+  "materia": "Derechos Humanos",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Legislatura de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Ley 15692 de Buenos Aires",
+  "id_legal_norm": "LEY 15692",
+  "holding": "La provincia de Buenos Aires dispuso mediante ley la expropiación de un inmueble vinculado a la última morada del escritor y periodista Rodolfo Walsh, con el fin de preservarlo y destinarlo a la creación de un espacio institucional dedicado a la memoria histórica.",
+  "puntos_clave": [
+   "Declaración de utilidad pública y sujeción a expropiación de un inmueble en San Vicente.",
+   "El objetivo legal es la creación de un Sitio por la Memoria en homenaje a Rodolfo Walsh.",
+   "La medida busca preservar el lugar que constituyó la última morada del escritor."
+  ],
+  "impacto_practico": "Permite iniciar los procesos administrativos y legales de expropiación para afectar el dominio del bien inmueble a los fines de memoria histórica y derechos humanos.",
+  "normas_citadas": [
+   "Ley 15692"
+  ],
+  "etiquetas": [
+   "expropiación",
+   "derechos humanos",
+   "memoria",
+   "rodolfo walsh"
+  ],
+  "cita_sugerida": "Ley 15692 de Buenos Aires, B.O. 03/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Expropian un inmueble en San Vicente para preservar la memoria de Rodolfo Walsh",
+   "La Legislatura provincial declaró de utilidad pública y sujeto a expropiación un inmueble"
+  ],
+  "extracto_oficial": "La Legislatura provincial declaró de utilidad pública y sujeto a expropiación un inmueble, con el objeto de crear el Sitio por la Memoria en Homenaje a Rodolfo Walsh, en el lugar donde el escritor tuvo su última morada antes de ser asesinado durante la ...",
+  "oficial": {},
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "ingresado": "2026-12-10T02:49:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -5848,6 +7717,13 @@
     "url": "https://www.diariojudicial.com/news-105029-crean-un-repertorio-publico-de-obras-contratos-y-derechos-conexos",
     "titulo": "Crean un repertorio público de obras, contratos y derechos conexos",
     "fecha": "2026-12-03T17:39:49+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSRSCV700058520261201",
+    "titulo": "El Ministerio de Justicia creó el Repertorio Nacional del Derecho de Autor y Derechos Conexos",
+    "fecha": "2026-12-03T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -5857,7 +7733,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T02:08:16+00:00"
+  "actualizado": "2026-12-10T02:49:07+00:00"
  },
  {
   "id": "cbbfac685b3e",
@@ -5910,14 +7786,23 @@
   "oficial": {},
   "fecha": "2026-12-03T03:00:00+00:00",
   "ingresado": "2026-12-03T14:49:23+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/DN20260001441",
+    "titulo": "El PEN aprobó el arbitraje internacional para la concesión de la obra AMBA I para resolver eventuales conflictos",
+    "fecha": "2026-12-03T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:47:04+00:00"
  },
  {
   "id": "7c3dc7fa61df",
@@ -5973,6 +7858,13 @@
     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351450/20261204",
     "titulo": "Resolución General 1180/2026 — Comisión Nacional de Valores: Elaboración Participativa de Normas. Aplicación.",
     "fecha": "2026-12-04T03:00:00+00:00"
+   },
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432972",
+    "titulo": "La Comisión Nacional de Valores abre una consulta pública para ampliar las operaciones de préstamo de valores",
+    "fecha": "2026-12-03T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -5982,7 +7874,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T20:34:20+00:00"
+  "actualizado": "2026-12-10T02:47:47+00:00"
  },
  {
   "id": "108f849ed7cb",
@@ -6786,6 +8678,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/05/hotesur-el-juicio-la-hipotesis-sobre-como-se-reorganizo-el-esquema-de-lavado-de-dinero-tras-la-muerte-de-nestor-kirchner/",
     "titulo": "Hotesur, el juicio: la hipótesis sobre cómo se reorganizó el esquema de lavado de dinero tras la muerte de Néstor Kirchner",
     "fecha": "2026-12-05T05:47:37+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/09/juicio-hotesur-los-sauces-en-vivo-el-tribunal-retoma-la-lectura-de-la-acusacion-contra-cristina-y-maximo-kirchner/",
+    "titulo": "Juicio Hotesur - Los Sauces, en vivo: los hoteles de los Kirchner simularon el alquiler de habitaciones y salones, según la fiscalía",
+    "fecha": "2026-12-09T17:04:36+00:00"
    }
   ],
   "verificacion": {
@@ -6795,7 +8694,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-05T09:06:20+00:00"
+  "actualizado": "2026-12-10T03:04:58+00:00"
  },
  {
   "id": "a06c10d89b62",
@@ -7123,14 +9022,23 @@
   "oficial": {},
   "fecha": "2026-12-02T10:44:53+00:00",
   "ingresado": "2026-12-02T10:44:53+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "pensamiento_penal",
+    "fuente_nombre": "Pensamiento Penal",
+    "url": "https://www.pensamientopenal.com.ar/fallos/92237-control-extraordinario-arbitrariedad-se-anula-confirmacion-condena-abuso-sexual",
+    "titulo": "Control extraordinario por arbitrariedad: se anula la confirmación de una condena por abuso sexual por omisión de tratar cuestiones conducentes, inversión de la carga de la prueba y falta de fundamentación autónoma",
+    "fecha": "2026-12-07T23:34:33+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:54:28+00:00"
  },
  {
   "id": "1ca9dce68bcc",
@@ -7669,6 +9577,68 @@
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a04754fae545",
+  "url_hash": "a04754fae54599272d80d492088a17876da4a49246503cc06cd3b7daacef587f",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105015-turbulencias-en-cuotas",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Competencia ordinaria en reclamo contra agencia de viaje por financiación y cancelación de pasajes",
+  "titulo_original": "Turbulencias en cuotas",
+  "bajada": "La Cámara de Apelaciones de Gualeguaychú determinó que los litigios contra agencias de turismo por fallas en sistemas de financiación de pasajes y cancelaciones unilaterales tramitan ante la justicia ordinaria y no en el fuero federal.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Sala Primera Civil y Comercial de la Cámara de Apelaciones de Gualeguaychú",
+  "caratula": "Casenave Oscar Felipe c/ Despegar.com.ar S.A. s/ Sumarísimo (Civil)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La competencia corresponde a la justicia ordinaria civil y comercial cuando el reclamo de un consumidor se dirige exclusivamente contra la agencia de viajes por la operatoria y cancelación de un sistema propio de financiación ('Cuotas Despegar'), sin atribuir irregularidades al transportista aéreo ni debatirse normas de derecho aeronáutico de modo directo.",
+  "puntos_clave": [
+   "La competencia federal ratione materiae requiere que el derecho debatido esté directa e inmediatamente fundado en la legislación aeronáutica o federal.",
+   "El acto lesivo derivado de un sistema de cuotas propio de la agencia constituye un acto de gestión comercial y financiera, ajeno a la ejecución del transporte aéreo.",
+   "La intervención forzada de terceros (aerolíneas) pedida por la demandada es de interpretación restrictiva y no altera la competencia ni la pretensión originaria del actor."
+  ],
+  "impacto_practico": "Permite a los litigantes sostener la competencia de los tribunales ordinarios locales en demandas de consumo contra agencias de viajes online cuando el conflicto se centra en problemas de cobro o financiación y no en incumplimientos propios de la aerolínea.",
+  "normas_citadas": [
+   "art. 3 de la Ley 24.240",
+   "art. 40 de la Ley 24.240",
+   "art. 53 de la Ley 24.240",
+   "art. 63 de la Ley 24.240",
+   "art. 198 del Código Aeronáutico",
+   "Convenio de Montreal de 1999"
+  ],
+  "etiquetas": [
+   "competencia",
+   "relación de consumo",
+   "agencia de viajes",
+   "transporte aéreo",
+   "justicia ordinaria"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones - Sala Primera Civil y Comercial de Gualeguaychú, 'Casenave Oscar Felipe c/ Despegar.com.ar S.A. s/ Sumarísimo (Civil)', 01/10/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063375-original.pdf"
+  },
+  "fecha": "2026-12-02T10:34:47+00:00",
+  "ingresado": "2026-12-10T02:59:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -8437,14 +10407,23 @@
   "oficial": {},
   "fecha": "2026-12-02T03:00:00+00:00",
   "ingresado": "2026-12-02T10:35:02+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/DN20260001438",
+    "titulo": "El PEN modificó las competencias para autorizar contrataciones y gastos en la Jefatura de Gabinete de Ministros",
+    "fecha": "2026-12-02T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:49:44+00:00"
  },
  {
   "id": "ddd0ac97de74",
@@ -8625,14 +10604,23 @@
   "oficial": {},
   "fecha": "2026-12-02T03:00:00+00:00",
   "ingresado": "2026-12-02T10:36:43+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "saij_boletin",
+    "fuente_nombre": "SAIJ — Boletín de novedades",
+    "url": "https://www.saij.gob.ar/RSRSCV700058620261201",
+    "titulo": "Nuevos aranceles diferenciados para los trámites digitales del Registro Automotor",
+    "fecha": "2026-12-02T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-10T02:49:52+00:00"
  },
  {
   "id": "7acbad920467",

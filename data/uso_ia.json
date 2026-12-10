@@ -133,13 +133,15 @@
   "reintento:VeredictoDuplicado": 1
  },
  "2026-12-09": {
-  "tarea:RespuestaTriage": 1,
-  "texto": 61,
-  "gemini-3.5-flash-lite": 61,
-  "tarea:FichaCurada": 18,
-  "embedding": 17,
-  "tarea:VeredictoDuplicado": 41,
-  "error:503": 1,
-  "reintento:VeredictoDuplicado": 1
+  "tarea:RespuestaTriage": 6,
+  "texto": 245,
+  "gemini-3.5-flash-lite": 245,
+  "tarea:FichaCurada": 78,
+  "embedding": 72,
+  "tarea:VeredictoDuplicado": 154,
+  "error:503": 7,
+  "reintento:VeredictoDuplicado": 4,
+  "reintento:RespuestaTriage": 1,
+  "reintento:FichaCurada": 2
  }
 }

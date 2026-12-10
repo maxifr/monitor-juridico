@@ -1,1 +1,1370 @@
-{}
+{
+ "fad5b7961c6402659ca94451f048e8e8eec663c4f27d26245d8fc8f2afbf9f36": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/RSRSCV700058020261130",
+   "titulo": "Justicia oficializó la integración del Comité Interministerial y la Mesa Federal del Régimen Penal Juvenil",
+   "resumen": "La cartera designó a los titulares de la Subsecretaría de Política Criminal y de la Dirección Nacional de Política Criminal en Materia de Justicia y Legislación Penal como representantes titular y suplente, respectivamente, ante el Comité Interministerial ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ministerio de Justicia",
+   "oficial": {
+    "identificador_legal": "Resolución 580/26",
+    "tribunal": "Ministerio de Justicia"
+   },
+   "texto": "Justicia oficializó la integración del Comité Interministerial y la Mesa Federal del Régimen Penal Juvenil. Resolución 580/26 - Ministerio de Justicia. B.O. 02/12/2026. La cartera designó a los titulares de la Subsecretaría de Política Criminal y de la Dirección Nacional de Política Criminal en Materia de Justicia y Legislación Penal como representantes titular y suplente, respectivamente, ante el Comité Interministerial ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "559e42311418765e05c26124b252ef2bd324747d3b8a2f762e9e2e6035c4ed63": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52996",
+   "titulo": "Autorizan la comercialización de un microorganismo modificado genéticamente para aplicaciones agroindustriales",
+   "resumen": "La Secretaría de Agricultura, Ganadería y Pesca autorizó a la firma Danisco Argentina S.A. la comercialización del microorganismo genéticamente modificado Trichoderma reesei cepa, destinado a producir la enzima fitasa para su uso como aditivo no nutricional ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Secretaría de Agricultura, Ganadería y Pesca",
+   "oficial": {
+    "identificador_legal": "Resolución 245/26",
+    "tribunal": "Secretaría de Agricultura, Ganadería y Pesca"
+   },
+   "texto": "Autorizan la comercialización de un microorganismo modificado genéticamente para aplicaciones agroindustriales. Resolución 245/26 - Secretaría de Agricultura, Ganadería y Pesca. B.O. 02/12/2026. La Secretaría de Agricultura, Ganadería y Pesca autorizó a la firma Danisco Argentina S.A. la comercialización del microorganismo genéticamente modificado Trichoderma reesei cepa, destinado a producir la enzima fitasa para su uso como aditivo no nutricional ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "7c63073199d53f12936143605f5a4adbb236348a4d087d0d69a2911a50fe4a59": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432907",
+   "titulo": "Derechos de Autor: impulsan un espacio de cooperación público-privada para la protección de derechos",
+   "resumen": "Crearon la Mesa Nacional para la Observancia y Protección Efectiva del Derecho de Autor y los Derechos Conexos, un ámbito técnico, consultivo, voluntario y no vinculante destinado a fortalecer la cooperación entre organismos públicos y actores privados. ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Dirección Nacional de Derechos del Autor",
+   "oficial": {
+    "identificador_legal": "Disposición 8/26",
+    "tribunal": "Dirección Nacional de Derechos del Autor"
+   },
+   "texto": "Derechos de Autor: impulsan un espacio de cooperación público-privada para la protección de derechos. Disposición 8/26 - Dirección Nacional de Derechos del Autor. B.O. 02/12/2026. Crearon la Mesa Nacional para la Observancia y Protección Efectiva del Derecho de Autor y los Derechos Conexos, un ámbito técnico, consultivo, voluntario y no vinculante destinado a fortalecer la cooperación entre organismos públicos y actores privados. ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "863aa621ea27855b3571b2f86a848e1c2390a163cb8ee9d4cee04b015f6341b5": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432906",
+   "titulo": "La CNRT aprobó una nueva versión del Manual de Procedimientos de Fiscalización de Permisos",
+   "resumen": "Dejaron sin efecto la versión 4, del Manual de Procedimientos de la Gerencia de Fiscalización de Permisos del Transporte Automotor y aprobaron la versión 5 correspondiente a 2026. La actualización contempla modificaciones en las tareas y procedimientos ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Comisión Nacional de Regulación del Transporte",
+   "oficial": {
+    "identificador_legal": "Disposición 560/26",
+    "tribunal": "Comisión Nacional de Regulación del Transporte"
+   },
+   "texto": "La CNRT aprobó una nueva versión del Manual de Procedimientos de Fiscalización de Permisos. Disposición 560/26 - Comisión Nacional de Regulación del Transporte. B.O. 02/12/2026. Dejaron sin efecto la versión 4, del Manual de Procedimientos de la Gerencia de Fiscalización de Permisos del Transporte Automotor y aprobaron la versión 5 correspondiente a 2026. La actualización contempla modificaciones en las tareas y procedimientos ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "1c4e0832eba7bdae8e13f13e940ba98431e802e0de2ef421e3127b2b8d2e4fa5": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPB0015713",
+   "titulo": "Modifican la organización y el funcionamiento del Tribunal Fiscal de Apelación bonaerense",
+   "resumen": "Introducen cambios en la Ley Orgánica del Tribunal Fiscal de Apelación de la provincia, actualizando el régimen de inhabilidades e incompatibilidades de sus integrantes, los mecanismos de integración de las salas y las condiciones para dictar sentencias. ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ley 15713 de Buenos Aires",
+   "oficial": {
+    "identificador_legal": "Ley 15713 de Buenos Aires",
+    "tribunal": ""
+   },
+   "texto": "Modifican la organización y el funcionamiento del Tribunal Fiscal de Apelación bonaerense. Ley 15713 de Buenos Aires. B.O. 02/12/2026. Introducen cambios en la Ley Orgánica del Tribunal Fiscal de Apelación de la provincia, actualizando el régimen de inhabilidades e incompatibilidades de sus integrantes, los mecanismos de integración de las salas y las condiciones para dictar sentencias. ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "c8032db72943137c50fb12737c3d13f36ea79efb00711201b1d28b76966dc470": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPB0015712",
+   "titulo": "Nuevas reglas para la distribución de fondos provinciales destinados a los municipios bonaerenses",
+   "resumen": "Modificaron el régimen del Fondo de Emergencia y Fortalecimiento de la Inversión Municipal para los ejercicios fiscales 2026 y 2027, estableciendo que se integrará con el 8 % de los recursos provenientes de operaciones de financiamiento provincial y garantizando ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ley 15712 de Buenos Aires",
+   "oficial": {
+    "identificador_legal": "Ley 15712 de Buenos Aires",
+    "tribunal": ""
+   },
+   "texto": "Nuevas reglas para la distribución de fondos provinciales destinados a los municipios bonaerenses. Ley 15712 de Buenos Aires. B.O. 02/12/2026. Modificaron el régimen del Fondo de Emergencia y Fortalecimiento de la Inversión Municipal para los ejercicios fiscales 2026 y 2027, estableciendo que se integrará con el 8 % de los recursos provenientes de operaciones de financiamiento provincial y garantizando ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "564b61853697a121fd013892f496447a89ad1b3565f23641abd8203c03af2f28": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPB0015707",
+   "titulo": "Reformaron el régimen previsional de profesionales de Agrimensura, Arquitectura, Ingeniería y Técnicos bonaerenses",
+   "resumen": "Modificaron el artículo 2 de la Ley 12.490 y establecieron que la Caja de Previsión y Seguridad Social administrará un sistema basado simultáneamente en un régimen de reparto y otro de capitalización individual. La cobertura comprende a los profesionales ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ley 15707 de Buenos Aires",
+   "oficial": {
+    "identificador_legal": "Ley 15707 de Buenos Aires",
+    "tribunal": ""
+   },
+   "texto": "Reformaron el régimen previsional de profesionales de Agrimensura, Arquitectura, Ingeniería y Técnicos bonaerenses. Ley 15707 de Buenos Aires. B.O. 02/12/2026. Modificaron el artículo 2 de la Ley 12.490 y establecieron que la Caja de Previsión y Seguridad Social administrará un sistema basado simultáneamente en un régimen de reparto y otro de capitalización individual. La cobertura comprende a los profesionales ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "9ffad1e52d46ec6c5d5ca5a412a8f94cc13aad59ec62e711fd43e933afa2acdb": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPB0015695",
+   "titulo": "La provincia de Buenos Aires adhiere a la capacitación obligatoria sobre la Cuestión de las Islas Malvinas",
+   "resumen": "La Legislatura provincial adhirió a la Ley Nacional 27.671, que establece la capacitación obligatoria, periódica y permanente sobre la Cuestión de las Islas Malvinas para todas las personas que se desempeñen en la función pública provincial, en los poderes ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ley 15695 de Buenos Aires",
+   "oficial": {
+    "identificador_legal": "Ley 15695 de Buenos Aires",
+    "tribunal": ""
+   },
+   "texto": "La provincia de Buenos Aires adhiere a la capacitación obligatoria sobre la Cuestión de las Islas Malvinas. Ley 15695 de Buenos Aires. B.O. 02/12/2026. La Legislatura provincial adhirió a la Ley Nacional 27.671, que establece la capacitación obligatoria, periódica y permanente sobre la Cuestión de las Islas Malvinas para todas las personas que se desempeñen en la función pública provincial, en los poderes ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "ffe67eb14b39ef1d96f7de0f21f4208cc331411457e6bec6d1905f46405074a3": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPB0015693",
+   "titulo": "Buenos Aires establece nuevas medidas para garantizar la identificación de recién nacidos y sus madres",
+   "resumen": "Establecieron un sistema obligatorio de identificación del binomio madre-recién nacido en todos los establecimientos de salud públicos y privados habilitados para realizar partos. Se dispuso la toma de impresiones papilares de la madre y del bebé al nacimiento ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ley 15693 de Buenos Aires",
+   "oficial": {
+    "identificador_legal": "Ley 15693 de Buenos Aires",
+    "tribunal": ""
+   },
+   "texto": "Buenos Aires establece nuevas medidas para garantizar la identificación de recién nacidos y sus madres. Ley 15693 de Buenos Aires. B.O. 02/12/2026. Establecieron un sistema obligatorio de identificación del binomio madre-recién nacido en todos los establecimientos de salud públicos y privados habilitados para realizar partos. Se dispuso la toma de impresiones papilares de la madre y del bebé al nacimiento ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "8d19804d656becd38807c97d4c1217bdc83c384fe5cb7697e94738847dbb2460": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPD1001223",
+   "titulo": "Aprueban los presupuestos municipales 2027 de 22 localidades de la provincia de San Luis",
+   "resumen": "La ley establece los montos presupuestarios asignados a cada municipio para el próximo ejercicio económico, fijando los recursos y gastos previstos para su funcionamiento y administración.",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ley 1223 de San Luis",
+   "oficial": {
+    "identificador_legal": "Ley 1223 de San Luis",
+    "tribunal": ""
+   },
+   "texto": "Aprueban los presupuestos municipales 2027 de 22 localidades de la provincia de San Luis. Ley 1223 de San Luis. B.O. 02/12/2026. La ley establece los montos presupuestarios asignados a cada municipio para el próximo ejercicio económico, fijando los recursos y gastos previstos para su funcionamiento y administración.",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "7368352be1f0dfe673c88068ee4b9a2766fc788a96df42d941f6c93180e49f49": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPD1001225",
+   "titulo": "San Luis prorroga por un año las designaciones provisorias de magistrados y funcionarios judiciales",
+   "resumen": "La extensión se computará desde el vencimiento del plazo correspondiente y finalizará cuando asuma quien haya sido designado para cubrir definitivamente la vacante o se cumpla el período adicional, lo que ocurra primero. Asimismo, autoriza al Superior ...",
+   "fecha": "2026-12-02T15:00:00+00:00",
+   "seccion": "Ley 1225 de San Luis",
+   "oficial": {
+    "identificador_legal": "Ley 1225 de San Luis",
+    "tribunal": ""
+   },
+   "texto": "San Luis prorroga por un año las designaciones provisorias de magistrados y funcionarios judiciales. Ley 1225 de San Luis. B.O. 02/12/2026. La extensión se computará desde el vencimiento del plazo correspondiente y finalizará cuando asuma quien haya sido designado para cubrir definitivamente la vacante o se cumpla el período adicional, lo que ocurra primero. Asimismo, autoriza al Superior ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "f1fb655ed4682ed6daead9839c5939442a7199d1dd9597c67df01046c5c719c1": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432839",
+   "titulo": "EDESUR: aprueban nuevos cuadros tarifarios con vigencia desde diciembre de 2026",
+   "resumen": "El ENReGE estableció las tarifas que entrarán en vigencia el 1 de diciembre con un incremento del 2,14 % en el Costo Propio de Distribución respecto de noviembre. Actualizaron las tarifas para usuarios residenciales, comerciales y entidades sin fines ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Ente Nacional Regulador del Gas y la Electricidad",
+   "oficial": {
+    "identificador_legal": "Resolución 1036/26",
+    "tribunal": "Ente Nacional Regulador del Gas y la Electricidad"
+   },
+   "texto": "EDESUR: aprueban nuevos cuadros tarifarios con vigencia desde diciembre de 2026. Resolución 1036/26 - Ente Nacional Regulador del Gas y la Electricidad. B.O. 01/12/2026. El ENReGE estableció las tarifas que entrarán en vigencia el 1 de diciembre con un incremento del 2,14 % en el Costo Propio de Distribución respecto de noviembre. Actualizaron las tarifas para usuarios residenciales, comerciales y entidades sin fines ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "b56fc6b369292747e9beb2a133a87cb6c21c1d1074db5e39db83258cf0a6465d": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432838",
+   "titulo": "El ENReGE aprobó una actualización de los cuadros tarifarios de EDENOR",
+   "resumen": "El Ente fijó los nuevos cuadros tarifarios que rigen a partir del 1 de diciembre de 2026. La actualización contempla un incremento del 2,21% en el Costo Propio de Distribución, junto con la adecuación de los precios de la energía, potencia y transporte. ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Ente Nacional Regulador del Gas y la Electricidad",
+   "oficial": {
+    "identificador_legal": "Resolución 1035/26",
+    "tribunal": "Ente Nacional Regulador del Gas y la Electricidad"
+   },
+   "texto": "El ENReGE aprobó una actualización de los cuadros tarifarios de EDENOR. Resolución 1035/26 - Ente Nacional Regulador del Gas y la Electricidad. B.O. 01/12/2026. El Ente fijó los nuevos cuadros tarifarios que rigen a partir del 1 de diciembre de 2026. La actualización contempla un incremento del 2,21% en el Costo Propio de Distribución, junto con la adecuación de los precios de la energía, potencia y transporte. ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "d831b83f3d6d27fb68424579e4a73ec75ee0aa57ef066f7881547ee4b466a67e": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432804",
+   "titulo": "Metrogas: entran en vigencia nuevas tarifas a partir del 1 de diciembre de 2026",
+   "resumen": "La actualización contempla un nuevo escalón de la Revisión Quinquenal Tarifaria y establece los ajustes mensuales previstos en el régimen de licencias y la incorporación de las Diferencias Diarias Acumuladas (DDA). Asimismo, dispusieron que las facturas ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Ente Nacional Regulador del Gas y la Electricidad",
+   "oficial": {
+    "identificador_legal": "Resolución 1009/26",
+    "tribunal": "Ente Nacional Regulador del Gas y la Electricidad"
+   },
+   "texto": "Metrogas: entran en vigencia nuevas tarifas a partir del 1 de diciembre de 2026. Resolución 1009/26 - Ente Nacional Regulador del Gas y la Electricidad. B.O. 01/12/2026. La actualización contempla un nuevo escalón de la Revisión Quinquenal Tarifaria y establece los ajustes mensuales previstos en el régimen de licencias y la incorporación de las Diferencias Diarias Acumuladas (DDA). Asimismo, dispusieron que las facturas ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "5308c9d4535a1e7f571cbfca19b9b7c6110afd64ce477ab27a2860e20419c38c": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432770",
+   "titulo": "Asignaciones familiares: nuevos montos y topes de ingresos vigentes desde diciembre",
+   "resumen": "Establecieron un aumento del 2,17% en los montos de las asignaciones familiares y en los límites y rangos de ingresos del grupo familiar, aplicable a partir de diciembre de 2026. La actualización alcanza a las prestaciones contempladas en la Ley 24.714, ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Administración Nacional de Seguridad Social",
+   "oficial": {
+    "identificador_legal": "Resolución 328/26",
+    "tribunal": "Administración Nacional de Seguridad Social"
+   },
+   "texto": "Asignaciones familiares: nuevos montos y topes de ingresos vigentes desde diciembre. Resolución 328/26 - Administración Nacional de Seguridad Social. B.O. 01/12/2026. Establecieron un aumento del 2,17% en los montos de las asignaciones familiares y en los límites y rangos de ingresos del grupo familiar, aplicable a partir de diciembre de 2026. La actualización alcanza a las prestaciones contempladas en la Ley 24.714, ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "3ed963f9f5843802dbb85da8005cdbcb4828ed56215dd79483345908521b8a32": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432767",
+   "titulo": "ANSES aumentó los haberes de jubilaciones y pensiones",
+   "resumen": "Resolvieron un incremento del 2,17% en las prestaciones previsionales a partir de diciembre de 2026, de acuerdo con la variación del Índice de Precios al Consumidor de octubre, fijando el haber mínimo jubilatorio en $453.796, y el máximo en $3.053.622; ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Administración Nacional de Seguridad Social",
+   "oficial": {
+    "identificador_legal": "Resolución 327/26",
+    "tribunal": "Administración Nacional de Seguridad Social"
+   },
+   "texto": "ANSES aumentó los haberes de jubilaciones y pensiones. Resolución 327/26 - Administración Nacional de Seguridad Social. B.O. 01/12/2026. Resolvieron un incremento del 2,17% en las prestaciones previsionales a partir de diciembre de 2026, de acuerdo con la variación del Índice de Precios al Consumidor de octubre, fijando el haber mínimo jubilatorio en $453.796, y el máximo en $3.053.622; ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "6e9281d139042c6bcb5a40bdb0308980a3007d3e49d1c3bfd242a86b9035a178": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432841",
+   "titulo": "Extendieron hasta el 10 de diciembre la adhesión al régimen de retiro voluntario en la Administración Pública Nacional",
+   "resumen": "La Secretaría de Transformación del Estado y Función Pública prorrogó excepcionalmente el plazo para adherirse al régimen de retiro voluntario establecido por el Decreto 1203/2026, destinado al personal de planta permanente y a trabajadores con contratos ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Secretaría de Transformación del Estado y Función Pública",
+   "oficial": {
+    "identificador_legal": "Resolución 56/26",
+    "tribunal": "Secretaría de Transformación del Estado y Función Pública"
+   },
+   "texto": "Extendieron hasta el 10 de diciembre la adhesión al régimen de retiro voluntario en la Administración Pública Nacional. Resolución 56/26 - Secretaría de Transformación del Estado y Función Pública. B.O. 01/12/2026. La Secretaría de Transformación del Estado y Función Pública prorrogó excepcionalmente el plazo para adherirse al régimen de retiro voluntario establecido por el Decreto 1203/2026, destinado al personal de planta permanente y a trabajadores con contratos ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "2bf0beb177d85f333fae290953e67d6aa5ffadc17fc2fda2385b178b107d20c6": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52964",
+   "titulo": "El Ministerio de Seguridad creó un sistema con inteligencia artificial para identificar marcas de drogas incautadas",
+   "resumen": "Implementarán el Sistema Integrado de Logotipos, Isotipos y Marcas de Estupefacientes (SILOME). La plataforma centralizará fotografías de marcas, sellos y embalajes de drogas incautadas para facilitar su identificación y comparación mediante herramientas ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Ministerio de Seguridad Nacional",
+   "oficial": {
+    "identificador_legal": "Resolución 1239/26",
+    "tribunal": "Ministerio de Seguridad Nacional"
+   },
+   "texto": "El Ministerio de Seguridad creó un sistema con inteligencia artificial para identificar marcas de drogas incautadas. Resolución 1239/26 - Ministerio de Seguridad Nacional. B.O. 01/12/2026. Implementarán el Sistema Integrado de Logotipos, Isotipos y Marcas de Estupefacientes (SILOME). La plataforma centralizará fotografías de marcas, sellos y embalajes de drogas incautadas para facilitar su identificación y comparación mediante herramientas ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "80dc146f7f8c89023a0d5dda887dc057dc6634f92c6dbb55f2fb378752e31d8d": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432840",
+   "titulo": "El Ministerio de Defensa eliminó los precios únicos para la comercialización de cartas náuticas",
+   "resumen": "Modificaron el régimen de comercialización de cartas y publicaciones náuticas del Servicio de Hidrografía Naval (SHN). El organismo fijará precios de referencia, mientras que los agentes de venta podrán determinar libremente los precios al público.",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Ministerio de Defensa",
+   "oficial": {
+    "identificador_legal": "Resolución 863/26",
+    "tribunal": "Ministerio de Defensa"
+   },
+   "texto": "El Ministerio de Defensa eliminó los precios únicos para la comercialización de cartas náuticas. Resolución 863/26 - Ministerio de Defensa. B.O. 01/12/2026. Modificaron el régimen de comercialización de cartas y publicaciones náuticas del Servicio de Hidrografía Naval (SHN). El organismo fijará precios de referencia, mientras que los agentes de venta podrán determinar libremente los precios al público.",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "398540c72126c9cd32427cb2eeba98a685655db2a9cd6ea6e47e319237eeb42d": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432845",
+   "titulo": "Fijan los precios mínimos del bioetanol de caña de azúcar y maíz para diciembre",
+   "resumen": "El valor del bioetanol elaborado a base de caña de azúcar se fijó en $1.126,984 por litro, mientras que el producido a partir de maíz tendrá un precio mínimo de $1.032,915 por litro. Ambos valores regirán durante diciembre y hasta que se publique una ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Secretaría de Energía",
+   "oficial": {
+    "identificador_legal": "Resolución 330/26",
+    "tribunal": "Secretaría de Energía"
+   },
+   "texto": "Fijan los precios mínimos del bioetanol de caña de azúcar y maíz para diciembre. Resolución 330/26 - Secretaría de Energía. B.O. 01/12/2026. El valor del bioetanol elaborado a base de caña de azúcar se fijó en $1.126,984 por litro, mientras que el producido a partir de maíz tendrá un precio mínimo de $1.032,915 por litro. Ambos valores regirán durante diciembre y hasta que se publique una ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "622d4b779a309c915572af16b54ef5c0e1c9e83f9787a892f60e1f1b4c1d0087": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432844",
+   "titulo": "La Secretaría de Energía actualizó el precio del biodiesel destinado a la mezcla obligatoria con gasoil",
+   "resumen": "La Secretaría de Energía fijó en $2.117.870 por tonelada el nuevo precio de adquisición del biodiesel destinado a la mezcla obligatoria con gasoil, en el marco de la Ley 27.640. El valor regirá para las operaciones comerciales realizadas durante diciembre ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Secretaría de Energía",
+   "oficial": {
+    "identificador_legal": "Resolución 329/26",
+    "tribunal": "Secretaría de Energía"
+   },
+   "texto": "La Secretaría de Energía actualizó el precio del biodiesel destinado a la mezcla obligatoria con gasoil. Resolución 329/26 - Secretaría de Energía. B.O. 01/12/2026. La Secretaría de Energía fijó en $2.117.870 por tonelada el nuevo precio de adquisición del biodiesel destinado a la mezcla obligatoria con gasoil, en el marco de la Ley 27.640. El valor regirá para las operaciones comerciales realizadas durante diciembre ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "d95ebeb114924a56d789a01a76a135229250784b9ac333a016d542907752e40a": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432843",
+   "titulo": "Nuevos precios mayoristas de electricidad para diciembre de 2026 y enero de 2027",
+   "resumen": "La Secretaría de Energía estableció nuevos valores para los Precios de Referencia de la Potencia, los Precios Estabilizados de la Energía y los Servicios Adicionales del Mercado Eléctrico Mayorista, que estarán vigentes entre el 1 de diciembre de 2026 ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Secretaría de Energía",
+   "oficial": {
+    "identificador_legal": "Resolución 328/26",
+    "tribunal": "Secretaría de Energía"
+   },
+   "texto": "Nuevos precios mayoristas de electricidad para diciembre de 2026 y enero de 2027. Resolución 328/26 - Secretaría de Energía. B.O. 01/12/2026. La Secretaría de Energía estableció nuevos valores para los Precios de Referencia de la Potencia, los Precios Estabilizados de la Energía y los Servicios Adicionales del Mercado Eléctrico Mayorista, que estarán vigentes entre el 1 de diciembre de 2026 ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "6ea411402e2ae9b26de1fbe66e1a739fe62ba1c6bf24ac9ec651056267988ccd": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432852",
+   "titulo": "La SIGEN redefinió su Comité de Ética y amplía sus funciones para prevenir irregularidades y conflictos de intereses",
+   "resumen": "La Sindicatura General de la Nación (SIGEN) adecuó la integración, los objetivos y las funciones de su Comité de Ética, que funcionará como un órgano colegiado, consultivo, asesor e independiente en materia de ética pública, prevención de conflictos de ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Sindicatura General de la Nación",
+   "oficial": {
+    "identificador_legal": "Resolución 345/26",
+    "tribunal": "Sindicatura General de la Nación"
+   },
+   "texto": "La SIGEN redefinió su Comité de Ética y amplía sus funciones para prevenir irregularidades y conflictos de intereses. Resolución 345/26 - Sindicatura General de la Nación. B.O. 01/12/2026. La Sindicatura General de la Nación (SIGEN) adecuó la integración, los objetivos y las funciones de su Comité de Ética, que funcionará como un órgano colegiado, consultivo, asesor e independiente en materia de ética pública, prevención de conflictos de ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "a206719ce0443f00e3a7a06358f1f9ae34024bcc1026537027fc1ce5be6c28bd": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPM0009746",
+   "titulo": "Mendoza creó un Laboratorio de Huellas Balísticas y un Banco Provincial de Perfiles Balísticos",
+   "resumen": "La normativa establece un sistema de recepción, registro, digitalización y cotejo de proyectiles, vainas servidas y muestras testigo de armas, a fin de identificar posibles conexiones entre distintos hechos delictivos y evidencias balísticas. También ...",
+   "fecha": "2026-12-01T15:00:00+00:00",
+   "seccion": "Ley 9746 de Mendoza",
+   "oficial": {
+    "identificador_legal": "Ley 9746 de Mendoza",
+    "tribunal": ""
+   },
+   "texto": "Mendoza creó un Laboratorio de Huellas Balísticas y un Banco Provincial de Perfiles Balísticos. Ley 9746 de Mendoza. B.O. 01/12/2026. La normativa establece un sistema de recepción, registro, digitalización y cotejo de proyectiles, vainas servidas y muestras testigo de armas, a fin de identificar posibles conexiones entre distintos hechos delictivos y evidencias balísticas. También ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "2693c32fb47d3b56ae14dd322566f447d706d3d2b481f5ada10942e46dcc2add": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432761",
+   "titulo": "Nuevos criterios para determinar la situación de crisis de los agentes del Seguro de Salud",
+   "resumen": "La Superintendencia de Servicios de Salud introdujo modificaciones al régimen de evaluación económico-financiera, reduciendo de 65 a 60 el umbral del factor de criticidad para determinar situaciones de crisis. Además, establecieron mayores exigencias ...",
+   "fecha": "2026-11-30T15:00:00+00:00",
+   "seccion": "Superintendencia de Servicios de Salud",
+   "oficial": {
+    "identificador_legal": "Resolución 2042/26",
+    "tribunal": "Superintendencia de Servicios de Salud"
+   },
+   "texto": "Nuevos criterios para determinar la situación de crisis de los agentes del Seguro de Salud. Resolución 2042/26 - Superintendencia de Servicios de Salud. Suplemento B.O. 30/11/2026. La Superintendencia de Servicios de Salud introdujo modificaciones al régimen de evaluación económico-financiera, reduciendo de 65 a 60 el umbral del factor de criticidad para determinar situaciones de crisis. Además, establecieron mayores exigencias ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "097285f7bb764d8c77b750e89c37b5ddd63d88e500138d928f1a208307fd880a": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/R20260001085",
+   "titulo": "Río Negro reglamenta el régimen de regalías mineras y establece nuevos mecanismos de control y distribución de fondos",
+   "resumen": "El Gobierno provincial aprobó la reglamentación parcial de la Ley Q 3.900, y derogó el Decreto 1.873/2005. Actualizaron los procedimientos para determinar, declarar y pagar las regalías mineras, fijaron requisitos de documentación y acreditación del origen ...",
+   "fecha": "2026-11-30T15:00:00+00:00",
+   "seccion": "Decreto 1085/26 de Rio Negro",
+   "oficial": {
+    "identificador_legal": "Decreto 1085/26 de Rio Negro",
+    "tribunal": ""
+   },
+   "texto": "Río Negro reglamenta el régimen de regalías mineras y establece nuevos mecanismos de control y distribución de fondos. Decreto 1085/26 de Rio Negro. B.O. 30/11/2026. El Gobierno provincial aprobó la reglamentación parcial de la Ley Q 3.900, y derogó el Decreto 1.873/2005. Actualizaron los procedimientos para determinar, declarar y pagar las regalías mineras, fijaron requisitos de documentación y acreditación del origen ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "5060a46b61e0e565d29674ac7ee4850517610b7f57b98d47f8311ea6cee02e28": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/T20260000040",
+   "titulo": "Tucumán establece un sistema único de registro y control de los bienes del Estado provincial",
+   "resumen": "Aprobaron el Reglamento de Administración, Registro y Disposición de Bienes Muebles, Semovientes e Intangibles de la provincia, estableciendo procedimientos para su incorporación, identificación, asignación, transferencia, conservación y baja. La norma ...",
+   "fecha": "2026-11-30T15:00:00+00:00",
+   "seccion": "Decreto 40/26 de Tucumán",
+   "oficial": {
+    "identificador_legal": "Decreto 40/26 de Tucumán",
+    "tribunal": ""
+   },
+   "texto": "Tucumán establece un sistema único de registro y control de los bienes del Estado provincial. Decreto 40/26 de Tucumán. B.O. 30/11/2026. Aprobaron el Reglamento de Administración, Registro y Disposición de Bienes Muebles, Semovientes e Intangibles de la provincia, estableciendo procedimientos para su incorporación, identificación, asignación, transferencia, conservación y baja. La norma ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "18898111d3dfd7b5d4dc51820292fa1f794d2dd6d65cee25bbc431b1e40238ff": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPL0003664",
+   "titulo": "La Legislatura pampeana aprobó una ampliación presupuestaria",
+   "resumen": "Incrementaron en $108.600 millones el total de erogaciones del Presupuesto General 2026, con un aumento de $100.600 millones en los recursos y de $8.000 millones en el financiamiento de la Administración Provincial. La norma faculta al Poder Ejecutivo ...",
+   "fecha": "2026-11-27T15:00:00+00:00",
+   "seccion": "Ley 3664 de La Pampa",
+   "oficial": {
+    "identificador_legal": "Ley 3664 de La Pampa",
+    "tribunal": ""
+   },
+   "texto": "La Legislatura pampeana aprobó una ampliación presupuestaria. Ley 3664 de La Pampa. B.O. 27/11/2026. Incrementaron en $108.600 millones el total de erogaciones del Presupuesto General 2026, con un aumento de $100.600 millones en los recursos y de $8.000 millones en el financiamiento de la Administración Provincial. La norma faculta al Poder Ejecutivo ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "7761b9ca0b52e77f0b633b813b8ca1da022510cd81a20b836a008bbba82a9923": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPV0002134",
+   "titulo": "Tierra del Fuego aprobó un convenio con Nación para compensar obligaciones recíprocas",
+   "resumen": "La Legislatura provincial aprobó el convenio previamente ratificado por el Decreto provincial 1894/26, a fin de ordenar las obligaciones pendientes entre Nación y Tierra del Fuego mediante su compensación, en el marco de una estrategia de saneamiento ...",
+   "fecha": "2026-11-20T15:00:00+00:00",
+   "seccion": "Ley 1638 de Tierra del Fuego",
+   "oficial": {
+    "identificador_legal": "Ley 1638 de Tierra del Fuego",
+    "tribunal": ""
+   },
+   "texto": "Tierra del Fuego aprobó un convenio con Nación para compensar obligaciones recíprocas. Ley 1638 de Tierra del Fuego. B.O. 20/11/2026. La Legislatura provincial aprobó el convenio previamente ratificado por el Decreto provincial 1894/26, a fin de ordenar las obligaciones pendientes entre Nación y Tierra del Fuego mediante su compensación, en el marco de una estrategia de saneamiento ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "6047a2d47b71065487c853eea940ad5cd815feea465e2cf7336473c5d0d30408": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPV0002135",
+   "titulo": "Tierra del Fuego crea un régimen de financiamiento integral para el sistema educativo",
+   "resumen": "Establecieron un régimen de financiamiento educativo que fija como meta alcanzar una inversión equivalente al 7,8% del Producto Bruto Geográfico provincial en un plazo de cinco años. Para ello, crearon el Fondo de Financiamiento Educativo, incorporaron ...",
+   "fecha": "2026-11-20T15:00:00+00:00",
+   "seccion": "Ley 1639 de Tierra del Fuego",
+   "oficial": {
+    "identificador_legal": "Ley 1639 de Tierra del Fuego",
+    "tribunal": ""
+   },
+   "texto": "Tierra del Fuego crea un régimen de financiamiento integral para el sistema educativo. Ley 1639 de Tierra del Fuego. B.O. 20/11/2026. Establecieron un régimen de financiamiento educativo que fija como meta alcanzar una inversión equivalente al 7,8% del Producto Bruto Geográfico provincial en un plazo de cinco años. Para ello, crearon el Fondo de Financiamiento Educativo, incorporaron ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "f948532300be886db40e47db43f57f7ef24d2313fd61895b44c8fce55927523d": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPV0002132",
+   "titulo": "Río Grande: avanzan con la regularización de tierras para fortalecer pequeños emprendimientos productivos",
+   "resumen": "Establecieron un régimen de expropiación y regularización de terrenos en Río Grande destinados al desarrollo de pequeños proyectos agropecuarios y de agricultura familiar. El Instituto Provincial de Vivienda y Hábitat podrá administrar los inmuebles y ...",
+   "fecha": "2026-11-16T15:00:00+00:00",
+   "seccion": "Ley 1636 de Tierra del Fuego",
+   "oficial": {
+    "identificador_legal": "Ley 1636 de Tierra del Fuego",
+    "tribunal": ""
+   },
+   "texto": "Río Grande: avanzan con la regularización de tierras para fortalecer pequeños emprendimientos productivos. Ley 1636 de Tierra del Fuego. B.O. 16/11/2026. Establecieron un régimen de expropiación y regularización de terrenos en Río Grande destinados al desarrollo de pequeños proyectos agropecuarios y de agricultura familiar. El Instituto Provincial de Vivienda y Hábitat podrá administrar los inmuebles y ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "78c3f152cd2ffcda16d39d1556c51f231b5764188b2c320ef2f9f4270cc22827": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPT0010025",
+   "titulo": "Regulan en Tucumán los alojamientos turísticos y establece obligaciones para prestadores y plataformas",
+   "resumen": "Establecieron un marco regulatorio para la prestación, comercialización y fiscalización de los servicios de alojamiento turístico en toda la provincia, reemplazando el régimen anterior de la Ley 5.204. La norma crea el Registro Provincial de Alojamientos ...",
+   "fecha": "2026-11-10T15:00:00+00:00",
+   "seccion": "Ley 10025 de Tucumán",
+   "oficial": {
+    "identificador_legal": "Ley 10025 de Tucumán",
+    "tribunal": ""
+   },
+   "texto": "Regulan en Tucumán los alojamientos turísticos y establece obligaciones para prestadores y plataformas. Ley 10025 de Tucumán. B.O. 10/11/2026. Establecieron un marco regulatorio para la prestación, comercialización y fiscalización de los servicios de alojamiento turístico en toda la provincia, reemplazando el régimen anterior de la Ley 5.204. La norma crea el Registro Provincial de Alojamientos ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "aacb51db4eff49096cd2d04e4437dd78db76c5dbc3f6a03a32f1b40a917925ab": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/LPT0010024",
+   "titulo": "Tucumán establece una capacitación obligatoria para agentes del Estado en derechos de las personas mayores",
+   "resumen": "Crearon el programa Formación Obligatoria en Perspectiva en Vejez: Buen Trato Tucumán, que establece la capacitación obligatoria en derechos humanos, perspectiva de vejez y trato digno hacia las personas adultas mayores para los agentes de los poderes ...",
+   "fecha": "2026-11-04T15:00:00+00:00",
+   "seccion": "Ley 10024 de Tucumán",
+   "oficial": {
+    "identificador_legal": "Ley 10024 de Tucumán",
+    "tribunal": ""
+   },
+   "texto": "Tucumán establece una capacitación obligatoria para agentes del Estado en derechos de las personas mayores. Ley 10024 de Tucumán. B.O. 04/11/2026. Crearon el programa Formación Obligatoria en Perspectiva en Vejez: Buen Trato Tucumán, que establece la capacitación obligatoria en derechos humanos, perspectiva de vejez y trato digno hacia las personas adultas mayores para los agentes de los poderes ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "cb05740ac9d4cd18f0497585261e11158e763fb87cbfc0e5419a075870d40575": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52949",
+   "titulo": "La Cámara Comercial reconoció la eficacia de la firma electrónica en contratos de tarjeta de crédito",
+   "resumen": "El tribunal revocó la resolución que había rechazado la ejecución del saldo deudor de una tarjeta de crédito por ausencia de firma ológrafa en el contrato. Señaló que, si bien la firma electrónica no es equiparable a la firma digital, posee eficacia jurídica ...",
+   "fecha": null,
+   "seccion": "Sala C - 02/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Nacional de Apelaciones en lo Comercial",
+    "tribunal": "Sala C - 02/11/2026"
+   },
+   "texto": "La Cámara Comercial reconoció la eficacia de la firma electrónica en contratos de tarjeta de crédito. Cámara Nacional de Apelaciones en lo Comercial - Sala C - 02/11/2026. . El tribunal revocó la resolución que había rechazado la ejecución del saldo deudor de una tarjeta de crédito por ausencia de firma ológrafa en el contrato. Señaló que, si bien la firma electrónica no es equiparable a la firma digital, posee eficacia jurídica ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "1da8996f5fc49dcee72a3c1b87813cc45df53ee2699d43c9913b24a77755020c": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52950",
+   "titulo": "La Cámara Civil precisó qué régimen de honorarios corresponde aplicar en cada etapa procesal",
+   "resumen": "En una causa por fijación de renta compensatoria por el uso de una vivienda, el tribunal dispuso discriminar los honorarios correspondientes al proceso principal de aquellos devengados durante la ejecución. Sostuvo que la regulación debe ajustarse a la ...",
+   "fecha": null,
+   "seccion": "Sala H - 26/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Nacional de Apelaciones en lo Civil",
+    "tribunal": "Sala H - 26/11/2026"
+   },
+   "texto": "La Cámara Civil precisó qué régimen de honorarios corresponde aplicar en cada etapa procesal. Cámara Nacional de Apelaciones en lo Civil - Sala H - 26/11/2026. . En una causa por fijación de renta compensatoria por el uso de una vivienda, el tribunal dispuso discriminar los honorarios correspondientes al proceso principal de aquellos devengados durante la ejecución. Sostuvo que la regulación debe ajustarse a la ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "1db325cd3f4397e6a20422a4097e8fc48ebcdf66c97cba8c5b810fe0ac60dd8d": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52956",
+   "titulo": "La Cámara confirmó la denegación de la excarcelación de un adolescente por riesgo de fuga",
+   "resumen": "El tribunal consideró que el riesgo de elusión de un adolescente de 15 años, procesado por robo en poblado y en banda en grado de tentativa, no podía neutralizarse mediante medidas cautelares menos restrictivas. Si bien la pena prevista en abstracto admitía ...",
+   "fecha": null,
+   "seccion": "Sala 06 - 13/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional",
+    "tribunal": "Sala 06 - 13/11/2026"
+   },
+   "texto": "La Cámara confirmó la denegación de la excarcelación de un adolescente por riesgo de fuga. Cámara Nacional de Apelaciones en lo Criminal y Correccional - Sala 06 - 13/11/2026. . El tribunal consideró que el riesgo de elusión de un adolescente de 15 años, procesado por robo en poblado y en banda en grado de tentativa, no podía neutralizarse mediante medidas cautelares menos restrictivas. Si bien la pena prevista en abstracto admitía ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "5f5efc0e33029d030700c9ad92c3d6cc67aed3450fc437437b1d36d8c7bf016a": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53001",
+   "titulo": "La Cámara descartó que comentarios sobre prácticas comerciales en redes sociales constituyeran instigación a delinquir",
+   "resumen": "El tribunal confirmó el sobreseimiento parcial de un abogado denunciado por instigación pública a cometer delitos y apología del crimen (arts. 209 y 213 del Código Penal), a raíz de la difusión de videos sobre prácticas vinculadas con operaciones de comercio ...",
+   "fecha": null,
+   "seccion": "Sala 05 - 03/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Nacional de Casación en lo Criminal y Correccional",
+    "tribunal": "Sala 05 - 03/11/2026"
+   },
+   "texto": "La Cámara descartó que comentarios sobre prácticas comerciales en redes sociales constituyeran instigación a delinquir. Cámara Nacional de Casación en lo Criminal y Correccional - Sala 05 - 03/11/2026. . El tribunal confirmó el sobreseimiento parcial de un abogado denunciado por instigación pública a cometer delitos y apología del crimen (arts. 209 y 213 del Código Penal), a raíz de la difusión de videos sobre prácticas vinculadas con operaciones de comercio ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "9155e1cdc929aa51016fe0d4fb95871f5349d0f63481d2d1d92bb6b52559dee5": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53002",
+   "titulo": "Un juzgado laboral nacional declaró la improrrogabilidad de su competencia territorial pese al acuerdo de las partes",
+   "resumen": "En una ejecución de créditos laborales promovida por un director técnico contra un club deportivo con domicilio en la localidad bonaerense de Zárate, el magistrado se declaró incompetente pese a que las partes habían pactado someter sus eventuales reclamos ...",
+   "fecha": null,
+   "seccion": "01/12/2026",
+   "oficial": {
+    "identificador_legal": "Juzgado Nacional de Primera Instancia del Trabajo nro 16",
+    "tribunal": "01/12/2026"
+   },
+   "texto": "Un juzgado laboral nacional declaró la improrrogabilidad de su competencia territorial pese al acuerdo de las partes. Juzgado Nacional de Primera Instancia del Trabajo nro 16 - 01/12/2026. . En una ejecución de créditos laborales promovida por un director técnico contra un club deportivo con domicilio en la localidad bonaerense de Zárate, el magistrado se declaró incompetente pese a que las partes habían pactado someter sus eventuales reclamos ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "5dcb2111a0063ef175915eadddda40809da3f870cd5ff0ac81fb87bd4c0398e3": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53003",
+   "titulo": "La justicia laboral ordenó a una empresa de transporte garantizar un cupo femenino del 30 por ciento para conductoras",
+   "resumen": "Al resolver una acción de amparo con alcance individual y colectivo, el juzgado ordenó a una empresa de transporte de pasajeros de larga distancia cesar las prácticas discriminatorias por razones de género en el acceso a los puestos de conducción. Dispuso, ...",
+   "fecha": null,
+   "seccion": "27/11/2026",
+   "oficial": {
+    "identificador_legal": "Juzgado Nacional de Primera Instancia del Trabajo nro 22",
+    "tribunal": "27/11/2026"
+   },
+   "texto": "La justicia laboral ordenó a una empresa de transporte garantizar un cupo femenino del 30 por ciento para conductoras. Juzgado Nacional de Primera Instancia del Trabajo nro 22 - 27/11/2026. . Al resolver una acción de amparo con alcance individual y colectivo, el juzgado ordenó a una empresa de transporte de pasajeros de larga distancia cesar las prácticas discriminatorias por razones de género en el acceso a los puestos de conducción. Dispuso, ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "969fcea8c9daa6a103c461b02269bead00ae0e540546ad0c6904e97015c3b266": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53019",
+   "titulo": "El envío reiterado de mensajes puede configurar hostigamiento y no amenazas coactivas",
+   "resumen": "La Cámara del Crimen declaró su incompetencia en razón de la materia y remitió las actuaciones a la justicia contravencional porteña. Consideró que la conducta insistente y reiterada, apta para perturbar la tranquilidad de la víctima, resulta encuadrable ...",
+   "fecha": null,
+   "seccion": "Sala 05 - 11/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional",
+    "tribunal": "Sala 05 - 11/11/2026"
+   },
+   "texto": "El envío reiterado de mensajes puede configurar hostigamiento y no amenazas coactivas. Cámara Nacional de Apelaciones en lo Criminal y Correccional - Sala 05 - 11/11/2026. . La Cámara del Crimen declaró su incompetencia en razón de la materia y remitió las actuaciones a la justicia contravencional porteña. Consideró que la conducta insistente y reiterada, apta para perturbar la tranquilidad de la víctima, resulta encuadrable ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "7678e2582e7accce505fd375e9949e8c4a2d3db6076b601282ac2895014acf65": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53020",
+   "titulo": "EDENOR deberá indemnizar por la muerte de un niño electrocutado en la vía pública",
+   "resumen": "La Cámara Nacional de Apelaciones en lo Civil confirmó la responsabilidad objetiva de la distribuidora eléctrica por el fallecimiento de un niño de once años que recibió una descarga al tomar contacto con un cable de acero sujeto a un poste en González ...",
+   "fecha": null,
+   "seccion": "Sala M - 20/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Nacional de Apelaciones en lo Civil",
+    "tribunal": "Sala M - 20/11/2026"
+   },
+   "texto": "EDENOR deberá indemnizar por la muerte de un niño electrocutado en la vía pública. Cámara Nacional de Apelaciones en lo Civil - Sala M - 20/11/2026. . La Cámara Nacional de Apelaciones en lo Civil confirmó la responsabilidad objetiva de la distribuidora eléctrica por el fallecimiento de un niño de once años que recibió una descarga al tomar contacto con un cable de acero sujeto a un poste en González ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "d0a021e20fa1d30637b141ce4f2b21ef73ade62b37d154a1aa5e16fdff12b7ff": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53038",
+   "titulo": "Un tribunal federal dictó condenas por delitos de lesa humanidad en Mar del Plata",
+   "resumen": "El Tribunal Oral Federal de Mar del Plata condenó a quince acusados por delitos de lesa humanidad y declaró la imprescriptibilidad de los hechos investigados. El pronunciamiento comprende condenas por privaciones ilegales de la libertad, imposición de ...",
+   "fecha": null,
+   "seccion": "Buenos Aires - 27/11/2026",
+   "oficial": {
+    "identificador_legal": "Tribunal Oral en lo Criminal Federal de Mar del Plata",
+    "tribunal": "Buenos Aires - 27/11/2026"
+   },
+   "texto": "Un tribunal federal dictó condenas por delitos de lesa humanidad en Mar del Plata. Tribunal Oral en lo Criminal Federal de Mar del Plata - Buenos Aires - 27/11/2026. . El Tribunal Oral Federal de Mar del Plata condenó a quince acusados por delitos de lesa humanidad y declaró la imprescriptibilidad de los hechos investigados. El pronunciamiento comprende condenas por privaciones ilegales de la libertad, imposición de ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "96d98dcab52af69bd4ab1c32125356bbab31d240b0b4b0798a5b9b538a91f8b3": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53052",
+   "titulo": "El control judicial de la orden de expulsión migratoria requiere que el interesado manifieste su voluntad de impugnarla",
+   "resumen": "En el marco de una solicitud de retención migratoria, la Corte Suprema precisó que la intervención judicial prevista en el art. 61 de la Ley 25.871 procede cuando el migrante manifiesta su voluntad de impugnar el acto administrativo de expulsión, y no ...",
+   "fecha": null,
+   "seccion": "03/12/2026",
+   "oficial": {
+    "identificador_legal": "Corte Suprema de Justicia de la Nación de Capital Federal",
+    "tribunal": "03/12/2026"
+   },
+   "texto": "El control judicial de la orden de expulsión migratoria requiere que el interesado manifieste su voluntad de impugnarla. Corte Suprema de Justicia de la Nación de Capital Federal - 03/12/2026. . En el marco de una solicitud de retención migratoria, la Corte Suprema precisó que la intervención judicial prevista en el art. 61 de la Ley 25.871 procede cuando el migrante manifiesta su voluntad de impugnar el acto administrativo de expulsión, y no ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "8151df7fb3e0162af7e718f56b0663fb7fb9ae3556da5edf0096ba8987454c18": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52955",
+   "titulo": "La justicia federal anuló un préstamo validado mediante reconocimiento facial tras un engaño telefónico",
+   "resumen": "La Cámara Nacional de Apelaciones en lo Civil y Comercial Federal declaró la nulidad relativa de un préstamo obtenido mediante una maniobra de ingeniería social y advirtió deficiencias en los controles bancarios de seguridad y monitoreo. Precisó que la ...",
+   "fecha": null,
+   "seccion": "Sala 03 - 17/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Nac. de Apelaciones en lo Civil Comercial Federal",
+    "tribunal": "Sala 03 - 17/11/2026"
+   },
+   "texto": "La justicia federal anuló un préstamo validado mediante reconocimiento facial tras un engaño telefónico. Cámara Nac. de Apelaciones en lo Civil Comercial Federal - Sala 03 - 17/11/2026. . La Cámara Nacional de Apelaciones en lo Civil y Comercial Federal declaró la nulidad relativa de un préstamo obtenido mediante una maniobra de ingeniería social y advirtió deficiencias en los controles bancarios de seguridad y monitoreo. Precisó que la ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "c0604109f808fdc7f065c7828ff663353ab87303b0eb0a528560d8d479d4ba69": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53053",
+   "titulo": "Casación Penal apartó a la jueza Ángela Ledesma de la causa $LIBRA",
+   "resumen": "La Sala II de la Cámara Federal de Casación Penal hizo lugar, por mayoría, a la recusación de Ángela Ledesma. Consideró que su pertenencia al Comité Consultivo del Instituto de Estudios Comparados en Ciencias Penales y Sociales (INECIP), que había intervenido ...",
+   "fecha": null,
+   "seccion": "Sala 02 de Capital Federal - 03/12/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Federal de Casación Penal",
+    "tribunal": "Sala 02 de Capital Federal - 03/12/2026"
+   },
+   "texto": "Casación Penal apartó a la jueza Ángela Ledesma de la causa $LIBRA. Cámara Federal de Casación Penal - Sala 02 de Capital Federal - 03/12/2026. . La Sala II de la Cámara Federal de Casación Penal hizo lugar, por mayoría, a la recusación de Ángela Ledesma. Consideró que su pertenencia al Comité Consultivo del Instituto de Estudios Comparados en Ciencias Penales y Sociales (INECIP), que había intervenido ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "85be8e34faf011df8f96e164974bc31fb826f5dbe231077d5e1baac87cb7a7ed": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53051",
+   "titulo": "La vulnerabilidad de los jubilados debe ponderarse al aplicar el impuesto a las ganancias sobre sus haberes",
+   "resumen": "Al revocar la sentencia que había rechazado la acción declarativa de inconstitucionalidad promovida por un jubilado, la Corte Suprema sostuvo que la capacidad contributiva, considerada aisladamente, resulta insuficiente para determinar la tributación ...",
+   "fecha": null,
+   "seccion": "03/12/2026",
+   "oficial": {
+    "identificador_legal": "Corte Suprema de Justicia de la Nación de Capital Federal",
+    "tribunal": "03/12/2026"
+   },
+   "texto": "La vulnerabilidad de los jubilados debe ponderarse al aplicar el impuesto a las ganancias sobre sus haberes. Corte Suprema de Justicia de la Nación de Capital Federal - 03/12/2026. . Al revocar la sentencia que había rechazado la acción declarativa de inconstitucionalidad promovida por un jubilado, la Corte Suprema sostuvo que la capacidad contributiva, considerada aisladamente, resulta insuficiente para determinar la tributación ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "affb487ec2d0d9bc10da46bbd8bfe0b1ff92eba7992621c312b33b142f8e23d7": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53050",
+   "titulo": "La Corte eximió de responsabilidad a periodistas por expresiones de oyentes anónimos en un programa en vivo",
+   "resumen": "El máximo tribunal revocó la sentencia del Superior Tribunal de Justicia de Formosa y rechazó la demanda de daños y perjuicios promovida por el gobernador Gildo Insfrán contra dos periodistas radiales por la difusión de manifestaciones de oyentes anónimos ...",
+   "fecha": null,
+   "seccion": "03/12/2026",
+   "oficial": {
+    "identificador_legal": "Corte Suprema de Justicia de la Nación de Capital Federal",
+    "tribunal": "03/12/2026"
+   },
+   "texto": "La Corte eximió de responsabilidad a periodistas por expresiones de oyentes anónimos en un programa en vivo. Corte Suprema de Justicia de la Nación de Capital Federal - 03/12/2026. . El máximo tribunal revocó la sentencia del Superior Tribunal de Justicia de Formosa y rechazó la demanda de daños y perjuicios promovida por el gobernador Gildo Insfrán contra dos periodistas radiales por la difusión de manifestaciones de oyentes anónimos ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "83c162e7cc92ea9e7bb68fb7b094298df8bbaaf5e38e7453fe1ec8a34e7dd313": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53042",
+   "titulo": "La Cámara Federal de Córdoba ordenó redefinir el colectivo en un amparo por prestaciones de discapacidad",
+   "resumen": "Por mayoría, el tribunal dejó sin efecto la sentencia que había ordenado a Incluir Salud y al PAMI regularizar los pagos de las prestaciones previstas en la Ley 24.901 con alcance colectivo. Dispuso que el juez de primera instancia dicte una nueva resolución ...",
+   "fecha": null,
+   "seccion": "Sala b de Córdoba - Córdoba - 01/12/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Federal de Apelaciones",
+    "tribunal": "Sala b de Córdoba - Córdoba - 01/12/2026"
+   },
+   "texto": "La Cámara Federal de Córdoba ordenó redefinir el colectivo en un amparo por prestaciones de discapacidad. Cámara Federal de Apelaciones - Sala b de Córdoba - Córdoba - 01/12/2026. . Por mayoría, el tribunal dejó sin efecto la sentencia que había ordenado a Incluir Salud y al PAMI regularizar los pagos de las prestaciones previstas en la Ley 24.901 con alcance colectivo. Dispuso que el juez de primera instancia dicte una nueva resolución ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "dd5529bef4b1505775e18080d77988b4129306d793d8d19a20d3c915ea54f27f": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53043",
+   "titulo": "El PAMI deberá cubrir íntegramente la semaglutida prescripta a una afiliada con diabetes tipo II",
+   "resumen": "Los jueces federales de Córdoba confirmaron la sentencia que ordenó al instituto brindar cobertura del 100 % del medicamento semaglutida (Ozempic). Consideraron que la ausencia de la especialidad medicinal en el vademécum no justifica por sí sola la negativa ...",
+   "fecha": null,
+   "seccion": "Sala a de Córdoba - Córdoba - 10/09/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Federal de Apelaciones",
+    "tribunal": "Sala a de Córdoba - Córdoba - 10/09/2026"
+   },
+   "texto": "El PAMI deberá cubrir íntegramente la semaglutida prescripta a una afiliada con diabetes tipo II. Cámara Federal de Apelaciones - Sala a de Córdoba - Córdoba - 10/09/2026. . Los jueces federales de Córdoba confirmaron la sentencia que ordenó al instituto brindar cobertura del 100 % del medicamento semaglutida (Ozempic). Consideraron que la ausencia de la especialidad medicinal en el vademécum no justifica por sí sola la negativa ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "c4d7ee078d50887c27cce1cfbc01799986e695175d5689fbe05c6c640e63d109": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52960",
+   "titulo": "La Cámara Federal de Paraná avaló el cobro de tasas municipales a Telefónica Móviles",
+   "resumen": "Al confirmar el rechazo de la acción de inconstitucionalidad promovida por la empresa, el tribunal consideró que la jurisdicción federal sobre los servicios de telecomunicaciones resulta compatible con el ejercicio del poder de policía y la potestad tributaria ...",
+   "fecha": null,
+   "seccion": "Entre Rios - 17/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara Federal de Apelaciones de Paraná",
+    "tribunal": "Entre Rios - 17/11/2026"
+   },
+   "texto": "La Cámara Federal de Paraná avaló el cobro de tasas municipales a Telefónica Móviles. Cámara Federal de Apelaciones de Paraná - Entre Rios - 17/11/2026. . Al confirmar el rechazo de la acción de inconstitucionalidad promovida por la empresa, el tribunal consideró que la jurisdicción federal sobre los servicios de telecomunicaciones resulta compatible con el ejercicio del poder de policía y la potestad tributaria ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "924049651c7933f51cdd082fb26b9a740573a2cd6002bc97e53369c08a2cf026": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52988",
+   "titulo": "La Justicia Federal dispuso la administración judicial de dos estancias vinculadas a una causa por lavado de activos",
+   "resumen": "El Juzgado Federal de Río Gallegos estableció un régimen de administración judicial conservatoria de los establecimientos rurales Alquinta y La Entrerriana, alcanzados por medidas patrimoniales en una investigación penal. Encomendó su gestión operativa ...",
+   "fecha": null,
+   "seccion": "Santa Cruz - 27/11/2026",
+   "oficial": {
+    "identificador_legal": "Juzgado Federal de Río Gallegos",
+    "tribunal": "Santa Cruz - 27/11/2026"
+   },
+   "texto": "La Justicia Federal dispuso la administración judicial de dos estancias vinculadas a una causa por lavado de activos. Juzgado Federal de Río Gallegos - Santa Cruz - 27/11/2026. . El Juzgado Federal de Río Gallegos estableció un régimen de administración judicial conservatoria de los establecimientos rurales Alquinta y La Entrerriana, alcanzados por medidas patrimoniales en una investigación penal. Encomendó su gestión operativa ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "9a465bc13c56e8918d683eef1b24a1a38c318819ecc12f5b6088bfa7ca4c9574": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53041",
+   "titulo": "Un corredor inmobiliario deberá devolver la totalidad de una reserva de compra por una operación que no se concretó",
+   "resumen": "La Cámara marplatense ordenó al martillero restituir los USD 1.000 recibidos en concepto de reserva para la adquisición de un inmueble, al considerar que no tenía derecho a percibir una comisión por una compraventa que no llegó a perfeccionarse. Asimismo, ...",
+   "fecha": null,
+   "seccion": "Sala 3 de Mar del Plata - Buenos Aires - 24/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara de Apelaciones en lo Civil y Comercial",
+    "tribunal": "Sala 3 de Mar del Plata - Buenos Aires - 24/11/2026"
+   },
+   "texto": "Un corredor inmobiliario deberá devolver la totalidad de una reserva de compra por una operación que no se concretó. Cámara de Apelaciones en lo Civil y Comercial - Sala 3 de Mar del Plata - Buenos Aires - 24/11/2026. . La Cámara marplatense ordenó al martillero restituir los USD 1.000 recibidos en concepto de reserva para la adquisición de un inmueble, al considerar que no tenía derecho a percibir una comisión por una compraventa que no llegó a perfeccionarse. Asimismo, ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "bfdcfbc154db1865a5a92567be66debd073065c779499621cd3d06d693851c7c": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53040",
+   "titulo": "Condenaron a un hombre que amenazó a un periodista mientras cubría las inundaciones en Dock Sud",
+   "resumen": "Mediante un procedimiento de juicio abreviado, un tribunal criminal de Avellaneda-Lanús impuso una pena de un año y diez meses de prisión de efectivo cumplimiento por amenazas agravadas por el empleo de arma en concurso real con robo simple. El acusado ...",
+   "fecha": null,
+   "seccion": "Buenos Aires - 17/11/2026",
+   "oficial": {
+    "identificador_legal": "Tribunal en lo Criminal nro 3 de Avellaneda",
+    "tribunal": "Buenos Aires - 17/11/2026"
+   },
+   "texto": "Condenaron a un hombre que amenazó a un periodista mientras cubría las inundaciones en Dock Sud. Tribunal en lo Criminal nro 3 de Avellaneda - Buenos Aires - 17/11/2026. . Mediante un procedimiento de juicio abreviado, un tribunal criminal de Avellaneda-Lanús impuso una pena de un año y diez meses de prisión de efectivo cumplimiento por amenazas agravadas por el empleo de arma en concurso real con robo simple. El acusado ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "4e65d050efc7e79b5d83687fdcb422cd59ec37c61603e7065975a01f20ffb79d": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53039",
+   "titulo": "Una Cámara denegó la aprobación formal de un testamento por irregularidades relacionadas con los testigos",
+   "resumen": "El tribunal de apelación de Pergamino revocó la resolución que había declarado válido en sus formas un testamento por acto público otorgado en 2010, al considerar que no se encontraban acreditadas las solemnidades exigidas por la legislación aplicable ...",
+   "fecha": null,
+   "seccion": "Buenos Aires - 19/11/2026",
+   "oficial": {
+    "identificador_legal": "Cámara de Apelaciones en lo Civil y Comercial de Pergamino",
+    "tribunal": "Buenos Aires - 19/11/2026"
+   },
+   "texto": "Una Cámara denegó la aprobación formal de un testamento por irregularidades relacionadas con los testigos. Cámara de Apelaciones en lo Civil y Comercial de Pergamino - Buenos Aires - 19/11/2026. . El tribunal de apelación de Pergamino revocó la resolución que había declarado válido en sus formas un testamento por acto público otorgado en 2010, al considerar que no se encontraban acreditadas las solemnidades exigidas por la legislación aplicable ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "69a876e5e92fddb9063b393028877919de840940fe87fc9fafbf734a6590d7c5": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53006",
+   "titulo": "Un juzgado condenó a un hombre a indemnizar a su exesposa por los daños derivados de la violencia de género",
+   "resumen": "La magistrada hizo lugar a la demanda por afectación a la dignidad y fijó una indemnización de $10 millones, más intereses, a favor de una mujer que sufrió violencia durante su relación matrimonial. Valoró las actuaciones judiciales anteriores, los informes ...",
+   "fecha": null,
+   "seccion": "Buenos Aires - 09/09/2026",
+   "oficial": {
+    "identificador_legal": "Juzgado en lo Civil y Comercial nro 1 de Mar del Plata",
+    "tribunal": "Buenos Aires - 09/09/2026"
+   },
+   "texto": "Un juzgado condenó a un hombre a indemnizar a su exesposa por los daños derivados de la violencia de género. Juzgado en lo Civil y Comercial nro 1 de Mar del Plata - Buenos Aires - 09/09/2026. . La magistrada hizo lugar a la demanda por afectación a la dignidad y fijó una indemnización de $10 millones, más intereses, a favor de una mujer que sufrió violencia durante su relación matrimonial. Valoró las actuaciones judiciales anteriores, los informes ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "31a6a2e8d51759fc9653884f3ad34985767f117dfadc0df1108e38822a396c23": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV53004",
+   "titulo": "Condenaron a OSDE por la reiterada negativa a cubrir prestaciones de salud de un niño con discapacidad",
+   "resumen": "Un juzgado civil y comercial de Mar del Plata condenó a la empresa de medicina prepaga a abonar $80 millones en concepto de daño moral y el equivalente a 50 canastas básicas totales en concepto de daño punitivo. Consideró acreditado el incumplimiento ...",
+   "fecha": null,
+   "seccion": "Buenos Aires - 25/11/2026",
+   "oficial": {
+    "identificador_legal": "Juzgado en lo Civil y Comercial nro 9 de Mar del Plata",
+    "tribunal": "Buenos Aires - 25/11/2026"
+   },
+   "texto": "Condenaron a OSDE por la reiterada negativa a cubrir prestaciones de salud de un niño con discapacidad. Juzgado en lo Civil y Comercial nro 9 de Mar del Plata - Buenos Aires - 25/11/2026. . Un juzgado civil y comercial de Mar del Plata condenó a la empresa de medicina prepaga a abonar $80 millones en concepto de daño moral y el equivalente a 50 canastas básicas totales en concepto de daño punitivo. Consideró acreditado el incumplimiento ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ },
+ "d4d7dda50ee93a48c3c8153cc15ddea2ceece00e4f9f8aacecd9eea4b677fee6": {
+  "candidato": {
+   "fuente": "saij_boletin",
+   "url": "https://www.saij.gob.ar/NV52990",
+   "titulo": "La Corte bonaerense ordenó relocalizar a una niña ante el riesgo de daño a su salud por emisiones industriales",
+   "resumen": "Ante el agravamiento del estado de salud de una niña que reside en las inmediaciones de una planta industrial, la Suprema Corte de Justicia bonaerense dispuso cautelarmente su relocalización urgente junto con su grupo familiar en una vivienda situada ...",
+   "fecha": null,
+   "seccion": "Buenos Aires - 27/11/2026",
+   "oficial": {
+    "identificador_legal": "Suprema Corte de Justicia de La Plata",
+    "tribunal": "Buenos Aires - 27/11/2026"
+   },
+   "texto": "La Corte bonaerense ordenó relocalizar a una niña ante el riesgo de daño a su salud por emisiones industriales. Suprema Corte de Justicia de La Plata - Buenos Aires - 27/11/2026. . Ante el agravamiento del estado de salud de una niña que reside en las inmediaciones de una planta industrial, la Suprema Corte de Justicia bonaerense dispuso cautelarmente su relocalización urgente junto con su grupo familiar en una vivienda situada ...",
+   "detalle_cargado": true,
+   "modo_ia": "completo",
+   "alertas_seguridad": [],
+   "intentos": 0,
+   "triado": true
+  },
+  "desde": "2026-12-10T02:42:58+00:00",
+  "intentos": 0,
+  "postergaciones": 1,
+  "motivo": "cupo"
+ }
+}
