@@ -1,340 +1,4 @@
 {
- "fad5b7961c6402659ca94451f048e8e8eec663c4f27d26245d8fc8f2afbf9f36": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/RSRSCV700058020261130",
-   "titulo": "Justicia oficializó la integración del Comité Interministerial y la Mesa Federal del Régimen Penal Juvenil",
-   "resumen": "La cartera designó a los titulares de la Subsecretaría de Política Criminal y de la Dirección Nacional de Política Criminal en Materia de Justicia y Legislación Penal como representantes titular y suplente, respectivamente, ante el Comité Interministerial ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ministerio de Justicia",
-   "oficial": {
-    "identificador_legal": "Resolución 580/26",
-    "tribunal": "Ministerio de Justicia"
-   },
-   "texto": "Justicia oficializó la integración del Comité Interministerial y la Mesa Federal del Régimen Penal Juvenil. Resolución 580/26 - Ministerio de Justicia. B.O. 02/12/2026. La cartera designó a los titulares de la Subsecretaría de Política Criminal y de la Dirección Nacional de Política Criminal en Materia de Justicia y Legislación Penal como representantes titular y suplente, respectivamente, ante el Comité Interministerial ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "559e42311418765e05c26124b252ef2bd324747d3b8a2f762e9e2e6035c4ed63": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/NV52996",
-   "titulo": "Autorizan la comercialización de un microorganismo modificado genéticamente para aplicaciones agroindustriales",
-   "resumen": "La Secretaría de Agricultura, Ganadería y Pesca autorizó a la firma Danisco Argentina S.A. la comercialización del microorganismo genéticamente modificado Trichoderma reesei cepa, destinado a producir la enzima fitasa para su uso como aditivo no nutricional ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Secretaría de Agricultura, Ganadería y Pesca",
-   "oficial": {
-    "identificador_legal": "Resolución 245/26",
-    "tribunal": "Secretaría de Agricultura, Ganadería y Pesca"
-   },
-   "texto": "Autorizan la comercialización de un microorganismo modificado genéticamente para aplicaciones agroindustriales. Resolución 245/26 - Secretaría de Agricultura, Ganadería y Pesca. B.O. 02/12/2026. La Secretaría de Agricultura, Ganadería y Pesca autorizó a la firma Danisco Argentina S.A. la comercialización del microorganismo genéticamente modificado Trichoderma reesei cepa, destinado a producir la enzima fitasa para su uso como aditivo no nutricional ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "7c63073199d53f12936143605f5a4adbb236348a4d087d0d69a2911a50fe4a59": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432907",
-   "titulo": "Derechos de Autor: impulsan un espacio de cooperación público-privada para la protección de derechos",
-   "resumen": "Crearon la Mesa Nacional para la Observancia y Protección Efectiva del Derecho de Autor y los Derechos Conexos, un ámbito técnico, consultivo, voluntario y no vinculante destinado a fortalecer la cooperación entre organismos públicos y actores privados. ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Dirección Nacional de Derechos del Autor",
-   "oficial": {
-    "identificador_legal": "Disposición 8/26",
-    "tribunal": "Dirección Nacional de Derechos del Autor"
-   },
-   "texto": "Derechos de Autor: impulsan un espacio de cooperación público-privada para la protección de derechos. Disposición 8/26 - Dirección Nacional de Derechos del Autor. B.O. 02/12/2026. Crearon la Mesa Nacional para la Observancia y Protección Efectiva del Derecho de Autor y los Derechos Conexos, un ámbito técnico, consultivo, voluntario y no vinculante destinado a fortalecer la cooperación entre organismos públicos y actores privados. ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "863aa621ea27855b3571b2f86a848e1c2390a163cb8ee9d4cee04b015f6341b5": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432906",
-   "titulo": "La CNRT aprobó una nueva versión del Manual de Procedimientos de Fiscalización de Permisos",
-   "resumen": "Dejaron sin efecto la versión 4, del Manual de Procedimientos de la Gerencia de Fiscalización de Permisos del Transporte Automotor y aprobaron la versión 5 correspondiente a 2026. La actualización contempla modificaciones en las tareas y procedimientos ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Comisión Nacional de Regulación del Transporte",
-   "oficial": {
-    "identificador_legal": "Disposición 560/26",
-    "tribunal": "Comisión Nacional de Regulación del Transporte"
-   },
-   "texto": "La CNRT aprobó una nueva versión del Manual de Procedimientos de Fiscalización de Permisos. Disposición 560/26 - Comisión Nacional de Regulación del Transporte. B.O. 02/12/2026. Dejaron sin efecto la versión 4, del Manual de Procedimientos de la Gerencia de Fiscalización de Permisos del Transporte Automotor y aprobaron la versión 5 correspondiente a 2026. La actualización contempla modificaciones en las tareas y procedimientos ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "1c4e0832eba7bdae8e13f13e940ba98431e802e0de2ef421e3127b2b8d2e4fa5": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPB0015713",
-   "titulo": "Modifican la organización y el funcionamiento del Tribunal Fiscal de Apelación bonaerense",
-   "resumen": "Introducen cambios en la Ley Orgánica del Tribunal Fiscal de Apelación de la provincia, actualizando el régimen de inhabilidades e incompatibilidades de sus integrantes, los mecanismos de integración de las salas y las condiciones para dictar sentencias. ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ley 15713 de Buenos Aires",
-   "oficial": {
-    "identificador_legal": "Ley 15713 de Buenos Aires",
-    "tribunal": ""
-   },
-   "texto": "Modifican la organización y el funcionamiento del Tribunal Fiscal de Apelación bonaerense. Ley 15713 de Buenos Aires. B.O. 02/12/2026. Introducen cambios en la Ley Orgánica del Tribunal Fiscal de Apelación de la provincia, actualizando el régimen de inhabilidades e incompatibilidades de sus integrantes, los mecanismos de integración de las salas y las condiciones para dictar sentencias. ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "c8032db72943137c50fb12737c3d13f36ea79efb00711201b1d28b76966dc470": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPB0015712",
-   "titulo": "Nuevas reglas para la distribución de fondos provinciales destinados a los municipios bonaerenses",
-   "resumen": "Modificaron el régimen del Fondo de Emergencia y Fortalecimiento de la Inversión Municipal para los ejercicios fiscales 2026 y 2027, estableciendo que se integrará con el 8 % de los recursos provenientes de operaciones de financiamiento provincial y garantizando ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ley 15712 de Buenos Aires",
-   "oficial": {
-    "identificador_legal": "Ley 15712 de Buenos Aires",
-    "tribunal": ""
-   },
-   "texto": "Nuevas reglas para la distribución de fondos provinciales destinados a los municipios bonaerenses. Ley 15712 de Buenos Aires. B.O. 02/12/2026. Modificaron el régimen del Fondo de Emergencia y Fortalecimiento de la Inversión Municipal para los ejercicios fiscales 2026 y 2027, estableciendo que se integrará con el 8 % de los recursos provenientes de operaciones de financiamiento provincial y garantizando ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "564b61853697a121fd013892f496447a89ad1b3565f23641abd8203c03af2f28": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPB0015707",
-   "titulo": "Reformaron el régimen previsional de profesionales de Agrimensura, Arquitectura, Ingeniería y Técnicos bonaerenses",
-   "resumen": "Modificaron el artículo 2 de la Ley 12.490 y establecieron que la Caja de Previsión y Seguridad Social administrará un sistema basado simultáneamente en un régimen de reparto y otro de capitalización individual. La cobertura comprende a los profesionales ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ley 15707 de Buenos Aires",
-   "oficial": {
-    "identificador_legal": "Ley 15707 de Buenos Aires",
-    "tribunal": ""
-   },
-   "texto": "Reformaron el régimen previsional de profesionales de Agrimensura, Arquitectura, Ingeniería y Técnicos bonaerenses. Ley 15707 de Buenos Aires. B.O. 02/12/2026. Modificaron el artículo 2 de la Ley 12.490 y establecieron que la Caja de Previsión y Seguridad Social administrará un sistema basado simultáneamente en un régimen de reparto y otro de capitalización individual. La cobertura comprende a los profesionales ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "9ffad1e52d46ec6c5d5ca5a412a8f94cc13aad59ec62e711fd43e933afa2acdb": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPB0015695",
-   "titulo": "La provincia de Buenos Aires adhiere a la capacitación obligatoria sobre la Cuestión de las Islas Malvinas",
-   "resumen": "La Legislatura provincial adhirió a la Ley Nacional 27.671, que establece la capacitación obligatoria, periódica y permanente sobre la Cuestión de las Islas Malvinas para todas las personas que se desempeñen en la función pública provincial, en los poderes ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ley 15695 de Buenos Aires",
-   "oficial": {
-    "identificador_legal": "Ley 15695 de Buenos Aires",
-    "tribunal": ""
-   },
-   "texto": "La provincia de Buenos Aires adhiere a la capacitación obligatoria sobre la Cuestión de las Islas Malvinas. Ley 15695 de Buenos Aires. B.O. 02/12/2026. La Legislatura provincial adhirió a la Ley Nacional 27.671, que establece la capacitación obligatoria, periódica y permanente sobre la Cuestión de las Islas Malvinas para todas las personas que se desempeñen en la función pública provincial, en los poderes ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "ffe67eb14b39ef1d96f7de0f21f4208cc331411457e6bec6d1905f46405074a3": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPB0015693",
-   "titulo": "Buenos Aires establece nuevas medidas para garantizar la identificación de recién nacidos y sus madres",
-   "resumen": "Establecieron un sistema obligatorio de identificación del binomio madre-recién nacido en todos los establecimientos de salud públicos y privados habilitados para realizar partos. Se dispuso la toma de impresiones papilares de la madre y del bebé al nacimiento ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ley 15693 de Buenos Aires",
-   "oficial": {
-    "identificador_legal": "Ley 15693 de Buenos Aires",
-    "tribunal": ""
-   },
-   "texto": "Buenos Aires establece nuevas medidas para garantizar la identificación de recién nacidos y sus madres. Ley 15693 de Buenos Aires. B.O. 02/12/2026. Establecieron un sistema obligatorio de identificación del binomio madre-recién nacido en todos los establecimientos de salud públicos y privados habilitados para realizar partos. Se dispuso la toma de impresiones papilares de la madre y del bebé al nacimiento ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "8d19804d656becd38807c97d4c1217bdc83c384fe5cb7697e94738847dbb2460": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPD1001223",
-   "titulo": "Aprueban los presupuestos municipales 2027 de 22 localidades de la provincia de San Luis",
-   "resumen": "La ley establece los montos presupuestarios asignados a cada municipio para el próximo ejercicio económico, fijando los recursos y gastos previstos para su funcionamiento y administración.",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ley 1223 de San Luis",
-   "oficial": {
-    "identificador_legal": "Ley 1223 de San Luis",
-    "tribunal": ""
-   },
-   "texto": "Aprueban los presupuestos municipales 2027 de 22 localidades de la provincia de San Luis. Ley 1223 de San Luis. B.O. 02/12/2026. La ley establece los montos presupuestarios asignados a cada municipio para el próximo ejercicio económico, fijando los recursos y gastos previstos para su funcionamiento y administración.",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "7368352be1f0dfe673c88068ee4b9a2766fc788a96df42d941f6c93180e49f49": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/LPD1001225",
-   "titulo": "San Luis prorroga por un año las designaciones provisorias de magistrados y funcionarios judiciales",
-   "resumen": "La extensión se computará desde el vencimiento del plazo correspondiente y finalizará cuando asuma quien haya sido designado para cubrir definitivamente la vacante o se cumpla el período adicional, lo que ocurra primero. Asimismo, autoriza al Superior ...",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Ley 1225 de San Luis",
-   "oficial": {
-    "identificador_legal": "Ley 1225 de San Luis",
-    "tribunal": ""
-   },
-   "texto": "San Luis prorroga por un año las designaciones provisorias de magistrados y funcionarios judiciales. Ley 1225 de San Luis. B.O. 02/12/2026. La extensión se computará desde el vencimiento del plazo correspondiente y finalizará cuando asuma quien haya sido designado para cubrir definitivamente la vacante o se cumpla el período adicional, lo que ocurra primero. Asimismo, autoriza al Superior ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "f1fb655ed4682ed6daead9839c5939442a7199d1dd9597c67df01046c5c719c1": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432839",
-   "titulo": "EDESUR: aprueban nuevos cuadros tarifarios con vigencia desde diciembre de 2026",
-   "resumen": "El ENReGE estableció las tarifas que entrarán en vigencia el 1 de diciembre con un incremento del 2,14 % en el Costo Propio de Distribución respecto de noviembre. Actualizaron las tarifas para usuarios residenciales, comerciales y entidades sin fines ...",
-   "fecha": "2026-12-01T15:00:00+00:00",
-   "seccion": "Ente Nacional Regulador del Gas y la Electricidad",
-   "oficial": {
-    "identificador_legal": "Resolución 1036/26",
-    "tribunal": "Ente Nacional Regulador del Gas y la Electricidad"
-   },
-   "texto": "EDESUR: aprueban nuevos cuadros tarifarios con vigencia desde diciembre de 2026. Resolución 1036/26 - Ente Nacional Regulador del Gas y la Electricidad. B.O. 01/12/2026. El ENReGE estableció las tarifas que entrarán en vigencia el 1 de diciembre con un incremento del 2,14 % en el Costo Propio de Distribución respecto de noviembre. Actualizaron las tarifas para usuarios residenciales, comerciales y entidades sin fines ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "b56fc6b369292747e9beb2a133a87cb6c21c1d1074db5e39db83258cf0a6465d": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432838",
-   "titulo": "El ENReGE aprobó una actualización de los cuadros tarifarios de EDENOR",
-   "resumen": "El Ente fijó los nuevos cuadros tarifarios que rigen a partir del 1 de diciembre de 2026. La actualización contempla un incremento del 2,21% en el Costo Propio de Distribución, junto con la adecuación de los precios de la energía, potencia y transporte. ...",
-   "fecha": "2026-12-01T15:00:00+00:00",
-   "seccion": "Ente Nacional Regulador del Gas y la Electricidad",
-   "oficial": {
-    "identificador_legal": "Resolución 1035/26",
-    "tribunal": "Ente Nacional Regulador del Gas y la Electricidad"
-   },
-   "texto": "El ENReGE aprobó una actualización de los cuadros tarifarios de EDENOR. Resolución 1035/26 - Ente Nacional Regulador del Gas y la Electricidad. B.O. 01/12/2026. El Ente fijó los nuevos cuadros tarifarios que rigen a partir del 1 de diciembre de 2026. La actualización contempla un incremento del 2,21% en el Costo Propio de Distribución, junto con la adecuación de los precios de la energía, potencia y transporte. ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
- "d831b83f3d6d27fb68424579e4a73ec75ee0aa57ef066f7881547ee4b466a67e": {
-  "candidato": {
-   "fuente": "saij_boletin",
-   "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432804",
-   "titulo": "Metrogas: entran en vigencia nuevas tarifas a partir del 1 de diciembre de 2026",
-   "resumen": "La actualización contempla un nuevo escalón de la Revisión Quinquenal Tarifaria y establece los ajustes mensuales previstos en el régimen de licencias y la incorporación de las Diferencias Diarias Acumuladas (DDA). Asimismo, dispusieron que las facturas ...",
-   "fecha": "2026-12-01T15:00:00+00:00",
-   "seccion": "Ente Nacional Regulador del Gas y la Electricidad",
-   "oficial": {
-    "identificador_legal": "Resolución 1009/26",
-    "tribunal": "Ente Nacional Regulador del Gas y la Electricidad"
-   },
-   "texto": "Metrogas: entran en vigencia nuevas tarifas a partir del 1 de diciembre de 2026. Resolución 1009/26 - Ente Nacional Regulador del Gas y la Electricidad. B.O. 01/12/2026. La actualización contempla un nuevo escalón de la Revisión Quinquenal Tarifaria y establece los ajustes mensuales previstos en el régimen de licencias y la incorporación de las Diferencias Diarias Acumuladas (DDA). Asimismo, dispusieron que las facturas ...",
-   "detalle_cargado": true,
-   "modo_ia": "completo",
-   "alertas_seguridad": [],
-   "intentos": 0,
-   "triado": true
-  },
-  "desde": "2026-12-10T02:42:58+00:00",
-  "intentos": 0,
-  "postergaciones": 1,
-  "motivo": "cupo"
- },
  "5308c9d4535a1e7f571cbfca19b9b7c6110afd64ce477ab27a2860e20419c38c": {
   "candidato": {
    "fuente": "saij_boletin",
@@ -356,7 +20,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "3ed963f9f5843802dbb85da8005cdbcb4828ed56215dd79483345908521b8a32": {
@@ -380,7 +44,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "6e9281d139042c6bcb5a40bdb0308980a3007d3e49d1c3bfd242a86b9035a178": {
@@ -404,7 +68,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "2bf0beb177d85f333fae290953e67d6aa5ffadc17fc2fda2385b178b107d20c6": {
@@ -428,7 +92,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "80dc146f7f8c89023a0d5dda887dc057dc6634f92c6dbb55f2fb378752e31d8d": {
@@ -452,7 +116,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "398540c72126c9cd32427cb2eeba98a685655db2a9cd6ea6e47e319237eeb42d": {
@@ -476,7 +140,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "622d4b779a309c915572af16b54ef5c0e1c9e83f9787a892f60e1f1b4c1d0087": {
@@ -500,7 +164,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "d95ebeb114924a56d789a01a76a135229250784b9ac333a016d542907752e40a": {
@@ -524,7 +188,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "6ea411402e2ae9b26de1fbe66e1a739fe62ba1c6bf24ac9ec651056267988ccd": {
@@ -548,7 +212,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "a206719ce0443f00e3a7a06358f1f9ae34024bcc1026537027fc1ce5be6c28bd": {
@@ -572,7 +236,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "2693c32fb47d3b56ae14dd322566f447d706d3d2b481f5ada10942e46dcc2add": {
@@ -596,7 +260,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "097285f7bb764d8c77b750e89c37b5ddd63d88e500138d928f1a208307fd880a": {
@@ -620,7 +284,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "5060a46b61e0e565d29674ac7ee4850517610b7f57b98d47f8311ea6cee02e28": {
@@ -644,7 +308,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "18898111d3dfd7b5d4dc51820292fa1f794d2dd6d65cee25bbc431b1e40238ff": {
@@ -668,7 +332,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "7761b9ca0b52e77f0b633b813b8ca1da022510cd81a20b836a008bbba82a9923": {
@@ -692,7 +356,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "6047a2d47b71065487c853eea940ad5cd815feea465e2cf7336473c5d0d30408": {
@@ -716,7 +380,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "f948532300be886db40e47db43f57f7ef24d2313fd61895b44c8fce55927523d": {
@@ -740,7 +404,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "78c3f152cd2ffcda16d39d1556c51f231b5764188b2c320ef2f9f4270cc22827": {
@@ -764,7 +428,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "aacb51db4eff49096cd2d04e4437dd78db76c5dbc3f6a03a32f1b40a917925ab": {
@@ -788,7 +452,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "cb05740ac9d4cd18f0497585261e11158e763fb87cbfc0e5419a075870d40575": {
@@ -812,7 +476,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "1da8996f5fc49dcee72a3c1b87813cc45df53ee2699d43c9913b24a77755020c": {
@@ -836,7 +500,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "1db325cd3f4397e6a20422a4097e8fc48ebcdf66c97cba8c5b810fe0ac60dd8d": {
@@ -860,7 +524,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "5f5efc0e33029d030700c9ad92c3d6cc67aed3450fc437437b1d36d8c7bf016a": {
@@ -884,7 +548,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "9155e1cdc929aa51016fe0d4fb95871f5349d0f63481d2d1d92bb6b52559dee5": {
@@ -908,7 +572,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "5dcb2111a0063ef175915eadddda40809da3f870cd5ff0ac81fb87bd4c0398e3": {
@@ -932,7 +596,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "969fcea8c9daa6a103c461b02269bead00ae0e540546ad0c6904e97015c3b266": {
@@ -956,7 +620,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "7678e2582e7accce505fd375e9949e8c4a2d3db6076b601282ac2895014acf65": {
@@ -980,7 +644,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "d0a021e20fa1d30637b141ce4f2b21ef73ade62b37d154a1aa5e16fdff12b7ff": {
@@ -1004,7 +668,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "96d98dcab52af69bd4ab1c32125356bbab31d240b0b4b0798a5b9b538a91f8b3": {
@@ -1028,7 +692,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "8151df7fb3e0162af7e718f56b0663fb7fb9ae3556da5edf0096ba8987454c18": {
@@ -1052,7 +716,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "c0604109f808fdc7f065c7828ff663353ab87303b0eb0a528560d8d479d4ba69": {
@@ -1076,7 +740,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "85be8e34faf011df8f96e164974bc31fb826f5dbe231077d5e1baac87cb7a7ed": {
@@ -1100,7 +764,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "affb487ec2d0d9bc10da46bbd8bfe0b1ff92eba7992621c312b33b142f8e23d7": {
@@ -1124,7 +788,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "83c162e7cc92ea9e7bb68fb7b094298df8bbaaf5e38e7453fe1ec8a34e7dd313": {
@@ -1148,7 +812,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "dd5529bef4b1505775e18080d77988b4129306d793d8d19a20d3c915ea54f27f": {
@@ -1172,7 +836,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "c4d7ee078d50887c27cce1cfbc01799986e695175d5689fbe05c6c640e63d109": {
@@ -1196,7 +860,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "924049651c7933f51cdd082fb26b9a740573a2cd6002bc97e53369c08a2cf026": {
@@ -1220,7 +884,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "9a465bc13c56e8918d683eef1b24a1a38c318819ecc12f5b6088bfa7ca4c9574": {
@@ -1244,7 +908,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "bfdcfbc154db1865a5a92567be66debd073065c779499621cd3d06d693851c7c": {
@@ -1268,7 +932,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "4e65d050efc7e79b5d83687fdcb422cd59ec37c61603e7065975a01f20ffb79d": {
@@ -1292,7 +956,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "69a876e5e92fddb9063b393028877919de840940fe87fc9fafbf734a6590d7c5": {
@@ -1316,7 +980,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "31a6a2e8d51759fc9653884f3ad34985767f117dfadc0df1108e38822a396c23": {
@@ -1340,7 +1004,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  },
  "d4d7dda50ee93a48c3c8153cc15ddea2ceece00e4f9f8aacecd9eea4b677fee6": {
@@ -1364,7 +1028,7 @@
   },
   "desde": "2026-12-10T02:42:58+00:00",
   "intentos": 0,
-  "postergaciones": 1,
+  "postergaciones": 2,
   "motivo": "cupo"
  }
 }
