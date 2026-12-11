@@ -980,6 +980,61 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "5060a46b61e0",
+  "url_hash": "5060a46b61e0e565d29674ac7ee4850517610b7f57b98d47f8311ea6cee02e28",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/T20260000040",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Tucumán: Sistema único de registro y control de bienes del Estado",
+  "titulo_original": "Tucumán establece un sistema único de registro y control de los bienes del Estado provincial",
+  "bajada": "Se aprueba el Reglamento de Administración, Registro y Disposición de Bienes Muebles, Semovientes e Intangibles de la provincia de Tucumán.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Tucumán",
+  "tribunal": "Poder Ejecutivo de la Provincia de Tucumán",
+  "caratula": "",
+  "identificador_legal": "Decreto 40/26 de Tucumán",
+  "id_legal_norm": "DECRETO 40/2026",
+  "holding": "El Poder Ejecutivo provincial estableció un sistema único destinado al registro y control de los bienes del Estado, aprobando el reglamento que regula su incorporación, identificación, asignación, transferencia, conservación y baja.",
+  "puntos_clave": [
+   "Creación de un sistema único de registro y control de bienes provinciales.",
+   "Aprobación del Reglamento de Administración, Registro y Disposición de Bienes Muebles, Semovientes e Intangibles.",
+   "Regulación de los procedimientos de incorporación, asignación, transferencia y baja."
+  ],
+  "impacto_practico": "Uniforma los procedimientos administrativos para la gestión, control y disposición de los bienes muebles, semovientes e intangibles del Estado provincial.",
+  "normas_citadas": [
+   "Decreto 40/26"
+  ],
+  "etiquetas": [
+   "bienes del estado",
+   "derecho administrativo",
+   "tucumán",
+   "régimen patrimonial"
+  ],
+  "cita_sugerida": "Decreto 40/26 de Tucumán, B.O. 30/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Aprobaron el Reglamento de Administración",
+   "incorporación, identificación, asignación, transferencia, conservación y baja"
+  ],
+  "extracto_oficial": "Aprobaron el Reglamento de Administración, Registro y Disposición de Bienes Muebles, Semovientes e Intangibles de la provincia, estableciendo procedimientos para su incorporación, identificación, asignación, transferencia, conservación y baja. La norma ...",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:33:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "4c0a91d43f65",
   "url_hash": "4c0a91d43f650498ca979737d45bf4e277dc9616a23dd4bb351a5e0b14d5a2eb",
   "fuente": "palabras_derecho",
@@ -1106,6 +1161,115 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-12-02T10:49:38+00:00"
+ },
+ {
+  "id": "2693c32fb47d",
+  "url_hash": "2693c32fb47d3b56ae14dd322566f447d706d3d2b481f5ada10942e46dcc2add",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/encuestas/GetInfoleg?id=432761",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Nuevos criterios para determinar la situación de crisis de los agentes del Seguro de Salud",
+  "titulo_original": "Nuevos criterios para determinar la situación de crisis de los agentes del Seguro de Salud",
+  "bajada": "La Superintendencia de Servicios de Salud modificó el régimen de evaluación económico-financiera y redujo el umbral del factor de criticidad.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Superintendencia de Servicios de Salud",
+  "caratula": "",
+  "identificador_legal": "Resolución 2042/26",
+  "id_legal_norm": "RESOLUCION 2042/2026",
+  "holding": "Se introdujeron modificaciones al régimen de evaluación económico-financiera de los agentes del Seguro de Salud, reduciendo de 65 a 60 el umbral del factor de criticidad para determinar situaciones de crisis y estableciendo mayores exigencias.",
+  "puntos_clave": [
+   "Modificación del régimen de evaluación económico-financiera.",
+   "Reducción del umbral del factor de criticidad de 65 a 60.",
+   "Establecimiento de mayores exigencias para los agentes del Seguro de Salud."
+  ],
+  "impacto_practico": "Permite a los operadores y agentes del Seguro de Salud conocer los nuevos parámetros regulatorios para la evaluación de situaciones de crisis.",
+  "normas_citadas": [
+   "Resolución 2042/26"
+  ],
+  "etiquetas": [
+   "seguro de salud",
+   "crisis",
+   "superintendencia de servicios de salud"
+  ],
+  "cita_sugerida": "Superintendencia de Servicios de Salud, Resolución 2042/26",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "reduciendo de 65 a 60 el umbral del factor de criticidad"
+  ],
+  "extracto_oficial": "La Superintendencia de Servicios de Salud introdujo modificaciones al régimen de evaluación económico-financiera, reduciendo de 65 a 60 el umbral del factor de criticidad para determinar situaciones de crisis. Además, establecieron mayores exigencias ...",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:31:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "097285f7bb76",
+  "url_hash": "097285f7bb764d8c77b750e89c37b5ddd63d88e500138d928f1a208307fd880a",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/R20260001085",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Río Negro: nueva reglamentación del régimen de regalías mineras",
+  "titulo_original": "Río Negro reglamenta el régimen de regalías mineras y establece nuevos mecanismos de control y distribución de fondos",
+  "bajada": "El Poder Ejecutivo provincial reglamentó la Ley Q 3.900, estableciendo nuevos procedimientos para la determinación, declaración y pago de regalías mineras.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Rio Negro",
+  "tribunal": "Poder Ejecutivo de la Provincia de Río Negro",
+  "caratula": "",
+  "identificador_legal": "Decreto 1085/26 de Rio Negro",
+  "id_legal_norm": "DECRETO 1085/2026",
+  "holding": "El decreto establece un nuevo marco procedimental para la gestión de regalías mineras en la provincia, derogando el Decreto 1.873/2005 y fijando requisitos específicos para la acreditación de origen y el control de los fondos.",
+  "puntos_clave": [
+   "Reglamentación parcial de la Ley Q 3.900 sobre regalías mineras.",
+   "Derogación expresa del Decreto 1.873/2005.",
+   "Actualización de los procedimientos de determinación, declaración y pago de tributos mineros."
+  ],
+  "impacto_practico": "Las empresas mineras operando en Río Negro deberán ajustar sus procesos de declaración y pago a los nuevos requisitos de documentación y control establecidos por la normativa.",
+  "normas_citadas": [
+   "Ley Q 3.900",
+   "Decreto 1.873/2005"
+  ],
+  "etiquetas": [
+   "regalías mineras",
+   "derecho minero",
+   "tributario",
+   "río negro"
+  ],
+  "cita_sugerida": "Decreto 1085/26, Poder Ejecutivo de la Provincia de Río Negro, 30 de noviembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "El Gobierno provincial aprobó la reglamentación parcial de la Ley Q 3.900, y derogó el Decreto 1.873/2005",
+   "Actualizaron los procedimientos para determinar, declarar y pagar las regalías mineras"
+  ],
+  "extracto_oficial": "El Gobierno provincial aprobó la reglamentación parcial de la Ley Q 3.900, y derogó el Decreto 1.873/2005. Actualizaron los procedimientos para determinar, declarar y pagar las regalías mineras, fijaron requisitos de documentación y acreditación del origen ...",
+  "oficial": {},
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:32:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
  },
  {
   "id": "896f0aecdce1",
@@ -3554,126 +3718,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "05fe6b377bf0",
-  "url_hash": "05fe6b377bf0242d606b451ff6266ed8bcdf70268fcfa13468eb5f42e7ce72c3",
-  "fuente": "mpf",
-  "fuente_nombre": "Ministerio Público Fiscal",
-  "url": "https://www.fiscales.gob.ar/criminalidad-economica/dispusieron-la-administracion-judicial-de-dos-estancias-vinculadas-a-lazaro-baez-en-santa-cruz/",
-  "prioridad": 88,
-  "fuente_oficial": true,
-  "dominio_publico": false,
-  "titulo": "Dispusieron la administración judicial de estancias de Lázaro Báez",
-  "titulo_original": "Dispusieron la administración judicial de dos estancias vinculadas a Lázaro Báez en Santa Cruz",
-  "bajada": "El Juzgado Federal de Río Gallegos ordenó la administración judicial conservatoria de dos establecimientos rurales vinculados a Lázaro Báez en Santa Cruz para garantizar su funcionamiento y preservación.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Primera instancia",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Juzgado Federal de Río Gallegos",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "Se dispuso la administración judicial conservatoria de las estancias Alquinta y La Entrerriana hasta abril de 2028, encomendando la gestión operativa al gobernador de Santa Cruz y solicitando a la CSJN la designación de un coadministrador, ante la imposibilidad material del Ministerio Público Fiscal de asumir la gestión cotidiana y la necesidad de preservar los bienes y la actividad productiva.",
-  "puntos_clave": [
-   "Se estableció un régimen de administración judicial conservatoria para las estancias Alquinta y La Entrerriana hasta el 30 de abril de 2028.",
-   "La administración operativa quedó a cargo del gobernador de Santa Cruz, con la solicitud a la CSJN de un coadministrador judicial con facultades de control.",
-   "La medida busca garantizar la continuidad productiva, el mantenimiento de la hacienda y la rendición de cuentas mediante cuentas judiciales separadas en el Banco Nación."
-  ],
-  "impacto_practico": "Permite a los operadores judiciales y fiscales contar con un mecanismo de gestión y control patrimonial para activos rurales complejos en causas de lavado de activos, evitando el deterioro de unidades productivas intervenidas.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "administración judicial",
-   "lavado de activos",
-   "lázaro báez",
-   "santa cruz"
-  ],
-  "cita_sugerida": "Juzgado Federal de Río Gallegos, administración judicial de estancias vinculadas a Lázaro Báez, 2026.",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-27T20:59:22+00:00",
-  "ingresado": "2026-11-28T08:53:22+00:00",
-  "fuentes_adicionales": [
-   {
-    "fuente": "infobae",
-    "fuente_nombre": "Infobae Judiciales",
-    "url": "https://www.infobae.com/judiciales/2026/11/27/la-justicia-entrego-al-gobernador-vidal-la-administracion-de-dos-estancias-de-lazaro-baez-en-santa-cruz/",
-    "titulo": "La Justicia entregó al gobernador Vidal la administración de dos estancias de Lázaro Báez en Santa Cruz",
-    "fecha": "2026-11-27T17:56:56+00:00"
-   }
-  ],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-28T19:54:20+00:00"
- },
- {
-  "id": "59027b3d34a4",
-  "url_hash": "59027b3d34a486270e2e888f8972cc506cb053c50b0a189f5f547564b0a3b944",
-  "fuente": "mpf",
-  "fuente_nombre": "Ministerio Público Fiscal",
-  "url": "https://www.fiscales.gob.ar/lesa-humanidad/mar-del-plata-quince-condenados-a-prision-perpetua-en-el-tercer-tramo-del-juicio-subzona-15-por-delitos-de-lesa-humanidad/",
-  "prioridad": 88,
-  "fuente_oficial": true,
-  "dominio_publico": false,
-  "titulo": "Mar del Plata: quince condenados a prisión perpetua en el tercer tramo de la causa Subzona 15",
-  "titulo_original": "Mar del Plata: quince condenados a prisión perpetua en el tercer tramo del juicio Subzona 15 por delitos de lesa humanidad",
-  "bajada": "Quince exmiembros de fuerzas armadas y de seguridad recibieron prisión perpetua en el tercer tramo del juicio por delitos de lesa humanidad en Mar del Plata.",
-  "tipo": "Noticia",
-  "materia": "Derechos Humanos",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Tribunal Oral en lo Criminal",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "El tribunal condenó a prisión perpetua a quince exintegrantes del Ejército, la Armada y la Prefectura Naval como coautores de privaciones ilegales de la libertad, tormentos, homicidios calificados y, en varios casos, delitos contra la integridad sexual cometidos en el circuito represivo de la Subzona 15 contra 119 víctimas.",
-  "puntos_clave": [
-   "Quince represores condenados a prisión perpetua tras un debate iniciado en 2024.",
-   "Se juzgaron y condenaron por primera vez delitos de abuso sexual como hechos independientes cometidos contra mujeres detenidas.",
-   "Se acreditaron crímenes de lesa humanidad que afectaron a 119 víctimas, incluyendo homicidios y desapariciones."
-  ],
-  "impacto_practico": "Permite a los operadores jurídicos analizar los criterios de condena y calificación legal en crímenes de lesa humanidad, en particular el tratamiento de los abusos sexuales como hechos independientes.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "lesa humanidad",
-   "prisión perpetua",
-   "mar del plata",
-   "subzona 15"
-  ],
-  "cita_sugerida": "Tribunal Oral en lo Criminal interviniente en Subzona militar 15 (Tercer tramo), 2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-27T20:22:23+00:00",
-  "ingresado": "2026-11-28T08:52:52+00:00",
-  "fuentes_adicionales": [
-   {
-    "fuente": "infobae",
-    "fuente_nombre": "Infobae Judiciales",
-    "url": "https://www.infobae.com/judiciales/2026/11/30/condenaron-a-prision-perpetua-a-15-exintegrantes-del-ejercito-la-armada-y-prefectura-por-delitos-de-lesa-humanidad/",
-    "titulo": "Condenaron a prisión perpetua a 15 exintegrantes del Ejército, la Armada y Prefectura por delitos de lesa humanidad",
-    "fecha": "2026-11-30T19:01:59+00:00"
-   }
-  ],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
-   "modo": "completo",
-   "avisos": [
-    "caratula descartado: no figura en la fuente"
-   ]
-  },
-  "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-01T01:53:57+00:00"
- },
- {
   "id": "ea4f38c1d41b",
   "url_hash": "ea4f38c1d41b40b8723d3518facdc8a49d8a9270a6f71b02cf8edf69dc8b4977",
   "fuente": "infobae",
@@ -3772,64 +3816,6 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "b84dd2f48289",
-  "url_hash": "b84dd2f482894fe66fb3fd4e93e017677bb3264992ca57a68f43d1c7181d3cb4",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-104983-validar-el-rostro-no-prueba-la-voluntad",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Validar el rostro no prueba la voluntad en estafas virtuales",
-  "titulo_original": "Validar el rostro no prueba la voluntad",
-  "bajada": "La Cámara Civil y Comercial Federal determinó que la validación biométrica acredita identidad pero no consentimiento contractual válido, distribuyendo la responsabilidad en partes iguales por culpa concurrente.",
-  "tipo": "Fallo",
-  "materia": "Civil y Comercial",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Civil y Comercial Federal, Sala III",
-  "caratula": "Di Yorio, Jorge Carlos c/ Banco de la Nación Argentina s/ nulidad de acto jurídico",
-  "identificador_legal": "Causa n° 16677/2022/CA1",
-  "id_legal_norm": "CAUSA 16677/2022",
-  "holding": "La autenticación informática y la validación biométrica de un usuario no demuestran por sí mismas que este hubiera comprendido y querido las consecuencias jurídicas de una operación celebrada bajo engaño, subsistiendo el deber de seguridad de la entidad bancaria en el monitoreo de transacciones inusuales, sin perjuicio de la concurrencia de culpas ante la entrega imprudente de credenciales personales.",
-  "puntos_clave": [
-   "La validación biométrica permite establecer quién realizó un acto, pero no prueba la existencia de un consentimiento contractual informado y libre de vicios.",
-   "El deber de seguridad bancario no se agota en verificar la identidad en el ingreso al sistema, sino que comprende el control activo de las operaciones realizadas.",
-   "Se configuró una responsabilidad concurrente entre la entidad y el cliente, repartiendo los perjuicios al haberse constatado imprudencia en el manejo de credenciales."
-  ],
-  "impacto_practico": "Permite a los litigantes cuestionar la validez de préstamos y transferencias fraudulentas obtenidos mediante ingeniería social aun cuando exista validación biométrica, exigiendo a los bancos acreditar un efectivo control de las operaciones en canales electrónicos.",
-  "normas_citadas": [
-   "art. 42 CN",
-   "ley 24.240",
-   "art. 265 CPCCN",
-   "Comunicación A 7370 BCRA"
-  ],
-  "etiquetas": [
-   "estafas virtuales",
-   "biometría",
-   "deber de seguridad",
-   "relación de consumo",
-   "responsabilidad bancaria"
-  ],
-  "cita_sugerida": "Cámara Civil y Comercial Federal, Sala III, \"Di Yorio, Jorge Carlos c/ Banco de la Nación Argentina s/ nulidad de acto jurídico\", 17/11/2026.",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {
-   "url_fallo": "https://www.diariojudicial.com/uploads/0000063336-original.pdf"
-  },
-  "fecha": "2026-11-27T18:06:40+00:00",
-  "ingresado": "2026-11-28T08:54:22+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -4501,6 +4487,62 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "18898111d3df",
+  "url_hash": "18898111d3dfd7b5d4dc51820292fa1f794d2dd6d65cee25bbc431b1e40238ff",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPL0003664",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "La Pampa: Aprobación de ampliación presupuestaria mediante Ley 3664",
+  "titulo_original": "La Legislatura pampeana aprobó una ampliación presupuestaria",
+  "bajada": "Se incrementaron las erogaciones del Presupuesto General 2026 de la Provincia de La Pampa por un total de 108.600 millones de pesos.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Legislatura de la Provincia de La Pampa",
+  "caratula": "",
+  "identificador_legal": "Ley 3664 de La Pampa",
+  "id_legal_norm": "LEY 3664",
+  "holding": "La Legislatura de La Pampa sancionó la Ley 3664, publicada en el Boletín Oficial del 27/11/2026, mediante la cual se aprobó una ampliación del Presupuesto General 2026 que incrementa las erogaciones de la Administración Provincial en $108.600 millones, sustentado en un aumento de recursos por $100.600 millones y de financiamiento por $8.000 millones, otorgando además facultades al Poder Ejecutivo.",
+  "puntos_clave": [
+   "Incremento de las erogaciones del Presupuesto General 2026 por $108.600 millones.",
+   "Aumento de los recursos estimados en $100.600 millones.",
+   "Ampliación del financiamiento de la Administración Provincial por $8.000 millones."
+  ],
+  "impacto_practico": "Permite conocer la modificación de las partidas presupuestarias provinciales y las facultades conferidas al Poder Ejecutivo en el marco de la ejecución del presupuesto.",
+  "normas_citadas": [
+   "Ley 3664"
+  ],
+  "etiquetas": [
+   "presupuesto",
+   "la pampa",
+   "ley",
+   "erogaciones"
+  ],
+  "cita_sugerida": "Ley 3664 de La Pampa, B.O. 27/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "La Legislatura pampeana aprobó una ampliación presupuestaria",
+   "Incrementaron en $108.600 millones el total de erogaciones",
+   "la norma faculta al Poder Ejecutivo"
+  ],
+  "extracto_oficial": "Incrementaron en $108.600 millones el total de erogaciones del Presupuesto General 2026, con un aumento de $100.600 millones en los recursos y de $8.000 millones en el financiamiento de la Administración Provincial. La norma faculta al Poder Ejecutivo ...",
+  "oficial": {},
+  "fecha": "2026-11-27T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:34:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -5822,67 +5864,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "cdf0a64a710c",
-  "url_hash": "cdf0a64a710c62cc0d1a1a6e83d3f58405d16bbdf221a499d237c1594c0cb0ed",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-104977-sin-senal-para-la-exencion",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Cámara Federal de Paraná confirma validez de tasas municipales a Telefónica",
-  "titulo_original": "Sin señal para la exención",
-  "bajada": "La Cámara Federal de Paraná rechazó la apelación de Telefónica Móviles Argentina S.A. y ratificó la exigibilidad de la Tasa por Inspección Sanitaria, Higiene, Profilaxis y Seguridad (TISHPS) y del Fondo Municipal de Promoción.",
-  "tipo": "Fallo",
-  "materia": "Contencioso Administrativo",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Federal de Paraná",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "La jurisdicción federal en materia de telecomunicaciones es compatible con el ejercicio del poder de policía y la potestad fiscal de los municipios, siempre que se acredite la puesta a disposición del servicio y el municipio actúe dentro de sus competencias locales sin interferir en la política nacional.",
-  "puntos_clave": [
-   "La competencia federal en telecomunicaciones no excluye automáticamente el poder de policía ni la potestad tributaria municipal sobre locales comerciales.",
-   "El municipio acreditó el despliegue de su actividad mediante expedientes administrativos de habilitación y la normativa local vigente.",
-   "La invocación del art. 39 de la Ley 19.798 resulta inaplicable para eximir de tributos locales que no corresponden al derecho de ocupación de la vía pública."
-  ],
-  "impacto_practico": "Permite a los municipios exigir tasas retributivas a empresas de telecomunicaciones por establecimientos locales, delimitando el alcance de la potestad tributaria local frente a la jurisdicción federal.",
-  "normas_citadas": [
-   "arts. 16, 17, 28, 31, 33, 75 incs. 13, 18, 32; 126 de la CN",
-   "Ley 19.798",
-   "Ley 27.078",
-   "DNU 690/2020"
-  ],
-  "etiquetas": [
-   "tasas municipales",
-   "telecomunicaciones",
-   "poder de policia",
-   "tishps",
-   "jurisdiccion federal"
-  ],
-  "cita_sugerida": "Cámara Federal de Paraná, \"Telefónica Móviles Argentina S.A. c/ EN-ENACOM y otro s/ contencioso administrativo\", 17/11/2026.",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {
-   "url_fallo": "https://www.diariojudicial.com/uploads/0000063332-original.pdf"
-  },
-  "fecha": "2026-11-27T08:44:21+00:00",
-  "ingresado": "2026-11-28T19:49:06+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": [
-    "caratula descartado: no figura en la fuente",
-    "identificador_legal descartado: no figura en la fuente"
-   ]
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "4aeb69a370e1",
   "url_hash": "4aeb69a370e1ae99e1280ccb0afb8203cdb2fd4bb94c1914e0ffb841c3093676",
   "fuente": "diario_judicial",
@@ -6847,71 +6828,6 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-11-28T09:11:19+00:00"
- },
- {
-  "id": "fe7fc948917f",
-  "url_hash": "fe7fc948917f5fe6414c5d60c51029de0422d28b1d90b1c44c52734dc730d49b",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-104972-honorario-juicio-y-ejecucion-asuntos-separados",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Honorarios: ordenan discriminar tareas del proceso principal y de la ejecución de sentencia",
-  "titulo_original": "Honorario: Juicio y Ejecución, asuntos separados",
-  "bajada": "La Cámara Civil ordenó discriminar los honorarios entre el proceso principal y la ejecución de sentencia antes de resolver las apelaciones.",
-  "tipo": "Fallo",
-  "materia": "Civil y Comercial",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala H",
-  "caratula": "C., M. B. c/ R., L. A. s/FIJACION DE RENTA COMPENSACION POR USO DE VIVIENDA",
-  "identificador_legal": "17546/2016",
-  "id_legal_norm": "17546/2016",
-  "holding": "Corresponde discriminar los honorarios diferenciando las labores del proceso principal de las de la ejecución de sentencia, aplicando la ley vigente al comienzo de cada etapa procesal, antes de tratar las apelaciones sobre el monto de los estipendios.",
-  "puntos_clave": [
-   "Se debe diferenciar la labor del proceso principal de la ejecución de sentencia para regular honorarios.",
-   "El régimen arancelario aplicable se determina según la ley vigente al comienzo de cada etapa procesal.",
-   "Se difiere el tratamiento sobre la suficiencia o elevación de los estipendios hasta que se realice la discriminación."
-  ],
-  "impacto_practico": "Obliga a los letrados y tribunales inferiores a detallar separadamente los trabajos cumplidos en cada etapa para permitir un adecuado control recursivo en materia arancelaria.",
-  "normas_citadas": [
-   "Ley 21.839",
-   "Ley 24.432",
-   "Ley 27.423"
-  ],
-  "etiquetas": [
-   "honorarios",
-   "ejecución de sentencia",
-   "ley arancelaria",
-   "proceso principal"
-  ],
-  "cita_sugerida": "CNCiv, Sala H, 26/11/2026, \"C., M. B. c/ R., L. A. s/FIJACION DE RENTA COMPENSACION POR USO DE VIVIENDA\"",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {
-   "url_fallo": "https://www.diariojudicial.com/uploads/0000063326-original.pdf"
-  },
-  "fecha": "2026-11-26T16:14:25+00:00",
-  "ingresado": "2026-11-28T08:59:37+00:00",
-  "fuentes_adicionales": [
-   {
-    "fuente": "diario_judicial",
-    "fuente_nombre": "Diario Judicial",
-    "url": "https://www.diariojudicial.com/news-104972-honorarios-juicio-y-ejecucion-asuntos-separados",
-    "titulo": "Honorarios: Juicio y Ejecución, asuntos separados",
-    "fecha": "2026-11-26T16:14:25+00:00"
-   }
-  ],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-11-28T09:00:37+00:00"
  },
  {
   "id": "d544a914f25e",
@@ -12628,6 +12544,62 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "7761b9ca0b52",
+  "url_hash": "7761b9ca0b52e77f0b633b813b8ca1da022510cd81a20b836a008bbba82a9923",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPV0002134",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Tierra del Fuego aprobó convenio de compensación con Nación",
+  "titulo_original": "Tierra del Fuego aprobó un convenio con Nación para compensar obligaciones recíprocas",
+  "bajada": "La Legislatura provincial ratificó el convenio aprobado por Decreto provincial 1894/26 para compensar obligaciones recíprocas con el Estado Nacional.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Tierra del Fuego",
+  "tribunal": "Legislatura de la Provincia de Tierra del Fuego",
+  "caratula": "",
+  "identificador_legal": "Ley 1638 de Tierra del Fuego",
+  "id_legal_norm": "LEY 1638",
+  "holding": "Se aprueba el convenio celebrado con la Nación para ordenar y compensar obligaciones pendientes entre ambas jurisdicciones en el marco de una estrategia de saneamiento financiero.",
+  "puntos_clave": [
+   "Aprobación legislativa del convenio de compensación financiera.",
+   "Ratificación previa efectuada mediante Decreto provincial 1894/26.",
+   "Saneamiento de obligaciones recíprocas entre Nación y Tierra del Fuego."
+  ],
+  "impacto_practico": "Permite regularizar la situación fiscal y las cuentas pendientes entre el Estado Nacional y la provincia de Tierra del Fuego.",
+  "normas_citadas": [
+   "Ley 1638",
+   "Decreto 1894/26"
+  ],
+  "etiquetas": [
+   "tierra del fuego",
+   "compensación",
+   "convenio",
+   "saneamiento financiero"
+  ],
+  "cita_sugerida": "Ley 1638 de Tierra del Fuego, B.O. 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Tierra del Fuego aprobó un convenio con Nación para compensar obligaciones recíprocas",
+   "La Legislatura provincial aprobó el convenio previamente ratificado por el Decreto provincial 1894/26"
+  ],
+  "extracto_oficial": "La Legislatura provincial aprobó el convenio previamente ratificado por el Decreto provincial 1894/26, a fin de ordenar las obligaciones pendientes entre Nación y Tierra del Fuego mediante su compensación, en el marco de una estrategia de saneamiento ...",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:35:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "74406f6b140b",
   "url_hash": "74406f6b140bd40a14f1922501253c4f6a09390371b7cc56401d5ff82b811822",
   "fuente": "saij_boletin",
@@ -12779,6 +12751,61 @@
   "oficial": {},
   "fecha": "2026-11-20T15:00:00+00:00",
   "ingresado": "2026-11-26T20:31:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6047a2d47b71",
+  "url_hash": "6047a2d47b71065487c853eea940ad5cd815feea465e2cf7336473c5d0d30408",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPV0002135",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Tierra del Fuego: nuevo régimen de financiamiento educativo",
+  "titulo_original": "Tierra del Fuego crea un régimen de financiamiento integral para el sistema educativo",
+  "bajada": "Se estableció un régimen de financiamiento para el sistema educativo que prevé alcanzar el 7,8% del Producto Bruto Geográfico provincial en cinco años.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Tierra del Fuego",
+  "tribunal": "Legislatura de la Provincia de Tierra del Fuego",
+  "caratula": "",
+  "identificador_legal": "Ley 1639 de Tierra del Fuego",
+  "id_legal_norm": "LEY 1639",
+  "holding": "Se sancionó la Ley 1639 que crea un régimen de financiamiento integral para el sistema educativo provincial, fijando como meta una inversión del 7,8% del Producto Bruto Geográfico en un plazo quinquenal y creando el Fondo de Financiamiento Educativo.",
+  "puntos_clave": [
+   "Creación del régimen de financiamiento integral para el sistema educativo provincial.",
+   "Meta de inversión fijada en el 7,8% del Producto Bruto Geográfico en cinco años.",
+   "Creación específica del Fondo de Financiamiento Educativo."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y funcionarios conocer la nueva pauta presupuestaria obligatoria destinada al sistema educativo provincial y la afectación de recursos mediante el Fondo creado.",
+  "normas_citadas": [
+   "Ley 1639"
+  ],
+  "etiquetas": [
+   "educación",
+   "financiamiento",
+   "tierra del fuego",
+   "presupuesto"
+  ],
+  "cita_sugerida": "Ley 1639 de Tierra del Fuego, B.O. 20/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Establecieron un régimen de financiamiento educativo que fija como meta alcanzar",
+   "Para ello, crearon el Fondo de Financiamiento Educativo"
+  ],
+  "extracto_oficial": "Establecieron un régimen de financiamiento educativo que fija como meta alcanzar una inversión equivalente al 7,8% del Producto Bruto Geográfico provincial en un plazo de cinco años. Para ello, crearon el Fondo de Financiamiento Educativo, incorporaron ...",
+  "oficial": {},
+  "fecha": "2026-11-20T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:35:34+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -15777,14 +15804,23 @@
   },
   "fecha": "2026-11-12T15:00:00+00:00",
   "ingresado": "2026-11-26T01:50:41+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/11/fallos-csjn-excesivo-rigor-si-se-considero-caduca-la-accion-pese-a-que-las-partes-exhibieron-sus-posiciones-sobre-el-plano-sustancial-y-alegaron-sobre-las-pruebas/",
+    "titulo": "CSJN: Excesivo rigor si se consideró caduca la acción pese a que las partes exhibieron sus posiciones sobre el plano sustancial y alegaron sobre las pruebas",
+    "fecha": "2026-12-11T09:00:42+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-11T16:58:51+00:00"
  },
  {
   "id": "ba713c7c3bd8",
@@ -16084,6 +16120,63 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "78c3f152cd2f",
+  "url_hash": "78c3f152cd2ffcda16d39d1556c51f231b5764188b2c320ef2f9f4270cc22827",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPT0010025",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Regulación de alojamientos turísticos y plataformas en Tucumán",
+  "titulo_original": "Regulan en Tucumán los alojamientos turísticos y establece obligaciones para prestadores y plataformas",
+  "bajada": "Se estableció un nuevo marco regulatorio para los servicios de alojamiento turístico en Tucumán mediante la Ley 10025, derogando el régimen de la Ley 5.204.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Tucumán",
+  "tribunal": "Legislatura de la Provincia de Tucumán",
+  "caratula": "",
+  "identificador_legal": "Ley 10025 de Tucumán",
+  "id_legal_norm": "LEY 10025",
+  "holding": "La norma regula la prestación, comercialización y fiscalización de los alojamientos turísticos en la provincia de Tucumán, creando el Registro Provincial de Alojamientos e imponiendo obligaciones tanto a los prestadores tradicionales como a las plataformas digitales de intermediación.",
+  "puntos_clave": [
+   "Sustitución del régimen anterior previsto en la Ley 5.204.",
+   "Creación del Registro Provincial de Alojamientos.",
+   "Establecimiento de obligaciones para prestadores y plataformas digitales."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y prestadores turísticos conocer el nuevo marco legal de habilitación, fiscalización y comercialización de alojamientos en Tucumán, así como las responsabilidades de las plataformas digitales.",
+  "normas_citadas": [
+   "Ley 10025",
+   "Ley 5204"
+  ],
+  "etiquetas": [
+   "alojamiento turístico",
+   "tucumán",
+   "plataformas digitales",
+   "registro provincial"
+  ],
+  "cita_sugerida": "Ley 10025 de Tucumán, B.O. 10/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Establecieron un marco regulatorio para la prestación, comercialización y fiscalización de los servicios de alojamiento turístico",
+   "reemplazando el régimen anterior de la Ley 5.204",
+   "La norma crea el Registro Provincial de Alojamientos"
+  ],
+  "extracto_oficial": "Establecieron un marco regulatorio para la prestación, comercialización y fiscalización de los servicios de alojamiento turístico en toda la provincia, reemplazando el régimen anterior de la Ley 5.204. La norma crea el Registro Provincial de Alojamientos ...",
+  "oficial": {},
+  "fecha": "2026-11-10T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:36:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -16902,6 +16995,61 @@
   },
   "fecha": "2026-11-05T15:00:00+00:00",
   "ingresado": "2026-11-26T01:55:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "aacb51db4eff",
+  "url_hash": "aacb51db4eff49096cd2d04e4437dd78db76c5dbc3f6a03a32f1b40a917925ab",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/LPT0010024",
+  "prioridad": 93,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Tucumán: Capacitación obligatoria para agentes estatales en derechos de personas mayores",
+  "titulo_original": "Tucumán establece una capacitación obligatoria para agentes del Estado en derechos de las personas mayores",
+  "bajada": "Se creó el programa Formación Obligatoria en Perspectiva en Vejez para establecer la capacitación en derechos humanos y trato digno.",
+  "tipo": "Norma",
+  "materia": "Derechos Humanos",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Tucumán",
+  "tribunal": "Legislatura de la Provincia de Tucumán",
+  "caratula": "",
+  "identificador_legal": "Ley 10024 de Tucumán",
+  "id_legal_norm": "LEY 10024",
+  "holding": "La provincia de Tucumán dispuso la obligatoriedad de capacitar a los agentes de los poderes públicos en materia de derechos humanos, perspectiva de vejez y trato digno hacia las personas adultas mayores mediante la creación del programa específico.",
+  "puntos_clave": [
+   "Creación del programa Formación Obligatoria en Perspectiva en Vejez: Buen Trato Tucumán.",
+   "Obligatoriedad de capacitación para agentes de los poderes públicos provinciales.",
+   "Enfoque en derechos humanos, perspectiva de vejez y trato digno."
+  ],
+  "impacto_practico": "Obliga a los agentes estatales de Tucumán a formarse en derechos de las personas mayores, modificando los estándares de atención y actuación administrativa.",
+  "normas_citadas": [
+   "Ley 10024"
+  ],
+  "etiquetas": [
+   "personas mayores",
+   "capacitación obligatoria",
+   "derechos humanos",
+   "tucumán"
+  ],
+  "cita_sugerida": "Ley 10024 de Tucumán, B.O. 04/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Ley 10024 de Tucumán",
+   "Crearon el programa Formación Obligatoria en Perspectiva en Vejez"
+  ],
+  "extracto_oficial": "Crearon el programa Formación Obligatoria en Perspectiva en Vejez: Buen Trato Tucumán, que establece la capacitación obligatoria en derechos humanos, perspectiva de vejez y trato digno hacia las personas adultas mayores para los agentes de los poderes ...",
+  "oficial": {},
+  "fecha": "2026-11-04T15:00:00+00:00",
+  "ingresado": "2026-12-11T16:36:55+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,

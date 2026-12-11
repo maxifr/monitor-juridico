@@ -1,9 +1,4 @@
 {
- "2026-11-27": {
-  "texto": 400,
-  "gemini-3.5-flash-lite": 400,
-  "embedding": 95
- },
  "2026-11-28": {
   "tarea:RespuestaTriage": 3,
   "texto": 323,
@@ -149,5 +144,17 @@
   "error:503": 13,
   "reintento:FichaCurada": 8,
   "reintento:VeredictoDuplicado": 5
+ },
+ "2026-12-11": {
+  "tarea:RespuestaTriage": 1,
+  "texto": 242,
+  "gemini-3.5-flash-lite": 235,
+  "tarea:FichaCurada": 65,
+  "embedding": 56,
+  "tarea:VeredictoDuplicado": 119,
+  "error:503": 62,
+  "reintento:VeredictoDuplicado": 17,
+  "reintento:FichaCurada": 40,
+  "gemini-3.1-flash-lite": 7
  }
 }
