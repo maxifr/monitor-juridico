@@ -1,5 +1,620 @@
 [
  {
+  "id": "fc26b4cf09fd",
+  "url_hash": "fc26b4cf09fd67479e467c2ea33a2dd14440885110078c734177f796525fbd78",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/NV52990",
+  "prioridad": 93,
+  "fuente_oficial": false,
+  "dominio_publico": true,
+  "titulo": "Corte bonaerense ordenó relocalizar a una niña por emisiones industriales",
+  "titulo_original": "La Corte bonaerense ordenó relocalizar a una niña ante el riesgo de daño a su salud por emisiones industriales",
+  "bajada": "La Suprema Corte de Justicia bonaerense dispuso cautelarmente la relocalización urgente de una niña y su familia ante el riesgo a su salud.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de La Plata",
+  "caratula": "M. A. N. y otros c/ SIKA Argentina",
+  "identificador_legal": "Suprema Corte de Justicia de La Plata",
+  "id_legal_norm": null,
+  "holding": "La Suprema Corte de Justicia provincial ordenó como medida cautelar la relocalización urgente de una niña y su grupo familiar debido al agravamiento de su estado de salud derivado de la cercanía con una planta industrial y sus emisiones.",
+  "puntos_clave": [
+   "Medida cautelar dictada por la Suprema Corte bonaerense",
+   "Protección de la salud ante emisiones de planta industrial",
+   "Orden de relocalización urgente del grupo familiar"
+  ],
+  "impacto_practico": "Permite a los litigantes invocar un precedente de tutela urgente en materia ambiental y de salud cuando existen riesgos comprobados para menores por actividad industrial.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "medida cautelar",
+   "salud",
+   "derecho ambiental",
+   "emisiones industriales"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de La Plata, Buenos Aires, 27/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "La Corte bonaerense ordenó relocalizar a una niña ante el riesgo de daño a su salud por emisiones industriales",
+   "la Suprema Corte de Justicia bonaerense dispuso cautelarmente su relocalización urgente"
+  ],
+  "extracto_oficial": "Ante el agravamiento del estado de salud de una niña que reside en las inmediaciones de una planta industrial, la Suprema Corte de Justicia bonaerense dispuso cautelarmente su relocalización urgente junto con su grupo familiar en una vivienda situada ...",
+  "oficial": {},
+  "fecha": "2026-12-12T05:33:13+00:00",
+  "ingresado": "2026-12-02T10:50:17+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-104997-reubicar-para-proteger-la-salud",
+    "titulo": "Reubicar para proteger la salud",
+    "fecha": "2026-12-01T13:46:08+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/06/la-justicia-ordeno-mudar-de-urgencia-a-una-nina-afectada-por-la-contaminacion-de-una-fabrica-en-la-matanza/",
+    "titulo": "La Justicia ordenó mudar de urgencia a una niña afectada por la contaminación de una fábrica en La Matanza",
+    "fecha": "2026-12-06T17:30:21+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/11/fallos-empresa-debe-costear-la-relocalizacion-de-la-nina-y-su-nucleo-familiar-a-un-inmueble-alejado-de-la-planta-industrial-que-emana-polvos-y-particulas-que-deterioran-la-salud-de-la-menor/",
+    "titulo": "Empresa debe costear la relocalización de la niña y su núcleo familiar a un inmueble alejado de la planta industrial que emana polvos y partículas que deterioran la salud de la menor",
+    "fecha": "2026-12-11T09:00:51+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7137/Ambiental-una-empresa-debera-pagar-el-alquiler-y-mudanza-de-una-nina-por-presunta-contaminacion",
+    "titulo": "Ambiental: una empresa deberá pagar el alquiler y mudanza de una niña por presunta contaminación",
+    "fecha": "2026-12-03T15:00:00+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-12T05:33:19+00:00"
+ },
+ {
+  "id": "f4a1afab4677",
+  "url_hash": "f4a1afab4677cf90b46b99e51ec3d2612470f099fb1af45c5c539e1dc23a88d5",
+  "fuente": "saij_boletin",
+  "fuente_nombre": "SAIJ — Boletín de novedades",
+  "url": "https://www.saij.gob.ar/NV53004",
+  "prioridad": 93,
+  "fuente_oficial": false,
+  "dominio_publico": true,
+  "titulo": "Condenan a OSDE por negar cobertura médica a niño con discapacidad",
+  "titulo_original": "Condenaron a OSDE por la reiterada negativa a cubrir prestaciones de salud de un niño con discapacidad",
+  "bajada": "Un juzgado civil y comercial de Mar del Plata ordenó a la prepaga pagar una millonaria indemnización por daño moral y daño punitivo tras reiteradas negativas de cobertura.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial nro 9 de Mar del Plata",
+  "caratula": "C.R.D Y OTROS C/ OSDE ORGANIZACION DE SERVICIOS DIRECTOS EMPRESARIOS S/ RECLAMO CONTRA ACTOS DE PARTICULARES",
+  "identificador_legal": "Juzgado en lo Civil y Comercial nro 9 de Mar del Plata",
+  "id_legal_norm": "JUZGADO EN LO CIVIL Y COMERCIAL 9 DE MAR DEL PLATA",
+  "holding": "Se condenó a la empresa de medicina prepaga al pago de ochenta millones de pesos por daño moral y el equivalente a cincuenta canastas básicas totales por daño punitivo, al tener por acreditado el incumplimiento reiterado en las prestaciones de salud requeridas para un niño con discapacidad.",
+  "puntos_clave": [
+   "Condena a empresa de medicina prepaga por negativa injustificada de cobertura.",
+   "Otorgamiento de indemnización por ochenta millones de pesos en concepto de daño moral.",
+   "Imposición de daño punitivo fijado en el equivalente a cincuenta canastas básicas totales."
+  ],
+  "impacto_practico": "Constituye un precedente relevante en materia de derecho del consumo y salud para fundamentar reclamos indemnizatorios severos ante incumplimientos reiterados de prepagas frente a pacientes con discapacidad.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "salud",
+   "discapacidad",
+   "daño punitivo",
+   "daño moral",
+   "medicina prepaga"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial nro 9 de Mar del Plata, Buenos Aires, 25/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Condenaron a OSDE por la reiterada negativa a cubrir prestaciones de salud",
+   "abonar $80 millones en concepto de daño moral",
+   "equivalente a 50 canastas básicas totales en concepto de daño punitivo"
+  ],
+  "extracto_oficial": "Un juzgado civil y comercial de Mar del Plata condenó a la empresa de medicina prepaga a abonar $80 millones en concepto de daño moral y el equivalente a 50 canastas básicas totales en concepto de daño punitivo. Consideró acreditado el incumplimiento ...",
+  "oficial": {},
+  "fecha": "2026-12-12T05:32:58+00:00",
+  "ingresado": "2026-12-01T01:46:25+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7131/Una-prepaga-debera-indemnizar-a-una-familia-por-obligarla-a-iniciar-reiterados-amparos-para-cubrir-prestaciones-medicas-de-un-menor",
+    "titulo": "Una prepaga deberá indemnizar a una familia por obligarla a iniciar reiterados amparos para cubrir prestaciones médicas de un menor",
+    "fecha": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-12T05:33:04+00:00"
+ },
+ {
+  "id": "64afebbc4590",
+  "url_hash": "64afebbc45902dd07db6d6e235d5c74c3236a6ad299e8849434b6b8c595ad069",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/12/un-nino-entro-al-jardin-de-una-casa-y-un-perro-lo-mordio-la-justicia-limito-la-responsabilidad-del-dueno-del-animal/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad civil por mordedura de perro: Cámara atribuyó el 50% al dueño y el resto a la víctima",
+  "titulo_original": "Un niño entró al jardín de una casa y un perro lo mordió: la Justicia limitó la responsabilidad del dueño del animal",
+  "bajada": "La Cámara de Apelación modificó una sentencia y estableció una responsabilidad concurrente del 50% entre el dueño de un perro chow chow y la conducta del menor junto a la falta de supervisión adulta.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de Mercedes, Sala II",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal de alzada determinó que existió responsabilidad concurrente en los términos del régimen de daños causados por animales. Valoró que, si bien el dueño contaba con un sistema electrónico de contención pero mantenía el frente accesible, el niño de siete años ingresó por su cuenta al predio sin la debida supervisión del adulto que lo acompañaba.",
+  "puntos_clave": [
+   "Se fijó la responsabilidad del dueño del animal en un 50% por mantener el frente de la propiedad accesible.",
+   "El 50% restante de la responsabilidad se atribuyó a la conducta del menor y a la falta de supervisión del adulto.",
+   "Se ponderó la pericia de ingeniería y los registros fílmicos que acreditaron el ingreso del niño al predio."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos invocar la responsabilidad concurrente o la culpa de la víctima frente a daños causados por animales cuando existen falencias en la vigilancia de menores y el ingreso a propiedad privada.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "daños y perjuicios",
+   "responsabilidad objetiva",
+   "animales",
+   "responsabilidad concurrente"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de Mercedes, Sala II, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-12T05:10:58+00:00",
+  "ingresado": "2026-12-12T05:37:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b59d2a0d6476",
+  "url_hash": "b59d2a0d647615e325fcbce688101e7f7dc9d3185229c833613802e388fd24c8",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/12/el-colegio-no-le-renovo-la-matricula-denuncio-discriminacion-y-anos-despues-demando-la-camara-dio-vuelta-el-fallo-y-ordeno-indemnizarlo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Colegio privado condenado a indemnizar por no renovar matrícula a alumno con dislexia",
+  "titulo_original": "El colegio no le renovó la matrícula, denunció discriminación y años después demandó: la Cámara dio vuelta el fallo y ordenó indemnizarlo",
+  "bajada": "La Cámara Civil revocó el fallo de primera instancia y condenó a un instituto educativo a pagar $5 millones por daño moral tras considerar arbitraria y discriminatoria la no renovación de la matrícula a un alumno con dislexia.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala M",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La negativa de un establecimiento educativo privado a renovar la matrícula de un alumno con dislexia, tras una década de escolaridad, constituye un ejercicio abusivo del derecho de admisión y un acto discriminatorio cuando la institución no logra acreditar razones objetivas y suficientes ni un plan integral de inclusión para respaldar la exclusión.",
+  "puntos_clave": [
+   "Se revoca la sentencia de primera instancia que había rechazado la demanda por daños y perjuicios.",
+   "Se aplica la inversión de la carga probatoria en materia de discriminación ante indicios razonables.",
+   "Se fija una indemnización de $5 millones por daño moral, rechazando los rubros patrimoniales reclamados."
+  ],
+  "impacto_practico": "Obliga a los establecimientos educativos privados a documentar adecuadamente y justificar de manera objetiva cualquier decisión de no renovar matrículas, especialmente en casos de alumnos con dificultades específicas de aprendizaje.",
+  "normas_citadas": [
+   "Ley 23.592"
+  ],
+  "etiquetas": [
+   "derecho de admisión",
+   "dislexia",
+   "discriminación",
+   "daño moral",
+   "educación privada"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala M, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-12T05:10:30+00:00",
+  "ingresado": "2026-12-12T05:38:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a79d4925b381",
+  "url_hash": "a79d4925b381f5a6096324151a345dbefea04c10aac6dcfdce60cdbfcc13ec4b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/11/causa-andis-el-juez-ariel-lijo-rechazo-la-nulidad-de-los-audios-de-spagnuolo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa ANDIS: el juez Ariel Lijo rechazó la nulidad de los audios de Spagnuolo",
+  "titulo_original": "Causa ANDIS: el juez Ariel Lijo rechazó la nulidad de los audios de Spagnuolo",
+  "bajada": "El juez federal Ariel Lijo rechazó un pedido de nulidad sobre los audios atribuidos a Diego Orlando Spagnuolo y denegó su solicitud de sobreseimiento en la causa por presuntas irregularidades en la ANDIS.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal",
+  "caratula": "Causa ANDIS",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado determinó que los registros sonoros carecen de relevancia jurídica como prueba de cargo para fundamentar la imputación o decisiones de mérito, por lo que las limitaciones técnicas informadas por la Gendarmería sobre posibles ediciones no anulan las diligencias de la investigación.",
+  "puntos_clave": [
+   "El juez federal Ariel Lijo rechazó la nulidad de los audios y el sobreseimiento de Diego Orlando Spagnuolo.",
+   "La pericia de la Gendarmería detectó señales compatibles con ediciones en los audios pero no pudo determinar de manera concluyente su origen ni la identidad de los hablantes.",
+   "El tribunal concluyó que las grabaciones no fueron utilizadas como prueba de cargo para sustentar las imputaciones ni las resoluciones posteriores."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos evaluar el tratamiento de registros sonoros con observaciones periciales técnicas dentro de investigaciones por corrupción y su independencia respecto de otras pruebas válidas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "nulidad procesal",
+   "audios",
+   "andis",
+   "peritaje",
+   "sobreseimiento"
+  ],
+  "cita_sugerida": "Juzgado Federal, Causa ANDIS, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-11T22:08:02+00:00",
+  "ingresado": "2026-12-12T05:39:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1491893a6fdb",
+  "url_hash": "1491893a6fdbcc88b25230703523eaa3ad1f70f09fca21a8a1c9113b78154795",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/santa-rosa-condenaron-a-cinco-anos-de-prision-a-un-hombre-por-comercializacion-de-cocaina-y-tenencia-de-armas-de-fuego/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Santa Rosa: condena de cinco años por comercialización de cocaína y tenencia de armas",
+  "titulo_original": "Santa Rosa: condenaron a cinco años de prisión a un hombre por comercialización de cocaína y tenencia de armas de fuego",
+  "bajada": "En el marco del primer juicio oral bajo el Código Procesal Penal Federal en Santa Rosa, un hombre fue condenado a cinco años de prisión.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Tribunal Oral de Santa Rosa",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó a cinco años de prisión a un hombre por los delitos de tenencia de estupefacientes con fines de comercialización y tenencia ilegal de arma de fuego, ordenándose asimismo el decomiso de bienes y la destrucción de la droga secuestrada.",
+  "puntos_clave": [
+   "Primer juicio oral y público realizado desde la implementación del Código Procesal Penal Federal en la ciudad de Santa Rosa.",
+   "Condena a cinco años de prisión por tenencia de estupefacientes con fines de comercialización y tenencia ilegal de arma de fuego.",
+   "Decomiso de dinero, armas, municiones, balanzas, teléfonos celulares y un automóvil, junto con la destrucción del material estupefaciente."
+  ],
+  "impacto_practico": "Ejemplifica la aplicación del Código Procesal Penal Federal en la jurisdicción de Santa Rosa con condenas obtenidas en un plazo breve desde el inicio de la causa.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcocriminalidad",
+   "estupefacientes",
+   "tenencia de armas",
+   "juicio oral",
+   "código procesal penal federal"
+  ],
+  "cita_sugerida": "Tribunal Oral de Santa Rosa, 1/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-11T21:18:48+00:00",
+  "ingresado": "2026-12-12T05:34:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "be090ae450b4",
+  "url_hash": "be090ae450b47ee94225c8698bd73471c4096306b7fde56c0514ec03a20cb72b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/11/la-corte-suprema-habilito-un-nuevo-juicio-por-lavado-de-dinero-contra-ex-funcionarios-de-chaco/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema habilitó un nuevo juicio por lavado de dinero contra exfuncionarios de Chaco",
+  "titulo_original": "La Corte Suprema habilitó un nuevo juicio por lavado de dinero contra ex funcionarios de Chaco",
+  "bajada": "El máximo tribunal rechazó los planteos de Horacio Rey y otros acusados, avalando la realización de un nuevo juicio por lavado de activos tras la anulación de sus absoluciones.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Corte Suprema desestimó los recursos extraordinarios presentados por las defensas de exfuncionarios de la provincia de Chaco, con lo cual quedó firme la decisión de la Cámara Federal de Casación Penal que había anulado las absoluciones dictadas por el Tribunal Oral Federal de Resistencia y ordenado la realización de un nuevo debate por lavado de dinero.",
+  "puntos_clave": [
+   "La Corte Suprema rechazó los planteos de Horacio Rey y Roberto Lugo contra la anulación de sus absoluciones.",
+   "La Cámara Federal de Casación Penal había anulado las absoluciones por deficiencias de fundamentación.",
+   "Se ordenó la realización de un juicio de reenvío previsto para el primer semestre de 2027 sin necesidad de repetir toda la prueba."
+  ],
+  "impacto_practico": "Permite a los fiscales avanzar hacia la realización de un nuevo debate oral en el marco de una causa por presunto lavado de activos provenientes de corrupción en Chaco.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de dinero",
+   "corte suprema",
+   "chaco",
+   "exfuncionarios",
+   "casación penal"
+  ],
+  "cita_sugerida": "CSJN, rechazo de recursos en causa por lavado de dinero contra exfuncionarios de Chaco, diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-11T19:56:59+00:00",
+  "ingresado": "2026-12-12T05:39:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c509993bf78e",
+  "url_hash": "c509993bf78ebf45d7f8071cbe5a43c0ca7c4f62a9ff652b29f61259ee54eea6",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/11/postergan-el-control-judicial-sobre-bienes-de-lazaro-baez-por-el-riesgo-de-superposicion-con-otras-causas/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Postergan control judicial sobre bienes de Lázaro Báez para evitar superposición",
+  "titulo_original": "Postergan el control judicial sobre bienes de Lázaro Báez por el riesgo de superposición con otras causas",
+  "bajada": "El TOF 2 aplazó el pedido de la fiscalía para intervenir bienes de Lázaro Báez hasta contar con información sobre cautelares en Santa Cruz.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 2",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal 2 resolvió postergar el análisis sobre la intervención judicial de diversos bienes de Lázaro Báez alcanzados por órdenes de decomiso para evitar superposiciones y contradicciones con medidas cautelares ya dictadas en la investigación que lleva adelante la justicia federal de Río Gallegos.",
+  "puntos_clave": [
+   "El TOF 2 postergó la designación de un administrador recaudador judicial solicitada por los fiscales.",
+   "La medida busca evitar la superposición con investigaciones y cautelares de la justicia federal de Santa Cruz.",
+   "La decisión abarca inmuebles y sociedades vinculadas a Lázaro Báez, como estancias y propiedades societarias."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales coordinar las medidas cautelares sobre bienes decomisados y evita la duplicidad o dispendio jurisdiccional entre distintos tribunales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "decomiso",
+   "bienes",
+   "lazaro baez",
+   "vialidad",
+   "ruta del dinero"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 2, postergación de control judicial sobre bienes de Lázaro Báez, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-11T18:53:18+00:00",
+  "ingresado": "2026-12-12T05:40:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f834e4aa1456",
+  "url_hash": "f834e4aa14569d2d0caaaeadb25ec51a8a309ed2f44c51812fb4815488313db4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/11/casacion-dejo-firme-el-archivo-de-una-denuncia-contra-milei-y-otros-funcionarios-por-las-politicas-de-discapacidad/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación dejó firme el archivo de denuncia contra Milei por discapacidad",
+  "titulo_original": "Casación dejó firme el archivo de una denuncia contra Milei y otros funcionarios por las políticas de discapacidad",
+  "bajada": "La Cámara Federal de Casación Penal confirmó la inadmisión de un recurso contra el archivo de una denuncia por las políticas públicas en materia de discapacidad.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala IV de la Cámara Federal de Casación Penal declaró inadmisible la queja interpuesta por los pretensos querellantes por falta de fundamentación y crítica razonada, ratificando el archivo de una denuncia contra el Presidente de la Nación y otros funcionarios por las políticas públicas de discapacidad, al considerar que no se determinaron adecuadamente las circunstancias de tiempo, modo y lugar de los hechos.",
+  "puntos_clave": [
+   "Se confirmó la inadmisión del recurso de casación interpuesto por los pretendidos querellantes por carecer de la fundamentación exigida legalmente.",
+   "La fiscalía y las instancias anteriores sostuvieron que el derecho penal es última ratio y que los reclamos colectivos debían canalizarse por otras vías.",
+   "El tribunal reafirmó la doctrina del fallo plenario \"Zichy Thyssen\" sobre la legitimación para recurrir la denegación de querellante."
+  ],
+  "impacto_practico": "Útil para litigantes y fiscales al delimitar los recaudos de fundamentación de los recursos de casación contra el rechazo de constitución de querellante, así como la aplicación del criterio de última ratio en materia penal respecto a políticas públicas.",
+  "normas_citadas": [
+   "art. 176 del Código Procesal Penal de la Nación",
+   "art. 463 del Código Procesal Penal de la Nación"
+  ],
+  "etiquetas": [
+   "casación penal",
+   "querellante",
+   "discapacidad",
+   "archivo"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, 11/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-11T18:44:36+00:00",
+  "ingresado": "2026-12-12T05:40:51+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ef4b1e166b47",
+  "url_hash": "ef4b1e166b4728eddedc9af2b476978778171ea2710958ceb6213bfdaa507fe2",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/trata/el-aislamiento-y-el-control-eran-sistematicos-difundieron-los-fundamentos-de-las-condenas-por-la-causa-templo-filadelfia/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Difundieron los fundamentos de las condenas por la causa Templo Filadelfia",
+  "titulo_original": "“El aislamiento y el control eran sistemáticos”: difundieron los fundamentos de las condenas por la causa Templo Filadelfia",
+  "bajada": "El TOF N°2 de San Martín dio a conocer los fundamentos de las condenas a 27 personas por trata de personas, explotación laboral y reducción a la servidumbre bajo la fachada de una secta religiosa.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N°2 de San Martín",
+  "caratula": "Causa Templo Filadelfia",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal condenó a 27 personas por integrar una organización de características sectarias que, durante casi cinco décadas, sometió a personas vulnerables a un sistema sistemático de aislamiento, control, explotación laboral, servidumbre y supresión de identidad mediante coacción psicológica y física.",
+  "puntos_clave": [
+   "Se impusieron penas de hasta 24 años de prisión a los integrantes de la organización.",
+   "Se acreditó un sistema de explotación laboral, venta ambulante forzada y servidumbre doméstica bajo coacción religiosa.",
+   "El tribunal confirmó la sustracción y alteración de identidad de dos niños nacidos en el seno de la congregación."
+  ],
+  "impacto_practico": "Constituye un precedente relevante en materia de criminalidad organizada bajo fachada religiosa, trata de personas con fines de explotación laboral y afectación agravada de la autonomía personal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "trata de personas",
+   "reducción a la servidumbre",
+   "explotación laboral",
+   "supresión de identidad"
+  ],
+  "cita_sugerida": "TOF N°2 de San Martín, Causa Templo Filadelfia, sept 2024 / dif. dic 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-11T18:23:02+00:00",
+  "ingresado": "2026-12-12T05:33:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "25f221c2060c",
+  "url_hash": "25f221c2060c4b9095c12e82579cdcf9f787bb8250db60193dfb7d66aa9ebf58",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/11/cristina-kirchner-insiste-ante-casacion-para-que-le-saquen-la-tobillera-y-flexibilicen-su-regimen-de-visitas/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cristina Kirchner recurre a Casación por tobillera y visitas",
+  "titulo_original": "Cristina Kirchner insiste ante Casación para que le saquen la tobillera y flexibilicen su régimen de visitas",
+  "bajada": "La defensa de Cristina Kirchner apeló ante la Cámara Federal de Casación para lograr el retiro de la tobillera electrónica y flexibilizar el régimen de visitas en su prisión domiciliaria.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "Causa Vialidad",
+  "id_legal_norm": null,
+  "holding": "La defensa de la condenada interpuso un recurso de casación tras la negativa del Tribunal Oral en lo Criminal Federal 2 a modificar las condiciones de la prisión domiciliaria, consistentes en mantener el monitoreo electrónico y un régimen restrictivo de visitas, fundando sus agravios en el principio de progresividad de la pena y la afectación de garantías constitucionales.",
+  "puntos_clave": [
+   "La defensa recurrió a Casación luego de que el TOCF 2 rechazara levantar la tobillera electrónica y flexibilizar las visitas.",
+   "Se invocaron el principio de progresividad de la Ley de Ejecución Penal, las Reglas Nelson Mandela y el artículo 18 de la Constitución Nacional.",
+   "La condenada cumple prisión domiciliaria tras la confirmación de su condena a seis años de prisión por administración fraudulenta."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites y requisitos de la revisión de las condiciones de ejecución de la pena privativa de la libertad bajo la modalidad de prisión domiciliaria, así como el uso de dispositivos de monitoreo electrónico.",
+  "normas_citadas": [
+   "Ley de Ejecución Penal",
+   "Reglas Nelson Mandela",
+   "artículo 18 de la Constitución Nacional"
+  ],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "casación penal",
+   "tobillera electrónica",
+   "ejecución de la pena"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, recurso interpuesto en causa Vialidad, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-11T17:53:31+00:00",
+  "ingresado": "2026-12-12T05:41:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "69a876e5e92f",
   "url_hash": "69a876e5e92fddb9063b393028877919de840940fe87fc9fafbf734a6590d7c5",
   "fuente": "saij_boletin",
@@ -1116,6 +1731,62 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "1125b6c24f35",
+  "url_hash": "1125b6c24f3541396dbc36525c3ecfce1168d302d3d169e4b1ceb2df927581c7",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105075-es-ley-el-seclo-porteno",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Creación del Servicio de Conciliación Laboral Previa y Obligatoria (DICOP) en CABA",
+  "titulo_original": "Es Ley el SECLO porteño",
+  "bajada": "La Legislatura porteña aprobó la creación de la Dirección de Conciliación Obligatoria Previa para reducir la litigiosidad laboral antes de llegar a los tribunales.",
+  "tipo": "Norma",
+  "materia": "Laboral",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "CABA",
+  "tribunal": "Legislatura de la Ciudad Autónoma de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se aprueba la creación del Servicio de Conciliación Laboral Previa y Obligatoria (DICOP) en el ámbito de la Ciudad Autónoma de Buenos Aires, estableciendo la obligatoriedad de agotar esta instancia administrativa previa a toda acción judicial en conflictos individuales o pluriindividuales de trabajo, con control de legalidad de los acuerdos y la creación de un Registro de Conciliadores.",
+  "puntos_clave": [
+   "Creación de la DICOP como instancia administrativa previa y obligatoria a la vía judicial laboral en CABA.",
+   "Establecimiento del Registro de Conciliadores Laborales y un Fondo de Financiamiento para honorarios básicos.",
+   "Los acuerdos homologados tendrán efecto de cosa juzgada y constituirán título ejecutivo."
+  ],
+  "impacto_practico": "Obliga a los litigantes y letrados a transitar la instancia de conciliación previa en el ámbito de CABA antes de promover demandas ante la Justicia del Trabajo local, modificando la dinámica de resolución de conflictos laborales.",
+  "normas_citadas": [
+   "Constitución de la Ciudad Autónoma de Buenos Aires"
+  ],
+  "etiquetas": [
+   "seclo",
+   "conciliacion previa",
+   "derecho laboral",
+   "caba"
+  ],
+  "cita_sugerida": "Legislatura de la Ciudad Autónoma de Buenos Aires, Ley de Creación del Servicio de Conciliación Laboral Previa y Obligatoria, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063426-original.pdf"
+  },
+  "fecha": "2026-12-11T15:38:28+00:00",
+  "ingresado": "2026-12-12T05:34:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "a6290496200d",
   "url_hash": "a6290496200d54fe5511e3b25f45e15eb1c9c500c7f3275fd11a91b08f296991",
   "fuente": "infobae",
@@ -1278,6 +1949,64 @@
   "actualizado": "2026-12-11T16:52:52+00:00"
  },
  {
+  "id": "08353074e280",
+  "url_hash": "08353074e2807eec0973aa817c76684ecf29216e3c15d29d2393d86340504680",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105072-mercado-libre-de-informacion",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a Mercado Libre por bloqueo injustificado de cuentas y daño punitivo",
+  "titulo_original": "Mercado Libre de información",
+  "bajada": "El Juzgado de Paz de Cipolletti condenó a Mercado Libre a indemnizar a un usuario cuyas cuentas fueron bloqueadas permanentemente sin la debida información ni canales de defensa.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Juzgado de Paz de Cipolletti",
+  "caratula": "CALVEIRA, SEBASTIÁN AARÓN C/ MERCADO LIBRE S.R.L. S/ MENOR CUANTÍA - DERECHOS DE LOS CONSUMIDORES Y USUARIOS",
+  "identificador_legal": "EXPTE N° CI-00496-JP-2025",
+  "id_legal_norm": "EXPTE CI-00496-JP-2025",
+  "holding": "Se determinó la responsabilidad de la empresa por vulnerar el derecho a la información y el trato digno del consumidor al bloquear cuentas de manera permanente bajo la excusa de un fraude, sin brindar detalles específicos y aplicando una práctica abusiva habitual.",
+  "puntos_clave": [
+   "El bloqueo permanente de cuentas de billeteras virtuales equipara una rescisión contractual y exige cumplimiento estricto del deber de información.",
+   "La falta de detalles sobre denuncias de terceros y la exposición de advertencias públicas a contactos vulneran el trato digno del consumidor.",
+   "La habitualidad de una práctica abusiva empresarial justifica la imposición de una multa en concepto de daño punitivo."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores jurídicos en materia de defensa del consumidor frente a bloqueos arbitrarios en plataformas de pagos y comercio electrónico.",
+  "normas_citadas": [
+   "Ley N° 24.240",
+   "art. 8 bis LDC",
+   "art. 52 bis LDC",
+   "art. 1710 CCyCN",
+   "arts. 1096/1099 CCyCN"
+  ],
+  "etiquetas": [
+   "defensa del consumidor",
+   "daño punitivo",
+   "billeteras virtuales",
+   "trato digno"
+  ],
+  "cita_sugerida": "Juzgado de Paz de Cipolletti, 'CALVEIRA, SEBASTIÁN AARÓN C/ MERCADO LIBRE S.R.L.', 09/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063424-original.pdf"
+  },
+  "fecha": "2026-12-11T14:27:35+00:00",
+  "ingresado": "2026-12-12T05:35:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "25f9d3056a20",
   "url_hash": "25f9d3056a2080eae3a3ae508f87c077cdb814260f84dcf1a1b024d1b6205098",
   "fuente": "infobae",
@@ -1325,6 +2054,62 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c1f1f393db6a",
+  "url_hash": "c1f1f393db6aaa75dc012ae1cccf3e12e5d1dd91323edd7b7d6b9e5851310844",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105071-a-hacerse-responsable-en-su-pais",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema dejó firmes siete extradiciones con resguardos humanitarios",
+  "titulo_original": "A hacerse responsable en su país",
+  "bajada": "El máximo tribunal ratificó diversas solicitudes de extradición formuladas por países de la región, incorporando en varios casos pautas específicas sobre condiciones de detención y vínculos familiares.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "NUÑEZ OLIVERA, CRISTIAN LEONARDO s/ EXTRADICION",
+  "identificador_legal": "FPO 1532/2024/CS1",
+  "id_legal_norm": "FPO 1532/2024",
+  "holding": "La Corte Suprema confirmó la procedencia de múltiples extradiciones al verificar el cumplimiento de los recaudos legales de la cooperación internacional, remitiéndose en lo pertinente a los dictámenes de la Procuración General de la Nación y avalando la inclusión de exhortos al Estado requirente para garantizar los derechos fundamentales y estándares internacionales de los requeridos.",
+  "puntos_clave": [
+   "Se confirmó la extradición de Cristian Leonardo Núñez Olivera a la República Federativa de Brasil por el delito de homicidio calificado.",
+   "El Tribunal ratificó el criterio de dar curso a la cooperación internacional cuando se cumplen los requisitos legales y se otorgan garantías suficientes por los países requirentes.",
+   "Se destacó la facultad de los jueces de grado de incorporar resguardos específicos sobre condiciones de encierro, salud y vínculos familiares."
+  ],
+  "impacto_practico": "Brinda certeza jurídica a los operadores sobre los estándares exigidos por la Corte para viabilizar extradiciones y la admisibilidad de plantear condiciones humanitarias y de resguardo de derechos fundamentales en el trámite.",
+  "normas_citadas": [
+   "ley 17.272"
+  ],
+  "etiquetas": [
+   "extradición",
+   "cooperación internacional",
+   "derechos humanos",
+   "narcotráfico"
+  ],
+  "cita_sugerida": "CSJN, FPO 1532/2024/CS1, \"Nuñez Olivera, Cristian Leonardo s/ extradición\", 10/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063425-original.pdf"
+  },
+  "fecha": "2026-12-11T14:20:36+00:00",
+  "ingresado": "2026-12-12T05:35:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: artículo 4 de la ley de extradiciones"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -1432,6 +2217,126 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fa3a70a32f4f",
+  "url_hash": "fa3a70a32f4fe4553c0437cec0154147d2130bd3afa511b8000c45bfdee8d79f",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105069-una-causa-varios-expedientes-y-un-solo-juicio",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Acumulación de causas en distintas etapas procesales para juicio abreviado inicial",
+  "titulo_original": "Una causa, varios expedientes y un solo juicio",
+  "bajada": "La Cámara de Acusación de Córdoba revocó el rechazo de un acuerdo de juicio abreviado inicial que englobaba expedientes en etapa de investigación y otros ya elevados a juicio.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Cámara de Acusación de Córdoba",
+  "caratula": "Miranda, Sergio p.s.a. Robo en grado de tentativa - Causa con imputados - Flagrancia",
+  "identificador_legal": "Expte. SACM n° 14796963",
+  "id_legal_norm": "EXPTE. SACM 14796963",
+  "holding": "La acumulación de causas en distintas etapas procesales mediante el mecanismo de acumulación inversa es jurídicamente admisible para alcanzar una respuesta penal integral y unificada, siempre que se trate de supuestos de baja complejidad y exista expresa conformidad del imputado y la defensa.",
+  "puntos_clave": [
+   "Es procedente la acumulación de expedientes en trámite de flagrancia con causas ya elevadas a Cámara del Crimen para un único juicio abreviado.",
+   "Los principios de progresividad y preclusión son garantías en favor del imputado y no pueden ser invocados para rechazar una solución integral pedida por la propia defensa.",
+   "El Sistema Integral de Flagrancia prevé la acumulación inversa para evitar respuestas punitivas fragmentadas ante pluralidad delictiva."
+  ],
+  "impacto_practico": "Permite a fiscales y defensores articular acuerdos de juicio abreviado que engloben legajos de flagrancia con causas elevadas a juicio, logrando respuestas punitivas unificadas y tempranas.",
+  "normas_citadas": [
+   "art. 356 del CPP",
+   "art. 415 del CPP",
+   "art. 47 del CPP",
+   "art. 48 del CPP",
+   "art. 71 del Código Penal"
+  ],
+  "etiquetas": [
+   "juicio abreviado",
+   "flagrancia",
+   "acumulación de causas",
+   "proceso penal",
+   "córdoba"
+  ],
+  "cita_sugerida": "Cámara de Acusación de Córdoba, \"Miranda, Sergio p.s.a. Robo en grado de tentativa - Causa con imputados - Flagrancia\", 21/10/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063422-original.pdf"
+  },
+  "fecha": "2026-12-11T08:04:03+00:00",
+  "ingresado": "2026-12-12T05:36:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 5 del CPP"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "576f58bc1226",
+  "url_hash": "576f58bc12268d5a077e2e8bb54b8ed4c00b426fcb520131dbac4ba6540c724f",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105044-los-abuelos-no-son-un-cajero-automatico",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Incoherencia jurídica en cuota alimentaria subsidiaria a abuelos",
+  "titulo_original": "Los abuelos no son un cajero automático",
+  "bajada": "El Superior Tribunal de Justicia de La Pampa dejó sin efecto una cuota alimentaria subsidiaria impuesta a un abuelo por contener una contradicción insalvable entre responder por el total de la deuda y limitar el embargo al 5% de sus haberes.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Superior Tribunal de Justicia de La Pampa, Sala A",
+  "caratula": "P.J.O. c/ C.C. y otro s/ Incidente",
+  "identificador_legal": "expediente nº 2454/25",
+  "id_legal_norm": "EXPEDIENTE No 2454/25",
+  "holding": "Exigir al abuelo que responda por el total de la cuota alimentaria adeudada por el progenitor y de manera simultánea limitar su aporte al 5% de sus haberes genera una incoherencia lógica y jurídica. La obligación subsidiaria de los abuelos debe limitarse al porcentaje fijado, y la solidaridad familiar no puede poner en riesgo la propia subsistencia del alimentante vulnerable.",
+  "puntos_clave": [
+   "Es contradictorio condenar al abuelo por el monto total de la cuota del progenitor y a la vez limitar el descuento mensual al 5% de sus haberes.",
+   "La obligación subsidiaria de los abuelos se agota en el porcentaje o monto específicamente fijado a su respecto, sin transformarlos en garantes solidarios de la deuda total.",
+   "Para evaluar la capacidad económica del alimentante adulto mayor debe ponderarse el dinero remanente tras gastos indispensables frente a la canasta básica."
+  ],
+  "impacto_practico": "Permite a los litigantes cuestionar aquellas sentencias de alimentos contra abuelos que imponen una responsabilidad principal encubierta o generan saldos de deuda automáticos e irrazonables frente a ingresos limitados.",
+  "normas_citadas": [
+   "art. 261 del CPCC",
+   "art. 537 del CCC",
+   "art. 546 del CCC",
+   "art. 549 del CCC",
+   "art. 658 del CCC"
+  ],
+  "etiquetas": [
+   "alimentos",
+   "abuelos",
+   "obligacion subsidiaria",
+   "derecho de familia",
+   "adultos mayores"
+  ],
+  "cita_sugerida": "STJ La Pampa, Sala A, \"P.J.O. c/ C.C. y otro s/ Incidente\", 12/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063397-original.pdf"
+  },
+  "fecha": "2026-12-11T07:40:14+00:00",
+  "ingresado": "2026-12-12T05:36:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -3160,6 +4065,67 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "339c583fdfe2",
+  "url_hash": "339c583fdfe223226abb688e071cf05ae79dc0c967ff8b01dde22ad07c75e5c6",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105063-desobediencia-comprobada",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman procesamiento por desobediencia al violar prohibición de contacto mediante terceros",
+  "titulo_original": "Desobediencia comprobada",
+  "bajada": "La Cámara Nacional de Apelaciones en lo Criminal y Correccional confirmó el procesamiento y embargo de un hombre que incumplió una prohibición de acercamiento utilizando a familiares y a su exdefensor para persuadir a la víctima de retirar la denuncia.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional - Sala VII",
+  "caratula": "",
+  "identificador_legal": "CCC 48603/2026/CA1",
+  "id_legal_norm": "CCC 48603/2026",
+  "holding": "Se confirma el procesamiento por el delito de desobediencia cuando la prohibición de contacto impuesta judicialmente abarca expresamente la comunicación por interpósita persona, y se acredita que los familiares y el letrado actuaron para mejorar la situación procesal del imputado, configurándose así el elemento subjetivo del tipo penal, sin que obste la falta de concreción efectiva de una llamada telefónica.",
+  "puntos_clave": [
+   "La prohibición de contacto que veda la comunicación por interpósita persona abarca las gestiones realizadas por familiares y allegados del imputado.",
+   "El contacto telefónico no atendido constituye un acto idóneo para perturbar la tranquilidad de la víctima a los fines de configurar la desobediencia.",
+   "La finalidad de mejorar la situación procesal en la causa principal acredita el elemento subjetivo del delito de desobediencia en esta etapa."
+  ],
+  "impacto_practico": "Útil para fiscales y querellantes al momento de encuadrar violaciones a medidas cautelares cometidas a través de terceros, y para la defensa al delimitar los requisitos del dolo en el delito de desobediencia.",
+  "normas_citadas": [
+   "art. 123 del Código Procesal Penal de la Nación",
+   "art. 239 del Código Penal",
+   "art. 518 del Código Procesal Penal de la Nación",
+   "art. 533 del Código Procesal Penal de la Nación",
+   "art. 24 bis del Código Procesal Penal de la Nación"
+  ],
+  "etiquetas": [
+   "desobediencia",
+   "prohibición de contacto",
+   "violencia de género",
+   "procesamiento",
+   "interpósita persona"
+  ],
+  "cita_sugerida": "CNCrim y Corr, Sala VII, \"C.C.F. s/ Procesamiento - Desobediencia\", 17/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063416-original.pdf"
+  },
+  "fecha": "2026-12-10T14:23:51+00:00",
+  "ingresado": "2026-12-12T05:37:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -9535,79 +10501,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "fc26b4cf09fd",
-  "url_hash": "fc26b4cf09fd67479e467c2ea33a2dd14440885110078c734177f796525fbd78",
-  "fuente": "palabras_derecho",
-  "fuente_nombre": "Palabras del Derecho",
-  "url": "https://www.palabrasdelderecho.com.ar/articulo/7137/Ambiental-una-empresa-debera-pagar-el-alquiler-y-mudanza-de-una-nina-por-presunta-contaminacion",
-  "prioridad": 72,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "SCBA: ordenan a empresa relocalizar a una niña por riesgo ambiental",
-  "titulo_original": "Ambiental: una empresa deberá pagar el alquiler y mudanza de una niña por presunta contaminación",
-  "bajada": "La Suprema Corte bonaerense hizo lugar a una medida cautelar para que una empresa pague el alquiler y mudanza de una familia, alejándola de la planta industrial ante el grave riesgo para la salud de una niña.",
-  "tipo": "Fallo",
-  "materia": "Constitucional",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "Buenos Aires",
-  "tribunal": "Suprema Corte de la Provincia de Buenos Aires",
-  "caratula": "M. A. N. y otros c/ SIKA Argentina",
-  "identificador_legal": "Causa C. 139.238",
-  "id_legal_norm": "CAUSA C. 139238",
-  "holding": "El tribunal consideró acreditados el peligro en la demora, la verosimilitud del derecho y la irreparabilidad del perjuicio ante el agravamiento crítico de la salud de una menor —con internaciones en terapia intensiva por broncoespasmos severos derivados de emisiones de sílice—, justificando una medida cautelar anticipada bajo el principio precautorio para relocalizar temporalmente a la familia a expensas de la demandada.",
-  "puntos_clave": [
-   "Se ordenó la relocalización provisoria y urgente de una niña y su familia a una distancia mínima de 2.500 metros de la planta industrial.",
-   "Los gastos de alquiler y mudanza quedaron a cargo de la empresa demandada Sika Argentina bajo contracautela juratoria.",
-   "El fallo ponderó el agravamiento de la salud de la menor y la aplicación del principio precautorio en materia ambiental."
-  ],
-  "impacto_practico": "Brinda a los litigantes un precedente relevante sobre la procedencia de medidas cautelares anticipadas y tutelas urgentes basadas en el principio precautorio ambiental ante daños graves a la salud.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "ambiental",
-   "medida cautelar",
-   "principio precautorio",
-   "suprema corte bonaerense"
-  ],
-  "cita_sugerida": "Suprema Corte de la Provincia de Buenos Aires, Causa C. 139.238, \"M. A. N. y otros c/ SIKA Argentina\", 27/11/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-03T15:00:00+00:00",
-  "ingresado": "2026-12-02T10:50:17+00:00",
-  "fuentes_adicionales": [
-   {
-    "fuente": "diario_judicial",
-    "fuente_nombre": "Diario Judicial",
-    "url": "https://www.diariojudicial.com/news-104997-reubicar-para-proteger-la-salud",
-    "titulo": "Reubicar para proteger la salud",
-    "fecha": "2026-12-01T13:46:08+00:00"
-   },
-   {
-    "fuente": "infobae",
-    "fuente_nombre": "Infobae Judiciales",
-    "url": "https://www.infobae.com/judiciales/2026/12/06/la-justicia-ordeno-mudar-de-urgencia-a-una-nina-afectada-por-la-contaminacion-de-una-fabrica-en-la-matanza/",
-    "titulo": "La Justicia ordenó mudar de urgencia a una niña afectada por la contaminación de una fábrica en La Matanza",
-    "fecha": "2026-12-06T17:30:21+00:00"
-   },
-   {
-    "fuente": "aldia",
-    "fuente_nombre": "Al Día Argentina (Microjuris)",
-    "url": "https://aldiaargentina.microjuris.com/2026/12/11/fallos-empresa-debe-costear-la-relocalizacion-de-la-nina-y-su-nucleo-familiar-a-un-inmueble-alejado-de-la-planta-industrial-que-emana-polvos-y-particulas-que-deterioran-la-salud-de-la-menor/",
-    "titulo": "Empresa debe costear la relocalización de la niña y su núcleo familiar a un inmueble alejado de la planta industrial que emana polvos y partículas que deterioran la salud de la menor",
-    "fecha": "2026-12-11T09:00:51+00:00"
-   }
-  ],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-11T16:57:09+00:00"
- },
- {
   "id": "f997ca36c6b9",
   "url_hash": "f997ca36c6b9aae58a1e5ca2b48dfc0de13909d232572ad7bfaee969bafed3c9",
   "fuente": "csjn",
@@ -12505,6 +13398,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/09/juicio-hotesur-los-sauces-en-vivo-el-tribunal-retoma-la-lectura-de-la-acusacion-contra-cristina-y-maximo-kirchner/",
     "titulo": "Juicio Hotesur - Los Sauces, en vivo: los hoteles de los Kirchner simularon el alquiler de habitaciones y salones, según la fiscalía",
     "fecha": "2026-12-09T17:04:36+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/12/los-absurdos-contratos-que-advirtio-la-fiscalia-en-el-caso-hotesur-habitaciones-vacias-salones-sin-eventos-y-hoteles-fantasma/",
+    "titulo": "Los “absurdos” contratos que advirtió la Fiscalía en el caso Hotesur: habitaciones vacías, salones sin eventos y “hoteles fantasma”",
+    "fecha": "2026-12-12T05:08:54+00:00"
    }
   ],
   "verificacion": {
@@ -12514,7 +13414,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-10T03:04:58+00:00"
+  "actualizado": "2026-12-12T05:38:57+00:00"
  },
  {
   "id": "ffe67eb14b39",

@@ -651,63 +651,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "f4a1afab4677",
-  "url_hash": "f4a1afab4677cf90b46b99e51ec3d2612470f099fb1af45c5c539e1dc23a88d5",
-  "fuente": "palabras_derecho",
-  "fuente_nombre": "Palabras del Derecho",
-  "url": "https://www.palabrasdelderecho.com.ar/articulo/7131/Una-prepaga-debera-indemnizar-a-una-familia-por-obligarla-a-iniciar-reiterados-amparos-para-cubrir-prestaciones-medicas-de-un-menor",
-  "prioridad": 72,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Condenan a prepaga a indemnizar por forzar múltiples amparos para cubrir prestaciones de un menor",
-  "titulo_original": "Una prepaga deberá indemnizar a una familia por obligarla a iniciar reiterados amparos para cubrir prestaciones médicas de un menor",
-  "bajada": "El Juzgado en lo Civil y Comercial N° 9 de Mar del Plata ordenó a OSDE pagar una indemnización cercana a los 170 millones de pesos por obligar a una familia a promover once acciones de amparo para obtener cobertura médica para un menor con discapacidad.",
-  "tipo": "Fallo",
-  "materia": "Consumo",
-  "instancia": "Primera instancia",
-  "jurisdiccion": "Provincia de Buenos Aires",
-  "tribunal": "Juzgado en lo Civil y Comercial N° 9 de Mar del Plata",
-  "caratula": "C.R.D Y OTROS C/ OSDE ORGANIZACION DE SERVICIOS DIRECTOS EMPRESARIOS S/ RECLAMO CONTRA ACTOS DE PARTICULARES",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "Se condenó a la empresa de medicina prepaga a indemnizar por daño moral y punitivo a un niño con discapacidad y a sus progenitores, tras acreditarse mediante sentencias firmes de amparos anteriores el obrar arbitrario, reticente e ilegal de la entidad al negarse sistemáticamente a brindar las prestaciones previstas por la ley.",
-  "puntos_clave": [
-   "Se impuso una indemnización cercana a los 170 millones de pesos por daños y perjuicios y daño punitivo.",
-   "El juez ponderó que la prepaga obligó a los progenitores a promover once amparos para garantizar tratamientos esenciales.",
-   "Se aplicó el estándar de diligencia agravado propio de las empresas profesionales y especializadas en el marco de la Ley de Defensa del Consumidor."
-  ],
-  "impacto_practico": "Permite a los litigantes respaldar reclamos indemnizatorios y pedidos de daño punitivo ante incumplimientos reiterados de prepagas que fuercen la vía judicial mediante amparos sucesivos.",
-  "normas_citadas": [
-   "Ley 24.240",
-   "art. 40 bis Ley 24.240",
-   "art. 52 bis Ley 24.240",
-   "Ley 24.901",
-   "Res. SCBA 215/24"
-  ],
-  "etiquetas": [
-   "prepaga",
-   "osde",
-   "amparo de salud",
-   "discapacidad",
-   "daño punitivo"
-  ],
-  "cita_sugerida": "Juzgado en lo Civil y Comercial N° 9 de Mar del Plata, “C.R.D Y OTROS C/ OSDE ORGANIZACION DE SERVICIOS DIRECTOS EMPRESARIOS S/ RECLAMO CONTRA ACTOS DE PARTICULARES”, 30/11/2026.",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-30T15:00:00+00:00",
-  "ingresado": "2026-12-01T01:46:25+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "f3f6fe6cec4a",
   "url_hash": "f3f6fe6cec4a22a9fc8805ea8893c4cc8e7427893aa51910e176633331356b51",
   "fuente": "saij_boletin",
@@ -9895,14 +9838,23 @@
   "oficial": {},
   "fecha": "2026-11-25T06:29:52+00:00",
   "ingresado": "2026-11-28T09:17:20+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/12/un-arbol-aplasto-su-auto-mientras-esperaba-el-semaforo-la-justicia-confirmo-la-responsabilidad-del-municipio/",
+    "titulo": "Un árbol aplastó su auto mientras esperaba el semáforo: la Justicia confirmó la responsabilidad del municipio",
+    "fecha": "2026-12-12T05:10:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-12T05:38:44+00:00"
  },
  {
   "id": "d2f300507196",
@@ -10437,6 +10389,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/04/libra-se-definio-que-jueces-de-casacion-decidiran-si-reponen-a-las-querellas/",
     "titulo": "$LIBRA: se definió qué jueces de Casación decidirán si reponen a las querellas",
     "fecha": "2026-12-04T16:58:47+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/11/la-justicia-confirmo-el-apartamiento-de-las-querellas-en-la-causa-por-la-criptomoneda-libra/",
+    "titulo": "La Justicia confirmó el apartamiento de las querellas en la causa por la criptomoneda $LIBRA",
+    "fecha": "2026-12-11T19:18:58+00:00"
    }
   ],
   "verificacion": {
@@ -10446,7 +10405,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T20:43:32+00:00"
+  "actualizado": "2026-12-12T05:40:12+00:00"
  },
  {
   "id": "f4def82c1274",

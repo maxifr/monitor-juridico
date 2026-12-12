@@ -9988,5 +9988,190 @@
   "fecha": "2026-12-11T17:01:46+00:00",
   "novedad": "25f9d3056a20",
   "fuente": "infobae"
+ },
+ "a102c3e6cf7855f8fefb0929a2bc8427079164853339f4afb88b5c31eff50715": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "mpf"
+ },
+ "5f6d83cc3cf6913889ff18c2bf3c3c7770f165edfd71e9d35980f0105a612ecc": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "mpf"
+ },
+ "eeb8473d868e0db2b503b3a58200187d17e8fd5bd226dcb221ad064c524be7eb": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "mpf"
+ },
+ "7fa80f414d221e849d72df92ede94c3059b78553f3828eca9866d544f11e855a": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "justicia_ar"
+ },
+ "34a82c7a071d1a1d37ff145dd852d3c8680b449ca589c6afc9c51a5d574a988f": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "diario_judicial"
+ },
+ "a341f15039cb4b670c28762495274e21ce76dc3f15f0126392f7eca191e4359b": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "diario_judicial"
+ },
+ "709c0bcf5f73684398f982716693630874cd723447ffec32a6a4ebcf69479006": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "diario_judicial"
+ },
+ "e4770b016d21b7ee94ed6d4d4ebf2d37c519ddb530334b74d417d32c51e39872": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "diario_judicial"
+ },
+ "da21f93107a18c129a1f18ee7013859c764d79919f8634b014c1a0ae06fc2d06": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:44+00:00",
+  "fuente": "infobae"
+ },
+ "0c55a579cf71d57376641479ca10a0899ead5fd250e64f2670f1142ed25233ab": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-12T05:32:49+00:00",
+  "fuente": "infobae"
+ },
+ "31a6a2e8d51759fc9653884f3ad34985767f117dfadc0df1108e38822a396c23": {
+  "estado": "fusionado",
+  "fecha": "2026-12-12T05:33:04+00:00",
+  "novedad": "f4a1afab4677",
+  "fuente": "saij_boletin"
+ },
+ "d4d7dda50ee93a48c3c8153cc15ddea2ceece00e4f9f8aacecd9eea4b677fee6": {
+  "estado": "fusionado",
+  "fecha": "2026-12-12T05:33:19+00:00",
+  "novedad": "fc26b4cf09fd",
+  "fuente": "saij_boletin"
+ },
+ "7e3c978f1a3352d93df444ddd55de3a1cce6476f0b05326fc9b8d528033ec2e4": {
+  "estado": "descartado_ia",
+  "fecha": "2026-12-12T05:33:27+00:00",
+  "fuente": "mpf"
+ },
+ "ef4b1e166b4728eddedc9af2b476978778171ea2710958ceb6213bfdaa507fe2": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:33:57+00:00",
+  "novedad": "ef4b1e166b47",
+  "fuente": "mpf"
+ },
+ "1491893a6fdbcc88b25230703523eaa3ad1f70f09fca21a8a1c9113b78154795": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:34:27+00:00",
+  "novedad": "1491893a6fdb",
+  "fuente": "mpf"
+ },
+ "c774c9339962bb8210fafaee62de42abe23f9d96636ab9c503598cbf8f2d1336": {
+  "estado": "descartado_ia",
+  "fecha": "2026-12-12T05:34:36+00:00",
+  "fuente": "justicia_ar"
+ },
+ "dc8fdae0635b13b6612fb51cc93b97cba9f95dc23c1277c6f63785260a6363ca": {
+  "estado": "cuarentena",
+  "fecha": "2026-12-12T05:34:37+00:00",
+  "fuente": "diario_judicial"
+ },
+ "1125b6c24f3541396dbc36525c3ecfce1168d302d3d169e4b1ceb2df927581c7": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:35:05+00:00",
+  "novedad": "1125b6c24f35",
+  "fuente": "diario_judicial"
+ },
+ "08353074e2807eec0973aa817c76684ecf29216e3c15d29d2393d86340504680": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:35:34+00:00",
+  "novedad": "08353074e280",
+  "fuente": "diario_judicial"
+ },
+ "c1f1f393db6aaa75dc012ae1cccf3e12e5d1dd91323edd7b7d6b9e5851310844": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:36:04+00:00",
+  "novedad": "c1f1f393db6a",
+  "fuente": "diario_judicial"
+ },
+ "fa3a70a32f4fe4553c0437cec0154147d2130bd3afa511b8000c45bfdee8d79f": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:36:34+00:00",
+  "novedad": "fa3a70a32f4f",
+  "fuente": "diario_judicial"
+ },
+ "576f58bc12268d5a077e2e8bb54b8ed4c00b426fcb520131dbac4ba6540c724f": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:37:04+00:00",
+  "novedad": "576f58bc1226",
+  "fuente": "diario_judicial"
+ },
+ "339c583fdfe223226abb688e071cf05ae79dc0c967ff8b01dde22ad07c75e5c6": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:37:35+00:00",
+  "novedad": "339c583fdfe2",
+  "fuente": "diario_judicial"
+ },
+ "64afebbc45902dd07db6d6e235d5c74c3236a6ad299e8849434b6b8c595ad069": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:38:04+00:00",
+  "novedad": "64afebbc4590",
+  "fuente": "infobae"
+ },
+ "b59d2a0d647615e325fcbce688101e7f7dc9d3185229c833613802e388fd24c8": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:38:34+00:00",
+  "novedad": "b59d2a0d6476",
+  "fuente": "infobae"
+ },
+ "59fc51aa77aa2152965fece275501a99e11ca1ec15709123fd8d48eefb8e2837": {
+  "estado": "fusionado",
+  "fecha": "2026-12-12T05:38:44+00:00",
+  "novedad": "1fee9869c7b0",
+  "fuente": "infobae"
+ },
+ "7f0e27a28a990e3f53cc18e7b729ff7f8d551592bb29cc48c91d6a913600198f": {
+  "estado": "fusionado",
+  "fecha": "2026-12-12T05:38:57+00:00",
+  "novedad": "993cb0329176",
+  "fuente": "infobae"
+ },
+ "a79d4925b381f5a6096324151a345dbefea04c10aac6dcfdce60cdbfcc13ec4b": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:39:27+00:00",
+  "novedad": "a79d4925b381",
+  "fuente": "infobae"
+ },
+ "be090ae450b47ee94225c8698bd73471c4096306b7fde56c0514ec03a20cb72b": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:39:57+00:00",
+  "novedad": "be090ae450b4",
+  "fuente": "infobae"
+ },
+ "eb76ec4c71ccfaf913639c130e2a5b2c9880ba8fb05797ad15aaaa65866fa434": {
+  "estado": "fusionado",
+  "fecha": "2026-12-12T05:40:12+00:00",
+  "novedad": "586e2aea16f9",
+  "fuente": "infobae"
+ },
+ "c509993bf78ebf45d7f8071cbe5a43c0ca7c4f62a9ff652b29f61259ee54eea6": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:40:42+00:00",
+  "novedad": "c509993bf78e",
+  "fuente": "infobae"
+ },
+ "f834e4aa14569d2d0caaaeadb25ec51a8a309ed2f44c51812fb4815488313db4": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:41:12+00:00",
+  "novedad": "f834e4aa1456",
+  "fuente": "infobae"
+ },
+ "25f221c2060c4b9095c12e82579cdcf9f787bb8250db60193dfb7d66aa9ebf58": {
+  "estado": "publicado",
+  "fecha": "2026-12-12T05:41:42+00:00",
+  "novedad": "25f221c2060c",
+  "fuente": "infobae"
  }
 }
