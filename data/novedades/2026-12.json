@@ -1,5 +1,91 @@
 [
  {
+  "id": "586e2aea16f9",
+  "url_hash": "586e2aea16f9a96bd3dad8291011dcbe5dd616e4ef4895572633c6bf1d42ca83",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7161/Casacion-declaro-inadmisibles-los-planteos-de-las-victimas-que-pretendian-ser-querellantes-en-la-causa-$LIBRA",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación declaró inadmisibles planteos de víctimas para ser querellantes en causa $LIBRA",
+  "titulo_original": "Casación declaró inadmisibles los planteos de las víctimas que pretendían ser querellantes en la causa $LIBRA",
+  "bajada": "La Sala II de Casación resolvió, por mayoría, apartar a quienes habían sido reconocidos como querellantes y rechazar la incorporación de nuevos acusadores particulares en la causa por el criptoactivo $LIBRA.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala II",
+  "caratula": "Milei, Gerardo y otros s/ recurso de casación",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal determinó por mayoría que resultan inadmisibles los recursos de damnificados que pretendían intervenir como querellantes, al no lograr acreditar un engaño concreto ni su vinculación causal con la disposición patrimonial, o bien por insuficiencia en la fundamentación y en la acreditación de la titularidad de los activos mediante registros de la red blockchain.",
+  "puntos_clave": [
+   "Se confirmó el apartamiento de querellantes y el rechazo a la incorporación de nuevos acusadores particulares en la causa $LIBRA.",
+   "El voto mayoritario señaló que los recurrentes no acreditaron un engaño concreto ni la vinculación causal con la disposición patrimonial.",
+   "La disidencia sostuvo que la decisión vulnera el derecho de acceso a la justicia y la tutela judicial efectiva de las víctimas."
+  ],
+  "impacto_practico": "Establece un precedente relevante sobre los recaudos de legitimación procesal y fundamentación exigidos a las víctimas de delitos económicos y financieros para constituirse como querellantes.",
+  "normas_citadas": [
+   "art. 463 CPPN",
+   "Ley 27.372"
+  ],
+  "etiquetas": [
+   "querellante",
+   "criptoactivo",
+   "casación penal",
+   "legitimación procesal",
+   "víctimas"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala II, «Milei, Gerardo y otros s/ recurso de casación», 11 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-12T15:00:00+00:00",
+  "ingresado": "2026-11-28T09:18:20+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/03/libra-apartaron-a-la-jueza-angela-ledesma-y-no-podra-decidir-sobre-la-reincorporacion-de-los-querellantes/",
+    "titulo": "$LIBRA: apartaron a la jueza Ángela Ledesma y no podrá decidir sobre la reincorporación de los querellantes",
+    "fecha": "2026-12-03T22:13:41+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/04/libra-se-definio-que-jueces-de-casacion-decidiran-si-reponen-a-las-querellas/",
+    "titulo": "$LIBRA: se definió qué jueces de Casación decidirán si reponen a las querellas",
+    "fecha": "2026-12-04T16:58:47+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/11/la-justicia-confirmo-el-apartamiento-de-las-querellas-en-la-causa-por-la-criptomoneda-libra/",
+    "titulo": "La Justicia confirmó el apartamiento de las querellas en la causa por la criptomoneda $LIBRA",
+    "fecha": "2026-12-11T19:18:58+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/24/libra-dos-jueces-de-casacion-se-negaron-a-dar-un-paso-al-costado-en-una-decision-clave-para-la-causa/",
+    "titulo": "$LIBRA: dos jueces de Casación se negaron a dar un paso al costado en una decisión clave para la causa",
+    "fecha": "2026-11-24T23:01:18+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-12T15:34:56+00:00"
+ },
+ {
   "id": "fc26b4cf09fd",
   "url_hash": "fc26b4cf09fd67479e467c2ea33a2dd14440885110078c734177f796525fbd78",
   "fuente": "saij_boletin",
