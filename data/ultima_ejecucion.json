@@ -1,17 +1,17 @@
 {
- "inicio": "2026-12-13T04:06:58+00:00",
- "fin": "2026-12-13T04:07:29+00:00",
- "duracion_s": 30.9,
- "modelo": "",
+ "inicio": "2026-12-13T14:22:29+00:00",
+ "fin": "2026-12-13T14:27:02+00:00",
+ "duracion_s": 273.3,
+ "modelo": "gemini-3.5-flash-lite",
  "candidatos": 356,
- "ya_vistos": 356,
+ "ya_vistos": 351,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 0,
- "curados": 0,
+ "descartados_triage": 1,
+ "curados": 4,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 0,
+ "publicados": 4,
  "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
@@ -88,10 +88,15 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 5,
    "ok": true
   }
  },
  "errores": [],
- "nuevas": []
+ "nuevas": [
+  "454d27c9a171",
+  "9ddb14cf88bc",
+  "6ac1b9397c9d",
+  "0eb6cd828e53"
+ ]
 }
