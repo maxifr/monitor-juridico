@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-12T15:32:56+00:00",
- "fin": "2026-12-12T15:34:56+00:00",
- "duracion_s": 119.7,
- "modelo": "gemini-3.5-flash-lite",
+ "inicio": "2026-12-13T04:06:58+00:00",
+ "fin": "2026-12-13T04:07:29+00:00",
+ "duracion_s": 30.9,
+ "modelo": "",
  "candidatos": 356,
- "ya_vistos": 355,
+ "ya_vistos": 356,
  "prefiltrados": 0,
  "antiguos": 0,
  "descartados_triage": 0,
- "curados": 1,
+ "curados": 0,
  "descartados_ia": 0,
  "cuarentena": 0,
  "publicados": 0,
- "fusionados": 1,
+ "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -63,7 +63,7 @@
   },
   "palabras_derecho": {
    "candidatos": 17,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "pensamiento_penal": {
