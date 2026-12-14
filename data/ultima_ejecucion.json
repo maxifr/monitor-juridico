@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-14T03:32:28+00:00",
- "fin": "2026-12-14T03:39:29+00:00",
- "duracion_s": 420.6,
+ "inicio": "2026-12-14T15:32:23+00:00",
+ "fin": "2026-12-14T15:45:52+00:00",
+ "duracion_s": 809.3,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 386,
- "ya_vistos": 300,
- "prefiltrados": 63,
- "antiguos": 0,
- "descartados_triage": 14,
- "curados": 9,
- "descartados_ia": 1,
+ "candidatos": 385,
+ "ya_vistos": 353,
+ "prefiltrados": 1,
+ "antiguos": 1,
+ "descartados_triage": 10,
+ "curados": 20,
+ "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 7,
- "fusionados": 1,
+ "publicados": 16,
+ "fusionados": 4,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -28,12 +28,12 @@
   },
   "bora": {
    "candidatos": 83,
-   "nuevos": 20,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 2,
    "ok": true
   },
   "saij_tdf": {
@@ -53,7 +53,7 @@
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 0,
+   "nuevos": 8,
    "ok": true
   },
   "ijudicial": {
@@ -62,7 +62,7 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 17,
+   "candidatos": 16,
    "nuevos": 1,
    "ok": true
   },
@@ -73,7 +73,7 @@
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 7,
    "ok": true
   },
   "diario_judicial": {
@@ -83,23 +83,32 @@
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 0,
+   "nuevos": 6,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 2,
+   "nuevos": 6,
    "ok": true
   }
  },
  "errores": [],
  "nuevas": [
-  "890382b44706",
-  "57a360654431",
-  "2df87f43fc3d",
-  "842f6796f469",
-  "5c1dea3a43cc",
-  "81bba13f80ce",
-  "6c4df7d9d43c"
+  "75587b2c794e",
+  "0c491e77d1b3",
+  "52c78b2655bc",
+  "f6242930dad2",
+  "17b381348c35",
+  "c5f9f2244e1d",
+  "63af5369150e",
+  "00f9e9b33721",
+  "204ed414d5fe",
+  "ebfcc4889fcf",
+  "9b71dadbb097",
+  "a6febc742cc5",
+  "bfb0d6fd8c84",
+  "745d1c2f20bc",
+  "1409e0bbc4b4",
+  "dc81159324a5"
  ]
 }

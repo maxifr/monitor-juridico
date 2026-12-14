@@ -10646,5 +10646,185 @@
   "fecha": "2026-12-14T03:39:29+00:00",
   "novedad": "6c4df7d9d43c",
   "fuente": "infobae"
+ },
+ "2e76a461ff6751923be36ca9ee9fd92c9edf8c849bf9cd1ce4769832bea99445": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-14T15:32:55+00:00",
+  "fuente": "ijudicial"
+ },
+ "b6e024852bfccf6542dd4edb87db0f82fce211825f1edb93e696051427c43bac": {
+  "estado": "antiguo",
+  "fecha": "2026-12-14T15:32:55+00:00",
+  "fuente": "ijudicial"
+ },
+ "be73ae8c334981845173e5594b9b1f3dd73d388c1d9f34839163179ea7307736": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "f556f2def49fda4e6d8c66d2ff0238888c1197f338eee38cc95f5d5f2fd6144d": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "564dffb15a2431bffbf9e57cec0d6d3cd846d79cc2f91ca7caaae40b44e53a19": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "4318354ee64270eac463f80c58ad077bb0e2cbed0e9568800d07da531e007cb3": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "41b360a6b40b5fd0d2c40ecd8525214e3f78da87118729d2c316744a2343ed1e": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "801bad84b4540350fb55a990968c80664213553b0a1db55a55bbf03d192d512d": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "7d5bee17c11f2968d955f03b0754382cd68abfe96f6b16c965e09a0efb289f9e": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "04ed2b0b0003c1d7d642e8b4a5ba83b5b0296d70935626097c545c3f93c30dde": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "justicia_ar"
+ },
+ "09839b77a6329c1afd0f455ed643b94e1de1045f1530ead3cb1064edf7d0dc8b": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "aldia"
+ },
+ "f3f2aeabb672c91c70d842fc48bcd62b7f6c6d93751ae8bf000853cf36e1f485": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-14T15:32:57+00:00",
+  "fuente": "aldia"
+ },
+ "e261eeecf5c55f752f78d8aeb04b9b5f3c75ae6499cfa7f0466bca2f53b88e93": {
+  "estado": "fusionado",
+  "fecha": "2026-12-14T15:33:44+00:00",
+  "novedad": "890382b44706",
+  "fuente": "saij"
+ },
+ "75587b2c794ebb858b11886ac6bc4f8a8640219ef65a68f25d0fac5dba991d97": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:34:29+00:00",
+  "novedad": "75587b2c794e",
+  "fuente": "saij"
+ },
+ "36c1c599c931b711341a578645bae23632d6e71822efbfd88c366d38de7a26b7": {
+  "estado": "fusionado",
+  "fecha": "2026-12-14T15:34:34+00:00",
+  "novedad": "890382b44706",
+  "fuente": "palabras_derecho"
+ },
+ "0c491e77d1b30625e32058a3bf9141306dc378e3734eb222f20612b458fbc6b5": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:35:13+00:00",
+  "novedad": "0c491e77d1b3",
+  "fuente": "aldia"
+ },
+ "52c78b2655bcd7fb1fd43b0dbe73a35351e290329db5883dfd9ebbf830afab42": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:35:44+00:00",
+  "novedad": "52c78b2655bc",
+  "fuente": "aldia"
+ },
+ "f6242930dad2240cf9352cd61c3f4a64d3b14b70f9f6cb4737f86e48e1617a80": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:36:52+00:00",
+  "novedad": "f6242930dad2",
+  "fuente": "aldia"
+ },
+ "17b381348c35360437a48eb4335544e407ccb8fd138a39001f1db62d01f70a1b": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:37:39+00:00",
+  "novedad": "17b381348c35",
+  "fuente": "aldia"
+ },
+ "c5f9f2244e1d58a3936f7b0d6b1df804b75fbe57174eaba47109394c04d344a4": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:38:06+00:00",
+  "novedad": "c5f9f2244e1d",
+  "fuente": "aldia"
+ },
+ "63af5369150e3169f5d904eb090aedbd09b11e4b13451f41ab2a70dce3b163e3": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:38:38+00:00",
+  "novedad": "63af5369150e",
+  "fuente": "eldial"
+ },
+ "00f9e9b337214a42a8e2c3872d4930648b3a57267b711b7347af080bbd361f9d": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:39:16+00:00",
+  "novedad": "00f9e9b33721",
+  "fuente": "eldial"
+ },
+ "204ed414d5fe259b1edaf11bc89ef188a89ad4cfc9ec9e7a23d393f4d51cd342": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:39:41+00:00",
+  "novedad": "204ed414d5fe",
+  "fuente": "eldial"
+ },
+ "ebfcc4889fcfea9ad81364e3cd2f2a96c4dcc200346d4e819d9e94ff2438ad9a": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:40:11+00:00",
+  "novedad": "ebfcc4889fcf",
+  "fuente": "eldial"
+ },
+ "9b71dadbb097bda628d0cbc0e63f70d200f6b8440da25639a4cdda49a85b2f67": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:40:59+00:00",
+  "novedad": "9b71dadbb097",
+  "fuente": "eldial"
+ },
+ "a6febc742cc599b318cce0c891fb5eb77606b86fd1af760a484d2f738c501c39": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:41:47+00:00",
+  "novedad": "a6febc742cc5",
+  "fuente": "eldial"
+ },
+ "dde6ceb96f1af45a67f3392b71f4aedbbe75b5aa54c58413957b530e8d16f76e": {
+  "estado": "fusionado",
+  "fecha": "2026-12-14T15:42:21+00:00",
+  "novedad": "bde73dc0358c",
+  "fuente": "infobae"
+ },
+ "bfb0d6fd8c84026970974f267063f1ac5e3b6721f966311741e23a6ef42c8373": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:42:52+00:00",
+  "novedad": "bfb0d6fd8c84",
+  "fuente": "infobae"
+ },
+ "c4d41f2503ca32e82f7ddc274fc27bdb2ce4cf9451abda6fcaa8428aec116f01": {
+  "estado": "fusionado",
+  "fecha": "2026-12-14T15:43:04+00:00",
+  "novedad": "993cb0329176",
+  "fuente": "infobae"
+ },
+ "745d1c2f20bc4842d2f300da23b5b5a6447250d84a4b0de49f4c1310e8ad3fcd": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:43:44+00:00",
+  "novedad": "745d1c2f20bc",
+  "fuente": "infobae"
+ },
+ "1409e0bbc4b42f80c70c262952707f67db62fd6fdde230f405e4ff12316bc4b5": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:44:20+00:00",
+  "novedad": "1409e0bbc4b4",
+  "fuente": "infobae"
+ },
+ "dc81159324a56b609fff21e3e4fce38a0f8644faaacf89a5eee9c63af220ce4b": {
+  "estado": "publicado",
+  "fecha": "2026-12-14T15:45:52+00:00",
+  "novedad": "dc81159324a5",
+  "fuente": "infobae"
  }
 }
