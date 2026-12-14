@@ -1,5 +1,399 @@
 [
  {
+  "id": "890382b44706",
+  "url_hash": "890382b4470642b9e70739f6c447cfaad756b8eb716a3eb4c28e7ad826ec7f44",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351719/20261214",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27831: Modificaciones a la Ley de Expropiaciones, Regularización Dominial y Desalojos",
+  "titulo_original": "Ley 27831 — Inviolabilidad de la Propiedad Privada: Disposiciones.",
+  "bajada": "Se sancionó la Ley 27831, que introduce modificaciones sustanciales en materia de expropiaciones, ocupación temporánea, regularización dominial y en el proceso de desalojo del Código Procesal Civil y Comercial de la Nación.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27831",
+  "id_legal_norm": "LEY 27831",
+  "holding": "La norma modifica el régimen legal de expropiaciones estableciendo pautas estrictas para la declaración de utilidad pública y el cálculo indemnizatorio, regula los supuestos de ocupación temporánea anormal, modifica los plazos y requisitos para la regularización dominial de viviendas y agricultores familiares, y agiliza los procesos de desalojo judicial incorporando mecanismos de restitución anticipada y salvaguardas para sujetos vulnerables.",
+  "puntos_clave": [
+   "Se restringe la interpretación de la utilidad pública en expropiaciones, exigiendo idoneidad, necesidad y proporcionalidad.",
+   "Se redefinen los rubros indemnizatorios en expropiaciones y ocupaciones temporáneas, fijando pautas de actualización por IPC más tasa del BNA.",
+   "Se modifican las normas procesales del desalojo para acelerar la restitución de inmuebles frente a intrusos y locatarios incumplidores, previendo la intervención de organismos de protección para sujetos vulnerables."
+  ],
+  "impacto_practico": "Brinda a los litigantes y magistrados nuevos parámetros restrictivos para las expropiaciones y tasaciones, a la vez que otorga herramientas procesales más expeditivas para los procesos de desalojo y tutela la regularización dominial.",
+  "normas_citadas": [
+   "Ley 21.499",
+   "Ley 24.374",
+   "Ley 27.118"
+  ],
+  "etiquetas": [
+   "expropiación",
+   "propiedad privada",
+   "desalojo",
+   "regularización dominial",
+   "ocupación temporánea"
+  ],
+  "cita_sugerida": "Ley 27831, Boletín Oficial de la República Argentina, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "La declaración de utilidad pública será de interpretación restrictiva y deberá identificar en forma específica y concreta el fin perseguido",
+   "La indemnización solo comprenderá el valor objetivo del bien, tomando el valor de mercado siempre que sea determinado o determinable",
+   "En los procesos de desalojo donde se acredite la presencia de menores de edad, personas con discapacidad o adultos mayores"
+  ],
+  "extracto_oficial": "Disposiciones.",
+  "oficial": {},
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "ingresado": "2026-12-14T03:35:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "842f6796f469",
+  "url_hash": "842f6796f469a393c5056c45c445562f821cb060e8fd37929dc603b6e051dc72",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351754/20261214",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Vigencia de modificaciones a los artículos 16, 18, 19 y 31 del Convenio Multilateral",
+  "titulo_original": "Resolución General 21/2026 — Comisión Arbitral Convenio Multilateral del 18.8.77",
+  "bajada": "La Comisión Arbitral declara en vigor las modificaciones al Convenio Multilateral a partir del 1 de enero de 2027, tras la aprobación de la totalidad de las jurisdicciones adheridas.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Comisión Arbitral Convenio Multilateral del 18.8.77",
+  "caratula": "",
+  "identificador_legal": "Resolución General 21/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 21/2026",
+  "holding": "Se declaran vigentes a partir del 1 de enero de 2027 las modificaciones introducidas a los artículos 16, 18, 19 y 31 del Convenio Multilateral del 18/8/77, habiéndose cumplido la condición de ratificación legislativa por parte de la totalidad de las jurisdicciones adheridas.",
+  "puntos_clave": [
+   "Se establece la vigencia de los nuevos textos para los artículos 16, 18, 19 y 31 del Convenio Multilateral desde el 1 de enero de 2027.",
+   "Se acredita la aprobación unánime mediante las respectivas leyes de las jurisdicciones provinciales y la Ciudad Autónoma de Buenos Aires.",
+   "Se actualizan las disposiciones sobre integración y funcionamiento de la Comisión Plenaria, la Comisión Arbitral y la colaboración fiscal interjurisdiccional."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y tributaristas conocer la entrada en vigencia del nuevo marco normativo del Convenio Multilateral y las competencias actualizadas de los órganos de aplicación.",
+  "normas_citadas": [
+   "Convenio Multilateral del 18.8.77",
+   "Resolución N° 15/2024",
+   "Resolución CP N° 23/2024",
+   "Resolución General N° 3/2026"
+  ],
+  "etiquetas": [
+   "convenio multilateral",
+   "comisión arbitral",
+   "impuesto sobre los ingresos brutos",
+   "tributario"
+  ],
+  "cita_sugerida": "Comisión Arbitral Convenio Multilateral del 18.8.77, Resolución General 21/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Declárense vigentes, a partir del 1° de enero del año 2027, las modificaciones a los artículos 16, 18,19 y 31 del Convenio Multilateral del 18/8/77",
+   "habiéndose cumplido los presupuestos señalados, corresponde declarar en vigor los nuevos textos de los artículos 16, 18,19 y 31 del Convenio Multilateral del 18/8/77"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Declárense vigentes, a partir del 1° de enero del año 2027, las modificaciones a los artículos 16, 18,19 y 31 del Convenio Multilateral del 18.8.77, de conformidad con los siguientes textos: “ARTÍCULO 16.- La Comisión Plenaria se constituirá con dos representantes por cada jurisdicción adherida –un titular y un suplente–. Las jurisdicciones podrán designar un representante alterno a los fines de integrar la Comisión Plenaria. En todos los casos deberán ser especialistas en materia",
+  "oficial": {},
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "ingresado": "2026-12-14T03:37:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5c1dea3a43cc",
+  "url_hash": "5c1dea3a43ccd25699644b92c983bec60b60a4671c54363c4a47d089372f0dae",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351757/20261214",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Resolución Conjunta 6/2026: Inscripción de organizaciones criminales en el RePET",
+  "titulo_original": "Resolución Conjunta 6/2026 — Ministerio de Seguridad Nacional y Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+  "bajada": "Se declara la necesidad de inscribir a diversas organizaciones criminales transnacionales en el Registro Público de Personas y Entidades Vinculadas a Actos de Terrorismo y su Financiamiento (RePET).",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Seguridad Nacional y Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 6/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 6/2026",
+  "holding": "Los ministerios competentes determinaron que organizaciones como Segunda Marquetalia, Cártel del Golfo, Cártel del Noreste, Mara Salvatrucha (MS-13), Clan del Golfo y Sudanese Muslim Brotherhood configuran una amenaza externa real o potencial a la seguridad nacional, cumpliendo los requisitos para su inscripción en el RePET.",
+  "puntos_clave": [
+   "Se declaran cumplidos los requisitos del Decreto N° 918/12 para la inscripción de seis organizaciones criminales transnacionales en el RePET.",
+   "Se da intervención al Ministerio de Justicia para concretar la inscripción registral de las entidades mencionadas.",
+   "La medida entra en vigencia a partir de la fecha de su suscripción."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y organismos de control contar con el registro actualizado de organizaciones transnacionales consideradas una amenaza a la seguridad nacional para la prevención de actividades de financiamiento y la cooperación internacional.",
+  "normas_citadas": [
+   "Ley N° 25.632",
+   "Ley N° 26.023",
+   "Ley N° 26.024",
+   "Ley N° 22.520",
+   "Ley N° 24.059",
+   "Decreto N° 918/12"
+  ],
+  "etiquetas": [
+   "repet",
+   "seguridad nacional",
+   "terrorismo",
+   "delincuencia organizada"
+  ],
+  "cita_sugerida": "Ministerio de Seguridad Nacional y Ministerio de Relaciones Exteriores, Comercio Internacional y Culto, Resolución Conjunta 6/2026, 11 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "las siguientes organizaciones criminales representan una amenaza externa real o potencial a la seguridad nacional",
+   "la presente resolución entrará en vigencia a partir de la suscripción de la medida"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Declarar reunidos los requisitos establecidos en el artículo 25 inciso d) apartado i) del Decreto N° 918 del 12 de junio de 2012 y sus modificatorios, para la inscripción en el REGISTRO PÚBLICO DE PERSONAS Y ENTIDADES VINCULADAS A ACTOS DE TERRORISMO Y SU FINANCIAMIENTO (RePET), por los motivos expuestos en los considerandos de la presente medida, de las siguientes organizaciones criminales: a. SEGUNDA MARQUETALIA b. CÁRTEL DEL GOLFO c. CÁRTEL DEL NORESTE d. MARA SALVATRUCHA (MS-1",
+  "oficial": {},
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "ingresado": "2026-12-14T03:37:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "57a360654431",
+  "url_hash": "57a36065443142de0e88724f46f57babbef74f3115e14078d54682f729c49208",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351720/20261214",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Promulgación de la Ley N° 27.831",
+  "titulo_original": "Decreto 1495/2026 — : Promúlgase la Ley N° 27.831.",
+  "bajada": "El Poder Ejecutivo Nacional promulgó la Ley N° 27.831 sancionada por el Honorable Congreso de la Nación.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1495/2026",
+  "id_legal_norm": "DECRETO 1495/2026",
+  "holding": "Se dispuso la promulgación formal de la Ley N° 27.831 en ejercicio de las facultades conferidas por el artículo 78 de la Constitución Nacional.",
+  "puntos_clave": [
+   "Promulgación de la Ley N° 27.831 por parte del Poder Ejecutivo.",
+   "Ejercicio de las facultades del artículo 78 de la Constitución Nacional.",
+   "Comunicación a los organismos correspondientes para su publicación y archivo."
+  ],
+  "impacto_practico": "Permite la entrada en vigencia formal de la normativa sancionada por el Congreso tras su publicación en el Boletín Oficial.",
+  "normas_citadas": [
+   "art. 78 CN",
+   "Ley N° 27.831"
+  ],
+  "etiquetas": [
+   "promulgación",
+   "ley",
+   "poder ejecutivo"
+  ],
+  "cita_sugerida": "Decreto 1495/2026, Boletín Oficial de la Nación, 14 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "promúlgase la Ley Nº 27.831",
+   "En uso de las facultades conferidas por el artículo 78 de la CONSTITUCIÓN NACIONAL"
+  ],
+  "extracto_oficial": "Promúlgase la Ley N° 27.831.",
+  "oficial": {},
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "ingresado": "2026-12-14T03:36:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2df87f43fc3d",
+  "url_hash": "2df87f43fc3d844a83752e053f1faa2daeee17b641d2d93c662609091102ef7a",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351744/20261214",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Restricción de concurrencia administrativa a estadios por hechos de violencia",
+  "titulo_original": "Resolución 1288/2026 — Ministerio de Seguridad Nacional",
+  "bajada": "El Ministerio de Seguridad Nacional dispuso la prohibición de ingreso a eventos deportivos para tres personas tras incidentes en un partido de la Primera Nacional.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Seguridad Nacional",
+  "caratula": "",
+  "identificador_legal": "Resolución 1288/2026",
+  "id_legal_norm": "RESOLUCION 1288/2026",
+  "holding": "Se aplica la restricción de concurrencia administrativa a eventos deportivos en todo el territorio nacional a los simpatizantes identificados por protagonizar hechos de violencia, portación de pirotecnia y agresión a personal policial durante un encuentro de la Primera Nacional, en los términos de la normativa vigente.",
+  "puntos_clave": [
+   "Se impone restricción de concurrencia administrativa a estadios por plazos de 24 y 48 meses.",
+   "La medida se fundamenta en actas policiales labradas durante un encuentro de la Primera Nacional en Santa Fe.",
+   "Se instrumenta en el marco del Programa Tribuna Segura y la reglamentación de la Ley N° 20.655."
+  ],
+  "impacto_practico": "Permite a las autoridades de seguridad y organizadores de eventos deportivos impedir el acceso de personas sancionadas mediante los controles del programa Tribuna Segura en todo el país.",
+  "normas_citadas": [
+   "Ley N° 22.520",
+   "Ley N° 20.655",
+   "Decreto N° 246/2017",
+   "Resolución MS N° 354/2017"
+  ],
+  "etiquetas": [
+   "tribuna segura",
+   "derecho de admisión",
+   "espectáculos deportivos",
+   "violencia en el fútbol"
+  ],
+  "cita_sugerida": "Ministerio de Seguridad Nacional, Resolución 1288/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Aplícase “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional",
+   "la persona identificada como ASCONA, Fabián Exequiel titular del DNI. Nº 42.127.583 ingresó al recinto deportivo portando artefactos pirotécnicos",
+   "ARRIETA, Alejo Exequiel con DNI 43.377.191 fue aprehendido por Desobediencia y Atentado a la autoridad por agredir físicamente a una funcionaria policial"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Aplícase “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional a: ASCONA, Fabián Exequiel con DNI. Nº 42.127.583 y ARRIETA, Alejo Exequiel con DNI. Nº 43.377.191 por el plazo de CUARENTA Y OCHO (48) MESES y BENEGA, Ismael Juan José con DNI. Nº 36.758.800 por VEINTICUATRO (24) MESES en los términos de los artículos 2° y 3° de la Resolución MS Nº 354/17 y modificatorias, en función del Decreto N° 246/17, reglamentario de la Ley N° 20.655",
+  "oficial": {},
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "ingresado": "2026-12-14T03:36:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "81bba13f80ce",
+  "url_hash": "81bba13f80ceb8363bfc3485eb4eef37394c2db771b5aa4df35dd0d783672f24",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/13/la-justicia-portena-bloqueo-una-plataforma-de-apuestas-y-mercados-de-prediccion-que-operaba-de-forma-ilegal/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Bloquean la plataforma Kalshi por operar juegos de azar ilegales",
+  "titulo_original": "La Justicia porteña bloqueó una plataforma de apuestas y “mercados de predicción” que operaba de forma ilegal",
+  "bajada": "A pedido de la fiscalía especializada, la Justicia porteña ordenó bloquear el sitio de apuestas y mercados de predicción por carecer de habilitación.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado en lo Penal, Contravencional y de Faltas N° 29",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Justicia ordenó el bloqueo de una plataforma de apuestas online que operaba bajo la modalidad de mercados de predicción sin la debida autorización legal ni controles de identidad, encuadrando la conducta en el artículo 301 bis del Código Penal.",
+  "puntos_clave": [
+   "Se ordenó el bloqueo judicial de la plataforma Kalshi en todo el territorio nacional a instancias de la fiscalía especializada.",
+   "La investigación determinó que operaba como casa de apuestas encubierta sin autorización de LOTBA ni validación biométrica de identidad.",
+   "La conducta fue encuadrada en el delito de explotación de juegos de azar sin autorización previsto en el artículo 301 bis del Código Penal."
+  ],
+  "impacto_practico": "Útil para operadores judiciales y fiscales que investigan delitos vinculados al juego clandestino online y la elusión de dominios oficiales de apuestas.",
+  "normas_citadas": [
+   "artículo 301 bis del Código Penal de la Nación"
+  ],
+  "etiquetas": [
+   "juego clandestino",
+   "apuestas online",
+   "delitos informáticos",
+   "caba"
+  ],
+  "cita_sugerida": "Juzgado en lo Penal, Contravencional y de Faltas N° 29 de la CABA, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-13T19:47:07+00:00",
+  "ingresado": "2026-12-14T03:38:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6c4df7d9d43c",
+  "url_hash": "6c4df7d9d43cfad435a65028977fd7ed7a42528177ac564a61967c1e4d40059d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/13/la-camara-federal-ordeno-revelar-la-tasacion-de-intercargo-antes-de-definir-si-se-archiva-la-causa-por-su-privatizacion/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Federal ordena revelar tasación de Intercargo antes de definir archivo",
+  "titulo_original": "La Cámara Federal ordenó revelar la tasación de Intercargo antes de definir si se archiva la causa por su privatización",
+  "bajada": "La Sala II revocó la reserva de la tasación de Intercargo y anuló parcialmente el archivo de la causa para garantizar el derecho de defensa de la querella.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña, Sala II",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal resolvió que mantener bajo reserva la tasación de una empresa estatal privatizada vulnera el principio de igualdad de armas en el proceso penal cuando dicha prueba es la base para archivar las actuaciones, ordenando levantar el secreto al decaer su finalidad preventiva y reabrir el plazo para que la querella pueda apelar con conocimiento de causa.",
+  "puntos_clave": [
+   "Se revocó la decisión de mantener bajo reserva la tasación de Intercargo realizada por el Ministerio de Economía.",
+   "La Cámara sostuvo que los fundamentos de la reserva decayeron al declararse desierta la licitación pública.",
+   "Se ordenó devolver las actuaciones para que la querella acceda a los documentos y pueda apelar debidamente el archivo."
+  ],
+  "impacto_practico": "Permite a los litigantes y querellantes acceder a prueba reservada por la administración pública cuando esta resulta decisiva para resolver el archivo de una causa penal, resguardando la garantía de defensa en juicio y la igualdad de armas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "intercargo",
+   "camara federal",
+   "privatizacion",
+   "igualdad de armas",
+   "archivo de causa"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, Sala II, causa sobre privatización de Intercargo, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-13T17:42:50+00:00",
+  "ingresado": "2026-12-14T03:38:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "454d27c9a171",
   "url_hash": "454d27c9a1717d52be422120d6b46ab1bdf598548b9586e475b73cf17be174e8",
   "fuente": "infobae",
@@ -3402,14 +3796,23 @@
   "oficial": {},
   "fecha": "2026-12-11T03:00:00+00:00",
   "ingresado": "2026-12-11T05:42:42+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "bora",
+    "fuente_nombre": "Boletín Oficial (1.ª sección)",
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351794/20261214",
+    "titulo": "Resolución General 1181/2026 — Comisión Nacional de Valores: Elaboración Participativa de Normas. Aplicación.",
+    "fecha": "2026-12-14T03:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-14T03:38:20+00:00"
  },
  {
   "id": "55fc3cba0ee8",
