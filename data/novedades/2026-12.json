@@ -1,5 +1,1050 @@
 [
  {
+  "id": "d18373e549b8",
+  "url_hash": "d18373e549b8a40ef37d8bc662bc27bc721f959c988f813b127095746ec32e88",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67228",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aplicación de la Ley Bases y multas laborales",
+  "titulo_original": "Ley bases (Nacional / Laboral)",
+  "bajada": "Análisis sobre la irretroactividad de la Ley 27.742 respecto de las multas laborales e indemnizaciones agravadas.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Ley 27.742",
+  "id_legal_norm": "LEY 27742",
+  "holding": "Se debate la aplicabilidad de la Ley 27.742 en materia de multas laborales y registración deficiente, sosteniendo la naturaleza reparatoria de las indemnizaciones agravadas frente a la pretendida aplicación de la ley penal más benigna.",
+  "puntos_clave": [
+   "Análisis de la Ley 27.742 en el fuero laboral",
+   "Discusión sobre la irretroactividad de la norma",
+   "Naturaleza de las multas por registración deficiente"
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos evaluar la vigencia temporal y el alcance de las modificaciones introducidas por la Ley Bases en materia de indemnizaciones agravadas y multas laborales.",
+  "normas_citadas": [
+   "Ley 27.742"
+  ],
+  "etiquetas": [
+   "ley bases",
+   "multas laborales",
+   "irretroactividad",
+   "registración deficiente"
+  ],
+  "cita_sugerida": "Ley bases, LEY 27.742",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T20:15:29+00:00",
+  "ingresado": "2026-12-15T20:30:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "464e7997eab3",
+  "url_hash": "464e7997eab3c53712219113c0359d52421d0bc84341a684731007d3ecd91151",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67230",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prefectura Naval Argentina: Compensaciones por cambio de destino",
+  "titulo_original": "Prefectura naval argentina (Nacional / Contencioso Administrativo)",
+  "bajada": "Se confirma la sentencia que hizo lugar a la demanda promovida por personal en actividad de la Prefectura Naval Argentina sobre compensaciones.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "Prefectura naval argentina",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma la sentencia favorable al personal en actividad de la Prefectura Naval Argentina respecto a la incorporación de adicionales y suplementos vinculados a las compensaciones por cambio de destino.",
+  "puntos_clave": [
+   "Se confirma sentencia favorable al personal de Prefectura Naval Argentina.",
+   "La demanda versa sobre compensaciones por cambio de destino.",
+   "Involucra la incorporación de adicionales y suplementos remunerativos."
+  ],
+  "impacto_practico": "Releva un criterio favorable para el personal militar y de seguridad en materia de liquidación de suplementos y compensaciones por movilidad funcional.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prefectura naval",
+   "compensaciones",
+   "cambio de destino",
+   "suplementos"
+  ],
+  "cita_sugerida": "Prefectura Naval Argentina, Contencioso Administrativo",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T20:15:29+00:00",
+  "ingresado": "2026-12-15T20:28:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2eafe3f312ba",
+  "url_hash": "2eafe3f312ba74751f993e01c8b65b17423e4ba258472a3837df1e8689a18984",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67227",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Acción de amparo por hostigamiento escolar en nivel primario",
+  "titulo_original": "Amparo (Buenos Aires / Civil)",
+  "bajada": "Se analiza una acción de amparo tendiente a obtener medidas urgentes de protección frente a situaciones de bullying en una institución educativa.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado Civil y Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La justicia interviene ante la solicitud de cese de hostigamiento escolar, evaluando la responsabilidad de la institución educativa en la implementación de medidas de protección para garantizar la integridad del alumno en el ámbito escolar.",
+  "puntos_clave": [
+   "Procedencia de la acción de amparo ante situaciones de vulneración de derechos en el ámbito educativo.",
+   "Obligación de las instituciones educativas de adoptar medidas urgentes frente al hostigamiento escolar.",
+   "Protección integral del menor en el marco de conflictos por bullying en nivel primario."
+  ],
+  "impacto_practico": "Brinda un precedente sobre la vía procesal del amparo para obtener medidas de protección inmediata ante casos de acoso escolar cuando la institución educativa no ha dado respuesta suficiente.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "amparo",
+   "bullying",
+   "derecho educativo",
+   "protección del menor"
+  ],
+  "cita_sugerida": "Juzgado Civil y Comercial de Buenos Aires, Amparo, 15/12/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T20:15:29+00:00",
+  "ingresado": "2026-12-15T20:31:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Constitución Nacional",
+    "norma descartada: Convención sobre los Derechos del Niño"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1f55c0cb7e31",
+  "url_hash": "1f55c0cb7e3131e2351a3d88d9ce8d898a2952057771efb85286fcd93f5bd74a",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16858",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El abandono de personas mayores como causal de indignidad sucesoria",
+  "titulo_original": "Del deber de cuidado a la indignidad sucesoria: el abandono de las personas mayores.",
+  "bajada": "Análisis doctrinal sobre el abandono de personas mayores como supuesto de violencia y su posible configuración como causal de indignidad sucesoria.",
+  "tipo": "Doctrina",
+  "materia": "Civil y Comercial",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Los autores examinan el abandono de personas mayores en la legislación actual, vinculándolo con el deber de cuidado, la asistencia integral y su proyección como causal de indignidad sucesoria a partir de la revisión de antecedentes de Argentina y Chile.",
+  "puntos_clave": [
+   "Análisis del abandono de personas mayores como una forma específica de violencia.",
+   "Examen del alcance legal del deber de cuidado y la asistencia integral.",
+   "Estudio de su posible configuración como causal de indignidad sucesoria en la jurisprudencia."
+  ],
+  "impacto_practico": "Aporta elementos interpretativos para abogados litigantes y jueces en materia sucesoria y de familia respecto de la exclusión por indignidad ante situaciones de abandono.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "indignidad sucesoria",
+   "personas mayores",
+   "deber de cuidado",
+   "violencia"
+  ],
+  "cita_sugerida": "Doctrina: Del deber de cuidado a la indignidad sucesoria: el abandono de las personas mayores, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T20:15:29+00:00",
+  "ingresado": "2026-12-15T20:32:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1a59e6e8ea7d",
+  "url_hash": "1a59e6e8ea7dee0ccb77dc35a0ae6ccab5a5e5a08fcc2dc532efa2aacc1f690b",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67229",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio ejecutivo: efectos de la homologación judicial frente al fiador",
+  "titulo_original": "Juicio ejecutivo (Nacional / Comercial)",
+  "bajada": "Apelación contra la resolución que rechaza la ejecución contra el fiador tras un convenio homologado judicialmente.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analizan los alcances de la ejecución contra el fiador y los efectos de la homologación judicial como título ejecutorio en el marco de un proceso ejecutivo.",
+  "puntos_clave": [
+   "Revisión de resolución en juicio ejecutivo sobre fianza",
+   "Efectos jurídicos del convenio homologado judicialmente",
+   "Análisis de la intervención voluntaria de terceros y ejecución"
+  ],
+  "impacto_practico": "Permite a los litigantes evaluar la operatividad y los límites de la ejecución contra fiadores basándose en convenios previamente homologados.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "juicio ejecutivo",
+   "fianza",
+   "convenio homologado",
+   "titulo ejecutorio"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Comercial, Juicio ejecutivo, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T20:15:29+00:00",
+  "ingresado": "2026-12-15T20:29:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fbb51ca4b80b",
+  "url_hash": "fbb51ca4b80b763ec3dbcf7ec41e0a43504e3330b4585b04c3889ea1d72b2a73",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/procuracion-general/el-procurador-casal-dictamino-que-es-inconstitucional-la-clausula-que-habilitaba-una-nueva-candidatura-del-gobernador-insfran/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Casal dictaminó que es inconstitucional la cláusula que habilita nueva candidatura de Insfrán",
+  "titulo_original": "El procurador Casal dictaminó que es inconstitucional la cláusula que habilita una nueva candidatura del gobernador Insfrán",
+  "bajada": "El procurador general interino dictaminó que la cláusula transitoria cuarta de la Constitución de Formosa vulnera la periodicidad y renovación de los mandatos.",
+  "tipo": "Dictamen",
+  "materia": "Constitucional",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuración General de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El procurador general interino sostuvo que la cláusula transitoria cuarta de la Constitución de la provincia de Formosa es inconstitucional porque se aparta de la periodicidad y renovación de mandatos exigidas por el sistema republicano, permitiendo prolongar por un nuevo período una prolongada permanencia en el Poder Ejecutivo.",
+  "puntos_clave": [
+   "El procurador general interino Eduardo Casal emitió un dictamen en el que considera inconstitucional la cláusula transitoria cuarta de la Constitución de Formosa.",
+   "La norma cuestionada permitía a los actuales gobernador y vicegobernador competir en las elecciones de 2027 a pesar de sus mandatos previos acumulados.",
+   "Se argumentó la violación al artículo 5° de la Constitución Nacional y al artículo 23 de la Convención Americana sobre Derechos Humanos por vulnerar la periodicidad republicana."
+  ],
+  "impacto_practico": "Sirve a los operadores jurídicos y litigantes para comprender el criterio del Ministerio Público Fiscal sobre la validez constitucional de cláusulas transitorias que habilitan nuevas candidaturas ejecutivas tras un historial de permanencia prolongada.",
+  "normas_citadas": [
+   "artículo 5° de la Constitución Nacional",
+   "artículo 23 de la Convención Americana sobre Derechos Humanos",
+   "artículo 322 del Código Procesal Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "reelección",
+   "formosa",
+   "ministerio público",
+   "constitucional"
+  ],
+  "cita_sugerida": "Procuración General de la Nación, dictamen en causa sobre cláusula transitoria cuarta de la Constitución de Formosa, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T19:11:06+00:00",
+  "ingresado": "2026-12-15T20:16:27+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7165/La-Procuracion-dictamino-que-Insfran-no-podria-volver-a-presentarse-como-candidato-a-gobernador",
+    "titulo": "La Procuración dictaminó que Insfrán no podría volver a presentarse como candidato a gobernador",
+    "fecha": "2026-12-15T15:00:00+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/",
+    "titulo": "La Procuración dictaminó que es inconstitucional la cláusula que permite a Insfrán buscar otra reelección en Formosa",
+    "fecha": "2026-12-15T15:29:31+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-15T20:36:58+00:00"
+ },
+ {
+  "id": "28020915d0bc",
+  "url_hash": "28020915d0bc59ce12c3059aeb90dd1d92cb2fce85e52dca85d28018b345f3fe",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/el-juez-daniel-rafecas-llamo-a-indagatoria-a-los-presuntos-testaferros-de-la-afa-y-al-hermano-de-pablo-toviggino/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "AFA: citan a indagatoria por lavado de activos a presuntos testaferros",
+  "titulo_original": "El juez Daniel Rafecas llamó a indagatoria a los presuntos testaferros de la AFA y al hermano de Pablo Toviggino",
+  "bajada": "El juez federal Daniel Rafecas citó a prestar declaración indagatoria a seis personas en el marco de una causa por presunto lavado de activos vinculada a la adquisición de una mansión en Pilar y otros bienes.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado convocó a indagatoria a los imputados por presunto lavado de activos tras determinarse mediante peritajes que una propiedad en Pilar y diversos bienes de lujo poseen un valor millonario, apuntando a un presunto beneficiario final vinculado a la cúpula de la Asociación del Fútbol Argentino.",
+  "puntos_clave": [
+   "Se ordenaron indagatorias para febrero a seis imputados, incluyendo a presuntos testaferros y al hermano del tesorero de la AFA.",
+   "La investigación se centra en el presunto lavado de activos a través de la compra de una mansión valuada en más de 8 millones de dólares y vehículos de alta gama.",
+   "Se investiga la utilización sucesiva de sociedades comerciales para disimular el presunto origen ilícito de los fondos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el avance de una causa federal por lavado de activos que involucra a sociedades comerciales y bienes de alto valor vinculados al ámbito deportivo.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de activos",
+   "indagatoria",
+   "afacompras",
+   "sociedades"
+  ],
+  "cita_sugerida": "Juzgado Federal, causa por presunto lavado de activos vinculada a la AFA, febrero de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T18:40:42+00:00",
+  "ingresado": "2026-12-15T20:32:50+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/15/que-buscara-la-justicia-en-otra-casa-vinculada-a-presuntos-testaferros-de-dirigentes-de-la-afa/",
+    "titulo": "Qué buscará la Justicia en otra casa de Luciano Pantano, supuesto testaferro de dirigentes de la AFA citado a indagatoria",
+    "fecha": "2026-12-15T18:05:19+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-15T20:35:36+00:00"
+ },
+ {
+  "id": "cb3ec60afe90",
+  "url_hash": "cb3ec60afe907ebdf194c894bb824c497e3d009f9d2c1624d8826690ea9c75c2",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/concedieron-el-arresto-domiciliario-a-la-pareja-de-lazaro-baez-en-la-causa-de-lavado/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Conceden arresto domiciliario a la pareja de Lázaro Báez en causa por lavado",
+  "titulo_original": "Concedieron el arresto domiciliario a la pareja de Lázaro Báez en la causa de lavado",
+  "bajada": "La Cámara otorgó el arresto domiciliario con vigilancia electrónica a Claudia Insaurralde, imputada por lavado de activos y otros delitos.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Oficina Judicial de Comodoro Rivadavia",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Los jueces de revisión concedieron el arresto domiciliario con monitoreo electrónico a una imputada por lavado de activos, asociación ilícita y otros delitos conexos, ponderando la situación familiar y las condiciones particulares de detención frente a los argumentos de la fiscalía sobre riesgos procesales.",
+  "puntos_clave": [
+   "Se concedió el arresto domiciliario con tobillera electrónica a Claudia Insaurralde, pareja de Lázaro Báez.",
+   "El tribunal impuso estrictas reglas de conducta, incluyendo prohibición de salida del país y restricciones de contacto.",
+   "La defensa argumentó falta de riesgos procesales, arraigo, cuidado de hijos menores y condición de paciente oncológica."
+  ],
+  "impacto_practico": "Útil para litigantes y defensores que deban argumentar la procedencia de medidas cautelares menos gravosas, como el arresto domiciliario, ponderando circunstancias familiares y de salud.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "arresto domiciliario",
+   "lavado de activos",
+   "prisión preventiva",
+   "riesgos procesales"
+  ],
+  "cita_sugerida": "Oficina Judicial de Comodoro Rivadavia, Comodoro Rivadavia, 15/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T18:34:47+00:00",
+  "ingresado": "2026-12-15T20:34:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "79fe99d49306",
+  "url_hash": "79fe99d49306486a80c798f1c66b0b41298741a47186d710306e5a894b69e4b1",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/lesa-humanidad/a-20-anos-del-reinicio-de-los-juicios-en-argentina-se-dictaron-382-sentencias-por-crimenes-de-lesa-humanidad-en-las-que-se-condeno-a-1-263-personas/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Informe anual sobre el estado de los procesos judiciales por crímenes de lesa humanidad en Argentina",
+  "titulo_original": "A 20 años del reinicio de los juicios, en Argentina se dictaron 382 sentencias por crímenes de lesa humanidad en las que se condenó a 1.263 personas",
+  "bajada": "La Procuraduría de Crímenes contra la Humanidad informó que desde 2006 se dictaron 382 sentencias y se condenó a 1.263 personas.",
+  "tipo": "Noticia",
+  "materia": "Derechos Humanos",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuraduría de Crímenes contra la Humanidad",
+  "caratula": "",
+  "identificador_legal": "Resolución PGN 557/2012",
+  "id_legal_norm": "PGN 557/2012",
+  "holding": "El informe anual de la Procuraduría de Crímenes contra la Humanidad detalló el balance estadístico a veinte años del reinicio de los juicios, destacando el dictado de 382 sentencias con 1.263 condenas, la preponderancia de las prisiones domiciliarias y las demoras en la etapa recursiva ante la Corte Suprema.",
+  "puntos_clave": [
+   "Se dictaron 382 sentencias desde el reinicio de los juicios en 2006, con 1.263 personas condenadas y 252 absueltas.",
+   "El 86 por ciento de las personas privadas de su libertad en estas causas cumple detención bajo la modalidad de prisión domiciliaria.",
+   "El promedio general de tramitación de las causas con sentencia firme ascendió a 7 años y 2 meses."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y fiscales conocer las estadísticas oficiales actualizadas sobre el estado de los juicios de lesa humanidad, plazos procesales y modalidades de detención.",
+  "normas_citadas": [
+   "Resolución PGN 557/2012"
+  ],
+  "etiquetas": [
+   "lesa humanidad",
+   "ministerio público fiscal",
+   "prisión domiciliaria",
+   "sentencias"
+  ],
+  "cita_sugerida": "Procuraduría de Crímenes contra la Humanidad, Reporte anual sobre juicios de lesa humanidad, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T17:57:11+00:00",
+  "ingresado": "2026-12-15T20:17:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7c7456f385e1",
+  "url_hash": "7c7456f385e157ec1c8160310c2d55e0363d0481a78dd5efd3921205cf756a3a",
+  "fuente": "ijudicial",
+  "fuente_nombre": "iJudicial (Poder Judicial de la Ciudad)",
+  "url": "https://ijudicial.gob.ar/2026/romano-carlos-diego-y-otros-contra-gcba-y-otros-sobre-amparo-ambiental/",
+  "prioridad": 82,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Admisibilidad de amparo colectivo ambiental por proyecto inmobiliario en Colegiales",
+  "titulo_original": "Romano, Carlos Diego y otros contra GCBA y otros sobre amparo – ambiental",
+  "bajada": "Se declaró formalmente admisible un amparo colectivo contra el GCBA por un permiso de obra que superaría la altura permitida en Colegiales, abriendo plazo para la presentación de afectados.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario N° 6 de la CABA",
+  "caratula": "Romano, Carlos Diego y otros contra GCBA y otros sobre amparo – ambiental",
+  "identificador_legal": "Expte. N° 312538/2026-0",
+  "id_legal_norm": "EXPTE. 312538/2026-0",
+  "holding": "Se admitió formalmente la acción de amparo colectivo ambiental interpuesta por vecinos contra el GCBA y un privado, ordenando la difusión de la existencia del proceso para convocar a terceros interesados y afectados, tras cuestionar la validez de un permiso de obra civil por presunto exceso de altura en la zona.",
+  "puntos_clave": [
+   "Declaración de admisibilidad formal de un proceso colectivo ambiental en el fuero CAyT de la Ciudad.",
+   "Cuestionamiento a la aplicación del mecanismo de completamiento de tejido o enrase del Código Urbanístico respecto a una obra en Colegiales.",
+   "Convocatoria por el plazo de diez días a los terceros interesados que se consideren afectados para integrar el proceso."
+  ],
+  "impacto_practico": "Permite a vecinos y terceros afectados por desarrollos inmobiliarios en la Comuna 13 presentarse en el expediente dentro del plazo legal para aportar nuevos argumentos y tomar intervención en el amparo colectivo.",
+  "normas_citadas": [
+   "artículos 130 y 131 del Código Contencioso Administrativo y Tributario de la CABA",
+   "artículo 6.5.5 del Código Urbanístico"
+  ],
+  "etiquetas": [
+   "amparo ambiental",
+   "proceso colectivo",
+   "código urbanístico",
+   "colegiales"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario N° 6 de la CABA, “Romano, Carlos Diego y otros c/ GCBA y otros s/ amparo – ambiental”, 27/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T17:19:28+00:00",
+  "ingresado": "2026-12-15T20:20:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "47d27cff1b29",
+  "url_hash": "47d27cff1b29ad5ca829dee21a070d10492866638b7b58d3a251e32051f590ca",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/procesaron-a-dos-mujeres-acusadas-de-drogar-y-robarle-a-un-hombre-bajo-la-modalidad-viudas-negras-en-parque-chacabuco/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Procesan con prisión domiciliaria a dos mujeres por robar bajo la modalidad viudas negras",
+  "titulo_original": "Procesaron a dos mujeres acusadas de drogar y robarle a un hombre bajo la modalidad “viudas negras” en Parque Chacabuco",
+  "bajada": "El juez federal procesó a dos mujeres acusadas de drogar a un hombre mediante una sustancia somnífera para robarle pertenencias en Parque Chacabuco.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado Nacional en lo Criminal y Correccional N°1",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dictó el procesamiento con prisión preventiva morigerada y embargo para dos mujeres consideradas coautoras de robo, tras acreditarse mediante cruces telefónicos, peritajes y transacciones virtuales que actuaron coordinadamente para suministrar un somnífero a la víctima y desapoderarla de sus bienes.",
+  "puntos_clave": [
+   "El magistrado calificó el suministro clandestino de sustancias somníferas como la violencia típica del delito de robo.",
+   "Se valoró la división de roles entre una imputada que captó a la víctima por app de citas y la otra que ejecutó el ingreso y facilitó el adormecimiento.",
+   "Se dictó prisión preventiva morigerada bajo arresto domiciliario ponderando la edad avanzada, patologías de salud y ausencia de antecedentes."
+  ],
+  "impacto_practico": "Útil para litigantes y fiscales en el encuadre legal de delitos cometidos mediante la utilización subrepticia de sustancias narcóticas o somníferas para vencer la resistencia de la víctima.",
+  "normas_citadas": [
+   "art. 78 del Código Penal",
+   "art. 164 del Código Penal"
+  ],
+  "etiquetas": [
+   "viudas negras",
+   "robo",
+   "prisión preventiva",
+   "modalidad delictiva",
+   "estupefacientes"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Criminal y Correccional N°1, procesamiento por robo bajo la modalidad viudas negras, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T16:58:40+00:00",
+  "ingresado": "2026-12-15T20:18:19+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "63d51aa68797",
+  "url_hash": "63d51aa68797a478c4499efeb33ff5e41530cdae163ab960e91736f7347a27f1",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/presuntas-coimas-en-aeropuertos-casacion-resolvio-que-los-directivos-de-la-concesionaria-privada-no-son-funcionarios-publicos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación: directivos de concesionaria aeroportuaria no son funcionarios públicos",
+  "titulo_original": "Presuntas coimas en aeropuertos: Casación resolvió que los directivos de la concesionaria privada no son funcionarios públicos",
+  "bajada": "La Sala IV de Casación ratificó que los directivos de Aeropuertos Argentina no revisten la calidad de funcionarios públicos, limitando la persecución penal por cohecho.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "Causa Securitas",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La mera explotación de un servicio público mediante concesión no convierte a los directivos de una sociedad anónima privada en funcionarios públicos. Al no existir designación estatal, subordinación jerárquica ni sujeción al régimen de ética pública, los imputados no pueden ser sujetos activos de delitos contra la Administración Pública, lo que habilita el cómputo de la prescripción para los delitos de cohecho y negociaciones incompatibles.",
+  "puntos_clave": [
+   "La condición de concesionario de un servicio público no asimila automáticamente a los directivos privados a la función estatal.",
+   "La falta de participación de funcionarios públicos en el tramo investigado impide la suspensión de la prescripción de la acción penal.",
+   "El caso se reconduce hacia la figura de administración fraudulenta, debiendo el juzgado de origen evaluar la extinción de la acción penal."
+  ],
+  "impacto_practico": "El fallo establece un precedente restrictivo para la calificación de funcionarios públicos en empresas concesionarias, facilitando la prescripción de delitos contra la administración pública en casos similares.",
+  "normas_citadas": [
+   "Ley de Ética Pública"
+  ],
+  "etiquetas": [
+   "cohecho",
+   "prescripción",
+   "funcionario público",
+   "concesión",
+   "administración fraudulenta"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, causa Securitas, 15/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T15:57:36+00:00",
+  "ingresado": "2026-12-15T20:36:19+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ae76fcce831b",
+  "url_hash": "ae76fcce831b965cc87b2ba4f11d048f91b444989f2168a76c9a12e452e9749c",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7166/Amparo-contra-la-reforma-laboral-la-Justicia-federal-portena-radico-como-proceso-colectivo-la-demanda-del-COLPROBA",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Amparo del COLPROBA contra reforma laboral radicado como proceso colectivo",
+  "titulo_original": "Amparo contra la reforma laboral: la Justicia federal porteña radicó como proceso colectivo la demanda del COLPROBA",
+  "bajada": "La Justicia federal porteña radicó como proceso colectivo la demanda del COLPROBA contra artículos de la Ley 27.802 y aceptó la competencia por conexidad con la causa del CPACF.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional de Primera Instancia en lo Contencioso Administrativo Federal N° 11",
+  "caratula": "Colegio de Abogados de la Provincia de Buenos Aires c/ Estado Nacional s/ Amparo Ley 16.986",
+  "identificador_legal": "Expte. CAF 18758/2026",
+  "id_legal_norm": "CAF 18758/2026",
+  "holding": "El juzgado aceptó la competencia por conexidad aplicando la Acordada 12/16 de la CSJN, reconoció la legitimación colectiva del COLPROBA bajo los estándares de 'Halabi' para impugnar artículos de la Ley 27.802 y tuvo por cumplido el informe previo estatal para acelerar la cautelar.",
+  "puntos_clave": [
+   "Se radicó la acción del COLPROBA como proceso colectivo reconociendo derechos individuales homogéneos.",
+   "Se aplicó el principio de prevención de la Acordada 12/16 de la CSJN por conexidad con la causa del CPACF.",
+   "Se dio por cumplido el informe previo de la Ley 26.854 utilizando el ya producido en la causa conexa para agilizar la cautelar."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores jurídicos advertir la unificación y trámite célere de las acciones colectivas contra la reforma laboral en el fuero contencioso administrativo federal porteño.",
+  "normas_citadas": [
+   "Ley 27.802",
+   "Ley 20.744",
+   "Ley 26.854",
+   "Ley provincial 5177",
+   "artículo 43 de la Constitución Nacional",
+   "Acordada 12/16"
+  ],
+  "etiquetas": [
+   "proceso colectivo",
+   "amparo",
+   "reforma laboral",
+   "legitimación activa",
+   "competencia"
+  ],
+  "cita_sugerida": "Juzgado Nacional de Primera Instancia en lo Contencioso Administrativo Federal N° 11, “Colegio de Abogados de la Provincia de Buenos Aires c/ Estado Nacional s/ Amparo Ley 16.986”, 15-12-2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T15:00:00+00:00",
+  "ingresado": "2026-12-15T20:21:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "75b235ceda77",
+  "url_hash": "75b235ceda7726ca2b6bf51f9a3c74bd0692d73e2d80f20f5f88dc7ae11ed974",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7164/El-Consejo-Interuniversitario-Nacional-convoco-nuevamente-a-elecciones-para-elegir-su-representante-en-el-Consejo-de-la-Magistratura",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El CIN convocó a nuevas elecciones para elegir representante en el Consejo de la Magistratura",
+  "titulo_original": "El Consejo Interuniversitario Nacional convocó nuevamente a elecciones para elegir su representante en el Consejo de la Magistratura",
+  "bajada": "Tras la suspensión judicial de los comicios anteriores, el Consejo Interuniversitario Nacional aprobó un nuevo reglamento electoral y fijó la elección del consejero académico para el próximo 29 de diciembre.",
+  "tipo": "Noticia",
+  "materia": "Institucional",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Consejo Interuniversitario Nacional",
+  "caratula": "",
+  "identificador_legal": "Resoluciones 2034/26 y 2035/26",
+  "id_legal_norm": "RESOLUCIONES 2034/26 Y 2035/26",
+  "holding": "El Consejo Interuniversitario Nacional (CIN) aprobó mediante las resoluciones 2034/26 y 2035/26 un nuevo reglamento electoral que mantiene el sistema de elección indirecta pero modifica los criterios de proporcionalidad para otorgar mayor representación a las universidades con más docentes empadronados, convocando a nuevos comicios para el 29 de diciembre tras la acción de amparo y medida cautelar promovida por la UBA.",
+  "puntos_clave": [
+   "El CIN aprobó un nuevo reglamento y cronograma electoral mediante las resoluciones 2034/26 y 2035/26.",
+   "Se mantiene el sistema de elección indirecta a través de un Colegio Electoral, modificando la proporcionalidad para beneficiar a universidades con más docentes.",
+   "La elección del representante titular y suplente ante el Consejo de la Magistratura se fijó para el 29 de diciembre."
+  ],
+  "impacto_practico": "Permite a las universidades nacionales y a los operadores jurídicos conocer el nuevo esquema de representación estamental y el cronograma para la integración del Consejo de la Magistratura.",
+  "normas_citadas": [
+   "Resoluciones 2034/26",
+   "Resoluciones 2035/26",
+   "Resolución de Presidencia 444/22",
+   "Resolución del Comité Ejecutivo 1677/22"
+  ],
+  "etiquetas": [
+   "consejo de la magistratura",
+   "consejo interuniversitario nacional",
+   "elecciones",
+   "universidades nacionales",
+   "reglamento electoral"
+  ],
+  "cita_sugerida": "Consejo Interuniversitario Nacional, Resoluciones 2034/26 y 2035/26, 9 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T15:00:00+00:00",
+  "ingresado": "2026-12-15T20:21:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "93300171efa5",
+  "url_hash": "93300171efa5567834dec654e6455551c50fc080b71b7199708a87ebd3ccb24e",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105080-cuando-apagar-el-fuego-no-extingue-el-delito",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte de Catamarca confirmó condena por incendio en dependencia policial",
+  "titulo_original": "Cuando apagar el fuego no extingue el delito",
+  "bajada": "El Tribunal Superior rechazó el recurso de casación de la defensa y ratificó la condena a seis años y seis meses de prisión por incendio doblemente calificado y otros delitos cometidos en un calabozo.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Catamarca",
+  "tribunal": "Corte de Justicia de Catamarca",
+  "caratula": "Ortiz, Enzo Daniel – hurto en grado de tentativa, hurto, atentado agravado por poner manos sobre la autoridad e incendio doblemente calificado, en concurso ideal, todo en concurso real – s/ recurso de casación",
+  "identificador_legal": "Expte. Corte nº 042/2026",
+  "id_legal_norm": "EXPTE. CORTE No 042/2026",
+  "holding": "La Corte de Justicia de Catamarca confirmó la condena al señalar que el delito de incendio se consuma con la creación de un peligro común para bienes indeterminados, sin que la falta de propagación -evitada por la intervención oportuna- descarte la aptitud lesiva. Asimismo, determinó que las eventuales omisiones estatales en la seguridad del establecimiento no excluyen la responsabilidad personal del imputado y que no existió doble valoración al ponderar las lesiones sufridas por la víctima.",
+  "puntos_clave": [
+   "El delito de incendio requiere la creación de un peligro común y concreto, bastando la aptitud lesiva del fuego aunque este sea contenido a tiempo.",
+   "Las omisiones del Estado en las condiciones de seguridad de una dependencia no eliminan ni disminuyen por sí solas la responsabilidad penal del autor.",
+   "Existe distinción válida entre el peligro para la vida que califica el tipo penal y las consecuencias lesivas efectivamente sufridas por la víctima."
+  ],
+  "impacto_practico": "Útil para litigantes y magistrados al delimitar los requisitos objetivos del delito de incendio, la exigencia de peligro común frente a meros conatos y el alcance de la imputación objetiva ante fallas de seguridad estatales.",
+  "normas_citadas": [
+   "art. 186 del Código Penal",
+   "art. 42 del Código Penal",
+   "art. 19 de la Constitución Nacional",
+   "art. 18 de la Constitución Nacional"
+  ],
+  "etiquetas": [
+   "delito de incendio",
+   "peligro común",
+   "imputación objetiva",
+   "casación penal",
+   "condena"
+  ],
+  "cita_sugerida": "Corte de Justicia de Catamarca, Expte. Corte nº 042/2026, \"Ortiz, Enzo Daniel... s/ recurso de casación\", 02/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063431-original.pdf"
+  },
+  "fecha": "2026-12-15T14:57:31+00:00",
+  "ingresado": "2026-12-15T20:22:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 9 de la CADH"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7ca8ab86fe3f",
+  "url_hash": "7ca8ab86fe3fa67b9608c43887ddd3a8c99246f217a3110cc4d92a839d6bc133",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105084-la-caja-de-pandora-tiene-la-cerradura-floja",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Desafíos jurídicos de la computación cuántica y la seguridad de la firma digital",
+  "titulo_original": "La caja de Pandora tiene la cerradura floja",
+  "bajada": "El avance de la computación cuántica amenaza la integridad de los sistemas de cifrado actuales, obligando a revisar la validez probatoria de la firma digital y la responsabilidad de los custodios de activos virtuales.",
+  "tipo": "Doctrina",
+  "materia": "Institucional",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Ley 25.506",
+  "id_legal_norm": "LEY 25506",
+  "holding": "La obsolescencia de los algoritmos de cifrado actuales ante la futura computación cuántica (día Q) pone en riesgo las presunciones de autoría e integridad de la firma digital (Ley 25.506). Si bien la normativa permite actualizar estándares tecnológicos sin pasar por el Congreso, persiste la incertidumbre sobre el valor probatorio de documentos firmados con algoritmos vulnerados y la responsabilidad civil de los custodios ante incidentes de seguridad.",
+  "puntos_clave": [
+   "La Ley 25.506 permite actualizar estándares tecnológicos mediante la autoridad de aplicación para evitar la obsolescencia de la firma digital.",
+   "El riesgo cuántico plantea un conflicto sobre la responsabilidad del custodio de activos virtuales ante la vulneración de registros distribuidos.",
+   "La inteligencia artificial incrementa el riesgo de fraude mediante suplantación, complicando la evaluación de la diligencia exigible al cliente."
+  ],
+  "impacto_practico": "Advierte a los operadores jurídicos sobre la necesidad de monitorear la actualización de estándares criptográficos y la posible litigiosidad futura derivada de la pérdida de integridad en documentos digitales y activos virtuales.",
+  "normas_citadas": [
+   "Ley 25.506",
+   "Ley 27.739",
+   "Resolución General CNV 1058/2025",
+   "Reglamento (UE) 2023/1114",
+   "Comunicación BCRA A 7724"
+  ],
+  "etiquetas": [
+   "firma digital",
+   "computación cuántica",
+   "criptoactivos",
+   "seguridad informática",
+   "ciberdelito"
+  ],
+  "cita_sugerida": "Aguinsky, N. M. (2026). La caja de Pandora tiene la cerradura floja. Diario Judicial.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T14:39:58+00:00",
+  "ingresado": "2026-12-15T20:23:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b84f29b2edba",
+  "url_hash": "b84f29b2edbad9d664cd74f6626d9b0aaeda7e03e284c54ab5f5d6886154639d",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105082-una-indemnizacion-tres-resultados",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Suprema Corte de Mendoza: límites a la actualización de créditos laborales y DNU 669/19",
+  "titulo_original": "Una indemnización, tres resultados",
+  "bajada": "La Suprema Corte de Justicia de Mendoza rechazó un recurso extraordinario provincial y mantuvo una indemnización por enfermedad profesional, examinando los mecanismos de actualización y la aplicación del DNU 669/2019.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Mendoza",
+  "tribunal": "Suprema Corte de Justicia de Mendoza",
+  "caratula": "CARRIZO OSCAR MIGUEL EN J° 167018 \"CARRIZO OSCAR MIGUEL C/ PROVINCIA ART SA P/ ENFERMEDAD ACCIDENTE\" P/ RECURSO EXTRAORDINARIO PROVINCIAL",
+  "identificador_legal": "13-07643322-9/1",
+  "id_legal_norm": "13-07643322-9/1",
+  "holding": "El Tribunal confirmó la indemnización de origen al considerar que no correspondía aplicar la actualización pretendida basada en el DNU 669/2019, ratificando la solución adoptada por la instancia anterior frente al reclamo de un trabajador hospitalario afectado por COVID-19.",
+  "puntos_clave": [
+   "Se cuestionó la aplicación del DNU 669/2019 y los mecanismos de actualización de prestaciones dinerarias por incapacidad laboral.",
+   "El reclamo involucró a un trabajador hospitalario que contrajo COVID-19 y obtuvo un reconocimiento de incapacidad permanente del 61,80%.",
+   "La Suprema Corte provincial rechazó el recurso extraordinario interpuesto y confirmó la indemnización fijada en la instancia anterior."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores jurídicos analizar los criterios vigentes en Mendoza sobre la liquidación de indemnizaciones tarifadas en materia de riesgos del trabajo y la operatividad de los índices de actualización frente a tasas de interés.",
+  "normas_citadas": [
+   "art. 1 del DNU 669/2019",
+   "Ley 24.557",
+   "Ley 26.773",
+   "Ley 27.348",
+   "Resolución N° 332/23 de la Superintendencia de Seguros de la Nación"
+  ],
+  "etiquetas": [
+   "enfermedad profesional",
+   "art",
+   "indemnización",
+   "actualización monetaria"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de Mendoza, \"Carrizo, Oscar Miguel c/ Provincia ART SA p/ Enfermedad Accidente\", 03/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063435-original.pdf"
+  },
+  "fecha": "2026-12-15T14:18:19+00:00",
+  "ingresado": "2026-12-15T20:24:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d9aa83d68210",
+  "url_hash": "d9aa83d68210584ac4176110ff71d2a6383dab82eef558d600dd1ba54deba22d",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/lesa-humanidad/la-procuraduria-de-crimenes-contra-la-humanidad-presenta-el-dossier-con-los-datos-relevantes-de-las-381-sentencias-dictadas-en-20-anos-de-juicios/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Dossier de lesa humanidad: 381 sentencias en 20 años de juicios",
+  "titulo_original": "La Procuraduría de Crímenes contra la Humanidad presenta el dossier con los datos relevantes de las 381 sentencias dictadas en 20 años de juicios",
+  "bajada": "La Procuraduría de Crímenes contra la Humanidad presentó una actualización con los datos centrales de 381 sentencias dictadas desde 2006.",
+  "tipo": "Noticia",
+  "materia": "Derechos Humanos",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuraduría de Crímenes contra la Humanidad",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El organismo especializado del Ministerio Público Fiscal difundió un informe integral de 227 páginas que recopila los datos fundamentales de 381 sentencias dictadas en procesos por delitos de lesa humanidad a lo largo de veinte años de juicios en el país.",
+  "puntos_clave": [
+   "Se compilan 381 sentencias dictadas desde el año 2006 en todo el territorio nacional.",
+   "El informe detalla víctimas, acusados, centros clandestinos, delitos sexuales y responsabilidad empresaria y judicial.",
+   "La publicación incluye los fallos que cuentan con fundamentos públicos publicados a la fecha."
+  ],
+  "impacto_practico": "Constituye una herramienta de consulta institucional y académica para operadores jurídicos e investigadores interesados en la estadística y el estado de los juicios por lesa humanidad.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lesa humanidad",
+   "ministerio público fiscal",
+   "juicios",
+   "memoria verguenza y justicia"
+  ],
+  "cita_sugerida": "Procuraduría de Crímenes contra la Humanidad, Dossier de sentencias pronunciadas en juicios de Lesa Humanidad en Argentina, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T14:13:09+00:00",
+  "ingresado": "2026-12-15T20:17:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e189b1a7c39b",
+  "url_hash": "e189b1a7c39bc9800e6160dca874185a96a9afea74c38cbede74e4ee4f5032bb",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105093-en-pausa-pero-no-en-el-olvido",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "STJ de La Pampa confirmó el archivo provisorio de una causa y rechazó el sobreseimiento",
+  "titulo_original": "En pausa, pero no en el olvido",
+  "bajada": "La Sala B del Superior Tribunal de Justicia rechazó el recurso de casación de la defensa y avaló mantener el archivo provisorio de la investigación para preservar la integridad de los niños víctimas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Superior Tribunal de Justicia de La Pampa, Sala B",
+  "caratula": "F, A en legajo por rechazo del sobreseimiento por insubsistencia de la acción penal s/recurso de casación",
+  "identificador_legal": "legajo nº 30507/4",
+  "id_legal_norm": "LEGAJO No 30507/4",
+  "holding": "El Superior Tribunal de Justicia de La Pampa determinó que resulta procedente mantener el archivo provisorio de una investigación por delitos contra la integridad sexual cuando los equipos interdisciplinarios desaconsejan una nueva declaración de los niños víctimas para resguardar su integridad psicofísica, aclarando que dicha postergación no autoriza a sostener indefinidamente la causa sin actividad procesal ni el mero transcurso del tiempo.",
+  "puntos_clave": [
+   "Se confirmó el rechazo del pedido de sobreseimiento por insubsistencia de la acción penal interpuesto por la defensa.",
+   "El tribunal convalidó la postergación de nuevas medidas con base en informes técnicos que aconsejan preservar la salud psicofísica de los menores.",
+   "Se advirtió que el archivo provisorio exige justificación objetiva y seguimiento, y que el mero paso del tiempo no convalida una indefinición."
+  ],
+  "impacto_practico": "Establece los límites para la subsistencia de causas archivadas provisoriamente en delitos contra la integridad sexual de menores, equilibrando la protección de las víctimas con la garantía del plazo razonable para el imputado.",
+  "normas_citadas": [
+   "art. 411 del CPP",
+   "art. 398 del CPP",
+   "art. 409 del CPP",
+   "Ley 27.206",
+   "art. 129 del CP",
+   "art. 119 del CP"
+  ],
+  "etiquetas": [
+   "archivo provisorio",
+   "sobreseimiento",
+   "delitos contra la integridad sexual",
+   "plazo razonable",
+   "cámara gesell"
+  ],
+  "cita_sugerida": "STJ La Pampa, Sala B, \"F, A s/recurso de casación\", 27/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063446-original.pdf"
+  },
+  "fecha": "2026-12-15T11:22:59+00:00",
+  "ingresado": "2026-12-15T20:24:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "d7025dd5ad73",
   "url_hash": "d7025dd5ad73326bed4e6f415e27f0e0f0c40c78b888ccc374005a1fa6c0fbcc",
   "fuente": "eldial",
@@ -363,6 +1408,123 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "0d963b7d61f9",
+  "url_hash": "0d963b7d61f9bb08b90b6df6d3370c1c72ddb548f7752038a983d8536c1e09a5",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105102-dejo-dormir-el-expediente-y-termino-pagando",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad profesional: condenan a abogado por dejar caducar expediente",
+  "titulo_original": "Dejó dormir el expediente y terminó pagando",
+  "bajada": "Un abogado fue condenado a indemnizar a su clienta tras la caducidad de instancia de una demanda por accidente de tránsito, al no haber acreditado su renuncia formal al mandato.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil N° 21",
+  "caratula": "B, M c/ C, S s/ daños y perjuicios (resp. prof. abogados)",
+  "identificador_legal": "expte. nro. xxx",
+  "id_legal_norm": null,
+  "holding": "El letrado que actúa como apoderado judicial se encuentra obligado a una prestación de resultado respecto de los actos procesales específicos, comprometiendo su responsabilidad civil ante la inactividad que deriva en caducidad de instancia si no demuestra haber concretado una desvinculación formal y su pertinente presentación en el expediente.",
+  "puntos_clave": [
+   "El abogado apoderado asume una obligación de resultado en cuanto al cumplimiento de los actos procesales específicos de su incumbencia.",
+   "La carga de probar la renuncia al mandato y su oportuna presentación en el expediente recae exclusivamente sobre el letrado.",
+   "Ante la frustración de la acción por caducidad, corresponde indemnizar la pérdida de chance calculada sobre las probabilidades de éxito del reclamo original."
+  ],
+  "impacto_practico": "Constituye un claro precedente sobre la responsabilidad civil de los profesionales del derecho cuando actúan como apoderados y descuidan el impulso procesal, subrayando la exigencia de acreditar fehacientemente y en legal forma la renuncia al mandato para eludir reproches indemnizatorios.",
+  "normas_citadas": [
+   "art. 386 del Código Procesal",
+   "art. 1741 del Código Civil y Comercial de la Nación",
+   "art. 1746 del Código Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "mala praxis",
+   "responsabilidad profesional",
+   "caducidad de instancia",
+   "abogado apoderado",
+   "pérdida de chance"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil N° 21, \"B, M c/ C, S s/ daños y perjuicios (resp. prof. abogados)\", 14/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063454-original.pdf"
+  },
+  "fecha": "2026-12-15T06:58:37+00:00",
+  "ingresado": "2026-12-15T20:25:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 7 del Código Civil y Comercial de la Nación"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "96856b67a96f",
+  "url_hash": "96856b67a96f89aab5c51a66c1c4f04c809de3bfb35b42e3734aa38d882b9fbc",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105101-el-legajo-no-hace-magia",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "No se puede fundar un despido con causa únicamente en sanciones anteriores del legajo",
+  "titulo_original": "El legajo no hace magia",
+  "bajada": "La Cámara del Trabajo confirmó que las sanciones previas en el legajo no justifican un despido si falta un hecho nuevo y actual que las reavive, y remarcó la exigencia de claridad en la comunicación rescisoria.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo, Sala VIII",
+  "caratula": "OVANDO, ESMERALDA CRISTINA c/ COMPAÑÍA HOTELERA ARGENTINA S.A. s/ Despido",
+  "identificador_legal": "Expte Nº CNT 77948/2016/CA1",
+  "id_legal_norm": "CNT 77948/2016",
+  "holding": "El Tribunal determinó que no se puede fundar un despido con causa en faltas que ya fueron objeto de sanciones anteriores, ya que ello constituiría una doble sanción por la misma falta. Los antecedentes disciplinarios sólo pueden servir de apoyo si existe un hecho contemporáneo que actúe como causa inmediata, y la comunicación rescisoria debe precisar claramente el incumplimiento imputado conforme al art. 243 de la LCT.",
+  "puntos_clave": [
+   "Las sanciones anteriores en el legajo no justifican por sí solas un despido sin un hecho nuevo y actual.",
+   "Fundar el despido en faltas ya sancionadas con anterioridad configura una prohibida doble sanción.",
+   "La comunicación rescisoria debe ser precisa y no genérica para cumplir con el art. 243 de la LCT."
+  ],
+  "impacto_practico": "Permite a los letrados cuestionar despidos disciplinarios basados exclusivamente en antecedentes acumulados en el legajo y faltos de un hecho detonante actual y explícito.",
+  "normas_citadas": [
+   "art. 242 L.C.T.",
+   "art. 243 L.C.T.",
+   "art. 55 ley 27.802",
+   "art. 279 CPCCN"
+  ],
+  "etiquetas": [
+   "despido con causa",
+   "sanciones disciplinarias",
+   "legajo",
+   "doble sancion",
+   "ley de contrato de trabajo"
+  ],
+  "cita_sugerida": "CNAT, Sala VIII, \"Ovando, Esmeralda Cristina c/ Compañía Hotelera Argentina S.A. s/ Despido\", 14/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063453-original.pdf"
+  },
+  "fecha": "2026-12-15T06:39:12+00:00",
+  "ingresado": "2026-12-15T20:26:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "3f10ab626c60",
   "url_hash": "3f10ab626c600a77f9a7cf99f0abfaa0af107f5eb91910ac7b7e0a69f63996e6",
   "fuente": "infobae",
@@ -630,10 +1792,72 @@
   "oficial": {},
   "fecha": "2026-12-15T03:00:00+00:00",
   "ingresado": "2026-12-15T09:52:08+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/15/legislacion-arca-habilita-el-certificado-digital-de-ingresos-laborales-para-trabajadoras-y-trabajadores-de-casas-particulares/",
+    "titulo": "ARCA habilita el Certificado Digital de Ingresos Laborales para trabajadoras y trabajadores de casas particulares",
+    "fecha": "2026-12-15T08:00:17+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-15T20:22:24+00:00"
+ },
+ {
+  "id": "065159fb6542",
+  "url_hash": "065159fb65427ce3a77b746796519fa7e32c999aab8a9cfa341dbaeb28028a46",
+  "fuente": "justicia_ar",
+  "fuente_nombre": "Justicia.ar",
+  "url": "https://www.justicia.ar/novedades/6786/2026/12/registro-informatico-en-el-juzgado-notarial-provincial",
+  "prioridad": 84,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Extienden el registro informático al Juzgado Notarial bonaerense",
+  "titulo_original": "Registro informático en el Juzgado Notarial provincial",
+  "bajada": "La Suprema Corte de Justicia dispuso la implementación del módulo informático en el Juzgado Notarial a partir de 2027.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Resolución SC 3.710/26",
+  "id_legal_norm": "RESOLUCION SC 3710/26",
+  "holding": "Se resolvió extender los alcances e implementación del módulo informático al Juzgado Notarial provincial mediante la Resolución SC 3.710/26, obligando a registrar digitalmente sentencias definitivas, resoluciones interlocutorias y regulaciones de honorarios desde el año 2027, estableciendo además pautas sobre el resguardo de la documentación en soporte papel.",
+  "puntos_clave": [
+   "Implementación del módulo informático en el Juzgado Notarial provincial a partir de 2027.",
+   "Obligación de registrar digitalmente sentencias definitivas, interlocutorias y regulaciones de honorarios.",
+   "Los documentos originales en soporte papel existentes no serán encuadernados, quedando a criterio su resguardo."
+  ],
+  "impacto_practico": "Permite a los operadores del Juzgado Notarial y litigantes conocer la digitalización obligatoria de las resoluciones y la nueva modalidad de resguardo documental sin encuadernación en papel.",
+  "normas_citadas": [
+   "Resolución SC 3.710/26",
+   "Resolución SC 921/21"
+  ],
+  "etiquetas": [
+   "registro informático",
+   "juzgado notarial",
+   "buenos aires",
+   "digitalización"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de la Provincia de Buenos Aires, Resolución SC 3.710/26",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T03:00:00+00:00",
+  "ingresado": "2026-12-15T20:19:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -1020,6 +2244,65 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "59d950b7ed94",
+  "url_hash": "59d950b7ed94a44bfebb29efa49fdf5510d47f09669ff6f5a28d091eb0401117",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105096-acuerdo-mata-procesamiento",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocan procesamiento por incumplimiento de acuerdo conciliatorio sin audiencia previa",
+  "titulo_original": "Acuerdo mata procesamiento",
+  "bajada": "La Cámara ordenó reanudar el trámite de conciliación tras considerar que el cumplimiento parcial y la solicitud de prórroga impedían declarar el incumplimiento definitivo sin audiencia de partes.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional, Sala 4",
+  "caratula": "GUZMAN, D. S. s/ Reanudación y procesamiento",
+  "identificador_legal": "CCC 24674/2026/CA1",
+  "id_legal_norm": "CCC 24674/2026",
+  "holding": "La reanudación de un proceso penal tras el supuesto incumplimiento de un acuerdo conciliatorio requiere la celebración previa de una audiencia que permita evaluar las razones del incumplimiento, la voluntad de pago y la postura de las partes, especialmente ante un cumplimiento parcial significativo. El procesamiento dictado antes de que la resolución de reanudación quedara firme resulta prematuro y nulo.",
+  "puntos_clave": [
+   "El incumplimiento parcial de un acuerdo conciliatorio no autoriza la reanudación automática del proceso sin audiencia previa.",
+   "Es imperativo dar vista al Ministerio Público Fiscal ante solicitudes de prórroga o cambios en las condiciones del acuerdo.",
+   "El dictado de un procesamiento mientras corre el plazo para apelar la reanudación del proceso es prematuro y vulnera el debido proceso."
+  ],
+  "impacto_practico": "Obliga a los jueces de instrucción a convocar audiencias de debate antes de dar por caído un acuerdo conciliatorio, evitando el avance hacia el procesamiento cuando existen indicios de voluntad de cumplimiento.",
+  "normas_citadas": [
+   "art. 175 inc. 2 CP",
+   "art. 34 CPPF",
+   "art. 450 CPPN",
+   "art. 306 CPPN",
+   "art. 22 CPPF"
+  ],
+  "etiquetas": [
+   "acuerdo conciliatorio",
+   "proceso penal",
+   "debido proceso",
+   "incumplimiento",
+   "audiencia"
+  ],
+  "cita_sugerida": "CNACC, Sala 4, 'Guzmán, D. S. s/ Reanudación y procesamiento', 26/11/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063449-original.pdf"
+  },
+  "fecha": "2026-12-14T17:03:54+00:00",
+  "ingresado": "2026-12-15T20:27:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "7dab65baaccc",
   "url_hash": "7dab65baaccc899181ee53a01a19dca630963fa34f10f10b6ae38c10a73f5d3e",
   "fuente": "diario_judicial",
@@ -1169,14 +2452,23 @@
   "oficial": {},
   "fecha": "2026-12-14T15:50:09+00:00",
   "ingresado": "2026-12-15T09:58:25+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "mpf",
+    "fuente_nombre": "Ministerio Público Fiscal",
+    "url": "https://www.fiscales.gob.ar/genero/tucuman-condenaron-a-dos-anos-y-tres-meses-de-prision-a-un-comisario-de-la-policia-federal-por-el-intento-de-abuso-sexual-a-una-subalterna/",
+    "titulo": "Tucumán: condenaron a dos años y tres meses de prisión a un comisario de la Policía Federal por el intento de abuso sexual a una subalterna",
+    "fecha": "2026-12-14T15:50:09+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-15T20:19:18+00:00"
  },
  {
   "id": "ebfcc4889fcf",
@@ -2378,6 +3670,13 @@
     "url": "https://www.diariojudicial.com/news-105094-llave-en-mano",
     "titulo": "Se publicó la Ley 27.831, que modifica el procedimiento judicial de desalojo, redefine los criterios de indemnización por expropiaciones, restablece las restricciones a la titularidad extranjera de tierras rurales y prevé la modernización del sistema registral inmobiliario. Las principales reformas entran en vigencia el 15 de diciembre.",
     "fecha": "2026-12-14T15:55:33+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105090-la-propiedad-bajo-nuevas-reglas",
+    "titulo": "La propiedad, bajo nuevas reglas",
+    "fecha": "2026-12-14T11:01:33+00:00"
    }
   ],
   "verificacion": {
@@ -2387,7 +3686,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-15T10:07:31+00:00"
+  "actualizado": "2026-12-15T20:28:06+00:00"
  },
  {
   "id": "842f6796f469",
