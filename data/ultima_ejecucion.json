@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-14T15:32:23+00:00",
- "fin": "2026-12-14T15:45:52+00:00",
- "duracion_s": 809.3,
+ "inicio": "2026-12-15T09:49:00+00:00",
+ "fin": "2026-12-15T10:26:12+00:00",
+ "duracion_s": 2231.9,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 385,
- "ya_vistos": 353,
- "prefiltrados": 1,
- "antiguos": 1,
- "descartados_triage": 10,
- "curados": 20,
- "descartados_ia": 0,
+ "candidatos": 254,
+ "ya_vistos": 123,
+ "prefiltrados": 78,
+ "antiguos": 0,
+ "descartados_triage": 17,
+ "curados": 36,
+ "descartados_ia": 1,
  "cuarentena": 0,
- "publicados": 16,
- "fusionados": 4,
+ "publicados": 32,
+ "fusionados": 3,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -27,28 +27,31 @@
    "ok": true
   },
   "bora": {
-   "candidatos": 83,
-   "nuevos": 0,
+   "candidatos": 81,
+   "nuevos": 5,
    "ok": true
   },
   "saij": {
-   "candidatos": 20,
-   "nuevos": 2,
-   "ok": true
+   "candidatos": 0,
+   "nuevos": 0,
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda"
   },
   "saij_tdf": {
-   "candidatos": 9,
+   "candidatos": 0,
    "nuevos": 0,
-   "ok": true
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda"
   },
   "saij_boletin": {
-   "candidatos": 100,
+   "candidatos": 0,
    "nuevos": 0,
-   "ok": true
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 7,
    "ok": true
   },
   "justicia_ar": {
@@ -63,52 +66,72 @@
   },
   "palabras_derecho": {
    "candidatos": 16,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 0,
+   "nuevos": 2,
    "ok": true
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 7,
+   "nuevos": 6,
    "ok": true
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 12,
    "ok": true
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 6,
+   "nuevos": 5,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 6,
+   "nuevos": 10,
    "ok": true
   }
  },
- "errores": [],
+ "errores": [
+  "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
+  "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
+  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
+ ],
  "nuevas": [
-  "75587b2c794e",
-  "0c491e77d1b3",
-  "52c78b2655bc",
-  "f6242930dad2",
-  "17b381348c35",
-  "c5f9f2244e1d",
-  "63af5369150e",
-  "00f9e9b33721",
-  "204ed414d5fe",
-  "ebfcc4889fcf",
-  "9b71dadbb097",
-  "a6febc742cc5",
-  "bfb0d6fd8c84",
-  "745d1c2f20bc",
-  "1409e0bbc4b4",
-  "dc81159324a5"
+  "898903c23887",
+  "e76fbaa9015f",
+  "62a0108fe91d",
+  "5140a7dc3948",
+  "a43fa2256a5a",
+  "e894b8c283a5",
+  "380dfeb1ddad",
+  "07e0f6eb6a99",
+  "d0c9b5847ede",
+  "01a2f9cbe278",
+  "f8b7b6c0c5bf",
+  "0f0a2c653d1f",
+  "7dab65baaccc",
+  "72aeb9673ba1",
+  "f617cb205e15",
+  "3539035a2f5b",
+  "4d88f11a64ef",
+  "960592e26da0",
+  "9683f2b32176",
+  "02fb98512860",
+  "4c72115c3c84",
+  "4b199f22cd1d",
+  "d7025dd5ad73",
+  "cdaee3cb285e",
+  "3f10ab626c60",
+  "e32b65e8d69f",
+  "2b92663d6273",
+  "367534a842f2",
+  "3e3ed5fe8959",
+  "7f9a36f10289",
+  "54817fc23643",
+  "c23a783cf4b1"
  ]
 }

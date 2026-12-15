@@ -6558,7 +6558,15 @@
   "oficial": {},
   "fecha": "2026-11-26T19:53:10+00:00",
   "ingresado": "2026-11-28T09:08:05+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/14/ara-san-juan-casacion-escuchara-este-jueves-a-las-partes-antes-de-resolver-los-recursos-contra-la-sentencia/",
+    "titulo": "ARA San Juan: Casación escuchará este jueves a las partes antes de resolver los recursos contra la sentencia",
+    "fecha": "2026-12-14T21:49:11+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
@@ -6567,7 +6575,8 @@
     "caratula descartado: no figura en la fuente"
    ]
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-15T10:25:29+00:00"
  },
  {
   "id": "ec88d64886c4",
@@ -9909,14 +9918,23 @@
   "oficial": {},
   "fecha": "2026-11-25T03:00:00+00:00",
   "ingresado": "2026-11-26T02:02:19+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "bora",
+    "fuente_nombre": "Boletín Oficial (1.ª sección)",
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351845/20261215",
+    "titulo": "Tratados y Convenios Internacionales — Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+    "fecha": "2026-12-15T03:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-15T09:53:17+00:00"
  },
  {
   "id": "caed52fda580",

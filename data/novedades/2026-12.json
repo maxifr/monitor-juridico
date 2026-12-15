@@ -1,5 +1,1184 @@
 [
  {
+  "id": "d7025dd5ad73",
+  "url_hash": "d7025dd5ad73326bed4e6f415e27f0e0f0c40c78b888ccc374005a1fa6c0fbcc",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67222",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Amparo de salud: rescisión contractual por presunta omisión en declaración jurada",
+  "titulo_original": "Amparo salud (La Pampa / Civil)",
+  "bajada": "Acción de amparo iniciada tras la comunicación de rescisión de contrato por parte de la prepaga debido a la omisión del embarazo en la declaración jurada.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza la validez de la rescisión de un contrato de salud comunicada por carta documento por supuesta falsedad en la declaración jurada al omitir el estado de embarazo al momento de la afiliación.",
+  "puntos_clave": [
+   "Rescisión contractual por carta documento de empresa de salud",
+   "Cuestionamiento sobre presunta falsedad en la declaración jurada",
+   "Omisión del estado de embarazo al momento de solicitar la afiliación"
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos evaluar los límites de la rescisión contractual en contratos de salud y las consecuencias de la omisión de información en la declaración jurada inicial.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "amparo de salud",
+   "declaración jurada",
+   "embarazo",
+   "rescisión contractual"
+  ],
+  "cita_sugerida": "Jurisprudencia de La Pampa, Amparo salud",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T09:49:28+00:00",
+  "ingresado": "2026-12-15T10:16:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cdaee3cb285e",
+  "url_hash": "cdaee3cb285e1f0f5f102153d792be23383ae5a1f447f60b5cefc57735098240",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16857",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La conciliación laboral previa y obligatoria en la Ciudad Autónoma de Buenos Aires",
+  "titulo_original": "La conciliación laboral previa y obligatoria en la ciudad autónoma de buenos aires. del régimen de la ley 265 al proyecto de creación del servicio de conciliación laboral previa y obligatoria.",
+  "bajada": "Análisis sobre la relevancia de la conciliación laboral previa en el fuero del Trabajo de la Ciudad Autónoma de Buenos Aires para fomentar la resolución extrajudicial de conflictos.",
+  "tipo": "Doctrina",
+  "materia": "Laboral",
+  "instancia": "Otro",
+  "jurisdiccion": "CABA",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Ley 265",
+  "id_legal_norm": "LEY 265",
+  "holding": "El trabajo analiza el rol de la conciliación laboral previa y obligatoria en la organización del fuero del Trabajo porteño, destacando su idoneidad para evitar la judicialización innecesaria y lograr soluciones rápidas y eficaces.",
+  "puntos_clave": [
+   "Análisis del régimen de la ley 265 en materia laboral.",
+   "Importancia de la instancia de conciliación previa obligatoria en CABA.",
+   "Promoción de la resolución extrajudicial de conflictos individuales del trabajo."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos comprender el alcance y los objetivos del sistema de conciliación previa en el fuero laboral de la Ciudad Autónoma de Buenos Aires.",
+  "normas_citadas": [
+   "Ley 265"
+  ],
+  "etiquetas": [
+   "conciliación laboral",
+   "fuero laboral",
+   "caba",
+   "resolución extrajudicial"
+  ],
+  "cita_sugerida": "elDial.com - 15/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T09:49:28+00:00",
+  "ingresado": "2026-12-15T10:18:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4c72115c3c84",
+  "url_hash": "4c72115c3c8440f0c095c5ac93f357f6eedae0deca17ff47746af637f2600d64",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67225",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Competencia federal en conflictos pecuniarios entre el Estado Nacional y la UBA",
+  "titulo_original": "Competencia del fuero contencioso administrativo federal en conflictos pecuniarios entre el estado nacional y universidad de Buenos Aires (Federal / Contencioso Administrativo)",
+  "bajada": "La justicia contencioso administrativa federal resulta competente para entender en demandas contra la Universidad de Buenos Aires por rendición de cuentas.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó la competencia del fuero contencioso administrativo federal para dirimir conflictos de naturaleza pecuniaria entre el Estado Nacional y la Universidad de Buenos Aires, descartando la aplicación de regímenes de resolución compulsiva en el marco de la falta de rendición de cuentas de anticipos financieros.",
+  "puntos_clave": [
+   "Ratificación de la competencia del fuero contencioso administrativo federal en litigios contra universidades nacionales.",
+   "Naturaleza pecuniaria de la controversia derivada de la falta de rendición de cuentas de fondos públicos.",
+   "Inaplicabilidad de regímenes de resolución compulsiva en el conflicto analizado."
+  ],
+  "impacto_practico": "Define el fuero competente para litigios patrimoniales que involucren a universidades nacionales y el Estado, brindando seguridad jurídica sobre la jurisdicción aplicable.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "competencia federal",
+   "rendición de cuentas",
+   "universidad de buenos aires",
+   "contencioso administrativo"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal, Secretaría de Obras Públicas c/ Universidad de Buenos Aires.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T09:49:28+00:00",
+  "ingresado": "2026-12-15T10:14:41+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4b199f22cd1d",
+  "url_hash": "4b199f22cd1db20c4c81fb4242b52ed3344ebf90785b9d16564fec5f494bcde0",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67223",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Extracción de material biológico para cotejo de ADN en proceso penal",
+  "titulo_original": "Proceso penal (Nacional / Procesal Penal)",
+  "bajada": "Se analiza la procedencia de la extracción de material biológico del imputado para su cotejo con muestras obtenidas de la víctima en una causa por abuso sexual.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Apelaciones",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal evalúa la validez de la medida de prueba consistente en la extracción de material biológico del imputado, confrontando el derecho a la integridad física y la intimidad frente a la necesidad de esclarecimiento de un delito de abuso sexual mediante pericia genética.",
+  "puntos_clave": [
+   "Procedencia de la extracción de material biológico para cotejo de ADN.",
+   "Control judicial sobre medidas de prueba invasivas en el proceso penal.",
+   "Debate sobre la afectación de derechos fundamentales del imputado frente a la prueba pericial."
+  ],
+  "impacto_practico": "Resulta de interés para litigantes y magistrados en la gestión de pruebas biológicas y el respeto a las garantías constitucionales durante la etapa de instrucción.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prueba",
+   "adn",
+   "abuso sexual",
+   "proceso penal",
+   "garantías constitucionales"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones, causa sobre extracción de material biológico, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T09:49:28+00:00",
+  "ingresado": "2026-12-15T10:15:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "02fb98512860",
+  "url_hash": "02fb9851286064aab43d251f2492ac4156bc6195ca70bb58d5f715fa6c7f2581",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67226",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Beneficio de gratuidad y concepto de consumidor en inversión inmobiliaria con fines lucrativos",
+  "titulo_original": "Defensa del consumidor (Nacional / Comercial)",
+  "bajada": "La Cámara analizó la procedencia del beneficio de gratuidad y el concepto de destinatario final respecto de la adquisición de una unidad hotelera con fines lucrativos.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la aplicación del beneficio de gratuidad en defensa del consumidor y la calidad de consumidor de quien adquiere una unidad inmobiliaria con fines de lucro.",
+  "puntos_clave": [
+   "Análisis del beneficio de gratuidad y la tasa de justicia.",
+   "Examen de la figura del consumidor y destinatario final.",
+   "Evaluación de la adquisición de unidades con fines lucrativos."
+  ],
+  "impacto_practico": "Resulta de utilidad para litigar en causas vinculadas al alcance del beneficio de gratuidad y la legitimación bajo la ley de defensa del consumidor en operaciones de inversión.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "beneficio de gratuidad",
+   "defensa del consumidor",
+   "destinatario final",
+   "inversión inmobiliaria"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Comercial, Defensa del consumidor, beneficio de gratuidad.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T09:49:28+00:00",
+  "ingresado": "2026-12-15T10:13:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "01a2f9cbe278",
+  "url_hash": "01a2f9cbe278a18292474f0582d85bd1bd591d1b5bcc5572ee26dc74148f70f1",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/15/fallos-se-restringe-parcialmente-la-capacidad-de-una-persona-designando-como-apoyo-a-un-vecino-que-la-acompana-hace-muchos-anos/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Restricción parcial de capacidad y designación de vecino como apoyo",
+  "titulo_original": "Se restringe parcialmente la capacidad de una persona, designando como apoyo a un vecino que la acompaña hace muchos años",
+  "bajada": "Se admitió parcialmente la restricción de la capacidad de una persona, preservando su autonomía cotidiana y designando como apoyo a un vecino vinculado afectivamente desde hace años.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Salta",
+  "tribunal": "Juzgado de Primera Instancia Civil de Personas y Familia de la Segunda Nominación del Distrito Judicial Sur – Circ. Metán",
+  "caratula": "XXXXXXXXX, XXXXXX XXX XXXXX por proceso de restricción de la capacidad",
+  "identificador_legal": "expediente n.o XXXXXX",
+  "id_legal_norm": null,
+  "holding": "Corresponde admitir parcialmente la restricción de la capacidad al comprobarse que la causante conserva autonomía para sus decisiones cotidianas, focalizándose la necesidad de apoyos en la administración de bienes, manejo de dinero y operaciones complejas, designando para ello a un vecino que cumple rol de referente.",
+  "puntos_clave": [
+   "Se presume la capacidad general de ejercicio y se restringe únicamente en los ámbitos patrimoniales donde existe riesgo.",
+   "Se valora la autonomía personal y la aptitud para manifestar preferencias en la vida cotidiana.",
+   "Se designa como apoyo a un vecino que acompaña a la persona desde hace años, con conformidad de ambos."
+  ],
+  "impacto_practico": "Brinda un precedente sobre la implementación práctica del sistema de apoyos previsto en el Código Civil y Comercial, admitiendo vínculos comunitarios o vecinales cercanos cuando no existen lazos familiares.",
+  "normas_citadas": [
+   "art. 12 de la CDPD",
+   "art. 31 del CCyC",
+   "art. 32 del CCyC",
+   "art. 43 del CCyC"
+  ],
+  "etiquetas": [
+   "restricción de la capacidad",
+   "sistema de apoyos",
+   "discapacidad",
+   "autonomía personal"
+  ],
+  "cita_sugerida": "Juzg. 1a Inst. Civ. Personas y Fam. Metán, 'XXXXXXXXX, XXXXXX XXX XXXXX por proceso de restricción de la capacidad', 07/09/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T09:00:53+00:00",
+  "ingresado": "2026-12-15T10:03:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f8b7b6c0c5bf",
+  "url_hash": "f8b7b6c0c5bf23719be310101154c3798c2bc880110b81bbeb6d0084c4bbe549",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/15/fallos-rechazo-de-la-medida-interpuesta-a-fin-de-obtener-la-extension-de-la-licencia-paga-por-enfermedad-inculpable-pues-la-condicion-de-conviviente-que-habilitaria-la-duplicacion-fue-informada-con-p/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazo de extensión de licencia por enfermedad inculpable por falta de notificación previa",
+  "titulo_original": "Rechazo de la medida interpuesta a fin de obtener la extensión de la licencia paga por enfermedad inculpable pues la condición de conviviente que habilitaría la duplicación fue informada con posterioridad al inicio de la licencia",
+  "bajada": "La Cámara confirmó el rechazo de una medida autosatisfactiva para duplicar el plazo de licencia paga por enfermedad, por no haberse notificado fehacientemente la condición de conviviente al inicio de la licencia.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Santa Fe",
+  "tribunal": "Cámara de Apelaciones en lo Laboral de Santa Fe, Sala II",
+  "caratula": "CINTO CECILIA AYELEN C/ LABORATORIO ARGOS S.R.L S/ SENTENCIAS CAUTELARES",
+  "identificador_legal": "CUIJ: 21-04818932-3",
+  "id_legal_norm": "CUIJ: 21-04818932-3",
+  "holding": "Corresponde rechazar la duplicación del plazo de licencia paga por enfermedad inculpable (art. 208 LCT) cuando la situación de convivencia que genera la carga de familia no fue puesta en conocimiento del empleador al momento de iniciarse la licencia, resultando improcedente invocar circunstancias sobrevinientes debido al principio de seguridad jurídica.",
+  "puntos_clave": [
+   "La condición de conviviente alegada para duplicar el plazo de licencia debe estar informada al empleador al inicio de la licencia por enfermedad.",
+   "Las circunstancias sobrevinientes no pueden modificar retroactivamente los plazos máximos de licencia previstos en el art. 208 de la LCT.",
+   "La vía de la medida autosatisfactiva resulta formalmente admisible para resolver cuestiones urgentes vinculadas a la continuidad salarial durante la enfermedad."
+  ],
+  "impacto_practico": "Advierte a los litigantes sobre la carga de notificar formalmente y de manera previa cualquier modificación en las cargas de familia para aspirar a la ampliación de los plazos legales de licencia por enfermedad inculpable.",
+  "normas_citadas": [
+   "art. 208 LCT"
+  ],
+  "etiquetas": [
+   "licencia por enfermedad",
+   "enfermedades inculpables",
+   "cargas de familia",
+   "medida autosatisfactiva",
+   "derecho laboral"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Laboral de Santa Fe, Sala II, Cinto Cecilia Ayelén c/ Laboratorio Argos S.R.L. s/ sentencias cautelares, 30/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T09:00:30+00:00",
+  "ingresado": "2026-12-15T10:04:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3f10ab626c60",
+  "url_hash": "3f10ab626c600a77f9a7cf99f0abfaa0af107f5eb91910ac7b7e0a69f63996e6",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/le-hizo-juicio-al-banco-porque-durante-tres-anos-le-debito-solo-el-minimo-de-la-tarjeta-la-justicia-rechazo-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazaron demanda a un banco por débitos del pago mínimo de tarjeta",
+  "titulo_original": "Le hizo juicio al banco porque durante tres años le debitó solo el mínimo de la tarjeta: la Justicia rechazó la demanda",
+  "bajada": "La Justicia desestimó el reclamo de un cliente que alegaba que durante tres años el banco le debitó solo el mínimo sin su consentimiento, al concluir que debió advertir la situación en un plazo razonable.",
+  "tipo": "Noticia",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado Civil y Comercial N° 3 de Tandil",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal rechazó la demanda por daños y perjuicios al considerar que, si bien el cliente no había elegido expresamente el pago mínimo al contratar, la protección del consumidor no exime al usuario del deber de obrar con diligencia y buena fe, ya que debió advertir en un plazo razonable que los débitos eran menores que sus consumos y que existían fondos disponibles en su cuenta.",
+  "puntos_clave": [
+   "Se rechazó la demanda por daños y perjuicios, daño moral y daño punitivo contra una entidad bancaria.",
+   "El magistrado valoró que el cliente tuvo una conducta pasiva y no advirtió durante casi tres años los montos debitados ni consultó los resúmenes.",
+   "Una de las refinanciaciones cuestionadas respondió a una medida automática dispuesta por el Banco Central durante la pandemia."
+  ],
+  "impacto_practico": "El fallo delimita el alcance del deber de buena fe y diligencia en las relaciones de consumo, recordando que la protección al consumidor no releva al usuario de revisar periódicamente sus extractos y actuar diligentemente ante posibles irregularidades.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "tarjeta de crédito",
+   "defensa del consumidor",
+   "pago mínimo",
+   "responsabilidad civil"
+  ],
+  "cita_sugerida": "Juzgado Civil y Comercial N° 3 de Tandil, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T06:37:02+00:00",
+  "ingresado": "2026-12-15T10:18:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e32b65e8d69f",
+  "url_hash": "e32b65e8d69f2f3c16330c1051791047b933c59ac31ed188e293c647d32c0a35",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/denuncio-que-le-abrieron-la-valija-y-le-robaron-ropa-en-un-viaje-a-ushuaia-por-que-perdio-la-demanda-contra-la-aerolinea/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prescripción en transporte aéreo: prevalencia del Código Aeronáutico sobre la Ley de Defensa del Consumidor",
+  "titulo_original": "Denunció que le abrieron la valija y le robaron ropa en un viaje a Ushuaia: por qué perdió la demanda contra la aerolínea",
+  "bajada": "Un juzgado federal rechazó una demanda por daños y perjuicios contra una aerolínea al considerar que la acción estaba prescripta conforme al plazo anual del Código Aeronáutico.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil y Comercial Federal n.° 1",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En los contratos de transporte aéreo interno, el plazo de prescripción aplicable es el anual previsto en el Código Aeronáutico, desplazando al régimen general de consumo. Asimismo, la caducidad de instancia de una demanda previa implica que la interrupción de la prescripción pierde sus efectos, debiéndose computar el tiempo como si aquella acción nunca hubiera existido.",
+  "puntos_clave": [
+   "El plazo de prescripción para reclamos por daños en equipaje en vuelos de cabotaje es de un año según el Código Aeronáutico.",
+   "La caducidad de instancia de un proceso previo elimina el efecto interruptivo de la prescripción, tornando extemporánea la nueva demanda.",
+   "El beneficio de gratuidad de la Ley de Defensa del Consumidor exime al actor del pago de costas, aun cuando la demanda sea rechazada."
+  ],
+  "impacto_practico": "Establece un límite temporal estricto para litigantes en materia de transporte aéreo, advirtiendo sobre la ineficacia de la interrupción de la prescripción si el proceso anterior caduca.",
+  "normas_citadas": [
+   "Código Aeronáutico",
+   "Ley de Defensa del Consumidor"
+  ],
+  "etiquetas": [
+   "transporte aéreo",
+   "prescripción",
+   "caducidad de instancia",
+   "daños y perjuicios",
+   "derecho del consumidor"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil y Comercial Federal n.° 1, sentencia del 15 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T06:34:10+00:00",
+  "ingresado": "2026-12-15T10:20:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2b92663d6273",
+  "url_hash": "2b92663d627300b21ac7d78a06b3367c926d49e4a6d8575f984fafabe16496bb",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/un-poste-se-desplomo-sobre-un-auto-estacionado-y-la-justicia-responsabilizo-a-una-empresa-de-telefonia/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilizan a empresa de telefonía por la caída de un poste sobre un auto",
+  "titulo_original": "Un poste se desplomó sobre un auto estacionado y la Justicia responsabilizó a una empresa de telefonía",
+  "bajada": "La Cámara de Apelación en lo Contencioso Administrativo de La Plata determinó que una empresa de telecomunicaciones debe indemnizar los daños sufridos por un vehículo debido al colapso de un poste, y eximió de responsabilidad al municipio.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de La Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal de alzada resolvió que la comuna no es responsable civilmente por los daños causados por elementos de terceros instalados en la vía pública sin la prueba de un conocimiento previo del riesgo o una obligación concreta de intervenir, confirmando en cambio la obligación indemnizatoria de la prestataria de servicios de telefonía titular de la estructura deteriorada.",
+  "puntos_clave": [
+   "El deber general de vigilar el espacio público no convierte al municipio en responsable automático por daños de instalaciones de terceros.",
+   "Se confirmó la responsabilidad de la empresa de telefonía tras comprobarse, mediante pericias e informes, la titularidad del poste caído.",
+   "La Cámara corrigió el cálculo indemnizatorio al advertir una duplicación en los montos fijados en primera instancia por concepto de repuestos."
+  ],
+  "impacto_practico": "Útil para litigantes y asesores letrados en materia de daños y perjuicios contra municipios y empresas de servicios públicos por la caída de estructuras en la vía pública, delimitando el alcance de la responsabilidad estatal.",
+  "normas_citadas": [
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "daños y perjuicios",
+   "responsabilidad estatal",
+   "espacio público",
+   "empresa de telefonía"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de La Plata, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T06:32:11+00:00",
+  "ingresado": "2026-12-15T10:20:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e76fbaa9015f",
+  "url_hash": "e76fbaa9015fd98699704570b61188dedcc1bbd804601a0a6c1bda2a9b9b847a",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351829/20261215",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Inscripción del PCC y el Comando Vermelho en el RePET",
+  "titulo_original": "Resolución Conjunta 7/2026 — Ministerio de Seguridad Nacional y Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+  "bajada": "Los Ministerios de Seguridad y de Relaciones Exteriores dispusieron declarar cumplidos los requisitos para inscribir a las organizaciones criminales Primeiro Comando da Capital y Comando Vermelho en el RePET.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Seguridad Nacional y Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 7/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 7/2026",
+  "holding": "Se determinó que las organizaciones criminales Primeiro Comando da Capital (PCC) y Comando Vermelho (CV) constituyen una amenaza externa real o potencial a la seguridad nacional, configurando un riesgo que justifica su inscripción en el Registro Público de Personas y Entidades Vinculadas a Actos de Terrorismo y su Financiamiento (RePET) conforme al Decreto N° 918/12.",
+  "puntos_clave": [
+   "Se declara que Primeiro Comando da Capital y Comando Vermelho representan una amenaza a la seguridad nacional.",
+   "Se ordena dar intervención al Ministerio de Justicia para formalizar la inscripción en el RePET.",
+   "La medida rige a partir de la fecha de su suscripción con el fin de fortalecer la prevención y detección temprana."
+  ],
+  "impacto_practico": "Permite activar mecanismos de cooperación internacional, intercambio de información y prevención de actividades de financiamiento respecto de las organizaciones mencionadas.",
+  "normas_citadas": [
+   "Ley N° 25.632",
+   "Ley N° 26.023",
+   "Ley N° 26.024",
+   "Artículo 41 quinquies del Código Penal",
+   "Ley N° 22.520",
+   "Decreto N° 918/12"
+  ],
+  "etiquetas": [
+   "repet",
+   "pcc",
+   "comando vermelho",
+   "seguridad nacional",
+   "crimen organizado"
+  ],
+  "cita_sugerida": "Resolución Conjunta 7/2026, Ministerio de Seguridad Nacional y Ministerio de Relaciones Exteriores, Comercio Internacional y Culto, 13/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "las siguientes organizaciones criminales representan una amenaza externa real o potencial a la seguridad nacional",
+   "la naturaleza transnacional, la capacidad operativa, la expansión regional y la diversificación de las actividades ilícitas"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Declarar reunidos los requisitos establecidos en el artículo 25 inciso d) del Decreto N° 918/12 y sus modificatorios para la inscripción en el REGISTRO PÚBLICO DE PERSONAS Y ENTIDADES VINCULADAS A ACTOS DE TERRORISMO Y SU FINANCIAMIENTO (RePET), por los motivos expuestos en los considerandos de la presente medida, de las siguientes organizaciones criminales: a. “PRIMEIRO COMANDO DA CAPITAL” -también identificada como PCC, PRIMER COMANDO DE LA CAPITAL o FIRST CAPITAL COMMAND-. b. “",
+  "oficial": {},
+  "fecha": "2026-12-15T03:00:00+00:00",
+  "ingresado": "2026-12-15T09:52:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "898903c23887",
+  "url_hash": "898903c23887a2c6facb808ba7270d6f21feaf195da76f7e8781c662fb174c62",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351828/20261215",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Casas Particulares: Implementación del Certificado Digital de Ingresos Laborales",
+  "titulo_original": "Resolución General 5936/2026 — Agencia de Recaudación y Control Aduanero: Seguridad Social. Régimen Especial de Contrato de Trabajo para el Personal de Casas Particulares. Certificado Digital de...",
+  "bajada": "La ARCA incorporó el Certificado Digital de Ingresos Laborales (CDIL) para el personal de casas particulares, permitiendo acreditar remuneraciones mediante un documento digital con código QR.",
+  "tipo": "Norma",
+  "materia": "Laboral",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5936/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5936/2026",
+  "holding": "Se modifica la Resolución General N° 3.693 para poner a disposición de los trabajadores de casas particulares el Certificado Digital de Ingresos Laborales (CDIL) a través del servicio web correspondiente, facilitando la acreditación formal de sus remuneraciones declaradas de los últimos seis períodos fiscales mediante código QR.",
+  "puntos_clave": [
+   "Se implementa el Certificado Digital de Ingresos Laborales (CDIL) para el personal de casas particulares.",
+   "El certificado detalla información de relaciones laborales vigentes o no de los últimos seis períodos fiscales mensuales.",
+   "Incluye un código de respuesta rápida (QR) para verificar su validez desde dispositivos móviles."
+  ],
+  "impacto_practico": "Permite a los trabajadores de casas particulares acreditar formalmente sus ingresos ante entidades financieras, organismos públicos y terceros mediante un mecanismo digital con código QR.",
+  "normas_citadas": [
+   "Ley N° 26.844",
+   "Resolución General N° 3.491",
+   "Resolución General N° 3.693",
+   "Resolución General N° 3.676",
+   "Decreto Nº 618/1997",
+   "Decreto N° 953/2024"
+  ],
+  "etiquetas": [
+   "casas particulares",
+   "arca",
+   "cdil",
+   "seguridad social"
+  ],
+  "cita_sugerida": "Agencia de Recaudación y Control Aduanero, Resolución General 5936/2026, 11 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Este certificado detallará la información obrante en el Registro Especial",
+   "Esta resolución general entrará en vigencia el día siguiente al de su publicación"
+  ],
+  "extracto_oficial": "Seguridad Social. Régimen Especial de Contrato de Trabajo para el Personal de Casas Particulares. Certificado Digital de... ARTÍCULO 1°.- Sustituir el anteúltimo párrafo del artículo 14 de la Resolución General N° 3.693, sus modificatorias y complementarias, por los siguientes: “Asimismo, a través del servicio señalado en el primer párrafo de este artículo, los trabajadores de casas particulares podrán acceder a los siguientes documentos: a) La constancia del pago de aportes y contribuciones, seleccionando dentro del apartado “Ver Aportes”, la opción “Constancia de pago”. b) El recibo de sueld",
+  "oficial": {},
+  "fecha": "2026-12-15T03:00:00+00:00",
+  "ingresado": "2026-12-15T09:52:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "367534a842f2",
+  "url_hash": "367534a842f26d568529f2869d40a410d56406f6c1edc953e627d086ade8198b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/14/causa-securitas-confirmaron-el-avance-de-la-investigacion-por-supuestas-coimas-en-aysa/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa Securitas: confirmaron el avance de la investigación por supuestas coimas en AySA",
+  "titulo_original": "Causa Securitas: confirmaron el avance de la investigación por supuestas coimas en AySA",
+  "bajada": "La Cámara Federal de San Martín rechazó planteos de prescripción y mantuvo vigente el tramo AySA de la causa Securitas, al considerar que una de las imputadas mantiene funciones públicas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de San Martín, Sala I",
+  "caratula": "Causa Securitas",
+  "identificador_legal": "Causa Securitas",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal determinó que la acción penal no se encuentra prescripta en virtud del artículo 67 del Código Penal, ya que una de las imputadas conserva un cargo estatal en AySA, empresa calificada como parte del sector público nacional bajo la Ley 24.156 debido a su composición mayoritaria estatal y afectación de recursos públicos. Asimismo, el tribunal ordenó al juzgado que avance con la definición de la situación procesal de los involucrados.",
+  "puntos_clave": [
+   "La Cámara rechazó la prescripción al aplicar la suspensión del art. 67 del Código Penal por la continuidad de una imputada en la función pública.",
+   "Se ratificó que el personal de AySA puede revestir el carácter de funcionario público a los fines penales dada la naturaleza estatal de la empresa y su régimen.",
+   "El tribunal instó a dar impulso procesal a la investigación respecto de las personas señaladas por la fiscalía."
+  ],
+  "impacto_practico": "Permite a los fiscales y jueces continuar con la investigación por supuestas coimas en contrataciones de AySA sin que opere la prescripción para los imputados vinculados a la función pública.",
+  "normas_citadas": [
+   "art. 67 del Código Penal",
+   "Ley de Contrato de Trabajo",
+   "Ley Marco de Regulación de Empleo Público Nacional",
+   "Ley 24.156"
+  ],
+  "etiquetas": [
+   "prescripción",
+   "función pública",
+   "ayp",
+   "corrupción"
+  ],
+  "cita_sugerida": "Cámara Federal de San Martín, Sala I, Causa Securitas",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T01:55:24+00:00",
+  "ingresado": "2026-12-15T10:21:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3e3ed5fe8959",
+  "url_hash": "3e3ed5fe8959a02eb48a13c6566ec3fe7641be634bbcaf103b24b5696a78ace1",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/14/un-empresario-denuncio-que-la-justicia-laboral-le-embargo-66-millones-y-no-puede-acceder-al-expediente/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Denuncian restricción de acceso a expediente laboral tras embargo preventivo de $66 millones",
+  "titulo_original": "Un empresario denunció que la justicia laboral le embargó $66 millones por desvincular a una sola persona",
+  "bajada": "Una empresa argentina alega imposibilidad de ejercer su derecho de defensa al no poder acceder a las actuaciones judiciales tras un embargo preventivo.",
+  "tipo": "Noticia",
+  "materia": "Laboral",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional de Primera Instancia del Trabajo N.º 40",
+  "caratula": "",
+  "identificador_legal": "CNT 39725/2026",
+  "id_legal_norm": "CNT 39725/2026",
+  "holding": "La parte demandada denuncia la vulneración del derecho de defensa al encontrarse impedida de acceder a un expediente judicial caratulado como restringido, tras la ejecución de una medida cautelar de embargo preventivo sobre sus cuentas bancarias.",
+  "puntos_clave": [
+   "La empresa afectada alega desconocer los fundamentos de la medida cautelar tras tres semanas de ejecución.",
+   "El expediente figura como restringido en el sistema informático, impidiendo la toma de vista por parte de los letrados.",
+   "Se han formulado pedidos de pronto despacho ante la falta de respuesta del juzgado sobre la habilitación del acceso."
+  ],
+  "impacto_practico": "Advierte sobre las dificultades procesales en el acceso a expedientes con medidas cautelares trabadas inaudita altera parte y la necesidad de garantizar el derecho de defensa.",
+  "normas_citadas": [
+   "art. 18 CN",
+   "Ley 18.345",
+   "art. 62 Ley 18.345",
+   "art. 155 Ley 18.345",
+   "art. 198 CPCCN",
+   "art. 203 CPCCN"
+  ],
+  "etiquetas": [
+   "embargo preventivo",
+   "derecho de defensa",
+   "justicia laboral",
+   "medidas cautelares"
+  ],
+  "cita_sugerida": "Infobae, 'Un empresario denunció que la justicia laboral le embargó $66 millones', 15/12/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T00:28:13+00:00",
+  "ingresado": "2026-12-15T10:22:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7f9a36f10289",
+  "url_hash": "7f9a36f102891775c587a4e45a5e21057764c6bac2b0db01377ae185f667483d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/casacion-habilito-un-nuevo-juicio-por-los-subsidios-del-incaa/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación habilitó nuevo juicio por subsidios del INCAA contra exautoridades",
+  "titulo_original": "Casación habilitó un nuevo juicio por los subsidios del INCAA",
+  "bajada": "La Cámara Federal de Casación Penal rechazó un recurso de queja y dejó firme la realización de un nuevo juicio oral contra expresidentes del INCAA.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala IV de la Cámara Federal de Casación Penal determinó que la presentación de un recurso de queja ante la Corte Suprema no suspende el curso del proceso, rechazando los planteos de la defensa y habilitando la realización de un nuevo juicio oral por la causa de subsidios del INCAA tras la anulación de la absolución previa.",
+  "puntos_clave": [
+   "La Cámara Federal de Casación Penal rechazó el recurso de queja presentado por la defensa del expresidente del INCAA, Jorge Armando Álvarez.",
+   "Se confirmó que la queja ante la Corte Suprema no suspende el curso del proceso conforme al Código Procesal Civil y Comercial de la Nación.",
+   "Quedó firme la realización de un nuevo juicio oral vinculado a la presunta defraudación en la asignación de subsidios del INCAA entre 2002 y 2013."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales advertir que la interposición de una queja ante la Corte Suprema no paraliza automáticamente el avance del proceso penal hacia una nueva instancia de debate oral.",
+  "normas_citadas": [
+   "artículo 285 del Código Procesal Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "incaa",
+   "casación penal",
+   "juicio oral",
+   "subsidios",
+   "defraudación"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, 15/12/2026, \"Casación habilitó un nuevo juicio por los subsidios del INCAA\"",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T00:20:20+00:00",
+  "ingresado": "2026-12-15T10:23:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "54817fc23643",
+  "url_hash": "54817fc236438550ca3390e83110adf0df2315dbcb42599d56dc8b241d95cf6e",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/15/vialidad-ii-un-testigo-explico-como-se-fijaban-los-precios-en-las-licitaciones-de-santa-cruz/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio Vialidad II: testimonio sobre formación de precios y licitaciones en Santa Cruz",
+  "titulo_original": "Vialidad II: un testigo explicó cómo se fijaban los precios en las licitaciones de Santa Cruz",
+  "bajada": "Testigos declararon en el segundo tramo de la causa Vialidad sobre la confección de ofertas, los costos reales y los controles en licitaciones de obra pública.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 2",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En el marco del debate oral por el segundo tramo de la causa Vialidad, testigos explicaron la metodología de cotización empleada por las empresas constructoras frente al presupuesto oficial y detallaron aspectos vinculados al control y desarrollo de las obras viales en Santa Cruz.",
+  "puntos_clave": [
+   "Testimonio de Ricardo Sampedro sobre la determinación de precios reales basados en costos actualizados.",
+   "Declaración de María de los Ángeles Mingrone acerca de las tareas de la División Zona Sur de la DNV.",
+   "El juicio se aproxima a su tramo final con el paso previo a los alegatos tras las indagatorias de los imputados."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el avance probatorio y los testimonios clave sobre la estructuración de ofertas en licitaciones investigadas por administración fraudulenta.",
+  "normas_citadas": [
+   "artículo 32 de la ley de obras públicas provincial"
+  ],
+  "etiquetas": [
+   "vialidad",
+   "obra publica",
+   "licitaciones",
+   "sobreprecios",
+   "juicio oral"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 2, Causa Vialidad II, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-15T00:19:45+00:00",
+  "ingresado": "2026-12-15T10:24:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0f0a2c653d1f",
+  "url_hash": "0f0a2c653d1f1b9c3849001d5f6d64c4b174c0ace611622d9e9caf5feacb1584",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105081-cuando-ver-ya-no-es-creer",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Directrices de la CEPEJ sobre pruebas generadas o manipuladas con inteligencia artificial",
+  "titulo_original": "Cuando ver ya no es creer",
+  "bajada": "La Comisión Europea para la Eficacia de la Justicia aprobó directrices para el tratamiento de pruebas generadas o manipuladas por IA en procesos judiciales.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Comisión Europea para la Eficacia de la Justicia (CEPEJ)",
+  "caratula": "Guidelines on evidence generated or manipulated with the use of artificial intelligence, including 'deepfakes', in judicial proceedings",
+  "identificador_legal": "CEPEJ(2026)131",
+  "id_legal_norm": "CEPEJ(2026)131",
+  "holding": "El uso de inteligencia artificial en la creación o procesamiento de una prueba no constituye, por sí solo, una razón suficiente para excluirla del proceso judicial, correspondiendo al tribunal determinar su autenticidad y valor probatorio sin delegar en herramientas tecnológicas.",
+  "puntos_clave": [
+   "La utilización de inteligencia artificial en una prueba no amerita su exclusión automática del proceso.",
+   "Los magistrados conservan la responsabilidad exclusiva sobre la valoración de la autenticidad y fiabilidad probatoria.",
+   "Se advierte sobre el 'dividendo del mentiroso', consistente en impugnar pruebas auténticas alegando falsamente que fueron fabricadas por IA."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos contar con pautas operativas y normativas para la presentación, cuestionamiento y valoración de evidencia digital y deepfakes en procesos civiles, penales y administrativos.",
+  "normas_citadas": [
+   "Artículo 13 CEDH"
+  ],
+  "etiquetas": [
+   "inteligencia artificial",
+   "deepfakes",
+   "prueba digital",
+   "cepej"
+  ],
+  "cita_sugerida": "Comisión Europea para la Eficacia de la Justicia (CEPEJ), Guidelines on evidence generated or manipulated with the use of artificial intelligence, including deepfakes, in judicial proceedings, 4 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063433-original.pdf"
+  },
+  "fecha": "2026-12-14T21:48:26+00:00",
+  "ingresado": "2026-12-15T10:05:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Artículo 6 CEDH",
+    "norma descartada: Artículo 8 CEDH"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5140a7dc3948",
+  "url_hash": "5140a7dc3948b160d60a648714c8f2eacf01be0e52e10f6004f5cb7eaf3a3b75",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/tartagal-condenaron-a-siete-anos-de-prision-a-un-chofer-que-transporto-113-kilos-de-cocaina-en-su-camion-cisterna/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condena a siete años de prisión por transporte de estupefacientes en camión cisterna",
+  "titulo_original": "Tartagal: condenaron a siete años de prisión a un chofer que transportó 113 kilos de cocaína en su camión cisterna",
+  "bajada": "El Tribunal Oral Federal N°2 de Salta condenó a un chofer por el transporte de 113 kilos de cocaína, rechazando su pedido de expulsión anticipada.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal N°2 de Salta",
+  "caratula": "Uriel Cairo Aragón",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal condenó al imputado a siete años de prisión por transporte de estupefacientes, valorando como prueba fundamental las comunicaciones extraídas de sus dispositivos móviles que demostraron su participación activa en la planificación y coordinación del traslado, más allá de su rol como conductor. Asimismo, se rechazó la expulsión anticipada al no acreditarse debidamente el estado de salud invocado.",
+  "puntos_clave": [
+   "Valoración de evidencia digital (mensajes de texto) para acreditar la coautoría y planificación en delitos de transporte de estupefacientes.",
+   "Aplicación del acuerdo parcial de responsabilidad penal conforme al artículo 326 del Código Procesal Penal Federal.",
+   "Rechazo de la expulsión anticipada por falta de acreditación documental del estado de salud según las exigencias del artículo 289 del CPPF."
+  ],
+  "impacto_practico": "Establece un precedente sobre la valoración de pruebas digitales en la determinación de la pena y la rigurosidad probatoria requerida para solicitar beneficios de expulsión anticipada por razones humanitarias.",
+  "normas_citadas": [
+   "artículo 326 del Código Procesal Penal Federal",
+   "artículo 289 del Código Procesal Penal Federal"
+  ],
+  "etiquetas": [
+   "narcotráfico",
+   "transporte de estupefacientes",
+   "prueba digital",
+   "expulsión anticipada",
+   "decomiso"
+  ],
+  "cita_sugerida": "TOF N°2 de Salta, causa contra Uriel Cairo Aragón, 30 de noviembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T19:22:29+00:00",
+  "ingresado": "2026-12-15T09:56:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c23a783cf4b1",
+  "url_hash": "c23a783cf4b1b11cc49b56ff4467245057fcb658ae6a846b5e9e8b4a03ee97a4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/14/revocaron-las-prisiones-preventivas-de-cuatro-imputados-en-una-causa-por-narcotrafico-que-involucra-a-lazaro-baez/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocan prisiones preventivas de cuatro imputados en causa por narcotráfico ligada a Lázaro Báez",
+  "titulo_original": "Revocaron las prisiones preventivas de cuatro imputados en una causa por narcotráfico que involucra a Lázaro Báez",
+  "bajada": "El juez Aldo Suárez sustituyó la prisión preventiva de cuatro acusados por arresto domiciliario y libertad condicional en una causa por narcotráfico y lavado vinculada a Lázaro Báez.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado de Río Gallegos",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado resolvió morigerar las medidas de coerción personal para cuatro imputados en el expediente por narcotráfico, asociación ilícita y lavado de activos vinculado a la firma Esperanza Trucks, dictando arresto domiciliario por 180 días corridos para tres de ellos y la libertad con condiciones para una cuarta imputada, mientras otros dos encartados continúan con prisión preventiva efectiva.",
+  "puntos_clave": [
+   "El juez Aldo Suárez revocó las prisiones preventivas efectivas de cuatro imputados en un tramo de la causa por narcotráfico y lavado en Río Gallegos.",
+   "Jorge Elías Agustín Agüero, Jorge Manuel Ulloa y Pedro Nahuel Leal cumplirán arresto domiciliario por 180 días, y Paula Makarena Bórquez recuperó la libertad bajo condiciones.",
+   "Juan Pablo Bórquez y Cristian Sebastián Ibáñez continúan detenidos bajo prisión preventiva efectiva en el marco de la misma investigación."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los criterios de morigeración de la prisión preventiva en causas complejos de criminalidad organizada y lavado de activos vinculados a estructuras societarias como Esperanza Trucks.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión preventiva",
+   "narcotráfico",
+   "lavado de activos",
+   "arresto domiciliario",
+   "lázaro báez"
+  ],
+  "cita_sugerida": "Juzgado de Río Gallegos, causa por narcotráfico y lavado vinculada a Lázaro Báez, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T18:01:27+00:00",
+  "ingresado": "2026-12-15T10:25:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7dab65baaccc",
+  "url_hash": "7dab65baaccc899181ee53a01a19dca630963fa34f10f10b6ae38c10a73f5d3e",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105095-las-camaras-tienen-su-mecanismo",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Mecanismo excepcional de integración para Cámaras en Buenos Aires",
+  "titulo_original": "Las cámaras tienen su mecanismo",
+  "bajada": "La Suprema Corte bonaerense dispuso la incorporación de mecanismos excepcionales para integrar Cámaras de Apelación con magistrados de otros departamentos judiciales.",
+  "tipo": "Acordada",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de la provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Suprema Corte de Justicia de la provincia de Buenos Aires estableció un mecanismo excepcional para integrar las Cámaras de Apelación en lo Civil y Comercial y en lo Penal mediante la designación de camaristas de otros departamentos judiciales ante vacancias o licencias, habilitando además la actuación remota de los magistrados subrogantes.",
+  "puntos_clave": [
+   "Se permite designar camaristas de otros departamentos judiciales ante renuncias, licencias superiores a treinta días, apartamientos o suspensiones.",
+   "La Secretaría de Planificación elabora un informe técnico evaluando litigiosidad, duración de la vacancia y cobertura de cargos.",
+   "Se habilita a los magistrados subrogantes a ejercer sus funciones de manera remota con herramientas tecnológicas y gestión digital de expedientes."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores jurídicos contar con una alternativa temporal para evitar demoras en la tramitación de causas ante la falta de integración plena de los órganos colegiados.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "subrogancias",
+   "camaras de apelacion",
+   "poder judicial",
+   "buenos aires"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de la Provincia de Buenos Aires, Acordada sobre integración excepcional de Cámaras",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T16:48:52+00:00",
+  "ingresado": "2026-12-15T10:06:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a43fa2256a5a",
+  "url_hash": "a43fa2256a5a54b5d59da2947c8402dd52e68e88bdcbbd3786c39f8a995489f1",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/usuarios-y-consumidores/la-camara-civil-reconocio-una-relacion-de-consumo-entre-un-consorcio-y-la-constructora-del-edificio-en-un-caso-de-danos-por-filtraciones/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Reconocimiento de relación de consumo entre consorcio y constructora por vicios constructivos",
+  "titulo_original": "La Cámara Civil reconoció una relación de consumo entre un consorcio y la constructora del edificio en un caso de daños por filtraciones",
+  "bajada": "La Cámara Civil determinó que el consorcio de propietarios posee legitimación como consumidor equiparado para reclamar daños en partes comunes, habilitando el beneficio de justicia gratuita.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Sala J de la Cámara Nacional de Apelaciones en lo Civil",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal resolvió que el consorcio de propietarios, en su carácter de administrador y conservador de las partes comunes, actúa en defensa de los destinatarios finales de la vivienda. Por tanto, se configura una relación de consumo con la constructora, permitiendo al consorcio acceder al beneficio de justicia gratuita previsto en el art. 53 de la Ley 24.240, incluso si no fue quien contrató directamente la obra.",
+  "puntos_clave": [
+   "El consorcio es considerado consumidor equiparado al recibir la administración de partes comunes como consecuencia inescindible de las compraventas de consumo.",
+   "La aplicación del beneficio de justicia gratuita exime del pago de tasa de justicia, gravámenes y costas, conforme al plenario 'Olivera'.",
+   "La relación de consumo se justifica en la defensa directa de los destinatarios finales de la vivienda frente a vicios constructivos en áreas comunes."
+  ],
+  "impacto_practico": "Facilita el acceso a la justicia para consorcios en litigios contra constructoras por vicios ocultos o defectos de obra, al eximirlos de los costos judiciales iniciales mediante la aplicación del régimen tuitivo del consumidor.",
+  "normas_citadas": [
+   "Ley 24.240",
+   "art. 53 Ley 24.240",
+   "art. 1 Ley 24.240",
+   "art. 1092 Código Civil y Comercial",
+   "Ley 26.361"
+  ],
+  "etiquetas": [
+   "relación de consumo",
+   "consorcio",
+   "justicia gratuita",
+   "vicios constructivos",
+   "propiedad horizontal"
+  ],
+  "cita_sugerida": "CNCiv., Sala J, Consorcio de propietarios del edificio ubicado en la calle Alejandro Magariños Cervantes al 1900 c/ 350 S.R.L. y otros s/ Daños y Perjuicios, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T16:02:08+00:00",
+  "ingresado": "2026-12-15T09:58:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e894b8c283a5",
+  "url_hash": "e894b8c283a566c2140646305837468614ce81b76bf259db19f2b10d55d64113",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/tucuman-condenaron-a-dos-anos-y-tres-meses-de-prision-a-un-comisario-de-la-policia-federal-por-el-intento-de-abuso-sexual-a-una-subalterna/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan a comisario de la PFA por tentativa de abuso sexual agravado",
+  "titulo_original": "Tucumán: condenaron a dos años y tres meses de prisión a un comisario de la Policía Federal por el intento de abuso sexual a una subalterna",
+  "bajada": "El Tribunal Oral en lo Criminal Federal de Tucumán condenó a dos años y tres meses de prisión condicional a un comisario por tentativa de abuso sexual agravado cometido en el marco de violencia de género.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal de Tucumán",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal condenó al jefe del Departamento de Investigaciones Federales de la Agencia Regional Tucumán de la PFA como responsable de abuso sexual simple agravado por haber sido cometido por un integrante de una fuerza de seguridad en ocasión de su función, en grado de tentativa, tras acreditarse que acosó e intentó besar por la fuerza a una subalterna en su despacho, configurando un caso de violencia de género.",
+  "puntos_clave": [
+   "Condena a dos años y tres meses de prisión de ejecución condicional e inhabilitación especial perpetua para funciones policiales o de seguridad.",
+   "El tribunal hizo lugar a la reparación económica por el daño causado a la víctima por la suma de seis millones de pesos, ordenando una inhibición general de bienes.",
+   "Se impuso al condenado la realización obligatoria de un curso de capacitación en violencia de género."
+  ],
+  "impacto_practico": "Constituye un precedente relevante sobre violencia de género en el ámbito de las fuerzas de seguridad, la valoración de pruebas digitales (mensajes de WhatsApp) y la responsabilidad funcional agravada.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "violencia de género",
+   "abuso sexual simple",
+   "fuerzas de seguridad",
+   "policía federal"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal Federal de Tucumán, diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T15:50:09+00:00",
+  "ingresado": "2026-12-15T09:58:25+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "ebfcc4889fcf",
   "url_hash": "ebfcc4889fcfea9ad81364e3cd2f2a96c4dcc200346d4e819d9e94ff2438ad9a",
   "fuente": "eldial",
@@ -305,6 +1484,56 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "62a0108fe91d",
+  "url_hash": "62a0108fe91d7e2a2039b56425755739cea2dbd4b428c76a0e22ff69087c50d9",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/genero/condenaron-a-prision-perpetua-a-un-hombre-por-el-femicidio-de-su-pareja-dentro-de-un-hotel-en-balvanera-en-2024/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan a prisión perpetua por femicidio en Balvanera",
+  "titulo_original": "Condenaron a prisión perpetua a un hombre por el femicidio de su pareja dentro de un hotel en Balvanera en 2024",
+  "bajada": "Un tribunal oral condenó a prisión perpetua a un hombre por el femicidio de su pareja cometido en octubre de 2024 en un hotel de Balvanera.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "CABA",
+  "tribunal": "Tribunal Oral en lo Criminal y Correccional N°28",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal condenó al acusado a prisión perpetua tras tener por acreditado que asfixió a su pareja en el contexto de violencia de género, quebrantando medidas cautelares previas e intentando simular un suicidio mediante la alteración de la escena del hecho.",
+  "puntos_clave": [
+   "Condena a prisión perpetua por homicidio agravado por la relación de pareja y por mediar violencia de género.",
+   "El tribunal valoró la prueba forense que descartó la hipótesis de suicidio montada por el agresor.",
+   "Se acumuló la condena por delitos conexos como lesiones, amenazas y desobediencia a la autoridad judicial."
+  ],
+  "impacto_practico": "Releva la importancia de la prueba científica y pericial en casos donde el agresor intenta simular un suicidio, así como el tratamiento penal de los incumplimientos a las medidas cautelares en contextos de violencia de género.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "femicidio",
+   "violencia de género",
+   "prisión perpetua",
+   "homicidio agravado"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal y Correccional N°28, condena por femicidio, octubre de 2024.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T15:14:52+00:00",
+  "ingresado": "2026-12-15T09:53:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "bfb0d6fd8c84",
   "url_hash": "bfb0d6fd8c84026970974f267063f1ac5e3b6721f966311741e23a6ef42c8373",
   "fuente": "infobae",
@@ -349,6 +1578,179 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "72aeb9673ba1",
+  "url_hash": "72aeb9673ba1cab3c392a6caa5a749262cd2d8e3af32ab2b37e76a2bdf870272",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105079-de-la-quiebra-a-las-aulas",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Destinan dividendos caducos de quiebra a equipamiento tecnológico escolar",
+  "titulo_original": "De la quiebra a las aulas",
+  "bajada": "La Justicia jujeña resolvió asignar fondos vacantes de una quiebra al Ministerio de Educación provincial para la adquisición de tecnologías, aplicando el art. 224 de la LCQ.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Jujuy",
+  "tribunal": "Juzgado de Primera Instancia en lo Civil y Comercial",
+  "caratula": "QUIEBRA: COOPERATIVA OBREROS DE TRABAJO Y TRANSPORTE AUTOMOTOR JUJUY LTDA (COTTAJ)",
+  "identificador_legal": "Expediente Nro. B-089.018/02",
+  "id_legal_norm": "EXPEDIENTE . B-089018/02",
+  "holding": "Ante la inacción y falta de presentación de los acreedores pese a múltiples prorrogas y edictos, se declaró la caducidad de los dividendos concursales en los términos del art. 224 de la Ley de Concursos y Quiebras. El magistrado determinó que dichos fondos vacantes debían destinarse al fomento de la educación común, interpretando este concepto de manera actualizada hacia la democratización digital y conectividad escolar en consonancia con la constitución provincial y antecedentes jurisprudenciales comparados.",
+  "puntos_clave": [
+   "Se declaró la caducidad de los dividendos concursales no reclamados tras sendas prórrogas y publicaciones de edictos.",
+   "Se interpretó el art. 224 de la LCQ asignando los fondos caducos al fomento de la educación común mediante tecnología.",
+   "Se ordenó la transferencia de los fondos al Ministerio de Educación provincial para su aplicación en escuelas de necesidad."
+  ],
+  "impacto_practico": "Permite a los magistrados concursales dar un destino útil y social a los dividendos no reclamados por acreedores remisos, interpretando el fomento de la educación común en clave tecnológica.",
+  "normas_citadas": [
+   "art. 224 de la LCQ",
+   "art. 228 de la LCQ",
+   "art. 72 de la Constitución provincial",
+   "art. 73 de la Constitución provincial"
+  ],
+  "etiquetas": [
+   "quiebra",
+   "dividendos caducos",
+   "educación común",
+   "ley de concursos y quiebras"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Civil y Comercial de Jujuy, Expte. B-089.018/02, \"QUIEBRA: COOPERATIVA OBREROS DE TRABAJO Y TRANSPORTE AUTOMOTOR JUJUY LTDA (COTTAJ)\", 09/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063432-original.pdf"
+  },
+  "fecha": "2026-12-14T14:44:44+00:00",
+  "ingresado": "2026-12-15T10:07:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f617cb205e15",
+  "url_hash": "f617cb205e1540e1c8f280a2aad50aca863ce253b9c0b9f6a6e8b903e9c3cfed",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105088-chatgpt-me-trucho-el-certificado",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Despido justificado por certificado médico falso editado con ChatGPT",
+  "titulo_original": "ChatGPT me truchó el certificado",
+  "bajada": "La justicia laboral convalidó un despido con justa causa por improbidad al comprobarse que una trabajadora adulteró un certificado médico utilizando ChatGPT, descartando la estabilidad por maternidad.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "São Paulo, Brasil",
+  "tribunal": "4ª Vara do Trabalho de Diadema - Tribunal Regional do Trabalho da 2ª Região (TRT-2)",
+  "caratula": "",
+  "identificador_legal": "ATOrd 1000620-89.2026.5.02.0264",
+  "id_legal_norm": "ATORD 1000620-89.2026.5.02.0264",
+  "holding": "La utilización consciente de un certificado médico adulterado mediante inteligencia artificial para justificar una ausencia laboral constituye un acto de improbidad que quebranta irremediablemente la confianza exigida en el vínculo laboral, configurando justa causa para el despido y neutralizando la estabilidad por maternidad prevista en el ordenamiento.",
+  "puntos_clave": [
+   "Se confirmó la validez de la prueba digital hallada en un equipo corporativo dado que existía una política de seguridad previa que prohibía cuentas personales y autorizaba el monitoreo.",
+   "La falsificación del certificado médico fue corroborada mediante fuente independiente a partir de los registros informados por el centro médico.",
+   "La estabilidad por maternidad cede ante la comprobación fehaciente de una falta grave que justifica el despido con justa causa."
+  ],
+  "impacto_practico": "Permite a los empleadores utilizar evidencia digital obtenida en equipos corporativos bajo políticas de uso claro y resalta que la garantía de estabilidad laboral no protege frente a conductas deshonestas graves.",
+  "normas_citadas": [
+   "art. 482, 'a', de la CLT",
+   "art. 10, II, 'b', del ADCT",
+   "art. 157, §§ 1º e 2º, del CPP",
+   "art. 329, II, del CPC"
+  ],
+  "etiquetas": [
+   "despido con justa causa",
+   "prueba digital",
+   "chatgpt",
+   "estabilidad maternal",
+   "improbidad"
+  ],
+  "cita_sugerida": "TRT-2, 4ª Vara do Trabalho de Diadema, ATOrd 1000620-89.2026.5.02.0264, 06/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063441-original.pdf"
+  },
+  "fecha": "2026-12-14T09:17:36+00:00",
+  "ingresado": "2026-12-15T10:08:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente",
+    "norma descartada: art. 5°, X, XII e LVI de la Constitución brasileña"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3539035a2f5b",
+  "url_hash": "3539035a2f5b5771109a336a01167aba41f27b7fd5f85c5d6ba2ed750999889b",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105087-el-ojo-clinico-del-renaper-llega-a-tribunales",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El RENAPER crea un Gabinete Pericial para atender oficios judiciales",
+  "titulo_original": "El ojo clínico del RENAPER llega a tribunales",
+  "bajada": "El organismo formalizó la creación de una unidad técnica especializada para realizar pericias sobre documentos de identidad y responder requerimientos del Poder Judicial.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Dirección Nacional del Registro Nacional de las Personas (RENAPER)",
+  "caratula": "",
+  "identificador_legal": "Disposición 835/2026",
+  "id_legal_norm": "DISPOSICION 835/2026",
+  "holding": "El RENAPER creó el Gabinete Pericial mediante la Disposición 835/2026 para unificar y formalizar la producción de informes científicos sobre DNI y pasaportes, responder oficios judiciales y asistir a los peritos que concurren al organismo sin generar erogaciones adicionales.",
+  "puntos_clave": [
+   "Creación del Gabinete Pericial dependiente de la Dirección de Asuntos Judiciales del RENAPER.",
+   "Atención de requerimientos del Poder Judicial y colaboración con peritos oficiales y de oficio.",
+   "Custodia y resguardo conjunto de información y especímenes documentales de carácter reservado."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales contar con un área técnica centralizada en el RENAPER para evacuar pericias caligráficas, dactiloscópicas y documentológicas sobre DNI y pasaportes.",
+  "normas_citadas": [
+   "Ley 17.671",
+   "Decreto 261/2011",
+   "Disposición 835/2026",
+   "Resolución 151/2026"
+  ],
+  "etiquetas": [
+   "renaper",
+   "gabinete pericial",
+   "pericias",
+   "poder judicial"
+  ],
+  "cita_sugerida": "RENAPER, Disposición 835/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T09:11:39+00:00",
+  "ingresado": "2026-12-15T10:09:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -578,6 +1980,68 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "4d88f11a64ef",
+  "url_hash": "4d88f11a64ef6fba4fcc51efe6a7b683942ba811f3abc6068aef74695a1fa3f3",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105048-devolver-no-es-lo-mismo-que-compensar",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Devolver no es lo mismo que compensar: banco deberá reintegrar dinero en caja de ahorro",
+  "titulo_original": "Devolver no es lo mismo que compensar",
+  "bajada": "Un juez federal determinó que frente a consumos fraudulentos en tarjetas de crédito, el banco no puede reintegrar el dinero mediante saldo a favor para futuras compras, sino que debe hacerlo directamente en la cuenta bancaria de origen.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Victoria",
+  "caratula": "SALISKY, LUCIO HERNAN c/ BANCO DE LA NACION ARGENTINA (BNA) s/MEDIDA AUTOSATISFACTIVA",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado resolvió que la devolución de cargos fraudulentos en una tarjeta de crédito mediante un saldo a favor en consumos futuros vulnera el trato digno y el deber de información del proveedor, afectando la libertad de contratación del consumidor. Dado que los fondos fueron debitados indebidamente de una caja de ahorro, la restitución debe materializarse en esa misma cuenta y no a través de compensaciones unilaterales, correspondiendo además adicionar los intereses moratorios devengados por la indisponibilidad del capital.",
+  "puntos_clave": [
+   "La compensación de consumos fraudulentos mediante saldo a favor para compras futuras resulta jurídicamente inadecuada frente al reclamo del consumidor.",
+   "El incumplimiento de los plazos y deberes de información de la Ley de Tarjetas de Crédito y de Defensa del Consumidor genera la necesidad injustificada de litigar.",
+   "La restitución de fondos indebidamente debitados de una caja de ahorro debe realizarse directamente en dicha cuenta."
+  ],
+  "impacto_practico": "Obliga a las entidades bancarias y administradoras de tarjetas de crédito a revisar sus mecanismos de devolución por fraudes, descartando el saldo a favor automático y exigiendo el reintegro en efectivo o en la cuenta de origen, respetando los plazos legales de respuesta.",
+  "normas_citadas": [
+   "Ley N° 25.065",
+   "Ley N° 24.240",
+   "Ley N° 21.799",
+   "art. 27 Ley 25.065",
+   "art. 28 Ley 25.065",
+   "art. 29 Ley 25.065"
+  ],
+  "etiquetas": [
+   "tarjeta de crédito",
+   "consumos fraudulentos",
+   "defensa del consumidor",
+   "deber de información",
+   "caja de ahorro"
+  ],
+  "cita_sugerida": "Juzgado Federal de Victoria, \"SALISKY, LUCIO HERNAN c/ BANCO DE LA NACION ARGENTINA (BNA) s/MEDIDA AUTOSATISFACTIVA\", 27/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063403-original.pdf"
+  },
+  "fecha": "2026-12-14T08:33:59+00:00",
+  "ingresado": "2026-12-15T10:09:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "c5f9f2244e1d",
   "url_hash": "c5f9f2244e1d58a3936f7b0d6b1df804b75fbe57174eaba47109394c04d344a4",
   "fuente": "aldia",
@@ -630,6 +2094,64 @@
    "avisos": [
     "identificador_legal descartado: no figura en la fuente"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "960592e26da0",
+  "url_hash": "960592e26da0b512f60bc0fe146aaffcb30f176baf393cb05db12a953553ec03",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105067-se-borro-y-perdio",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Filiación: la negativa a realizarse pruebas genéticas y la desidia del demandado como indicio de paternidad",
+  "titulo_original": "Se borró y perdió",
+  "bajada": "El juzgado declaró el vínculo paterno-filial ante la renuencia reiterada del demandado y sus progenitores a someterse a pruebas de ADN, valorando la conducta como indicio grave y presumiendo el daño moral.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Juzgado de Competencia Múltiple de Huinca Renancó",
+  "caratula": "D., R. M. (EN NOMBRE Y REPRESENTACION DE SU HIJA: A. D. - ACCIONES DE FILIACION - CONTENCIOSO",
+  "identificador_legal": "Expte. n° xxxx",
+  "id_legal_norm": null,
+  "holding": "La negativa injustificada a someterse a pruebas genéticas, sumada a la conducta de desidia del demandado y el resto del material probatorio (testimoniales sobre la relación sentimental), permite al juzgador tener por acreditada la paternidad. La falta de reconocimiento voluntario desde el nacimiento genera un daño moral presunto, al vulnerar el derecho a la identidad y causar un menoscabo espiritual en la niña.",
+  "puntos_clave": [
+   "La negativa a realizarse pruebas genéticas constituye un indicio grave, pero debe ser analizada en conjunto con el resto del acervo probatorio.",
+   "El principio de la carga probatoria dinámica (art. 710 CCCN) obliga a quien se encuentra en mejores condiciones de aportar elementos a colaborar con el esclarecimiento de los hechos.",
+   "La falta de reconocimiento paterno voluntario desde el nacimiento configura un hecho antijurídico que genera un daño moral presunto, indemnizable a favor del hijo."
+  ],
+  "impacto_practico": "Brinda un precedente sobre cómo valorar la conducta procesal reticente del demandado en juicios de filiación cuando se agotan las instancias de notificación y citación a pruebas biológicas.",
+  "normas_citadas": [
+   "art. 579 CCCN",
+   "art. 710 CCCN",
+   "Ley 23.264",
+   "Convención de los Derechos del Niño"
+  ],
+  "etiquetas": [
+   "filiación",
+   "prueba de adn",
+   "daño moral",
+   "identidad",
+   "derecho de familia"
+  ],
+  "cita_sugerida": "Juzgado de Competencia Múltiple de Huinca Renancó, D., R. M. c/ G., W. D. s/ Acciones de filiación, 04/03/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063418-original.pdf"
+  },
+  "fecha": "2026-12-14T07:31:13+00:00",
+  "ingresado": "2026-12-15T10:10:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -849,6 +2371,13 @@
     "url": "https://www.palabrasdelderecho.com.ar/articulo/7163/El-Gobierno-promulgo-la-Ley-de-Inviolabilidad-de-la-Propiedad-Privada-cuales-son-los-principales-cambios",
     "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada: cuáles son los principales cambios",
     "fecha": "2026-12-14T15:00:00+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105094-llave-en-mano",
+    "titulo": "Se publicó la Ley 27.831, que modifica el procedimiento judicial de desalojo, redefine los criterios de indemnización por expropiaciones, restablece las restricciones a la titularidad extranjera de tierras rurales y prevé la modernización del sistema registral inmobiliario. Las principales reformas entran en vigencia el 15 de diciembre.",
+    "fecha": "2026-12-14T15:55:33+00:00"
    }
   ],
   "verificacion": {
@@ -858,7 +2387,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-14T15:34:34+00:00"
+  "actualizado": "2026-12-15T10:07:31+00:00"
  },
  {
   "id": "842f6796f469",
@@ -1024,6 +2553,58 @@
   "oficial": {},
   "fecha": "2026-12-14T03:00:00+00:00",
   "ingresado": "2026-12-14T03:36:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "380dfeb1ddad",
+  "url_hash": "380dfeb1ddad823e3cf4169e729416f0bb299bbd1264bff471031708fa5d0fc7",
+  "fuente": "justicia_ar",
+  "fuente_nombre": "Justicia.ar",
+  "url": "https://www.justicia.ar/novedades/6776/2026/12/la-feria-judicial-de-verano-se-extendera-del-17-de-diciembre-al-31-de-enero",
+  "prioridad": 84,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Feria Judicial de Verano en Tierra del Fuego: extensión del 17 de diciembre al 31 de enero",
+  "titulo_original": "La Feria Judicial de Verano se extenderá del 17 de diciembre al 31 de enero",
+  "bajada": "El Superior Tribunal de Justicia dispuso la suspensión de plazos procesales y el funcionamiento mediante guardias durante el receso estival.",
+  "tipo": "Acordada",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Tierra del Fuego",
+  "tribunal": "Superior Tribunal de Justicia de Tierra del Fuego",
+  "caratula": "",
+  "identificador_legal": "Acordada N.º 148/2026",
+  "id_legal_norm": "ACORDADA o 148/2026",
+  "holding": "Se establece el receso judicial de verano entre el 17 de diciembre de 2026 y el 31 de enero de 2027, disponiéndose la suspensión de los plazos procesales y la atención al público mediante un sistema de guardias con horario reducido de 9 a 13 horas.",
+  "puntos_clave": [
+   "Suspensión del funcionamiento ordinario de los tribunales y de los plazos procesales vigentes.",
+   "Implementación de un sistema de guardias con horario de atención de 9 a 13 horas.",
+   "Alcance de la medida a los Ministerios Públicos y unidades dependientes de la Secretaría de Superintendencia."
+  ],
+  "impacto_practico": "Los profesionales del derecho deberán tener en cuenta la suspensión de plazos procesales y la limitación del servicio a guardias mínimas durante el periodo indicado para la gestión de causas urgentes.",
+  "normas_citadas": [
+   "Acordada N.º 148/2026"
+  ],
+  "etiquetas": [
+   "feria judicial",
+   "tierra del fuego",
+   "plazos procesales",
+   "receso estival"
+  ],
+  "cita_sugerida": "Superior Tribunal de Justicia de Tierra del Fuego, Acordada N.º 148/2026, 14 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "ingresado": "2026-12-15T09:59:49+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -1398,6 +2979,65 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "07e0f6eb6a99",
+  "url_hash": "07e0f6eb6a991651859c3dd3c725bf721b3b1188acf9998823a2131d1d26fb5b",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92246-salidas-transitorias-santa-fe-restricciones-del-art-56-bis-ley-24660-se-aplican-y-ley",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Corte de Santa Fe: restricciones del art. 56 bis de la ley 24.660 prevalecen sobre normativa provincial",
+  "titulo_original": "Salidas transitorias en Santa Fe: las restricciones del art. 56 bis de la ley 24.660 se aplican y la ley provincial 14.243 no las desplaza",
+  "bajada": "La Corte Suprema de Santa Fe ratificó que las limitaciones para acceder a salidas transitorias previstas en la ley nacional 24.660 no son desplazadas por la ley provincial 14.243.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Santa Fe",
+  "tribunal": "Corte Suprema de Justicia de Santa Fe",
+  "caratula": "D., D. F. s/ Delitos contra la integridad sexual, víctima menor de 16 años (estupro), abuso sexual con acceso carnal, apelación rechazo de salidas transitorias (ejecución) s/ Recurso de inconstitucionalidad (concedido por la Cámara)\", A. y S. N° 856",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó que las restricciones del art. 56 bis de la ley 24.660 mantienen su vigencia y prevalencia jerárquica, impidiendo el acceso a salidas transitorias a condenados por delitos contra la integridad sexual, independientemente de la normativa provincial. Asimismo, se consideró que el requisito temporal de la ley local no puede cumplirse al estar vedada la libertad condicional y asistida para estos casos.",
+  "puntos_clave": [
+   "Prevalencia de las restricciones del art. 56 bis de la ley 24.660 sobre la normativa provincial.",
+   "Inaplicabilidad de la ley provincial 14.243 como norma más benigna para desplazar limitaciones nacionales.",
+   "Imposibilidad de computar plazos temporales para salidas transitorias cuando el acceso a la libertad condicional está prohibido."
+  ],
+  "impacto_practico": "Establece un criterio de jerarquía normativa que impide a los condenados por delitos sexuales en Santa Fe invocar leyes provinciales para eludir las restricciones de acceso a beneficios de ejecución penal previstas en la ley nacional.",
+  "normas_citadas": [
+   "art. 56 bis Ley 24.660",
+   "Ley provincial 14.243",
+   "art. 13 Ley provincial"
+  ],
+  "etiquetas": [
+   "ejecución penal",
+   "salidas transitorias",
+   "delitos sexuales",
+   "ley 24.660",
+   "santa fe"
+  ],
+  "cita_sugerida": "CSJ Santa Fe, D., D. F. s/ Delitos contra la integridad sexual, A. y S. N° 856.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4193.pdf"
+  },
+  "fecha": "2026-12-13T00:36:24+00:00",
+  "ingresado": "2026-12-15T10:01:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -1837,6 +3477,62 @@
    "modo": "completo",
    "avisos": [
     "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d0c9b5847ede",
+  "url_hash": "d0c9b5847ede064194759f00707f70d163fd87b4b561d39f0aa782ca6df0c3b9",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92241-prision-domiciliaria-condenado-71-anos-crimenes-lesa-humanidad-edad-salud-y-alcance",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prisión domiciliaria de condenado por lesa humanidad: edad y salud",
+  "titulo_original": "Prisión domiciliaria de un condenado de 71 años por crímenes de lesa humanidad: edad, salud y alcance del protocolo médico de la CSJN",
+  "bajada": "La defensa de un condenado de 71 años por crímenes de lesa humanidad solicitó la prisión domiciliaria invocando razones de salud y deficiencias en la atención médica.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal. Sala II",
+  "caratula": "Caballero, Bernardo s/ recurso de casación\" (FSM 27004012/2003/TO15/36/CFC454), Registro N° 1531/26",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza la procedencia de la prisión domiciliaria de un condenado de 71 años por crímenes de lesa humanidad en función de su edad, patologías crónicas y las deficiencias en su atención médica invocadas como hecho nuevo.",
+  "puntos_clave": [
+   "El condenado cumple prisión preventiva con sentencia no firme a 20 años de prisión.",
+   "El tribunal oral de origen le había denegado previamente el beneficio de la prisión domiciliaria.",
+   "La defensa invocó como hecho nuevo deficiencias en turnos médicos y patologías preexistentes de riesgo."
+  ],
+  "impacto_practico": "Permite a los litigantes evaluar los estándares de acreditación de agravamiento de salud en la ejecución penal para pedidos de prisión domiciliaria.",
+  "normas_citadas": [
+   "art. 32, ley 24.660"
+  ],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "lesa humanidad",
+   "salud",
+   "casación penal"
+  ],
+  "cita_sugerida": "CFCP, Sala II, \"Caballero, Bernardo s/ recurso de casación\", FSM 27004012/2003/TO15/36/CFC454",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Reg. 1531-26 Caballero.pdf"
+  },
+  "fecha": "2026-12-11T20:16:37+00:00",
+  "ingresado": "2026-12-15T10:02:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
    ]
   },
   "modelo": "gemini-3.5-flash-lite"
@@ -3768,6 +5464,61 @@
    "avisos": [
     "norma descartada: art. 5 del CPP"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9683f2b32176",
+  "url_hash": "9683f2b32176d2b248f2c4121dbb191d849b8e498cf5a01ba28a159ad480552a",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105068-los-alimentos-andan-en-suv",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman embargo sobre vehículo de funcionario por deuda alimentaria ante inestabilidad laboral",
+  "titulo_original": "Los alimentos andan en SUV",
+  "bajada": "La Cámara de Apelaciones de Santa Rosa ratificó una medida cautelar sobre un rodado al considerar que el embargo salarial no garantiza el crédito alimentario debido a la naturaleza política del cargo del demandado.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Sala III de la Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó que el embargo sobre haberes de un funcionario público no constituye una garantía suficiente para asegurar el pago de alimentos cuando el cargo carece de estabilidad, permitiendo la traba de medidas cautelares adicionales sobre otros bienes registrables conforme al art. 550 del CCCN.",
+  "puntos_clave": [
+   "La inestabilidad del cargo político impide considerar el embargo salarial como garantía suficiente para el crédito alimentario.",
+   "El art. 550 del CCCN faculta al juez a disponer medidas cautelares para asegurar el pago de alimentos futuros y definitivos.",
+   "El embargo sobre un vehículo constituye una limitación registral que no impide la disposición del bien, siendo una medida razonable de cumplimiento."
+  ],
+  "impacto_practico": "Brinda un precedente para litigantes en procesos de alimentos que permite solicitar medidas cautelares sobre bienes registrables cuando la fuente de ingresos del alimentante es precaria o carece de estabilidad laboral.",
+  "normas_citadas": [
+   "art. 550 del Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "alimentos",
+   "medidas cautelares",
+   "embargo",
+   "derecho de familia",
+   "funcionario público"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa, Sala III, La Pampa, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063419-original.pdf"
+  },
+  "fecha": "2026-12-11T07:51:17+00:00",
+  "ingresado": "2026-12-15T10:12:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
