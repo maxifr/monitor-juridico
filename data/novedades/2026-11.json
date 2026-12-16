@@ -372,65 +372,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "31e9bf10aba6",
-  "url_hash": "31e9bf10aba68a5c390933d05be8781ca5b23e00da06b1ac2b1a3d507c34ab6b",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-104992-la-guarda-es-de-quien-cuida",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Otorgan guarda a hermana mayor más allá del plazo legal priorizando el interés superior",
-  "titulo_original": "La guarda es de quién cuida",
-  "bajada": "Un juzgado de familia extendió la guarda de dos adolescentes a su hermana mayor hasta su mayoría de edad, declarando inaplicable el límite temporal del Código Civil y Comercial.",
-  "tipo": "Fallo",
-  "materia": "Familia",
-  "instancia": "Primera instancia",
-  "jurisdiccion": "Río Negro",
-  "tribunal": "Unidad Procesal Nº 5 (Juzgado de Familia N° 5) - Cipolletti",
-  "caratula": "",
-  "identificador_legal": "Expte. N° CI-01677-F-2026",
-  "id_legal_norm": "EXPTE. CI-01677-F-2026",
-  "holding": "El magistrado resolvió extender la guarda judicial de dos adolescentes a favor de su hermana mayor hasta que alcancen la mayoría de edad, declarando la inaplicabilidad del plazo máximo de un año previsto en el artículo 657 del Código Civil y Comercial de la Nación. Para fundar la decisión, valoró el fallecimiento de la madre, la privación de libertad del progenitor, el silencio del demandado ante la demanda —interpretado como reconocimiento de los hechos—, los informes sociales favorables y la opinión de los propios adolescentes en audiencia, aplicando el diálogo de fuentes para garantizar la protección integral de sus derechos consagrados en la Convención sobre los Derechos del Niño.",
-  "puntos_clave": [
-   "Se declaró la inaplicabilidad del plazo máximo de un año previsto en el artículo 657 del CCyCN para la guarda judicial.",
-   "La guarda se otorgó a favor de la hermana mayor hasta que cada uno de los adolescentes alcance la mayoría de edad.",
-   "El juez fundamentó la decisión en el interés superior del niño, el diálogo de fuentes y la opinión de los adolescentes."
-  ],
-  "impacto_practico": "Permite a los operadores jurídicos y defensores públicos apartarse del límite temporal estricto del artículo 657 del CCyCN en supuestos excepcionales donde la reunificación familiar con los progenitores resulta imposible y la guarda prolongada resguarda adecuadamente los derechos de niños y adolescentes.",
-  "normas_citadas": [
-   "art. 657 del CCyCN",
-   "art. 12 de la Convención sobre los Derechos del Niño",
-   "art. 707 del CCyCN",
-   "art. 329 inc. I del CPCyC"
-  ],
-  "etiquetas": [
-   "guarda",
-   "derecho de familia",
-   "interes superior del niño",
-   "dialogo de fuentes"
-  ],
-  "cita_sugerida": "Unidad Procesal Nº 5 (Juzgado de Familia N° 5) de Cipolletti, CAROLINA ISABEL C/ [DEMANDADO_1] S/ GUARDA, 26/11/2026",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {
-   "url_fallo": "https://www.diariojudicial.com/uploads/0000063350-original.pdf"
-  },
-  "fecha": "2026-11-30T17:18:49+00:00",
-  "ingresado": "2026-12-01T01:49:10+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": [
-    "caratula descartado: no figura en la fuente"
-   ]
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "ea9531d797ec",
   "url_hash": "ea9531d797eced9afc4a3cac8108c7ecdc5e41f3462ec84add2842a41d3e045d",
   "fuente": "infobae",

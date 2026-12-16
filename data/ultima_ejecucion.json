@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-16T05:44:10+00:00",
- "fin": "2026-12-16T05:48:21+00:00",
- "duracion_s": 250.9,
+ "inicio": "2026-12-16T12:17:56+00:00",
+ "fin": "2026-12-16T12:20:37+00:00",
+ "duracion_s": 160.4,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 223,
- "ya_vistos": 171,
- "prefiltrados": 45,
+ "ya_vistos": 215,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 2,
- "curados": 5,
- "descartados_ia": 0,
+ "descartados_triage": 1,
+ "curados": 7,
+ "descartados_ia": 2,
  "cuarentena": 0,
- "publicados": 5,
- "fusionados": 0,
+ "publicados": 1,
+ "fusionados": 4,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -28,7 +28,7 @@
   },
   "bora": {
    "candidatos": 47,
-   "nuevos": 2,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -76,7 +76,7 @@
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 7,
    "ok": true
   },
   "diario_judicial": {
@@ -91,7 +91,7 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 1,
    "ok": true
   }
  },
@@ -101,10 +101,6 @@
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
  ],
  "nuevas": [
-  "c7900c4a3159",
-  "7cb9d53ca1d9",
-  "491cec5b782b",
-  "00b706c79886",
-  "db73db08d643"
+  "6990658b131c"
  ]
 }

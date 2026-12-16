@@ -12035,5 +12035,50 @@
   "fecha": "2026-12-16T05:48:21+00:00",
   "novedad": "db73db08d643",
   "fuente": "infobae"
+ },
+ "53ce8036220a5d54a4694d87876a17c471a95c7421790192f7738d5f5b944e83": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-16T12:18:37+00:00",
+  "fuente": "aldia"
+ },
+ "ccc7c76f4f4052f79c9986a1faad4b59dbe86f3541016d2d8794cd27e1b328b3": {
+  "estado": "fusionado",
+  "fecha": "2026-12-16T12:18:52+00:00",
+  "novedad": "31e9bf10aba6",
+  "fuente": "aldia"
+ },
+ "6990658b131cf12c259ac752cbc327e5878647076226d673fd35dc52a7bf2b72": {
+  "estado": "publicado",
+  "fecha": "2026-12-16T12:19:21+00:00",
+  "novedad": "6990658b131c",
+  "fuente": "aldia"
+ },
+ "65469b7a5c001c5b327d561d1e59ef493dce7af19d4e3fddd7a80b299de2d7d1": {
+  "estado": "descartado_ia",
+  "fecha": "2026-12-16T12:19:30+00:00",
+  "fuente": "aldia"
+ },
+ "98cfe8510ff737daeaa8e2ee1c197ff8971b9fbf854e9426715be24a42e3d20f": {
+  "estado": "fusionado",
+  "fecha": "2026-12-16T12:19:54+00:00",
+  "novedad": "d2f967857388",
+  "fuente": "aldia"
+ },
+ "251479c99ca42ef6aa87127d4a922340f137c5f45f14e4bb1a5d1b35fa465c3d": {
+  "estado": "fusionado",
+  "fecha": "2026-12-16T12:20:11+00:00",
+  "novedad": "7cb9d53ca1d9",
+  "fuente": "aldia"
+ },
+ "d53722625d3256368aaabd42745f8a06e655a520ce3f22dc19f91c3e5bde1507": {
+  "estado": "fusionado",
+  "fecha": "2026-12-16T12:20:31+00:00",
+  "novedad": "c7900c4a3159",
+  "fuente": "aldia"
+ },
+ "73720a2f1fffd81713a4e5cde655a4efa5e90e6bb9e1057fdad39909dc694bdd": {
+  "estado": "descartado_ia",
+  "fecha": "2026-12-16T12:20:37+00:00",
+  "fuente": "infobae"
  }
 }

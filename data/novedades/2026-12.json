@@ -1,5 +1,127 @@
 [
  {
+  "id": "31e9bf10aba6",
+  "url_hash": "31e9bf10aba68a5c390933d05be8781ca5b23e00da06b1ac2b1a3d507c34ab6b",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/16/fallos-guarda-hasta-la-mayoria-de-edad-de-los-adolescentes-a-favor-de-su-hermana-mayor/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Otorgan guarda judicial a hermana mayor hasta la mayoría de edad de los adolescentes",
+  "titulo_original": "Guarda hasta la mayoría de edad de los adolescentes a favor de su hermana mayor",
+  "bajada": "El tribunal declaró la inaplicabilidad del plazo legal de un año previsto en el art. 657 del CCyCN y concedió la guarda a favor de la hermana mayor hasta la mayoría de edad de los adolescentes, ante el fallecimiento de la madre y la condena del padre.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Unidad Procesal de Cipolletti Sala / Juzgado / Circunscripción / Nominación: 5",
+  "caratula": "[ACTOR_1] c/ [DEMANDADO_1] s/ guarda",
+  "identificador_legal": "Expte. N° CI-01677-F-2026",
+  "id_legal_norm": "EXPTE. CI-01677-F-2026",
+  "holding": "Corresponde apartarse del plazo máximo de un año previsto en el artículo 657 del Código Civil y Comercial de la Nación y otorgar la guarda a un pariente hasta la mayoría de edad de los adolescentes, mediante la ponderación del interés superior del niño y el diálogo de fuentes, cuando la progenitora ha fallecido y el progenitor se encuentra privado de la libertad cumpliendo una condena penal.",
+  "puntos_clave": [
+   "Se declaró la inaplicabilidad del plazo límite de un año del artículo 657 del CCyCN debido a las circunstancias de especial gravedad del caso.",
+   "Se ponderó el interés superior del niño y la opinión de los adolescentes expresada en audiencia.",
+   "Se tuvo en cuenta el fallecimiento de la madre y la privación de libertad del padre, sumado al ejercicio responsable del cuidado cotidiano por parte de la hermana mayor."
+  ],
+  "impacto_practico": "Permite a los profesionales del derecho fundamentar la extensión de la guarda judicial de parientes más allá del plazo legal anual en supuestos de vulnerabilidad extrema, priorizando la estabilidad de los menores y el diálogo de fuentes.",
+  "normas_citadas": [
+   "art. 657 CCivCom",
+   "art. 12 Convención de los Derechos del Niño",
+   "art. 707 CCivCom",
+   "art. 329 inc. I CPCyC"
+  ],
+  "etiquetas": [
+   "guarda",
+   "interes superior del niño",
+   "responsabilidad parental",
+   "derecho de familia"
+  ],
+  "cita_sugerida": "Unidad Procesal de Cipolletti N° 5, '[ACTOR_1] c/ [DEMANDADO_1] s/ guarda', 26/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T09:00:45+00:00",
+  "ingresado": "2026-12-01T01:49:10+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-104992-la-guarda-es-de-quien-cuida",
+    "titulo": "La guarda es de quién cuida",
+    "fecha": "2026-11-30T17:18:49+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: arts. 1, 2 y 3 CCivCom"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-16T12:18:52+00:00"
+ },
+ {
+  "id": "6990658b131c",
+  "url_hash": "6990658b131cf12c259ac752cbc327e5878647076226d673fd35dc52a7bf2b72",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/16/fallos-error-de-transferencia-millonaria-a-una-cuenta-que-no-pertenecia-a-su-proveedor-la-autorizacion-expresa-del-cliente-y-las-reiteradas-advertencias-sobre-las-irregularidades-excluyen-de-respons/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad en transferencia bancaria errónea por estafa informática a proveedor",
+  "titulo_original": "Error de transferencia millonaria a una cuenta que no pertenecía a su proveedor: La autorización expresa del cliente y las reiteradas advertencias sobre las irregularidades excluyen de responsabilidad de la prestadora de servicios",
+  "bajada": "La Cámara Comercial confirmó parcialmente una condena por una transferencia millonaria errónea a una cuenta en el exterior, al determinar que la prestadora de servicios contables incumplió su deber de diligencia al omitir requerir confirmación escrita ante alertas graves de fraude.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial, Sala B",
+  "caratula": "Gasoducto del Pacífico (Argentina) S.A. c/ Convexia Business Solutions S.A. y otro s/ ordinario",
+  "identificador_legal": "expte. nro. 32400/2019",
+  "id_legal_norm": "EXPTE. . 32400/2019",
+  "holding": "Se atribuye responsabilidad parcial a la prestadora de servicios de outsourcing contable por no haber extremado los recaudos de prudencia ni exigido una instrucción escrita de su comitente ante reiteradas advertencias de posibles maniobras de suplantación de identidad digital y hackeo de correos, a pesar de que el cliente había dado una autorización inicial de proceder.",
+  "puntos_clave": [
+   "La prestadora de servicios administrativos incumplió su deber de diligencia al omitir requerir confirmación escrita de su comitente frente a alertas de fraude de gran entidad.",
+   "Las cláusulas de limitación de indemnidad profesional no amparan los supuestos de culpa grave o negligencia extrema.",
+   "El análisis de la responsabilidad contractual exige ponderar la conducta de ambas partes ante el despliegue de estafas informáticas tipo phishing o hackeo de correos electrónicos corporativos."
+  ],
+  "impacto_practico": "Permite a los litigantes dimensionar el alcance de la responsabilidad de las empresas de outsourcing administrativo y contable en operaciones de pagos al exterior, así como la validez restrictiva de las cláusulas de exoneración de responsabilidad ante culpa grave.",
+  "normas_citadas": [
+   "art. 512 del CCiv.",
+   "art. 1724 del CCivCom.",
+   "art. 265 del CPCCN.",
+   "arts. 68 y 69 del CPCCN."
+  ],
+  "etiquetas": [
+   "transferencia bancaria",
+   "responsabilidad contractual",
+   "estafa informática",
+   "outsourcing",
+   "culpa grave"
+  ],
+  "cita_sugerida": "CNCom, Sala B, 20/10/2026, \"Gasoducto del Pacífico (Argentina) S.A. c/ Convexia Business Solutions S.A. y otro s/ ordinario\"",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T09:00:42+00:00",
+  "ingresado": "2026-12-16T12:19:01+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "491cec5b782b",
   "url_hash": "491cec5b782bef4500c5632dfb16a6b7bbcba0212df95fd445efd1576f20ab5e",
   "fuente": "infobae",
@@ -206,14 +328,23 @@
   "oficial": {},
   "fecha": "2026-12-16T03:00:00+00:00",
   "ingresado": "2026-12-16T05:44:59+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/16/legislacion-publican-la-ley-27-829-que-fortalece-de-forma-permanente-las-prestaciones-por-discapacidad-y-modifica-el-regimen-de-pensiones-no-contributivas/",
+    "titulo": "Publican la ley 27.829 que fortalece de forma permanente las prestaciones por discapacidad y modifica el régimen de pensiones no contributivas",
+    "fecha": "2026-12-16T08:00:18+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-16T12:20:31+00:00"
  },
  {
   "id": "7cb9d53ca1d9",
@@ -263,14 +394,23 @@
   "oficial": {},
   "fecha": "2026-12-16T03:00:00+00:00",
   "ingresado": "2026-12-16T05:45:28+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/16/legislacion-ley-joaquin-es-obligatorio-asegurar-arcos-aros-y-postes-deportivos-para-prevenir-accidentes/",
+    "titulo": "‘Ley Joaquín’: es obligatorio asegurar arcos, aros y postes deportivos para prevenir accidentes",
+    "fecha": "2026-12-16T08:00:23+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-16T12:20:11+00:00"
  },
  {
   "id": "d18373e549b8",
