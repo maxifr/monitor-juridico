@@ -1,5 +1,384 @@
 [
  {
+  "id": "81b2bc645683",
+  "url_hash": "81b2bc645683e58c3a5a60ec92145e01cae729dd138d52b5a6f9f3024e60b2c2",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/jujuy-condenaron-a-cuatro-anos-de-prision-a-dos-personas-por-el-comercio-y-el-transporte-de-drogas-sinteticas-desde-cordoba-via-encomiendas/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Jujuy: condenan a cuatro años de prisión por tráfico de drogas sintéticas",
+  "titulo_original": "Jujuy: condenaron a cuatro años de prisión a dos personas por el comercio y el transporte de drogas sintéticas desde Córdoba vía encomiendas",
+  "bajada": "El Tribunal Oral Federal de Jujuy condenó a cuatro años de prisión a dos personas por el comercio y transporte de drogas sintéticas enviadas desde Córdoba mediante encomiendas.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal de Jujuy",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó a cuatro años de prisión efectiva a dos personas por el comercio y transporte de estupefacientes (drogas sintéticas como 2C-E y MDMA), tras acreditarse su participación en una red de envío de encomiendas desde Córdoba hacia otras provincias, valorando pruebas como comunicaciones, transferencias bancarias y entregas vigiladas.",
+  "puntos_clave": [
+   "Condena de cuatro años de prisión para los dos acusados por comercio y transporte de estupefacientes.",
+   "El operativo incluyó una entrega vigilada en Tucumán donde se interceptó una encomienda con drogas sintéticas (2C-E).",
+   "La investigación conjunta permitió desarticular la red que operaba mediante envíos postales desde Córdoba hacia el norte del país."
+  ],
+  "impacto_practico": "Ilustra los criterios de valoración probatoria en causas de narcotráfico mediante encomiendas postales, destacando la importancia de las intervenciones telefónicas, análisis bancarios y entregas vigiladas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcocriminalidad",
+   "drogas sintéticas",
+   "encomiendas",
+   "transporte de estupefacientes",
+   "entrega vigilada"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Jujuy: condenaron a cuatro años de prisión a dos personas por el comercio y el transporte de drogas sintéticas desde Córdoba vía encomiendas, 16 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T20:48:34+00:00",
+  "ingresado": "2026-12-16T21:02:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "451162c15b7f",
+  "url_hash": "451162c15b7fe14308d33ef59a8c2cea4e20e14d05eea0549d05434848c991d2",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/16/rechazaron-las-quejas-de-spagnuolo-y-calvete-y-siguen-procesados-por-la-causa-andis/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación rechazó quejas de Spagnuolo y Calvete en causa ANDIS",
+  "titulo_original": "Rechazaron las quejas de Spagnuolo y Calvete y siguen procesados por la causa ANDIS",
+  "bajada": "La Cámara Federal de Casación Penal declaró inadmisibles los recursos de queja de las defensas y confirmó los procesamientos en la causa por presuntas irregularidades en la Agencia Nacional de Discapacidad.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Sala II de la Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala II de la Cámara Federal de Casación Penal rechazó las quejas presentadas por las defensas de Diego Spagnuolo y Miguel Calvete al determinar que no cumplían con los requisitos formales ni acreditaban una cuestión federal para habilitar la intervención del tribunal, manteniendo vigentes los procesamientos y embargos dictados en la investigación por presuntas contrataciones irregulares y sobreprecios en la ANDIS.",
+  "puntos_clave": [
+   "La Sala II de Casación confirmó la vigencia de los procesamientos en el marco de la causa ANDIS.",
+   "Se desestimaron los cuestionamientos de la defensa de Spagnuolo respecto a la pericia de audios y planteos de nulidad.",
+   "Miguel Calvete continuará procesado por administración fraudulenta, cohecho, negociaciones incompatibles y asociación ilícita."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer el criterio de la Cámara Federal de Casación Penal sobre la admisibilidad de quejas vinculadas a medidas cautelares y cuestionamientos probatorios en etapas de instrucción por corrupción.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "casacion penal",
+   "procesamiento",
+   "sobreprecios",
+   "andis",
+   "administracion fraudulenta"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala II, causa ANDIS, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T19:27:22+00:00",
+  "ingresado": "2026-12-16T21:08:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "868dae854bce",
+  "url_hash": "868dae854bce8b1f4d09021efdaedd4a12dbc3c9b646131821b09869d7b4d679",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/misiones-imputan-a-un-ciudadano-brasileno-por-el-intento-de-contrabando-de-1-200-dosis-de-un-medicamento-utilizado-para-tratar-la-diabetes-y-controlar-el-peso/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Misiones: imputan a ciudadano brasileño por contrabando de tirzepatida",
+  "titulo_original": "Misiones: imputan a un ciudadano brasileño por el intento de contrabando de un medicamento utilizado para tratar la diabetes y controlar el peso",
+  "bajada": "La fiscalía formalizó la investigación contra un ciudadano brasileño por intentar ingresar al país 1.200 dosis de tirzepatida ocultas en un vehículo.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Sede Fiscal Descentralizada Puerto Iguazú",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Ministerio Público Fiscal formalizó la investigación e imputó por tentativa de contrabando agravado a un ciudadano brasileño que intentó ingresar al país 300 cajas de tirzepatida ocultas en un doble fondo del baúl. El juez federal de garantías dispuso la libertad del imputado con reglas de conducta a cumplir en Brasil mediante cooperación internacional y fijó un plazo de instrucción de sesenta días hábiles.",
+  "puntos_clave": [
+   "Se imputó el delito de contrabando agravado en grado de tentativa por el transporte oculto de 1.200 dosis de tirzepatida.",
+   "El valor del cargamento superó los 60 millones de pesos y fue detectado por agentes de la ARCA en el paso Tancredo Neves.",
+   "El juez federal de garantías otorgó la libertad con la obligación de presentarse periódicamente en el Comando Tripartito y fijó un plazo de investigación de 60 días."
+  ],
+  "impacto_practico": "Ilustra el criterio de persecución penal en la zona de frontera para casos de contrabando de medicamentos de alto valor y las medidas de coerción con cooperación internacional aplicadas en la región.",
+  "normas_citadas": [
+   "artículos 864, 865 y 871 del Código Aduanero"
+  ],
+  "etiquetas": [
+   "contrabando",
+   "aduana",
+   "puerto iguazu",
+   "medicamentos"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Sede Fiscal Descentralizada Puerto Iguazú, imputación por contrabando de tirzepatida, 16/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T17:41:33+00:00",
+  "ingresado": "2026-12-16T21:04:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c20980b088ab",
+  "url_hash": "c20980b088ab4b61df87ee217aefd514f253e17f0fba2fc99eb4abcdf3f61bb0",
+  "fuente": "ijudicial",
+  "fuente_nombre": "iJudicial (Poder Judicial de la Ciudad)",
+  "url": "https://ijudicial.gob.ar/2026/gonzalez-sabrina-soledad-y-otros-contra-gcba-sobre-amparo-ambiental/",
+  "prioridad": 82,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Admiten amparo colectivo ambiental contra el GCBA por la Planta de Villa Soldati",
+  "titulo_original": "Gonzalez, Sabrina Soledad y otros contra GCBA sobre amparo – ambiental",
+  "bajada": "El fuero contencioso administrativo y tributario de la CABA admitió la tramitación colectiva de un amparo ambiental contra el Gobierno porteño y ordenó medidas de publicidad procesal vinculadas al funcionamiento de la Planta de Tratamiento de Residuos Áridos.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario Nº 8",
+  "caratula": "GONZALEZ, SABRINA SOLEDAD Y OTROS CONTRA GCBA SOBRE AMPARO – AMBIENTAL",
+  "identificador_legal": "Expte. N° EXP 355525/2026-0",
+  "id_legal_norm": "EXP 355525/2026",
+  "holding": "Se resolvió admitir que la acción de amparo tramite como proceso colectivo, ordenando la inscripción en el registro correspondiente y disponiendo amplias medidas de difusión y publicidad para convocar a interesados, además de requerir al GCBA la presentación de un cronograma para la tramitación de la renovación del Certificado de Aptitud Ambiental.",
+  "puntos_clave": [
+   "Se admitió formalmente la acción de amparo ambiental bajo la modalidad de proceso colectivo.",
+   "Se ordenó dar amplia difusión mediante edictos, boletín oficial y medios barriales para la integración de terceros con interés.",
+   "Se requirió al GCBA la presentación de un cronograma para la renovación del Certificado de Aptitud Ambiental de la planta cuestionada."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores de intereses colectivos conocer los recaudos formales y de publicidad exigidos para la sustanciación de amparos ambientales colectivos en el fuero CAyT de la Ciudad.",
+  "normas_citadas": [
+   "Art. 41 CN",
+   "Art. 26 CCABA",
+   "Art. 27 CCABA",
+   "Art. 30 CCABA",
+   "Ley N° 123",
+   "Ley N° 2.145"
+  ],
+  "etiquetas": [
+   "proceso colectivo",
+   "amparo ambiental",
+   "villa soldati",
+   "gcba"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario Nº 8 de CABA, \"GONZALEZ, SABRINA SOLEDAD Y OTROS CONTRA GCBA SOBRE AMPARO – AMBIENTAL\", 15/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T17:26:07+00:00",
+  "ingresado": "2026-12-16T21:06:25+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9d7adc0128d8",
+  "url_hash": "9d7adc0128d89a05368ddced6b08062e0d27ee90c02ec6d3628267a898c62859",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/criminalidad-economica/condenaron-por-lavado-de-dinero-a-un-cambista-que-operaba-en-cipolletti-sin-autorizacion-del-banco-central/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan por lavado de dinero a cambista ilegal en Cipolletti",
+  "titulo_original": "Condenaron por lavado de dinero a un cambista que operaba en Cipolletti sin autorización del Banco Central",
+  "bajada": "Un cambista que operaba sin autorización del BCRA fue condenado a tres años de prisión condicional y al pago de una multa millonaria por lavado de activos.",
+  "tipo": "Dictamen",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Garantías de General Roca",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se homologó un acuerdo pleno que condena por lavado de activos a un cambista que operaba sin habilitación del BCRA, considerando que las ganancias provenientes de la infracción al Régimen Penal Cambiario constituyen un ilícito precedente idóneo para configurar el delito de lavado.",
+  "puntos_clave": [
+   "Se homologó un acuerdo pleno entre la fiscalía y el imputado con condena condicional y decomiso.",
+   "Se estableció que la operatoria cambiaria no autorizada constituye un ilícito penal precedente apto para el lavado de activos.",
+   "Se impusieron reglas de conducta, incluyendo la prohibición de operar con divisas y la comunicación al BCRA."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales utilizar las ganancias de la infracción cambiaria como delito precedente para causas de lavado de activos bajo la modalidad de autolavado.",
+  "normas_citadas": [
+   "artículo 303 del Código Penal",
+   "Ley N°19.359",
+   "artículos 40 y 41 del Código Penal",
+   "Código Procesal Penal Federal"
+  ],
+  "etiquetas": [
+   "lavado de activos",
+   "delito precedente",
+   "régimen penal cambiario",
+   "autolavado",
+   "decomiso"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Juzgado Federal de Garantías de General Roca, 27 de noviembre de 2025",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T17:14:22+00:00",
+  "ingresado": "2026-12-16T21:02:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9451b282eec8",
+  "url_hash": "9451b282eec83b57211a9c76f0ef7e3d5ff9bc6b9d59bde900d54388a0cd846d",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/corrupcion/piden-procesar-a-exfuncionarios-y-empresarios-por-irregularidades-en-la-compra-de-vacunas-contra-el-covid-19/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Piden procesar a exfuncionarios y empresarios por irregularidades en compra de vacunas",
+  "titulo_original": "Piden procesar a exfuncionarios y empresarios por irregularidades en la compra de vacunas contra el COVID-19",
+  "bajada": "El fiscal Carlos Stornelli solicitó el procesamiento de exfuncionarios del Ministerio de Salud, empresarios y un infectólogo por presuntas maniobras para dilatar la contratación con Pfizer y beneficiar a otros laboratorios.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Fiscalía Nacional en lo Criminal y Correccional Federal N°4",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El fiscal federal requirió el procesamiento de cinco exfuncionarios, dos empresarios y un infectólogo al considerar que existieron maniobras deliberadas para demorar la contratación de vacunas con el laboratorio Pfizer y favorecer a otros oferentes vinculados a socios locales, configurando los delitos de negociaciones incompatibles con la función pública e incumplimiento de los deberes de funcionario público.",
+  "puntos_clave": [
+   "El fiscal Carlos Stornelli solicitó el procesamiento de exfuncionarios de Salud, empresarios y un infectólogo ante el Juzgado Federal N°4.",
+   "Se atribuyen los delitos de negociaciones incompatibles con la función pública e incumplimiento de deberes de funcionario público.",
+   "La acusación sostiene que se dilataron las negociaciones con Pfizer para beneficiar a laboratorios con socios locales durante la emergencia sanitaria."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los fundamentos y alcances de la requisitoria fiscal en una causa de gran repercusión institucional sobre la gestión de insumos sanitarios durante la pandemia.",
+  "normas_citadas": [
+   "artículo 265 del Código Penal de la Nación",
+   "artículo 248 del Código Penal de la Nación",
+   "Decisión Administrativa N°1721/20"
+  ],
+  "etiquetas": [
+   "negociaciones incompatibles",
+   "vacunas covid-19",
+   "ministerio de salud",
+   "procesamiento"
+  ],
+  "cita_sugerida": "Fiscalía Nacional en lo Criminal y Correccional Federal N°4, pedido de procesamiento por irregularidades en compra de vacunas contra el COVID-19, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T14:37:10+00:00",
+  "ingresado": "2026-12-16T21:03:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b96cf286fcf1",
+  "url_hash": "b96cf286fcf13d948e39316f588adf13d8e38204032330733f51b5d79b74cf51",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/por-el-abuso-sexual-de-una-de-7-anos-piden-juicio-oral-para-su-madre-y-su-concubino/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Piden juicio oral para una madre y su concubino por el abuso sexual de una niña de 7 años",
+  "titulo_original": "Por el abuso sexual de una niña de 7 años, piden juicio oral para su madre y su concubino",
+  "bajada": "La fiscalía solicitó la elevación a juicio de la pareja acusada de reiterados abusos sexuales y corrupción de menores en perjuicio de la hija de la mujer.",
+  "tipo": "Dictamen",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Fiscalía Nacional en lo Criminal y Correccional N°32",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El fiscal requirió la elevación a juicio de un hombre como autor y de la madre de la víctima como partícipe necesaria por los delitos de abuso sexual agravado con acceso carnal y corrupción de menores, destacando la posición de garante de la madre y su omisión deliberada acompañada de aportes positivos que facilitaron el accionar del agresor.",
+  "puntos_clave": [
+   "Se solicitó el juicio oral para el concubino y la madre de una niña de 7 años por abuso sexual agravado y corrupción de menores.",
+   "La fiscalía encuadró la responsabilidad de la madre bajo la figura de partícipe necesaria debido a su posición de garante y a su conducta activa para facilitar los abusos.",
+   "Se fundamentó la acusación aplicando perspectiva de género, el interés superior del niño y la Convención de Belém do Pará dada la vulnerabilidad de la víctima."
+  ],
+  "impacto_practico": "Útil para operadores judiciales en la delimitación de la autoría y la participación criminal por omisión y posición de garante en delitos contra la integridad sexual de menores.",
+  "normas_citadas": [
+   "art. 16 ley 26.458",
+   "art. 31 ley 26.458",
+   "Ley 26.485",
+   "art. 19 CDN",
+   "art. 34 CDN",
+   "Ley 27.372"
+  ],
+  "etiquetas": [
+   "abuso sexual",
+   "corrupción de menores",
+   "posición de garante",
+   "juicio oral",
+   "violencia de género"
+  ],
+  "cita_sugerida": "Fiscalía Nacional en lo Criminal y Correccional N°32, dictamen de solicitud de juicio oral, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T13:07:37+00:00",
+  "ingresado": "2026-12-16T21:05:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "31e9bf10aba6",
   "url_hash": "31e9bf10aba68a5c390933d05be8781ca5b23e00da06b1ac2b1a3d507c34ab6b",
   "fuente": "aldia",
@@ -335,6 +714,13 @@
     "url": "https://aldiaargentina.microjuris.com/2026/12/16/legislacion-publican-la-ley-27-829-que-fortalece-de-forma-permanente-las-prestaciones-por-discapacidad-y-modifica-el-regimen-de-pensiones-no-contributivas/",
     "titulo": "Publican la ley 27.829 que fortalece de forma permanente las prestaciones por discapacidad y modifica el régimen de pensiones no contributivas",
     "fecha": "2026-12-16T08:00:18+00:00"
+   },
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38065",
+    "titulo": "Discapacidad: se promulgó de hecho la ley 27.829 que establece un régimen permanente de financiamiento y protección de las prestaciones y modifica el régimen de pensiones no contributivas.",
+    "fecha": "2026-12-16T20:58:58+00:00"
    }
   ],
   "verificacion": {
@@ -344,7 +730,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-16T12:20:31+00:00"
+  "actualizado": "2026-12-16T21:07:49+00:00"
  },
  {
   "id": "7cb9d53ca1d9",
@@ -401,6 +787,13 @@
     "url": "https://aldiaargentina.microjuris.com/2026/12/16/legislacion-ley-joaquin-es-obligatorio-asegurar-arcos-aros-y-postes-deportivos-para-prevenir-accidentes/",
     "titulo": "‘Ley Joaquín’: es obligatorio asegurar arcos, aros y postes deportivos para prevenir accidentes",
     "fecha": "2026-12-16T08:00:23+00:00"
+   },
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38066",
+    "titulo": "Ley joaquín (27.832): establecen la obligatoriedad de anclajes y medidas de seguridad en arcos, aros y demás equipamientos deportivos y recreativos en espacios públicos y privados.",
+    "fecha": "2026-12-16T20:58:58+00:00"
    }
   ],
   "verificacion": {
@@ -410,7 +803,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-16T12:20:11+00:00"
+  "actualizado": "2026-12-16T21:07:40+00:00"
  },
  {
   "id": "d18373e549b8",
@@ -785,6 +1178,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/15/que-buscara-la-justicia-en-otra-casa-vinculada-a-presuntos-testaferros-de-dirigentes-de-la-afa/",
     "titulo": "Qué buscará la Justicia en otra casa de Luciano Pantano, supuesto testaferro de dirigentes de la AFA citado a indagatoria",
     "fecha": "2026-12-15T18:05:19+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/16/quien-es-dario-toviggino-el-hermano-del-tesorero-de-la-afa-acusado-de-lavado-de-activos-con-sociedades-y-bienes-de-lujo/",
+    "titulo": "Quién es Darío Toviggino, el hermano del tesorero de la AFA acusado de lavado de activos con sociedades y bienes de lujo",
+    "fecha": "2026-12-16T15:41:41+00:00"
    }
   ],
   "verificacion": {
@@ -794,7 +1194,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-15T20:35:36+00:00"
+  "actualizado": "2026-12-16T21:09:10+00:00"
  },
  {
   "id": "cb3ec60afe90",
@@ -5246,6 +5646,58 @@
    "avisos": [
     "identificador_legal descartado: no figura en la fuente"
    ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e9543f30b00b",
+  "url_hash": "e9543f30b00bae80a86a59db185931e616e99b95969a3b3238740910313dfb1f",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/doctrina/92240-beneficios-indebidos-y-crimenes-lesa-humanidad-caso-caballero",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Beneficios indebidos y crímenes de lesa humanidad: el caso Caballero",
+  "titulo_original": "Beneficios indebidos y crímenes de lesa humanidad: el caso «Caballero»",
+  "bajada": "Análisis doctrinal sobre la inaplicabilidad del protocolo médico de la CSJN y las morigeraciones al encierro en causas de lesa humanidad.",
+  "tipo": "Doctrina",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Caballero",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El artículo analiza críticamente el otorgamiento de beneficios procesales y penitenciarios en causas por crímenes de lesa humanidad, enfocándose en la inaplicabilidad del protocolo médico de la CSJN y los límites de su potestad reglamentaria a partir del caso Caballero.",
+  "puntos_clave": [
+   "Examen crítico de las morigeraciones al encierro en crímenes de lesa humanidad.",
+   "Análisis de la inaplicabilidad del protocolo médico aprobado por la CSJN.",
+   "Evaluación de los estándares internacionales y la proporcionalidad de las medidas."
+  ],
+  "impacto_practico": "Ofrece herramientas dogmáticas y argumentativas para cuestionar beneficios penitenciarios indebidos en procesos por delitos de lesa humanidad.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lesa humanidad",
+   "morigeración de prisión",
+   "derechos de las víctimas",
+   "doctrina penal"
+  ],
+  "cita_sugerida": "Paulo Pereyra, Beneficios indebidos y crímenes de lesa humanidad: el caso Caballero, Pensamiento Penal, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/2019/07/doctrina47854.pdf"
+  },
+  "fecha": "2026-12-11T20:16:30+00:00",
+  "ingresado": "2026-12-16T21:06:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -18372,6 +18824,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/14/juicio-hotesur-los-sauces-en-vivo-se-conoce-la-ultima-parte-de-la-acusacion-de-la-fiscalia/",
     "titulo": "Juicio Hotesur - Los Sauces, en vivo: cómo habría funcionado el lavado en los hoteles Las Dunas y La Aldea del Chaltén",
     "fecha": "2026-12-14T14:50:06+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/16/juicio-hotesur-los-sauces-en-vivo-continua-la-lectura-de-la-acusacion-contra-cristina-y-maximo-kirchner/",
+    "titulo": "Juicio Hotesur-Los Sauces: la UIF describió la ruta del dinero de la obra pública hacia la familia Kirchner",
+    "fecha": "2026-12-16T16:57:24+00:00"
    }
   ],
   "verificacion": {
@@ -18381,7 +18840,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-14T15:43:04+00:00"
+  "actualizado": "2026-12-16T21:08:55+00:00"
  },
  {
   "id": "ffe67eb14b39",
