@@ -1,5 +1,278 @@
 [
  {
+  "id": "491cec5b782b",
+  "url_hash": "491cec5b782bef4500c5632dfb16a6b7bbcba0212df95fd445efd1576f20ab5e",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/16/llevaron-su-chihuahua-para-que-lo-castren-y-se-lo-entregaron-muerto-la-veterinaria-acordo-un-pago-para-cerrar-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Homologan acuerdo por $7 millones tras la muerte de un perro en cirugía veterinaria",
+  "titulo_original": "Llevaron su chihuahua para que lo castren y se lo entregaron muerto: la veterinaria acordó un pago para cerrar la demanda",
+  "bajada": "La Justicia de La Plata avaló un convenio indemnizatorio por daños y perjuicios derivado del fallecimiento de un chihuahua durante una castración en 2023.",
+  "tipo": "Noticia",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 14 de La Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Juzgado en lo Civil y Comercial n.° 14 homologó un acuerdo transaccional por $7 millones para concluir una demanda por daños y perjuicios iniciada tras la muerte de un perro durante una intervención quirúrgica, sin que los demandados reconocieran responsabilidad y bajo la condición de eliminar publicaciones digitales sobre el caso.",
+  "puntos_clave": [
+   "Se homologó un acuerdo transaccional por $7 millones en concepto de indemnización total y definitiva.",
+   "El convenio incluyó cláusulas de confidencialidad y retiro de publicaciones digitales bajo apercibimiento de multa diaria.",
+   "La resolución aplicó el artículo 308 del Código Procesal Civil y Comercial bonaerense para concluir el litigio."
+  ],
+  "impacto_practico": "Muestra los parámetros de resolución transaccional en litigios por mala praxis veterinaria y la inclusión habitual de obligaciones de receso digital y astreintes.",
+  "normas_citadas": [
+   "artículo 308 del Código Procesal Civil y Comercial bonaerense"
+  ],
+  "etiquetas": [
+   "mala praxis veterinaria",
+   "acuerdo homologado",
+   "daños y perjuicios",
+   "derecho del consumidor"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 14 de La Plata, homologación de acuerdo por daños y perjuicios, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T05:40:50+00:00",
+  "ingresado": "2026-12-16T05:46:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "00b706c79886",
+  "url_hash": "00b706c79886ddaa06443d06133763cf7627cc40e218baa223c1bcc967a36114",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/16/una-obra-social-debera-indemnizar-a-un-afiliado-que-tuvo-que-recurrir-a-la-justicia-para-que-le-cubra-un-bypass-gastrico/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Obra social condenada a indemnizar por demorar cobertura de bypass gástrico",
+  "titulo_original": "Una obra social deberá indemnizar a un afiliado que tuvo que recurrir a la Justicia para que le cubra un bypass gástrico",
+  "bajada": "La Justicia civil de Mar del Plata condenó a una obra social a pagar una indemnización y una multa civil por demorar injustificadamente la cobertura de una cirugía bariátrica.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 10 de Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Justicia determinó que las obras sociales son proveedoras de servicios de salud alcanzadas por la Ley de Defensa del Consumidor, aun sin fines de lucro, y deben responder por los daños morales y las demoras injustificadas en cumplir prestaciones médicas urgentes ordenadas judicialmente.",
+  "puntos_clave": [
+   "Se aplicó la Ley de Defensa del Consumidor a una obra social sin fines de lucro.",
+   "Se reconoció una indemnización por daño moral derivada de las demoras y angustias generadas al afiliado.",
+   "Se fijó una multa civil equivalente a cinco canastas básicas con fin preventivo y sancionatorio."
+  ],
+  "impacto_practico": "Permite a los litigantes fundar reclamos por daños y perjuicios contra obras social bajo la Ley de Defensa del Consumidor ante incumplimientos o demoras injustificadas en tratamientos médicos.",
+  "normas_citadas": [
+   "Ley de Defensa del Consumidor"
+  ],
+  "etiquetas": [
+   "obra social",
+   "bypass gástrico",
+   "daño moral",
+   "ley de defensa del consumidor"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 10 de Mar del Plata, 16/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T05:40:27+00:00",
+  "ingresado": "2026-12-16T05:47:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "db73db08d643",
+  "url_hash": "db73db08d643a2559a85c6ee5c10a14d17537b36bbb4e6240a89e192b6a80c62",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/16/tropezo-con-un-pallet-de-botellas-de-agua-en-un-supermercado-la-indemnizaran-con-147-millones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad de supermercado por caída de clienta: indemnización de 14,7 millones",
+  "titulo_original": "Tropezó con un pallet de botellas de agua en un supermercado: la indemnizarán con $14,7 millones",
+  "bajada": "La Justicia Civil condenó a un supermercado y a su aseguradora a indemnizar a una clienta que sufrió una incapacidad tras tropezar con un pallet sin señalización en una sucursal.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil n.° 51",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó que el supermercado es responsable civilmente por el incumplimiento del deber de seguridad en el marco de una relación de consumo, al no haber acreditado una causa ajena que interrumpiera el nexo causal, y ordenó indemnizar los daños materiales y morales derivados de la incapacidad parcial y permanente de la víctima.",
+  "puntos_clave": [
+   "Se configuró la responsabilidad objetiva del proveedor por violación al deber de seguridad en una relación de consumo.",
+   "La incapacidad parcial y permanente se acreditó mediante pericia médica, fijando rubros por incapacidad sobreviniente y daño moral.",
+   "Se declaró inconstitucional el límite nominal de la póliza de seguros, ordenando su actualización por el Índice de Precios al Consumidor."
+  ],
+  "impacto_practico": "El fallo resulta de utilidad para litigantes en materia de daños y defensas del consumidor, al precisar los criterios de prueba sobre la mecánica del accidente, la tasación de la incapacidad y la inaplicabilidad de topes nominales de cobertura asegurativa frente a procesos inflacionarios.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "relación de consumo",
+   "deber de seguridad",
+   "daños y perjuicios",
+   "responsabilidad civil",
+   "seguro"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil n.° 51, sentencia sobre daños en relación de consumo, Banfield, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T05:40:02+00:00",
+  "ingresado": "2026-12-16T05:47:45+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c7900c4a3159",
+  "url_hash": "c7900c4a3159543d754ba0dc82719c1ec20b311d72af60aebdc5a95ad9327b16",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351883/20261216",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27829: Sistema de Discapacidad, Prestaciones y Pensiones",
+  "titulo_original": "Ley 27829 — Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad: Disposiciones.",
+  "bajada": "Se sancionó la Ley 27.829 que establece disposiciones para el fortalecimiento, sostenibilidad y eficiencia del sistema de discapacidad y sus pensiones.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Honorable Congreso de la Nación Argentina",
+  "caratula": "",
+  "identificador_legal": "Ley 27829",
+  "id_legal_norm": "LEY 27829",
+  "holding": "Se aprueba la normativa que regula las pensiones no contributivas por invalidez laboral y discapacidad, fijando sus requisitos, compatibilidad laboral limitada al equivalente a dos salarios mínimos, auditorías periódicas y financiamiento específico.",
+  "puntos_clave": [
+   "Se fijan los requisitos detallados para acceder a la pensión no contributiva por discapacidad, incluyendo el CUD e ingresos menores a dos SMVM.",
+   "Se establece la compatibilidad de la pensión con el trabajo formal siempre que los ingresos no superen dos salarios mínimos.",
+   "Se implementa un sistema de auditorías periódicas a cargo de la Secretaría Nacional de Discapacidad con cruce de bases de datos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y litigantes conocer el marco legal actualizado sobre pensiones por discapacidad, incompatibilidades por ingresos laborales y mecanismos de auditoría.",
+  "normas_citadas": [
+   "Ley 24.901",
+   "Ley 26.816",
+   "Ley 13.478",
+   "Ley 24.241",
+   "Ley 24.013",
+   "Ley 11.683"
+  ],
+  "etiquetas": [
+   "discapacidad",
+   "pensiones no contributivas",
+   "seguridad social",
+   "empleo protegido"
+  ],
+  "cita_sugerida": "Ley 27.829, B.O. 16/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "La presente ley tiene por objeto superar la situación de emergencia y fortalecer de forma permanente la previsibilidad",
+   "El beneficio de la pensión prevista en el artículo 9º de la ley 13.478, para las personas con discapacidad",
+   "La Secretaría Nacional de Discapacidad del Ministerio de Salud adoptará un sistema de auditorías periódicas"
+  ],
+  "extracto_oficial": "Disposiciones.",
+  "oficial": {},
+  "fecha": "2026-12-16T03:00:00+00:00",
+  "ingresado": "2026-12-16T05:44:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7cb9d53ca1d9",
+  "url_hash": "7cb9d53ca1d93b38adc931698928e002bf2848e5276e0dbce2b551e1db556604",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351884/20261216",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27.832: Obligatoriedad de medidas de seguridad en instalaciones deportivas",
+  "titulo_original": "Ley 27832 — Obligatoriedad de Medidas de Seguridad en Deporte y Actividades Recreativas “ley Joaquín”: Disposiciones.",
+  "bajada": "Se sancionó y promulgó la Ley Joaquín, que establece la obligatoriedad de medidas de seguridad en arcos, aros, postes y juegos recreativos en espacios públicos y privados.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Honorable Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27832",
+  "id_legal_norm": "LEY 27832",
+  "holding": "La norma establece la obligatoriedad de cumplir con condiciones óptimas de estabilidad, sujeción y amortiguación en equipamiento deportivo y recreativo para prevenir accidentes y proteger la integridad física, imponiendo responsabilidades a las instituciones y exigencias a las compañías de seguros.",
+  "puntos_clave": [
+   "Se impone la obligación a instituciones públicas y privadas de asegurar la estabilidad y sujeción de arcos, aros, postes y juegos de plaza.",
+   "Las compañías de seguros deben requerir la acreditación del cumplimiento de las medidas de seguridad al otorgar cobertura.",
+   "La Subsecretaría de Deportes de la Nación actuará como órgano de coordinación y asistencia técnica."
+  ],
+  "impacto_practico": "Obliga a clubes, instituciones educativas, municipios y entidades deportivas a adecuar su infraestructura recreativa y deportiva para evitar responsabilidad civil y penal derivada de accidentes.",
+  "normas_citadas": [
+   "artículo 80 de la Constitución Nacional",
+   "Ley 27.832"
+  ],
+  "etiquetas": [
+   "ley joaquín",
+   "medidas de seguridad",
+   "infraestructura deportiva",
+   "responsabilidad civil",
+   "prevención de accidentes"
+  ],
+  "cita_sugerida": "Ley 27.832, Boletín Oficial del 16 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "establecer la obligatoriedad de medidas de seguridad relativas a la instalación",
+   "responsabilidad del cumplimiento de las medidas de seguridad establecidas en la presente ley"
+  ],
+  "extracto_oficial": "Disposiciones.",
+  "oficial": {},
+  "fecha": "2026-12-16T03:00:00+00:00",
+  "ingresado": "2026-12-16T05:45:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "d18373e549b8",
   "url_hash": "d18373e549b8a40ef37d8bc662bc27bc721f959c988f813b127095746ec32e88",
   "fuente": "eldial",

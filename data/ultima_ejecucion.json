@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-15T20:15:00+00:00",
- "fin": "2026-12-15T20:36:58+00:00",
- "duracion_s": 1318.6,
+ "inicio": "2026-12-16T05:44:10+00:00",
+ "fin": "2026-12-16T05:48:21+00:00",
+ "duracion_s": 250.9,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 257,
- "ya_vistos": 212,
- "prefiltrados": 1,
+ "candidatos": 223,
+ "ya_vistos": 171,
+ "prefiltrados": 45,
  "antiguos": 0,
- "descartados_triage": 15,
- "curados": 29,
+ "descartados_triage": 2,
+ "curados": 5,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 23,
- "fusionados": 6,
+ "publicados": 5,
+ "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -27,8 +27,8 @@
    "ok": true
   },
   "bora": {
-   "candidatos": 81,
-   "nuevos": 0,
+   "candidatos": 47,
+   "nuevos": 2,
    "ok": true
   },
   "saij": {
@@ -51,22 +51,22 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 6,
+   "nuevos": 0,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 8,
+   "nuevos": 0,
    "ok": true
   },
   "ijudicial": {
    "candidatos": 10,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "palabras_derecho": {
    "candidatos": 18,
-   "nuevos": 3,
+   "nuevos": 0,
    "ok": true
   },
   "pensamiento_penal": {
@@ -76,22 +76,22 @@
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 12,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
    "candidatos": 10,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 8,
+   "nuevos": 5,
    "ok": true
   }
  },
@@ -101,28 +101,10 @@
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
  ],
  "nuevas": [
-  "fbb51ca4b80b",
-  "79fe99d49306",
-  "d9aa83d68210",
-  "47d27cff1b29",
-  "065159fb6542",
-  "7c7456f385e1",
-  "75b235ceda77",
-  "ae76fcce831b",
-  "93300171efa5",
-  "7ca8ab86fe3f",
-  "b84f29b2edba",
-  "e189b1a7c39b",
-  "0d963b7d61f9",
-  "96856b67a96f",
-  "59d950b7ed94",
-  "464e7997eab3",
-  "1a59e6e8ea7d",
-  "d18373e549b8",
-  "2eafe3f312ba",
-  "1f55c0cb7e31",
-  "28020915d0bc",
-  "cb3ec60afe90",
-  "63d51aa68797"
+  "c7900c4a3159",
+  "7cb9d53ca1d9",
+  "491cec5b782b",
+  "00b706c79886",
+  "db73db08d643"
  ]
 }
