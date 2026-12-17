@@ -1,5 +1,818 @@
 [
  {
+  "id": "f3265d074d4d",
+  "url_hash": "f3265d074d4d2820675a636d5d0ab5d4ff9e9db401eb4b9a78948aa0e10d7c83",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/una-camara-federal-demora-la-jura-de-dos-nuevos-integrantes-para-una-sala-que-esta-vacante/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Demora en la jura de jueces para la Sala III del fuero Civil y Comercial Federal",
+  "titulo_original": "Una cámara federal demora la jura de dos nuevos integrantes para una sala que está vacante",
+  "bajada": "Dos jueces designados por el Poder Ejecutivo no pudieron asumir en la Sala III de la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal ante la falta de toma de juramento por parte del tribunal.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La falta de toma de juramento a los magistrados designados por decreto publicado el 10 de diciembre mantiene vacante la Sala III de la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, afectando la tramitación de amparos de salud.",
+  "puntos_clave": [
+   "Los nombramientos de los jueces Camilo Almeida Pons y Sofía Inés Hernández Saint Jean fueron publicados en el Boletín Oficial el 10 de diciembre.",
+   "El presidente de la Cámara no ha dado respuesta a los pedidos formales de jura presentados por una de las juezas designadas y por otro magistrado del fuero.",
+   "La demora impacta directamente en la resolución de amparos de salud, los cuales representan el 66% de las causas del fuero."
+  ],
+  "impacto_practico": "Advierte sobre las demoras administrativas y jurisdiccionales en la puesta en marcha de vocalías vacantes en fueros sensibles a la tutela urgente de la salud.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "camara civil y comercial federal",
+   "amparos de salud",
+   "jura",
+   "vacantes judiciales"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, demora en jura de magistrados, 17 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T16:50:21+00:00",
+  "ingresado": "2026-12-17T17:58:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6ab77573776c",
+  "url_hash": "6ab77573776c1aa1bb1c8f099f3ca0fcc877c7d974a51f5c2b938cebe9f3b92f",
+  "fuente": "ijudicial",
+  "fuente_nombre": "iJudicial (Poder Judicial de la Ciudad)",
+  "url": "https://ijudicial.gob.ar/2026/defensoria-del-pueblo-caba-contra-gcba-sobre-amparo-transporte-movilidad/",
+  "prioridad": 82,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Amparo por boleto estudiantil: ordenan dar publicidad a la demanda",
+  "titulo_original": "Defensoría del Pueblo CABA contra GCBA sobre Amparo – Transporte – Movilidad",
+  "bajada": "El fuero Contencioso Administrativo y Tributario de la CABA ordenó la publicación de una acción de amparo colectiva interpuesta por la Defensoría del Pueblo contra el GCBA sobre el alcance del boleto estudiantil.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "CABA",
+  "tribunal": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario N° 23 de la Ciudad Autónoma de Buenos Aires",
+  "caratula": "Defensoría del Pueblo CABA c/ GCBA s/ Amparo – Transporte – Movilidad",
+  "identificador_legal": "Expte. N° 399465/2026-0",
+  "id_legal_norm": "EXPTE. 399465/2026-0",
+  "holding": "Se dispuso la publicación del objeto y estado procesal de la acción de amparo iniciada por la Defensoría del Pueblo de la CABA contra el GCBA, para convocar a terceros interesados, en el marco de un proceso donde se cuestiona la validez de normas relativas al sistema de validación y cobertura del boleto estudiantil.",
+  "puntos_clave": [
+   "Se ordenó publicar el inicio de la acción de amparo y su estado procesal por diez días.",
+   "La demanda cuestiona la constitucionalidad de disposiciones de la Res. 1052/MEDGC/2025 sobre el sistema de validación del boleto estudiantil.",
+   "Se otorgó un plazo de diez días para la presentación de terceros con interés en el litigio."
+  ],
+  "impacto_practico": "Permite a los interesados con interés legítimo tomar conocimiento del proceso colectivo y presentarse en los autos caratulados para intervenir conforme corresponda.",
+  "normas_citadas": [
+   "Res. 1052/MEDGC/2025"
+  ],
+  "etiquetas": [
+   "amparo",
+   "transporte",
+   "boleto estudiantil",
+   "proceso colectivo",
+   "caba"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Contencioso Administrativo y Tributario N° 23 de CABA, \"Defensoría del Pueblo CABA c/ GCBA s/ Amparo – Transporte – Movilidad\", 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T16:27:13+00:00",
+  "ingresado": "2026-12-17T17:50:19+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c1edba3432c9",
+  "url_hash": "c1edba3432c91fc96a753bc0735a1e6d557a7298f7fd0780eaf1c7d45086ec51",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/juicio-de-los-cuadernos-se-reanudo-el-debate-con-nuevas-declaraciones-de-los-testigos-propuestos-por-las-defensas/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio de los Cuadernos: avanzan las declaraciones testimoniales propuestas por las defensas",
+  "titulo_original": "Juicio de los Cuadernos: declaró un empresario que le vendió su empresa a los Báez",
+  "bajada": "El Tribunal Oral Federal 7 reanudó el debate con la declaración de testigos propuestos por las partes, entre ellos un directivo de Electroingeniería y un empresario santacruceño.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 7",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal 7 continúa el debate oral en la causa por presunta asociación ilícita y sobornos mediante la producción de prueba testimonial ofrecida por las defensas, centrándose en la declaración de testigos sobre licitaciones de obra pública y operaciones comerciales en la provincia de Santa Cruz.",
+  "puntos_clave": [
+   "Se reanudó el juicio oral ante el Tribunal Oral Federal 7 con declaraciones testimoniales propuestas por las defensas.",
+   "Declaró Andrés Blanco, ingeniero de Electroingeniería, sobre licitaciones de represas y obras hidroeléctricas.",
+   "Declaró el agrimensor José Luis Del Curto respecto a la venta de su constructora al grupo Báez y antecedentes de funcionarios provinciales."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores jurídicos seguir el desarrollo y la producción probatoria en la etapa de debate oral de la causa conocida como 'Cuadernos'.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "juicio oral",
+   "obra pública",
+   "asociación ilícita",
+   "tribunal oral federal"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 7, Causa Cuadernos de la corrupción",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T15:07:40+00:00",
+  "ingresado": "2026-12-17T17:59:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ba4f5dab8c7f",
+  "url_hash": "ba4f5dab8c7f321a5c56b1cebdd4f8045a692bca96388a98b83fcda82cf0da86",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7169/Regalias-de-Los-Nihuiles-la-Justicia-federal-suspendio-cautelarmente-el-decreto-que-asignaba-el-100%-a-Mendoza-y-excluia-a-La-Pampa",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Regalías de Los Nihuiles: suspendieron el decreto que excluía a La Pampa",
+  "titulo_original": "Regalías de Los Nihuiles: la Justicia federal suspendió cautelarmente el decreto que asignaba el 100% a Mendoza y excluía a La Pampa",
+  "bajada": "La Justicia federal hizo lugar a una medida cautelar autónoma de La Pampa y suspendió los artículos de un decreto nacional que asignaban el 100% de las regalías a Mendoza.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Santa Rosa",
+  "caratula": "Provincia de La Pampa c/ Estado Nacional s/ Medida Cautelar Autónoma",
+  "identificador_legal": "Expte. N° FBB 11436/2026",
+  "id_legal_norm": "FBB 11436/2026",
+  "holding": "El juez federal resolvió suspender cautelarmente por 90 días los artículos 3° y 4° del Decreto N° 982/2026, por considerar verosímil la ilegitimidad de una modificación unilateral de un régimen de regalías hidroeléctricas estructurado sobre un convenio tripartito homologado por la Corte Suprema, destacando que el peligro en la demora se configura ante la inminente adjudicación de nuevas concesiones.",
+  "puntos_clave": [
+   "Se suspendieron cautelarmente por 90 días los artículos 3° y 4° del Decreto 982/2026.",
+   "El tribunal ponderó que el reparto del 50% integra un convenio tripartito con jerarquía singular que no puede alterarse unilateralmente.",
+   "Se acreditó el peligro en la demora ante la nueva licitación y el riesgo de consolidar un régimen que prive a La Pampa de sus ingresos."
+  ],
+  "impacto_practico": "Permite a los litigantes y asesores provinciales contar con un precedente sobre la intangibilidad de los convenios federales de concertación frente a decisiones unilaterales del Poder Ejecutivo Nacional en materia de recursos hidroeléctricos.",
+  "normas_citadas": [
+   "art. 43 de la Ley N° 15.336",
+   "art. 4° de la Ley 26.854",
+   "art. 13, inciso 1°, de la Ley 26.854",
+   "Decreto N° 982/2026",
+   "Decreto N° 667/2026",
+   "art. 94 CPCCN"
+  ],
+  "etiquetas": [
+   "regalías",
+   "medida cautelar",
+   "río atuel",
+   "derecho administrativo"
+  ],
+  "cita_sugerida": "Juzgado Federal de Santa Rosa, \"Provincia de La Pampa c/ Estado Nacional s/ Medida Cautelar Autónoma\", 17/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-17T17:51:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b2b6918695b6",
+  "url_hash": "b2b6918695b68655c7dec4cec091a9b31d9d70428834b20602becf726b0f43f7",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7170/El-Senado-aprobo-jueces-electorales-para-Corrientes-y-San-Juan",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El Senado aprobó cuatro nuevos pliegos judiciales, incluidos jueces electorales",
+  "titulo_original": "El Senado aprobó jueces electorales para Corrientes y San Juan",
+  "bajada": "La Cámara de Senadores aprobó la designación de nuevos magistrados para las jurisdicciones de Corrientes y San Juan, además de coberturas en la Capital Federal.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Senadores de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Senado de la Nación aprobó por amplia mayoría cuatro pliegos judiciales, destacándose la cobertura de cargos con competencia electoral en Corrientes y San Juan, junto con nombramientos para el fuero penal y la defensa pública en la Capital Federal.",
+  "puntos_clave": [
+   "Aprobación de pliegos judiciales para juzgados con competencia electoral en Corrientes y San Juan.",
+   "Designación de magistrados para el Tribunal Oral en lo Criminal y Correccional y la Defensoría en la Capital Federal.",
+   "Votación afirmativa con una mayoría de 66 votos sobre 67 presentes en la Cámara de Senadores."
+  ],
+  "impacto_practico": "Permite la cobertura de vacantes judiciales clave en materia electoral y penal, normalizando la integración de tribunales federales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "poder legislativo",
+   "senado",
+   "jueces electorales",
+   "designaciones"
+  ],
+  "cita_sugerida": "Cámara de Senadores de la Nación, aprobación de pliegos judiciales, 17-12-2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-17T17:52:46+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "493637f12781",
+  "url_hash": "493637f127819b51c6310104cd22f24653388eaa29875ae042c599d99ea407e6",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7171/Condenaron-a-un-colegio-por-no-garantizar-un-entorno-seguro-frente-a-situaciones-reiteradas-de-hostigamiento-escolar",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Colegio condenado por no garantizar entorno seguro ante hostigamiento escolar",
+  "titulo_original": "Condenaron a un colegio por no garantizar un entorno seguro frente a situaciones reiteradas de hostigamiento escolar",
+  "bajada": "La Justicia hizo lugar parcialmente a un amparo y ordenó a un establecimiento educativo implementar medidas permanentes de supervisión y prevención frente a reiterados casos de bullying.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado Civil y Comercial N.º 12 de Lomas de Zamora",
+  "caratula": "G, F B c/ Colegio Esteban Echeverría (DIPREGEP N.º 5600) y otro/a s/ Acción de Amparo",
+  "identificador_legal": "Expte. N.º 94.312",
+  "id_legal_norm": "EXPTE. o 94312",
+  "holding": "El tribunal determinó que los establecimientos educativos poseen una obligación agravada de cuidado y vigilancia activa frente a menores, la cual no se satisface con respuestas aisladas sino mediante dispositivos sistemáticos de supervisión, intervención del equipo de orientación y comunicación fluida con las familias ante situaciones acreditadas de hostigamiento.",
+  "puntos_clave": [
+   "Procedencia de la acción de amparo para tutelar el derecho a la educación integral y bienestar psicoemocional.",
+   "Incumplimiento de la obligación de seguridad y vigilancia activa por parte del establecimiento privado.",
+   "Exclusión de responsabilidad indemnizatoria u omisiva respecto de la Dirección General de Cultura y Educación al haberse constatado su intervención fiscalizadora."
+  ],
+  "impacto_practico": "Brusta a los operadores jurídicos un precedente sobre la procedencia del amparo ante casos graves de hostigamiento escolar y detalla el alcance de la obligación de seguridad de los colegios privados según el art. 1767 del CCCN.",
+  "normas_citadas": [
+   "art. 1767 del Código Civil y Comercial de la Nación",
+   "Convención sobre los Derechos del Niño",
+   "Ley 26.892",
+   "Decreto 2299/11"
+  ],
+  "etiquetas": [
+   "hostigamiento escolar",
+   "bullying",
+   "deber de cuidado",
+   "amparo",
+   "establecimiento educativo"
+  ],
+  "cita_sugerida": "Juzgado Civil y Comercial N.º 12 de Lomas de Zamora, \"G, F B c/ Colegio Esteban Echeverría s/ Acción de Amparo\", Expte. N.º 94.312, 17/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-17T17:52:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2cf1b41185bf",
+  "url_hash": "2cf1b41185bf1d04e823795a04dee80fb56d1a7de4fcc8a8b27cc9d5171a4b75",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7167/Es-ley-la-reforma-electoral-que-suspende-las-PASO-para-2027-e-incorpora-Ficha-Limpia",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aprobación de la reforma electoral que suspende las PASO para 2027 e incorpora Ficha Limpia",
+  "titulo_original": "Es ley la reforma electoral que suspende las PASO para 2027 e incorpora Ficha Limpia",
+  "bajada": "La Cámara de Diputados aprobó la reforma electoral impulsada por el Poder Ejecutivo que suspende las PASO para 2027 e incorpora la inhabilitación por ficha limpia.",
+  "tipo": "Noticia",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Diputados de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27.783",
+  "id_legal_norm": "LEY 27783",
+  "holding": "El Congreso de la Nación sancionó la reforma electoral que suspende las elecciones primarias (PASO) exclusivamente para el proceso de 2027 e introduce la inhabilitación para candidatos con condenas confirmadas en segunda instancia (ficha limpia), además de modificar la Boleta Única de Papel y el financiamiento de campañas.",
+  "puntos_clave": [
+   "Se suspenden las PASO únicamente para los comicios nacionales del año 2027.",
+   "Se incorpora la inhabilitación por ficha limpia para personas con condena penal confirmada en segunda instancia.",
+   "Se introducen modificaciones en la Boleta Única de Papel, el financiamiento político y los debates presidenciales."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y partidos políticos conocer el nuevo marco legal que regirá las candidaturas y el proceso electoral de 2027, incluyendo las restricciones de ficha limpia.",
+  "normas_citadas": [
+   "Ley 27.783",
+   "Ley 27.337"
+  ],
+  "etiquetas": [
+   "reforma electoral",
+   "paso",
+   "ficha limpia",
+   "boleta única de papel"
+  ],
+  "cita_sugerida": "Cámara de Diputados de la Nación, Reforma electoral, ley sancionada el 17-12-2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-17T17:50:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "833d623caba4",
+  "url_hash": "833d623caba4719149e0b808e23f61d2e1354da439637c5eed7267128cbc3823",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/vialidad-el-tribunal-que-condeno-a-cfk-mantuvo-la-prision-domiciliaria-y-descarto-intimarla-por-las-marchas-de-apoyo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Vialidad: TOF 2 mantuvo prisión domiciliaria de CFK y rechazó intimación por marchas",
+  "titulo_original": "Vialidad: el Tribunal que condenó a CFK mantuvo la prisión domiciliaria y descartó intimarla por las marchas de apoyo",
+  "bajada": "El Tribunal Oral Federal 2 ratificó la prisión domiciliaria de la expresidenta tras constatar el cumplimiento de las condiciones y descartó responsabilizarla por las manifestaciones de terceros en la vía pública.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 2",
+  "caratula": "",
+  "identificador_legal": "Vialidad",
+  "id_legal_norm": null,
+  "holding": "El tribunal de ejecución resolvió mantener la modalidad de prisión domiciliaria al comprobar, mediante informes de organismos de control y visitas sorpresa, que la condenada cumplió con las pautas de permanencia y las reglas de conducta fijadas, desestimando la pretensión fiscal de intimar a la imputada por las movilizaciones de apoyo realizadas en las inmediaciones de su domicilio por terceras personas ajenas a su control directo.",
+  "puntos_clave": [
+   "Se mantuvo la prisión domiciliaria y el monitoreo electrónico tras evaluar informes trimestrales positivos de los organismos de control.",
+   "El juez descartó la intimación solicitada por la fiscalía respecto a las manifestaciones de terceros frente al domicilio.",
+   "Se constató el cumplimiento de las restricciones de salida, limitadas exclusivamente a autorizaciones médicas debidamente registradas."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer los estándares de control judicial sobre el cumplimiento de la prisión domiciliaria y la delimitación de responsabilidades respecto a la actividad de terceros en la vía pública.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "vialidad",
+   "ejecución de la pena",
+   "monitoreo electrónico"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 2, causa Vialidad, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T14:23:08+00:00",
+  "ingresado": "2026-12-17T18:00:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5b4768dc5dbc",
+  "url_hash": "5b4768dc5dbca8e0b193bddc5d1a1c3dbe9525f96ec6a91bb3064271c28458fb",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/piden-bloquear-la-descarga-de-un-videojuego-que-emularia-el-ataque-terrorista-de-hamas-del-7-de-octubre-e-investigar-a-sus-creadores/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Piden bloquear un videojuego sobre el ataque de Hamas e investigar a sus creadores",
+  "titulo_original": "Piden bloquear la descarga de un videojuego que emularía el ataque terrorista de Hamas del 7 de octubre e investigar a sus creadores",
+  "bajada": "El fiscal Carlos Stornelli requirió una medida cautelar para impedir la descarga en el país de un videojuego que emularía el ataque de Hamas y solicitó investigar penalmente a sus responsables.",
+  "tipo": "Dictamen",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Fiscalía Nacional en lo Criminal y Correccional Federal N°4",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Ministerio Público Fiscal solicitó la prohibición y bloqueo de la descarga en territorio nacional de un videojuego por considerar que contiene material antisemita, incita a la violencia colectiva y podría constituir un medio de captación para la radicalización terrorista, encuadrando la conducta en la Ley antidiscriminación y en figuras del Código Penal.",
+  "puntos_clave": [
+   "El fiscal federal Carlos Stornelli requirió una medida cautelar para bloquear la difusión y descarga del videojuego 'Fursan al-Aqsa'.",
+   "Se imputa preliminarmente la posible infracción al artículo 3° de la Ley 23.592 y a los artículos 212 y 213 del Código Penal.",
+   "Se advierte sobre el riesgo de que el videojuego funcione como un mecanismo de captación y radicalización con orientación terrorista."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites penales de la libertad de expresión frente a contenidos digitales que promueven el antisemitismo o la apología del terrorismo, así como el uso de medidas cautelares para bloquear su acceso.",
+  "normas_citadas": [
+   "Ley 23.592",
+   "artículo 3° de la Ley 23.592",
+   "artículos 212",
+   "artículo 213",
+   "Código Penal de la Nación",
+   "Constitución Nacional"
+  ],
+  "etiquetas": [
+   "terrorismo",
+   "antisemitismo",
+   "medida cautelar",
+   "incitación a la violencia",
+   "libertad de expresión"
+  ],
+  "cita_sugerida": "Fiscalía Nacional en lo Criminal y Correccional Federal N°4, requerimiento de medida cautelar e instrucción sobre videojuego vinculado a actos terroristas, 17 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T13:49:29+00:00",
+  "ingresado": "2026-12-17T17:49:43+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/el-fiscal-stornelli-pidio-bloquear-e-investigar-la-descarga-de-un-videojuego-que-simularia-el-ataque-terrorista-de-hamas-del-7-de-octubre/",
+    "titulo": "El fiscal Stornelli pidió bloquear e investigar la descarga de un videojuego que simularía el ataque terrorista de Hamas del 7 de octubre",
+    "fecha": "2026-12-17T15:30:51+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T17:59:32+00:00"
+ },
+ {
+  "id": "90655970558f",
+  "url_hash": "90655970558f587f49f8af9891d1f2acb699c9f3e98452caf0dd69c1d43af72f",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/acusatorio/lomas-de-zamora-imputaron-a-un-hombre-por-amenazar-a-funcionarios-y-autoridades-e-instigar-a-la-violencia-a-traves-de-x/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Imputaron a un hombre por amenazar a funcionarios e instigar a la violencia en X",
+  "titulo_original": "Lomas de Zamora: imputaron a un hombre por amenazar a funcionarios y autoridades e instigar a la violencia a través de X",
+  "bajada": "El Ministerio Público Fiscal formalizó la investigación contra un hombre acusado de realizar publicaciones intimidatorias y amenazantes contra diversas autoridades a través de la red social X.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Garantías N°1 de Lomas de Zamora",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juez federal de garantías formalizó la investigación penal preparatoria y dictó medidas de coerción contra el imputado tras rechazar el planteo de la defensa basado en la libertad de expresión, al determinar que dicha garantía no ampara la comisión de delitos contra el orden público y amenazas a funcionarios.",
+  "puntos_clave": [
+   "Se formalizó la investigación por trece hechos de amenazas anónimas en concurso ideal con intimidación pública e incitación a la violencia.",
+   "El juez rechazó el planteo de falta de acción de la defensa que invocaba la libertad de expresión.",
+   "Se impusieron medidas de coerción que incluyen presentación mensual, embargo de un millón de pesos y la baja del perfil de la red social."
+  ],
+  "impacto_practico": "Útil para fiscales y defensores que litigan en causas sobre delitos cometidos a través de redes sociales, delimitando los contornos entre la libertad de expresión y la afectación al orden público.",
+  "normas_citadas": [
+   "Ley N°27.372"
+  ],
+  "etiquetas": [
+   "amenazas",
+   "intimidación pública",
+   "libertad de expresión",
+   "ciberdelito"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Lomas de Zamora, imputación por amenazas e instigación a la violencia en X, 17 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T12:41:21+00:00",
+  "ingresado": "2026-12-17T17:49:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3308e991371f",
+  "url_hash": "3308e991371fa70459cdb992e3f545343bd85fb1fc97b257822d65e45fe35384",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/17/fallo-responsabilidad-medica-por-falta-de-consentimiento-informado-por-los-danos-provenientes-de-una-lesion-sufrida-durante-una-cirugia-en-el-utero-de-la-accionante/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad médica por omisión total de consentimiento informado en cirugía uterina",
+  "titulo_original": "#Fallo Responsabilidad médica por falta de consentimiento informado por los daños provenientes de una lesión sufrida durante una cirugía en el útero de la accionante",
+  "bajada": "La Cámara confirmó la condena por mala praxis al constatar la omisión total en la obtención del consentimiento informado, estableciendo que el médico asume los riesgos no comunicados.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelaciones en lo Civil y Comercial de Quilmes, Sala II",
+  "caratula": "C. G. L. c/ S. G. H. y otros s/ daños y perjuicios – responsabilidad profesional (excluido el Estado)",
+  "identificador_legal": "Causa Nº 31700",
+  "id_legal_norm": "CAUSA No 31700",
+  "holding": "Se confirma la responsabilidad civil de los demandados al comprobarse la omisión absoluta de obtención del consentimiento informado previo a la práctica quirúrgica. La falta de este deber de información desplaza los riesgos no comunicados hacia el facultativo, quien debe responder por las consecuencias dañosas aun cuando su actuación técnica se haya ajustado a la lex artis.",
+  "puntos_clave": [
+   "La omisión total en la obtención del consentimiento informado acarrea la responsabilidad civil del médico por los riesgos no comunicados.",
+   "El incumplimiento del deber de información hace que el profesional asuma los riesgos inherentes a la práctica frente al paciente.",
+   "La afectación de la esfera de libertad del paciente por falta de información constituye un factor relevante de atribución de responsabilidad autónoma."
+  ],
+  "impacto_practico": "Permite a los litigantes fundar reclamos por daños y perjuicios en la afectación de la libertad de decisión ante la ausencia de prueba sobre el consentimiento informado, independientemente de la corrección técnica del procedimiento.",
+  "normas_citadas": [
+   "arts. 1197 y 1198 CCiv.",
+   "arts. 34 inc. 4 y 163 inc. 6 CPCCN",
+   "art. 260 CPCC",
+   "art. 261 CPCC"
+  ],
+  "etiquetas": [
+   "consentimiento informado",
+   "responsabilidad médica",
+   "daños y perjuicios",
+   "mala praxis",
+   "perforación uterina"
+  ],
+  "cita_sugerida": "Cám. Civ. y Com. Quilmes, Sala II, C. G. L. c/ S. G. H. y otros s/ daños y perjuicios, 10/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T09:00:45+00:00",
+  "ingresado": "2026-12-17T17:54:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "46710b235624",
+  "url_hash": "46710b235624832abcc1548e2ae03350cc59a9d6161f2ee1679a96f74058b919",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/17/doctrina-el-abordaje-interseccional-del-riesgo-suicida-en-la-adolescencia-genero-modelo-social-de-la-discapacidad-y-debida-diligencia-reforzada/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El abordaje interseccional del riesgo suicida en la adolescencia",
+  "titulo_original": "El abordaje interseccional del riesgo suicida en la adolescencia: género, modelo social de la discapacidad y debida diligencia reforzada",
+  "bajada": "Análisis doctrinal sobre el riesgo suicida adolescente bajo la intersección de género, derechos de niñez y modelo social de la discapacidad.",
+  "tipo": "Doctrina",
+  "materia": "Constitucional",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Microjuris",
+  "caratula": "",
+  "identificador_legal": "MJ-DOC-19130-AR",
+  "id_legal_norm": "MJ-DOC-19130-AR",
+  "holding": "El abordaje adecuado del riesgo suicida en la adolescencia requiere una perspectiva interseccional que integre género, derechos de la niñez y el modelo social de la discapacidad, superando el modelo médico-tutelar y exigiendo una debida diligencia reforzada del Estado.",
+  "puntos_clave": [
+   "El riesgo suicida en la adolescencia debe analizarse desde un enfoque de derechos humanos y no meramente médico-tutelar.",
+   "La interseccionalidad articula la edad, el género y la discapacidad psicosocial frente a la vulnerabilidad.",
+   "La omisión del Estado en la provisión de dispositivos de prevención y asistencia compromete su responsabilidad."
+  ],
+  "impacto_practico": "Ofrece a jueces, fiscales y defensores herramientas conceptuales y normativas para evaluar las obligaciones estatales y los ajustes procedimentales en casos de salud mental adolescente.",
+  "normas_citadas": [
+   "Ley 26.657",
+   "Ley 27.130",
+   "Ley 26.378",
+   "Ley 27.044",
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "salud mental",
+   "suicidio",
+   "adolescencia",
+   "discapacidad",
+   "interseccionalidad"
+  ],
+  "cita_sugerida": "Infiesta, Agustina D., El abordaje interseccional del riesgo suicida en la adolescencia, Microjuris, 04-12-2026, MJ-DOC-19130-AR.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T09:00:15+00:00",
+  "ingresado": "2026-12-17T17:54:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "19a56d85f383",
+  "url_hash": "19a56d85f383176efb068548f08be1ea3dd4b4176d47c5be68b39dfb4678be8a",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/17/fallos-fondo-de-reserva-debe-responder-integramente-por-las-obligaciones-de-la-art-liquidada-incluidos-intereses-costas-y-demas-accesorios-ya-que-cualquier-limitacion-implicaria-reducir-el-credit/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El Fondo de Reserva debe responder íntegramente por las obligaciones de la ART liquidada",
+  "titulo_original": "Fondo de Reserva: Debe responder íntegramente por las obligaciones de la ART liquidada, incluidos intereses, costas y demás accesorios, ya que cualquier limitación implicaría reducir el crédito del trabajador por la insolvencia de la aseguradora",
+  "bajada": "El tribunal determinó que el Fondo de Reserva debe cubrir capital, intereses y costas, declarando la inconstitucionalidad de las limitaciones reglamentarias que pretendían restringir su alcance.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Tribunal de Trabajo de San Isidro, Sala IV",
+  "caratula": "Acosta Alejandro Roberto c/ Galeno Aseguradora de Riesgos del Trabajo S.A. s/ accidente de trabajo – acción especial",
+  "identificador_legal": "MJ-JU-M-161755-AR",
+  "id_legal_norm": "MJ-JU-M-161755-AR",
+  "holding": "El Fondo de Reserva creado por el art. 34 de la Ley 24.557 debe responder por la totalidad de las obligaciones de la ART liquidada, incluyendo intereses y costas, pues una interpretación restrictiva basada en el Decreto 1022/2017 desnaturalizaría la finalidad tuitiva de la norma y constituiría un exceso reglamentario inconstitucional.",
+  "puntos_clave": [
+   "El Fondo de Reserva debe cubrir la totalidad del crédito laboral, incluyendo intereses devengados hasta el efectivo pago.",
+   "Las costas judiciales son parte indisoluble de la sentencia y deben ser afrontadas por el Fondo de Reserva.",
+   "Se declara la inconstitucionalidad del Decreto 1022/2017 en cuanto pretende excluir costas y gastos del alcance de la garantía del Fondo."
+  ],
+  "impacto_practico": "Permite a los trabajadores y letrados reclamar la ejecución integral de sentencias laborales contra el Fondo de Reserva, superando las limitaciones impuestas por decretos reglamentarios que intentan restringir la responsabilidad a solo el capital.",
+  "normas_citadas": [
+   "art. 34 Ley 24.557",
+   "Decreto 1022/2017",
+   "art. 99 inc. 2 CN",
+   "art. 129 LCQ",
+   "art. 56 CPCC",
+   "art. 89 Ley 15.057"
+  ],
+  "etiquetas": [
+   "fondo de reserva",
+   "art",
+   "riesgos del trabajo",
+   "inconstitucionalidad",
+   "crédito laboral"
+  ],
+  "cita_sugerida": "Tribunal de Trabajo de San Isidro, Sala IV, 'Acosta Alejandro Roberto c/ Galeno ART S.A.', 02/11/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T09:00:11+00:00",
+  "ingresado": "2026-12-17T17:56:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e26f01206b54",
+  "url_hash": "e26f01206b548b618a40c10cf142b07938895f6cbf29e84a85661d522be59306",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/17/actualidad-congreso-son-ley-la-reforma-electoral-y-el-nuevo-regimen-de-biocombustibles-la-ley-malvinas-pasa-al-senado/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Congreso: son ley la reforma electoral y el nuevo régimen de biocombustibles",
+  "titulo_original": "#Actualidad Congreso: son ley la reforma electoral y el nuevo régimen de biocombustibles; la «Ley Malvinas» pasa al Senado",
+  "bajada": "La Cámara de Diputados sancionó la reforma electoral y el nuevo régimen de biocombustibles, y dio media sanción al proyecto de Ley Malvinas.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Diputados",
+  "caratula": "",
+  "identificador_legal": "Ley 27.640",
+  "id_legal_norm": "LEY 27640",
+  "holding": "La Cámara de Diputados sancionó modificaciones sustanciales en materia electoral y aprobó un nuevo marco regulatorio para los biocombustibles que sustituye la normativa anterior.",
+  "puntos_clave": [
+   "Se suspendieron las PASO por única vez para el año 2027.",
+   "Se implementó el criterio de Ficha Limpia para impedir candidaturas con condena en segunda instancia.",
+   "Se elevó el corte obligatorio de bioetanol en naftas al 15 por ciento."
+  ],
+  "impacto_practico": "Modifica las reglas aplicables al proceso electoral nacional de 2027 y establece el nuevo marco regulatorio y comercial para la industria de biocombustibles hasta 2041.",
+  "normas_citadas": [
+   "Ley 27.640"
+  ],
+  "etiquetas": [
+   "reforma electoral",
+   "biocombustibles",
+   "ficha limpia",
+   "paso"
+  ],
+  "cita_sugerida": "Cámara de Diputados, sanción de leyes del 16 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T08:19:26+00:00",
+  "ingresado": "2026-12-17T17:56:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "005e0a2df6b2",
+  "url_hash": "005e0a2df6b2f7c4800b0661a0922af76704646b9a021fc2fc8a3e4c5678e586",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/17/actualidad-tips-juridicos-la-actriz-porno-que-no-era/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad civil de medios por uso indebido de imagen y falsa asociación",
+  "titulo_original": "#Actualidad Tips jurídicos: la actriz porno que no era",
+  "bajada": "La Cámara confirmó la condena a un medio periodístico a indemnizar con cinco millones de pesos a una mujer cuya fotografía fue utilizada por error para ilustrar una nota referida a otra persona.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Civil",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El uso no autorizado de la imagen de una persona en un contexto periodístico erróneo y lesivo vulnera los derechos personalísimos, configurando responsabilidad civil cuando el medio incurre en negligencia al no verificar la identidad de la persona fotografiada, sin que baste la existencia previa de la imagen en redes sociales.",
+  "puntos_clave": [
+   "El consentimiento para captar o reproducir la imagen debe ser expreso, específico y de interpretación restrictiva.",
+   "La libertad de prensa no otorga inmunidad a los medios ni los exime del deber de diligencia y verificación al informar.",
+   "La falsa atribución de una actividad en un contexto sexualizado afecta el honor y la dignidad, generando deber de indemnizar."
+  ],
+  "impacto_practico": "Establece un límite claro para editores y periodistas sobre el uso de material fotográfico de internet, reafirmando la responsabilidad civil objetiva y subjetiva ante la afectación de derechos personalísimos por errores de identificación.",
+  "normas_citadas": [
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "derecho a la imagen",
+   "responsabilidad civil",
+   "libertad de prensa",
+   "derechos personalisimos"
+  ],
+  "cita_sugerida": "Cámara Civil, daños y perjuicios por uso indebido de imagen, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T08:00:09+00:00",
+  "ingresado": "2026-12-17T17:57:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9f7b4a6767d2",
   "url_hash": "9f7b4a6767d27d41416223351ed235a3fa0f18aced6910aa688057856637a2cf",
   "fuente": "eldial",
@@ -518,14 +1331,23 @@
   "oficial": {},
   "fecha": "2026-12-17T03:00:00+00:00",
   "ingresado": "2026-12-17T07:10:54+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/17/legislacion-la-srt-fija-en-99-83527-el-importe-equivalente-al-mopre-a-partir-de-diciembre-de-2026/",
+    "titulo": "Riesgos del trabajo: se actualizaron las multas por incumplimiento desde diciembre 2026",
+    "fecha": "2026-12-17T08:00:05+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T17:57:43+00:00"
  },
  {
   "id": "94bbda056ec4",
@@ -2119,6 +2941,13 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38066",
     "titulo": "Ley joaquín (27.832): establecen la obligatoriedad de anclajes y medidas de seguridad en arcos, aros y demás equipamientos deportivos y recreativos en espacios públicos y privados.",
     "fecha": "2026-12-16T20:58:58+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7168/Se-publico-la-Ley-Joaquin-la-seguridad-en-deporte-y-actividades-recreativas",
+    "titulo": "Se publicó la \"Ley Joaquín\": la seguridad en deporte y actividades recreativas",
+    "fecha": "2026-12-17T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -2128,7 +2957,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-16T21:07:40+00:00"
+  "actualizado": "2026-12-17T17:53:31+00:00"
  },
  {
   "id": "d18373e549b8",
@@ -5525,7 +6354,15 @@
   "oficial": {},
   "fecha": "2026-12-14T08:00:48+00:00",
   "ingresado": "2026-12-14T15:37:47+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16860",
+    "titulo": "La ley de inviolabilidad de la propiedad 27.831.",
+    "fecha": "2026-12-17T17:48:36+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
@@ -5534,7 +6371,8 @@
     "identificador_legal descartado: no figura en la fuente"
    ]
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T17:58:19+00:00"
  },
  {
   "id": "960592e26da0",
@@ -6419,14 +7257,23 @@
   "oficial": {},
   "fecha": "2026-12-13T05:57:32+00:00",
   "ingresado": "2026-12-13T14:26:31+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/atentado-a-cfk-la-expresidenta-pidio-confirmar-las-condenas-a-fernando-sabag-montiel-y-brenda-uliarte/",
+    "titulo": "Atentado a CFK: la expresidenta pidió confirmar las condenas a Fernando Sabag Montiel y Brenda Uliarte",
+    "fecha": "2026-12-17T12:43:53+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T18:02:21+00:00"
  },
  {
   "id": "07e0f6eb6a99",
@@ -7087,6 +7934,59 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "03cd99e2ea99",
+  "url_hash": "03cd99e2ea999396ec118787a17525d3e063852bf0a82d9d56bd12c81e426d25",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92239-hurto-escalando-tapia-y-robo-cuchillo-gorra-pena-corresponde-cuando-fiscal-y-defensa",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Hurto escalando tapia y robo con cuchillo: unificación de penas",
+  "titulo_original": "Hurto escalando una tapia y robo con cuchillo por una gorra: ¿qué pena corresponde cuando fiscal y defensa piden el mismo mínimo?",
+  "bajada": "Un joven de 22 años fue juzgado por dos hechos cometidos en 2024 y 2025, mientras ya cumplía otra condena previa.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Catamarca",
+  "tribunal": "Cámara de Responsabilidad Penal Juvenil de Primera Nominación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se juzga a un imputado de 22 años por dos hechos independientes: un hurto calificado por escalamiento cometido junto a un menor y un robo agravado por el uso de arma blanca para sustraer una gorra, ponderándose su confesión y la existencia de una condena anterior firme.",
+  "puntos_clave": [
+   "Juicio por dos hechos: hurto con escalamiento y robo con cuchillo.",
+   "El imputado ya cumplía una condena previa de 3 años y 4 meses de prisión.",
+   "En el debate el acusado admitió los hechos y solicitó perdón alegando consumo de psicofármacos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar criterios de mensuración de la pena y unificación en supuestos de pluralidad de delitos cometidos por jóvenes adultos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "robo",
+   "hurto",
+   "escalamiento",
+   "arma blanca",
+   "unificación de pena"
+  ],
+  "cita_sugerida": "Cámara de Responsabilidad Penal Juvenil de Primera Nominación (Catamarca), 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Morabito.pdf"
+  },
+  "fecha": "2026-12-11T18:57:00+00:00",
+  "ingresado": "2026-12-17T17:53:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "c509993bf78e",
   "url_hash": "c509993bf78ebf45d7f8071cbe5a43c0ca7c4f62a9ff652b29f61259ee54eea6",
   "fuente": "infobae",
@@ -7285,7 +8185,22 @@
   "oficial": {},
   "fecha": "2026-12-11T17:53:31+00:00",
   "ingresado": "2026-12-12T05:41:21+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/el-fiscal-de-casacion-pidio-que-cfk-siga-usando-la-tobillera-electronica-y-se-mantengan-las-condiciones-de-su-detencion/",
+    "titulo": "El fiscal de Casación pidió que CFK siga usando la tobillera electrónica y se mantengan las condiciones de su detención",
+    "fecha": "2026-12-17T16:53:54+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/prision-domiciliaria-de-cristina-kirchner-casacion-revisara-las-restricciones-al-regimen-de-visitas-y-el-uso-de-la-tobillera/",
+    "titulo": "Prisión domiciliaria de Cristina Kirchner: Casación revisará las restricciones al régimen de visitas y el uso de la tobillera",
+    "fecha": "2026-12-17T12:43:14+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 3,
@@ -7294,7 +8209,8 @@
     "caratula descartado: no figura en la fuente"
    ]
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T18:02:48+00:00"
  },
  {
   "id": "69a876e5e92f",
@@ -7810,14 +8726,23 @@
   "oficial": {},
   "fecha": "2026-12-11T16:43:11+00:00",
   "ingresado": "2026-12-11T16:43:11+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/la-fiscalia-lleva-la-causa-libra-a-la-corte-suprema-busca-revertir-el-apartamiento-de-la-jueza-angela-ledesma/",
+    "titulo": "La fiscalía lleva la causa $LIBRA a la Corte Suprema: busca revertir el apartamiento de la jueza Ángela Ledesma",
+    "fecha": "2026-12-17T14:49:05+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T18:00:44+00:00"
  },
  {
   "id": "b84dd2f48289",
