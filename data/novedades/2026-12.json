@@ -1,5 +1,929 @@
 [
  {
+  "id": "9f7b4a6767d2",
+  "url_hash": "9f7b4a6767d27d41416223351ed235a3fa0f18aced6910aa688057856637a2cf",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67232",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Daños y perjuicios por deterioro de aeronave en sociedad conyugal",
+  "titulo_original": "Daños y perjuicios (La Pampa / Civil)",
+  "bajada": "Acción de daños y perjuicios por el deterioro de una aeronave que integraba la sociedad conyugal disuelta.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la responsabilidad por daños y perjuicios derivados del deterioro de una aeronave que formaba parte del patrimonio de la sociedad conyugal disuelta, encontrándose el bien bajo la guarda material del demandado.",
+  "puntos_clave": [
+   "Reclamo de daños y perjuicios por deterioro de bien ganancial.",
+   "Aeronave integrante de la sociedad conyugal disuelta.",
+   "Responsabilidad vinculada a la guarda material del bien."
+  ],
+  "impacto_practico": "Útil para litigantes en derecho de familia y civil en cuestiones relativas a la administración y responsabilidad por bienes de la sociedad conyugal disuelta.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "sociedad conyugal",
+   "daños y perjuicios",
+   "aeronave",
+   "guarda material"
+  ],
+  "cita_sugerida": "Jurisprudencia de La Pampa sobre daños y perjuicios en sociedad conyugal",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T07:09:49+00:00",
+  "ingresado": "2026-12-17T07:21:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "691303f815fb",
+  "url_hash": "691303f815fb05d1f2702f00401b0451ada67f249be2144d602f36178c9ba388",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16859",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Capacidad de goce e incapacidad de hecho natural en animales no humanos",
+  "titulo_original": "Capacidad de goce e incapacidad de hecho natural: el modelo de protección integral de la infancia como paradigma dogmático para el reconocimiento de los animales no humanos.",
+  "bajada": "Análisis doctrinal sobre el reconocimiento de animales no humanos como sujetos de derecho mediante el paralelismo con la protección integral de la infancia.",
+  "tipo": "Doctrina",
+  "materia": "Civil y Comercial",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La autora sostiene que es jurídicamente viable reconocer a los animales no humanos como sujetos de derecho aplicando la distinción entre capacidad de goce e incapacidad de hecho natural, similar al sistema protector de la minoridad.",
+  "puntos_clave": [
+   "Propone una teoría jurídica basada en la capacidad de goce e incapacidad de hecho natural de los animales.",
+   "Examina la aplicación del modelo de protección integral de la niñez para garantizar la representación legal y tutela judicial efectiva.",
+   "Analiza las proyecciones de este cambio de paradigma en el derecho penal y en las familias multiespecie."
+  ],
+  "impacto_practico": "Aporta bases dogmáticas y argumentales para operadores jurídicos que intervienen en litigios sobre derechos de animales no humanos y tutela judicial efectiva.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "animales no humanos",
+   "sujetos de derecho",
+   "capacidad de goce",
+   "proteccion integral",
+   "familia multiespecie"
+  ],
+  "cita_sugerida": "Doctrina: Capacidad de goce e incapacidad de hecho natural: el modelo de protección integral de la infancia como paradigma dogmático para el reconocimiento de los animales no humanos, elDial.com, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T07:09:49+00:00",
+  "ingresado": "2026-12-17T07:22:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "652ec8789350",
+  "url_hash": "652ec87893500b1dcb67ae7fcadba585090a54cca9def310fce50526eef2e9cf",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67235",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Verificación tardía de créditos fiscales y suspensión de ejecución fiscal",
+  "titulo_original": "Concurso preventivo (Nacional / Comercial)",
+  "bajada": "Análisis sobre los efectos de la apertura del concurso preventivo en relación con la prescripción y la suspensión de ejecuciones fiscales.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La apertura del concurso preventivo genera efectos sobre la ejecución fiscal y la verificación tardía de créditos fiscales conforme a la normativa concursal.",
+  "puntos_clave": [
+   "Efectos de la apertura del concurso preventivo",
+   "Trámite de verificación tardía de créditos fiscales",
+   "Suspensión de la ejecución fiscal y prescripción"
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos evaluar el tratamiento de los créditos fiscales y la suspensión de ejecuciones en procesos concursales.",
+  "normas_citadas": [
+   "art. 21 LCQ",
+   "art. 32 LCQ",
+   "art. 56 LCQ"
+  ],
+  "etiquetas": [
+   "concurso preventivo",
+   "verificación tardía",
+   "ejecución fiscal",
+   "créditos fiscales"
+  ],
+  "cita_sugerida": "Jurisprudencia Comercial - Verificación tardía de créditos fiscales",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T07:09:49+00:00",
+  "ingresado": "2026-12-17T07:19:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "374eec52550b",
+  "url_hash": "374eec52550becc630c059b5dcf3dcde07d3ae210e36db1a136207f599698d80",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67234",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Validez constitucional del Decreto 669/19 y de la metodología de cálculo del RIPTE",
+  "titulo_original": "Riesgos del trabajo (Nacional / Laboral)",
+  "bajada": "Análisis sobre la validez constitucional del Decreto 669/19 y la inaplicabilidad del artículo 3 de la Resolución SSN 1039/19 en materia de riesgos del trabajo.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "Decreto 669/19",
+  "id_legal_norm": "DECRETO 669/2019",
+  "holding": "Se debate la constitucionalidad del Decreto 669/19 relativo a las prestaciones dinerarias y la metodología de cálculo basada en el RIPTE, cuestionándose asimismo el artículo 3 de la Resolución SSN 1039/19.",
+  "puntos_clave": [
+   "Cuestionamiento de la validez constitucional del Decreto 669/19.",
+   "Análisis de las facultades delegadas y la metodología de cálculo del RIPTE.",
+   "Declaración de inconstitucionalidad del artículo 3 de la Resolución SSN 1039/19."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer el criterio sobre la aplicación del RIPTE y la validez del Decreto 669/19 en reclamos por incapacidad laboral.",
+  "normas_citadas": [
+   "Decreto 669/19",
+   "Resolución SSN 1039/19"
+  ],
+  "etiquetas": [
+   "riesgos del trabajo",
+   "ripte",
+   "decreto 669/19",
+   "prestaciones dinerarias"
+  ],
+  "cita_sugerida": "Jurisprudencia Nacional Laboral, Decreto 669/19",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T07:09:49+00:00",
+  "ingresado": "2026-12-17T07:20:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "097edc0ebc47",
+  "url_hash": "097edc0ebc4772422c15ffd750b1a8ba221f73ae1a6a19a96a9864598c17efc5",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67231",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Régimen penal juvenil: rechazo de excarcelación en robo agravado",
+  "titulo_original": "Régimen penal juvenil (Nacional / Penal juvenil)",
+  "bajada": "La cámara interviene en un recurso de apelación interpuesto por la defensa de un adolescente de 16 años procesado por robo agravado.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma el rechazo de la excarcelación solicitada por la defensa de un adolescente de 16 años imputado por el delito de robo agravado por ser cometido en poblado y en banda.",
+  "puntos_clave": [
+   "Adolescente de 16 años acusado de robo agravado",
+   "La defensa interpuso recurso de apelación contra el rechazo de la excarcelación",
+   "Se cuestiona la decisión de mantener el procesamiento con encierro cautelar"
+  ],
+  "impacto_practico": "Permite a los operadores judiciales analizar los criterios sobre medidas de coerción y excarcelación en el marco del régimen penal juvenil.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "penal juvenil",
+   "excarcelación",
+   "robo agravado",
+   "procesamiento"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Criminal y Correccional, Régimen penal juvenil",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T07:09:49+00:00",
+  "ingresado": "2026-12-17T07:21:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "aa9a44269acd",
+  "url_hash": "aa9a44269acd3b47bf0eff17cbcb72eec2ed41ec5e7528d4b3949c423b8daada",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/el-arbol-de-al-lado-cayo-sobre-su-casa-iniciaron-un-juicio-pero-para-la-justicia-el-vecino-no-debe-pagar-los-danos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan demanda por caída de árbol al considerar que el temporal constituyó caso fortuito",
+  "titulo_original": "El árbol de al lado cayó sobre su casa, iniciaron un juicio, pero para la Justicia el vecino no debe pagar los daños",
+  "bajada": "La Justicia civil desestimó un reclamo por daños y perjuicios tras comprobar que una tormenta excepcional rompió el nexo causal.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 1 de San Isidro",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó que las ráfagas y tormentas de características extraordinarias configuraron un caso fortuito que eximió de responsabilidad a los ocupantes del inmueble lindero, pese a haberse acreditado el impacto del árbol y los daños materiales en la vivienda vecina.",
+  "puntos_clave": [
+   "Se rechazó la demanda por daños y perjuicios derivada de la caída de un pino durante un temporal.",
+   "El informe meteorológico y los testimonios confirmaron ráfagas de gran intensidad y daños generalizados en la zona.",
+   "La magistrada concluyó que el fenómeno climático constituyó un caso fortuito imprevisible e inevitable, liberando a los guardianes de la cosa."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de responsabilidad civil por daños derivados de cosas inanimadas, al precisar los requisitos probatorios del caso fortuito ante eventos meteorológicos extremos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "daños y perjuicios",
+   "caso fortuito",
+   "responsabilidad civil",
+   "caída de árboles"
+  ],
+  "cita_sugerida": "Juzg. Civ. y Com. n.° 1 de San Isidro, 17/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T05:17:23+00:00",
+  "ingresado": "2026-12-17T07:22:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "df0226e9ed5b",
+  "url_hash": "df0226e9ed5b760b5ed3a3dd6867f4367db0dea81c5938ca3a32a8bc066bf09f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/un-jugador-de-basquet-golpeo-por-la-espalda-a-un-arbitro-y-21-anos-despues-la-justicia-condeno-al-club-a-indemnizarlo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a un club de básquet a indemnizar a un árbitro agredido por un jugador",
+  "titulo_original": "Un jugador de básquet golpeó por la espalda a un árbitro y, 21 años después, la Justicia condenó al club a indemnizarlo",
+  "bajada": "La Cámara revocó parcialmente el fallo de primera instancia y determinó que el club debe responder de manera concurrente por la agresión sufrida por el árbitro en 2005.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de San Isidro, Sala II",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara estableció que el club de básquet debe responder de manera concurrente por la agresión cometida por uno de sus jugadores contra un árbitro, al considerar que existía una relación de dependencia civil dado que el deportista integraba el equipo de la institución, recibía entrenamiento y directivas, operando la responsabilidad por el hecho del dependiente aun ante conductas contrarias a los reglamentos.",
+  "puntos_clave": [
+   "Se modificó la sentencia de primera instancia para condenar también al club en forma concurrente.",
+   "La Cámara consideró acreditada una relación de dependencia civil entre el jugador amateur y la institución deportiva.",
+   "Se confirmó la exclusión de la compañía aseguradora por no haberse planteado tempestivamente al responder la demanda."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos fundamentar la responsabilidad civil indirecta o refleja de los clubes deportivos por los daños ilícitos provocados por sus deportistas en ocasión de partidos oficiales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad civil",
+   "daños y perjuicios",
+   "deporte",
+   "responsabilidad del club"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de San Isidro, Sala II, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T05:17:07+00:00",
+  "ingresado": "2026-12-17T07:23:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "43775a0a9f5e",
+  "url_hash": "43775a0a9f5e960c7c1319e3e5bfd967bec9e836b9a5675033c3012c6520f773",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/estaba-de-vacaciones-en-villa-gesell-un-porton-automatico-dano-su-auto-y-ahora-la-justicia-ordeno-indemnizarlo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman condena a complejo vacacional por daños de portón automático a un auto",
+  "titulo_original": "Estaba de vacaciones en Villa Gesell, un portón automático dañó su auto y ahora la Justicia ordenó indemnizarlo",
+  "bajada": "La Cámara Civil y Comercial de Junín ratificó la sentencia que obliga a un complejo turístico y a su aseguradora a indemnizar a un huésped por los daños sufridos en su vehículo debido a una falla en el portón automático.",
+  "tipo": "Noticia",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de Junín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara confirmó la condena al establecimiento y su aseguradora al determinar que el daño provocado por el portón automático de ingreso al estacionamiento está comprendido en la cobertura de responsabilidad civil por guarda de vehículos y se enmarca en una relación de consumo, desestimando los planteos sobre la exclusión de cobertura y la falta de prueba de la mecánica del hecho.",
+  "puntos_clave": [
+   "Se aplicó el régimen de defensa del consumidor ante los desperfectos sufridos en un servicio de alojamiento y cochera.",
+   "La aseguradora fue condenada solidariamente al interpretarse que el daño por el portón integra la cobertura de responsabilidad civil de la guarda.",
+   "Se reconoció la procedencia de rubros como daño material, pérdida de valor venal, privación de uso y daño moral por alterar el inicio de las vacaciones."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos que analizan la responsabilidad objetiva en relaciones de consumo dentro de complejos turísticos y la interpretación amplia de las pólizas de seguro de estacionamiento.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "relacion de consumo",
+   "porton automatico",
+   "contrato de seguro",
+   "dano moral",
+   "responsabilidad civil"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de Junín, 13 de octubre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T05:16:52+00:00",
+  "ingresado": "2026-12-17T07:23:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fb62081ee90a",
+  "url_hash": "fb62081ee90a7b1dd4f15cfe4289a81d38c0db94ebb538b2e5765ca619bde941",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351951/20261217",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Código Alimentario Argentino: incorporación del sulfato de condroitina sódica",
+  "titulo_original": "Resolución Conjunta 7/2026 — Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "bajada": "Se incorpora el sulfato de condroitina sódica como ingrediente para suplementos dietarios en el Artículo 1417 del Código Alimentario Argentino.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 7/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 7/2026",
+  "holding": "La Secretaría de Gestión Sanitaria y la Secretaría de Agricultura, Ganadería y Pesca resolvieron incorporar el sulfato de condroitina sódica al Artículo 1417 del Código Alimentario Argentino, fijando su ingesta diaria máxima en 600 mg/día para su utilización en suplementos dietarios, en consonancia con antecedentes normativos internacionales y los avances científicos.",
+  "puntos_clave": [
+   "Incorporación del sulfato de condroitina sódica al Artículo 1417 del Código Alimentario Argentino.",
+   "Se establece una ingesta diaria máxima permitida de 600 mg/día para su uso en suplementos dietarios.",
+   "La medida entra en vigencia al día siguiente de su publicación en el Boletín Oficial."
+  ],
+  "impacto_practico": "Permite a la industria alimentaria y a los fabricantes de suplementos dietarios utilizar legalmente el sulfato de condroitina sódica en sus formulaciones conforme a los estándares de pureza e ingesta máxima establecidos.",
+  "normas_citadas": [
+   "Artículo 1417 del Código Alimentario Argentino",
+   "Decreto N° 815/1999",
+   "Decreto N° 50/2019",
+   "Decreto N° 35/2025"
+  ],
+  "etiquetas": [
+   "código alimentario argentino",
+   "suplementos dietarios",
+   "sulfato de condroitina",
+   "norma conjunta"
+  ],
+  "cita_sugerida": "Resolución Conjunta 7/2026, Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca, 11/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Incorpórese al Artículo 1417 del Código Alimentario Argentino (CAA), el ítem 30",
+   "Ingesta diaria máxima: 600 mg/día",
+   "La presente resolución entrará en vigencia al día siguiente de su publicación en el BOLETÍN OFICIAL"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Incorpórese al Artículo 1417 del Código Alimentario Argentino (CAA), el ítem 30, que quedará redactado de la siguiente manera: “30. Sulfato de condroitina sódica: es la sal sódica del glicosaminoglicano lineal sulfatado. El glicosaminoglicano se encuentra presente en forma natural en los tejidos conectivos como cartílagos, tendones, huesos, trozos de cuero, fascias, aponeurosis y productos de la pesca. Apariencia: Polvo de color blanco a blanquecino Número CAS: CAS 9082-07-9 Ident",
+  "oficial": {},
+  "fecha": "2026-12-17T03:00:00+00:00",
+  "ingresado": "2026-12-17T07:12:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cfc272466cad",
+  "url_hash": "cfc272466cad8da3aa02cafd4b6c32d775350c10a1aa2ea7cb6f079db68e6f46",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351948/20261217",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Resolución 65/2026 - Superintendencia de Riesgos del Trabajo",
+  "titulo_original": "Resolución 65/2026 — Superintendencia de Riesgos del Trabajo",
+  "bajada": "Se actualiza el importe derivado de la equivalencia del Decreto 1.694/09 en función del Haber Mínimo Garantizado fijado por ANSES para diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Laboral",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Superintendencia de Riesgos del Trabajo",
+  "caratula": "",
+  "identificador_legal": "Resolución 65/2026",
+  "id_legal_norm": "RESOLUCION 65/2026",
+  "holding": "La Superintendencia de Riesgos del Trabajo fija el nuevo importe resultante de la equivalencia del artículo 15 del Decreto N° 1.694/09 en base al Haber Mínimo Garantizado establecido por la Resolución ANSES N° 327/26, con vigencia desde el 1 de diciembre de 2026.",
+  "puntos_clave": [
+   "Se establece el importe actualizado en $ 99.835,27 a partir del 1 de diciembre de 2026.",
+   "La medida toma como parámetro la Resolución ANSES N° 327/2026 y el Haber Mínimo Garantizado.",
+   "Se instrumenta en cumplimiento de las facultades conferidas por el Decreto N° 1.694/09 y la Ley N° 24.557."
+  ],
+  "impacto_practico": "Permite conocer el valor actualizado aplicable en el sistema de riesgos del trabajo conforme la movilidad previsional y el haber mínimo vigente.",
+  "normas_citadas": [
+   "Ley N° 24.241",
+   "Ley N° 24.557",
+   "Ley N° 26.417",
+   "Decreto N° 1.694/2009",
+   "Decreto N° 404/2019",
+   "Resolución ANSES N° 327/2026"
+  ],
+  "etiquetas": [
+   "riesgos del trabajo",
+   "srt",
+   "haber mínimo",
+   "multas"
+  ],
+  "cita_sugerida": "Superintendencia de Riesgos del Trabajo, Resolución 65/2026, Boletín Oficial 17/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Establécese en PESOS NOVENTA Y NUEVE MIL OCHOCIENTOS TREINTA Y CINCO CON 27/100",
+   "los efectos de la presente resolución serán aplicables a partir del 01 de diciembre de 2026"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Establécese en PESOS NOVENTA Y NUEVE MIL OCHOCIENTOS TREINTA Y CINCO CON 27/100 ($ 99.835,27) el importe que surge de aplicar la equivalencia contenida en el primer párrafo del artículo 15 del Decreto N° 1.694 de fecha 05 de noviembre de 2009, de conformidad con lo dispuesto en la Resolución de la ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL (ANSES) N° 327 de fecha 30 de noviembre de 2026. ARTÍCULO 2°.- Establécese que los efectos de la presente resolución serán aplicables a par",
+  "oficial": {},
+  "fecha": "2026-12-17T03:00:00+00:00",
+  "ingresado": "2026-12-17T07:10:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "94bbda056ec4",
+  "url_hash": "94bbda056ec461ef07991de332cdc3498e143b2864184ee40b643e2fc8ce343d",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351954/20261217",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del Código Alimentario Argentino: L-glutation reducido y colágeno hidrolizado",
+  "titulo_original": "Resolución Conjunta 10/2026 — Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "bajada": "Se actualiza el Código Alimentario Argentino para incorporar el L-glutation reducido en suplementos dietarios y modificar las especificaciones del colágeno hidrolizado.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 10/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 10/2026",
+  "holding": "Se resuelve incorporar el L-glutation reducido como ingrediente en suplementos dietarios dentro del Código Alimentario Argentino y sustituir el inciso correspondiente al colágeno hidrolizado, armonizando la normativa nacional con los estándares regulatorios internacionales y antecedentes de la región.",
+  "puntos_clave": [
+   "Incorporación del L-glutation reducido al Artículo 1417 del Código Alimentario Argentino para su uso en suplementos dietarios.",
+   "Modificación del inciso 14 del Artículo 1417 referido a las especificaciones y materias primas del colágeno hidrolizado.",
+   "Entrada en vigencia estipulada para el día siguiente al de su publicación en el Boletín Oficial."
+  ],
+  "impacto_practico": "Permite a los fabricantes e importadores de alimentos y suplementos dietarios comercializar productos conteniendo L-glutation reducido y adecuar el colágeno hidrolizado a la nueva normativa técnica.",
+  "normas_citadas": [
+   "Decreto N° 815/1999",
+   "Decreto N° 50/2019",
+   "Resolución Conjunta N° 2/2024",
+   "Resolución SENASA Nº 563/2017"
+  ],
+  "etiquetas": [
+   "código alimentario argentino",
+   "glutation",
+   "colágeno hidrolizado",
+   "suplementos dietarios",
+   "alimentos"
+  ],
+  "cita_sugerida": "Resolución Conjunta 10/2026, Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca, 11 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Incorpórase al Artículo 1417 del Código Alimentario Argentino, el inciso 27",
+   "Sustitúyese el inciso 14 del Artículo 1417 del Código Alimentario Argentino",
+   "La presente resolución entrará en vigencia al día siguiente de su publicación"
+  ],
+  "extracto_oficial": "ARTÍCULO 1º.- Incorpórase al Artículo 1417 del Código Alimentario Argentino, el inciso 27, que quedará redactado de la siguiente manera: “27. – L-glutation reducido. Nombre común: glutation. Identificación y pureza según lo establecido en USP, UE u otras farmacopeas. Uso: como ingrediente en suplementos dietarios.”. ARTÍCULO 2°.- Sustitúyese el inciso 14 del Artículo 1417 del Código Alimentario Argentino, que quedará redactado de la siguiente manera: “14. COLÁGENO HIDROLIZADO Se entiende por co",
+  "oficial": {},
+  "fecha": "2026-12-17T03:00:00+00:00",
+  "ingresado": "2026-12-17T07:14:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "53ad538d545e",
+  "url_hash": "53ad538d545eb9ec2bd82e3a6a3361b0b5e1c606e9d6310bb53898af4efe3667",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351950/20261217",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "RG 1183/2026 CNV: Modificación de normas sobre Fideicomisos Financieros",
+  "titulo_original": "Resolución General 1183/2026 — Comisión Nacional de Valores: Normas (N.T. 2013 y mod.). Modificación.",
+  "bajada": "La Comisión Nacional de Valores modificó sus normas sobre Fideicomisos Financieros para otorgar mayor previsibilidad, simplificar trámites y actualizar los regímenes de información.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Comisión Nacional de Valores",
+  "caratula": "PROYECTO DE RESOLUCIÓN GENERAL S/ MODIFICACIÓN DE FF CAPÍTULO IV TITULO V Y CAPITULO IV TITULO VI",
+  "identificador_legal": "Resolución General 1183/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 1183/2026",
+  "holding": "La Comisión Nacional de Valores dictó la Resolución General 1183/2026 introduciendo modificaciones a las Normas (N.T. 2013 y mod.) aplicables a los Fideicomisos Financieros (FF). Entre las principales medidas, se exige la disponibilidad del informe de calificación preliminar al inicio del período de difusión cuando exista calificación de riesgo inicial, se admite la apertura anticipada de expedientes mediante la plataforma TAD para regímenes de autorización automática por razones operativas, y se amplían los requerimientos de información sobre la descripción del haber del fideicomiso, contemplando expresamente los FF de inversión directa e indirecta.",
+  "puntos_clave": [
+   "Se exige incorporar el informe de calificación de riesgo preliminar al prospecto al momento de iniciar la difusión de la emisión.",
+   "Se habilita la apertura anticipada del expediente mediante la plataforma TAD en regímenes de autorización automática por necesidades operativas.",
+   "Se precisan los requerimientos de información para el haber del fideicomiso y se conceptualizan los FF de inversión directa e indirecta."
+  ],
+  "impacto_practico": "Permite a estructuradores, emisores y asesores legales de fideicomisos financieros conocer las nuevas exigencias de información previa y las facilidades operativas para la tramitación ante la CNV.",
+  "normas_citadas": [
+   "Ley de Mercado de Capitales",
+   "Decreto N° 891/2017",
+   "Decreto N° 1172/2003",
+   "Artículo 19 de la Ley de Mercado de Capitales",
+   "Artículo 81 de la Ley de Mercado de Capitales",
+   "Artículo 1691 del CCCN"
+  ],
+  "etiquetas": [
+   "fideicomisos financieros",
+   "comisión nacional de valores",
+   "oferta pública",
+   "mercado de capitales"
+  ],
+  "cita_sugerida": "Comisión Nacional de Valores, Resolución General 1183/2026, 16 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Cuando el FF cuente con calificación de riesgo inicial, el correspondiente informe deberá encontrarse disponible",
+   "se admitirá la apertura del expediente a través de la plataforma TAD con carácter previo al inicio del período de difusión",
+   "se incorpora una conceptualización expresa de aquellos constituidos como FF de inversión directa y FF de inversión indirecta"
+  ],
+  "extracto_oficial": "Normas (N.T. 2013 y mod.). Modificación. ARTÍCULO 1°.- Sustituir los artículos 13 y 14 de la Sección IX del Capítulo IV del Título V de las NORMAS (N.T. 2013 y mod.), por el siguiente texto: “ARTÍCULO 13.- La solicitud de oferta pública, o la notificación cuando se trate de oferta pública automática, deberá estar acompañada de la siguiente documentación, según corresponda a cada uno de los regímenes dispuestos en el artículo 11 del presente Capítulo: 1. Copia de la resolución social del Fiduciante por la cual se resuelve la constituci",
+  "oficial": {},
+  "fecha": "2026-12-17T03:00:00+00:00",
+  "ingresado": "2026-12-17T07:11:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2513a7702741",
+  "url_hash": "2513a7702741e0a3fa5f76c41a6c0d98ca6629a93a5c9fe071919f9720615845",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351953/20261217",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Código Alimentario Argentino: incorporación del fenogreco o alholva",
+  "titulo_original": "Resolución Conjunta 9/2026 — Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "bajada": "Se dispuso la inclusión de las hojas y semillas germinadas de fenogreco o alholva en el Código Alimentario Argentino, fijando sus especificaciones técnicas y de rotulado.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 9/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 9/2026",
+  "holding": "Se aprueba la incorporación del fenogreco o alholva (Trigonella foenum-graecum L.) al Código Alimentario Argentino mediante la modificación del Artículo 822 y la creación del Artículo 1221 bis, estableciendo los parámetros físico-químicos obligatorios para su comercialización, tales como los límites máximos de humedad y cenizas.",
+  "puntos_clave": [
+   "Se incorpora el fenogreco o alholva en la tabla de hortalizas del Artículo 822 del Código Alimentario Argentino.",
+   "Se incorpora el Artículo 1221 bis que define las exigencias de humedad y cenizas para las semillas.",
+   "La norma establece que la entrada en vigencia opera al día siguiente de su publicación oficial."
+  ],
+  "impacto_practico": "Permite a los productores, importadores y comercializadores de alimentos ajustar el perfil técnico y el rotulado de las semillas y hojas de fenogreco o alholva a los estándares bromatológicos nacionales.",
+  "normas_citadas": [
+   "Decreto N° 815/1999",
+   "Decreto N° 50/2019"
+  ],
+  "etiquetas": [
+   "código alimentario argentino",
+   "fenogreco",
+   "alholva",
+   "alimentos"
+  ],
+  "cita_sugerida": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca, Resolución Conjunta 9/2026, Boletín Oficial, 17 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Incorpórase el fenogreco o alholva (Trigonella foenum-graecum L.) en la tabla del Artículo 822",
+   "La presente resolución entrará en vigencia al día siguiente de su publicación"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Incorpórase el fenogreco o alholva (Trigonella foenum-graecum L.) en la tabla del Artículo 822 del Código Alimentario Argentino, bajo el título HORTALIZAS DE HOJAS (EXCEPTO LAS DEL GÉNERO BRASSICA), de la siguiente manera: “Nombre común: Fenogreco o alholva, hojas y/o semillas germinadas. Nombre taxonómico: Trigonella foenum-graecum L.” ARTÍCULO 2°.- Incorpórese el Artículo 1221 bis al Código Alimentario Argentino, el que quedará redactado de la siguiente manera “Artículo 1221 bis",
+  "oficial": {},
+  "fecha": "2026-12-17T03:00:00+00:00",
+  "ingresado": "2026-12-17T07:13:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "012ae0748436",
+  "url_hash": "012ae0748436bc8f39c88c041625338555000608828b9fa7145922aa3d93838e",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351952/20261217",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Código Alimentario Argentino: incorporación de la alulosa como edulcorante",
+  "titulo_original": "Resolución Conjunta 8/2026 — Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "bajada": "Se incorpora la alulosa al Código Alimentario Argentino como ingrediente con función edulcorante, estableciendo sus especificaciones, restricciones de uso y rotulado obligatorio.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 8/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 8/2026",
+  "holding": "Se dispuso la incorporación de la alulosa en el Capítulo XXII del Código Alimentario Argentino, determinando su definición, características físicas, especificaciones técnicas, restricciones en alimentos para lactantes y la obligación de incluir una leyenda sobre efectos laxantes.",
+  "puntos_clave": [
+   "Se incorpora la alulosa como ítem 29 del Artículo 1417 del Código Alimentario Argentino.",
+   "Se fijan especificaciones estrictas sobre contenido mínimo, humedad, cenizas y plomo.",
+   "Se prohíbe su utilización en alimentos destinados a lactantes y niños pequeños."
+  ],
+  "impacto_practico": "Permite a la industria alimentaria utilizar la alulosa como ingrediente edulcorante de bajo aporte calórico, cumpliendo con los parámetros bromatológicos y de rotulado exigidos normativamente.",
+  "normas_citadas": [
+   "Decreto N° 815/1999",
+   "Decreto N° 50/2019",
+   "Decreto N° 35/2025"
+  ],
+  "etiquetas": [
+   "código alimentario argentino",
+   "alulosa",
+   "edulcorante",
+   "industria alimentaria"
+  ],
+  "cita_sugerida": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca, Resolución Conjunta 8/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Incorpórase el ítem 29 al Artículo 1417 del Código Alimentario Argentino",
+   "ingrediente alimentario con función edulcorante en alimentos",
+   "No se permite su uso en alimentos para lactantes y niños pequeños"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Incorpórase el ítem 29 al Artículo 1417 del Código Alimentario Argentino (CAA), el que quedará redactado de la siguiente manera: “29. ALULOSA Sinónimos: D-alulosa; D-psicosa Definición: Monosacárido de bajo aporte calórico, epímero de la D-fructosa en posición C-3, obtenido por conversión enzimática de azúcares provenientes de fuentes vegetales. Características: Se presenta como polvo cristalino blanco o casi blanco, o como solución acuosa (jarabe), ambos de sabor dulce. Uso: ingr",
+  "oficial": {},
+  "fecha": "2026-12-17T03:00:00+00:00",
+  "ingresado": "2026-12-17T07:13:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Decreto N° 977/1996"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ce733f9b939e",
+  "url_hash": "ce733f9b939eb786ba7a60c300f9bd08f408399d260c736b64d5d95fc8e9d28a",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/16/esma-apelaron-la-condena-del-ex-oficial-de-prefectura-sentenciado-por-el-secuestro-de-rodolfo-walsh/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Apelaron la condena al exoficial Gonzalo Sánchez por crímenes en la ESMA",
+  "titulo_original": "ESMA: apelaron la condena del ex oficial de Prefectura sentenciado por el secuestro de Rodolfo Walsh",
+  "bajada": "Las partes impugnaron la sentencia dictada contra el exoficial de inteligencia de la Prefectura Naval por delitos de lesa humanidad cometidos en la ESMA.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "ESMA IX",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal N.º 5 concedió los recursos de casación interpuestos por el Ministerio Público Fiscal, la querella unificada y la defensa contra la condena a 16 años y 8 meses de prisión impuesta a Gonzalo Sánchez por privaciones ilegítimas de la libertad, elevando las actuaciones a la Cámara Federal de Casación Penal para su revisión.",
+  "puntos_clave": [
+   "La querella solicitó que los hechos sean calificados como genocidio y la pena elevada a prisión perpetua.",
+   "El Ministerio Público Fiscal pidió una condena de 25 años de prisión y cuestionó la absolución por el beneficio de la duda en un caso.",
+   "La defensa solicitó la reducción de la pena argumentando una participación secundaria y objetó la suspensión del haber previsional."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos seguir el debate sobre la calificación legal, el grado de participación criminal y la graduación de las penas en el marco de las causas por delitos de lesa humanidad de la megacausa ESMA.",
+  "normas_citadas": [
+   "art. 118 CN",
+   "art. 19 inc. 4° CP",
+   "art. 40 CP",
+   "art. 41 CP"
+  ],
+  "etiquetas": [
+   "esma",
+   "lesa humanidad",
+   "casación penal",
+   "rodolfo walsh"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, recurso contra condena de Gonzalo Sánchez en causa ESMA, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T22:04:49+00:00",
+  "ingresado": "2026-12-17T07:24:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c16af5ab2a02",
+  "url_hash": "c16af5ab2a02b095998f4d484ca15d15aa5a369dd400dcd078f48a31eea6bdfc",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/16/casacion-rechazo-la-prision-domiciliaria-de-un-acusado-de-dirigir-una-organizacion-narco-desde-la-carcel-de-coronda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación rechazó la prisión domiciliaria de acusado de dirigir organización narco desde la cárcel",
+  "titulo_original": "Casación rechazó la prisión domiciliaria de un acusado de dirigir una organización narco desde la cárcel de Coronda",
+  "bajada": "La Sala IV de la Cámara Federal de Casación Penal confirmó por unanimidad el rechazo del arresto domiciliario a un imputado por narcotráfico que alegó la vulnerabilidad de su madre enferma y su hermano con discapacidad.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal determinó que las causales humanitarias para el arresto domiciliario no operan de forma automática y deben ponderarse frente a la gravedad de los delitos y los riesgos procesales, máxime cuando se le atribuye al imputado haber dirigido una estructura narcocriminal desde el propio establecimiento carcelario.",
+  "puntos_clave": [
+   "La Casación confirmó la negativa de prisión domiciliaria a un acusado de narcotráfico alojado en la cárcel de Coronda.",
+   "La defensa invocó la delicada situación de salud de su madre y su hermano con discapacidad requiriendo asistencia permanente.",
+   "Los jueces ponderaron la falta de acreditación de que el imputado fuera el único sostén y los riesgos procesales ante su rol de organizador."
+  ],
+  "impacto_practico": "Establece criterios sobre la valoración restrictiva de la prisión domiciliaria por razones humanitarias cuando concurren delitos graves de criminalidad organizada y peligro de entorpecimiento.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "narcotráfico",
+   "crimen organizado",
+   "riesgos procesales"
+  ],
+  "cita_sugerida": "CFCP, Sala IV, Camelino, Marcelo Daniel s/ recurso de casación, 16/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T22:00:38+00:00",
+  "ingresado": "2026-12-17T07:24:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6acec6df81b8",
+  "url_hash": "6acec6df81b8291dc51c606801bf7be47b067cbf73939ec4b7224d6d6c27b673",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/16/vialidad-ii-un-ex-funcionario-defendio-una-adjudicacion-al-grupo-baez-y-una-testigo-hablo-de-presiones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio Vialidad II: defensa de exfuncionario y declaración testimonial",
+  "titulo_original": "Vialidad II: un ex funcionario defendió una adjudicación al Grupo Báez y una testigo habló de presiones",
+  "bajada": "Durante el juicio oral, un exfuncionario defendió la adjudicación de una licitación al Grupo Báez y una testigo relató presiones y pedidos de dinero.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal N.º 2",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "En el marco de la etapa de producción de prueba del juicio oral, un exgerente de Planeamiento de la DNV justificó la actualización de la documentación de una UTE integrada por Austral Construcciones mediante una cláusula de excepción, mientras que una testigo declaró sobre supuestas presiones y amenazas sufridas por un directivo de otra constructora para no participar en licitaciones.",
+  "puntos_clave": [
+   "Ampliación de indagatoria de exfuncionarios acusados de presunta administración fraudulenta agravada.",
+   "Justificación de la excepción aplicada en un certificado de capacidad vencido para una UTE con Austral Construcciones.",
+   "Testimonio sobre presiones y exigencias de dinero atribuidas a un directivo fallecido de otra empresa constructora."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el estado procesal del juicio Vialidad II ante el TOF 2 y los argumentos defensivos expuestos en las indagatorias.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "vialidad",
+   "administracion fraudulenta",
+   "austral construcciones",
+   "juicio oral"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal N.º 2, causa Vialidad II, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T21:57:04+00:00",
+  "ingresado": "2026-12-17T07:25:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "81b2bc645683",
   "url_hash": "81b2bc645683e58c3a5a60ec92145e01cae729dd138d52b5a6f9f3024e60b2c2",
   "fuente": "mpf",
@@ -96,6 +1020,64 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d2d0694cc928",
+  "url_hash": "d2d0694cc9284a329809e7ac0680897ae3715b0cba3249703f3c6d6b6c3ddb33",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105118-la-canasta-no-se-achica",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Alimentos provisorios: confirman cuota por ser menor a la actualizada",
+  "titulo_original": "La canasta no se achica",
+  "bajada": "La Cámara de Gualeguaychú rechazó la apelación de un padre contra los alimentos provisorios, al advertir que la suma fijada era inferior a la prestación anterior ajustada por inflación.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Sala Primera Civil y Comercial de la Cámara de Apelaciones de Gualeguaychú",
+  "caratula": "R. M. A. C/ M. N. A. S/ INCIDENTE AUMENTO CUOTA ALIMENTARIA",
+  "identificador_legal": "Expt. Nº 9457/F",
+  "id_legal_norm": "EXPT. No 9457/F",
+  "holding": "La fijación de alimentos provisorios encuentra sustento legal frente a la alteración de los ingresos del obligado y procede cuando la suma establecida no supera, en términos reales y de poder adquisitivo, a la cuota previamente vigente, incluso bajo un régimen de cuidado personal compartido.",
+  "puntos_clave": [
+   "Los alimentos provisorios buscan cubrir sin demoras los gastos imprescindibles e impostergables hasta la sentencia definitiva.",
+   "El régimen de cuidado personal compartido no obsta por sí solo a la fijación de una cuota alimentaria a cargo del progenitor con mayor capacidad económica.",
+   "La comparación objetiva con la cuota anterior actualizada por el IPC del INDEC demuestra que el monto cuestionado no implica un incremento real."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales justificar la procedencia y razonabilidad de los alimentos provisorios en incidentes de aumento de cuota mediante la ponderación de la depreciación inflacionaria respecto de prestaciones anteriores.",
+  "normas_citadas": [
+   "art. 544 del Código Civil y Comercial",
+   "art. 666 del CCC",
+   "art. 43 de la Ley Procesal de Familia",
+   "art. 140 de la Ley Procesal de Familia",
+   "art. 257 CPCC"
+  ],
+  "etiquetas": [
+   "alimentos provisorios",
+   "cuota alimentaria",
+   "cuidado compartido",
+   "canasta de crianza"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones - Sala Primera Civil y Comercial de Gualeguaychú, R. M. A. c/ M. N. A. s/ Incidente aumento cuota alimentaria, 14/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063473-original.pdf"
+  },
+  "fecha": "2026-12-16T17:47:16+00:00",
+  "ingresado": "2026-12-17T07:14:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -267,6 +1249,292 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "6d46f3269bda",
+  "url_hash": "6d46f3269bda2b206e7abf6c7d0808008808bd747177ac433b87ea4158f72276",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105116-las-victimas-participan-en-el-proceso",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reglamentación de la intervención de víctimas en el proceso penal bonaerense",
+  "titulo_original": "Las víctimas participan en el proceso",
+  "bajada": "La Suprema Corte bonaerense delimitó las responsabilidades sobre la participación y comunicación con las víctimas en el proceso penal, ratificando el rol del Ministerio Público Fiscal para preservar la imparcialidad judicial.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de la provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Suprema Corte de Justicia de la provincia de Buenos Aires estableció que corresponde al Ministerio Público Fiscal, y no a los órganos jurisdiccionales, actuar como el interlocutor institucional primario para gestionar la comunicación y recabar la opinión de las víctimas. Esta distribución preserva el modelo acusatorio y resguarda la imparcialidad del magistrado durante el proceso penal y la etapa de ejecución de la pena.",
+  "puntos_clave": [
+   "El Ministerio Público Fiscal es el principal interlocutor institucional encargado de mantener comunicación con la víctima y recabar su opinión.",
+   "Se busca preservar el modelo acusatorio y la imparcialidad del juez, evitando asignarle deberes de gestión en la comunicación procesal previa.",
+   "Se dispuso la creación de una mesa de trabajo interinstitucional para desarrollar sistemas digitales que aseguren la trazabilidad y registro de la voluntad de las víctimas."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y fiscales delimitar con precisión las cargas procesales en materia de participación de víctimas, eximiendo a los magistrados de la gestión directa de las notificaciones y reforzando el rol requirente del Ministerio Público.",
+  "normas_citadas": [
+   "Ley provincial 15.232",
+   "decreto reglamentario 599/21",
+   "Ley nacional 27.372",
+   "Ley 14.442"
+  ],
+  "etiquetas": [
+   "víctimas",
+   "proceso penal",
+   "ministerio público fiscal",
+   "imparcialidad judicial",
+   "buenos aires"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de la provincia de Buenos Aires, reglamentación sobre intervención de víctimas en el proceso penal",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T16:56:34+00:00",
+  "ingresado": "2026-12-17T07:15:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7bc584f50b88",
+  "url_hash": "7bc584f50b8844377acff433cf0bbf4c145a34e959ccd6e356ace1149800f780",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105115-garantia-de-estafa",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cautelar contra banco por préstamo fraudulento y consumidor hipervulnerable",
+  "titulo_original": "Garantía de estafa",
+  "bajada": "Ordenan a una entidad bancaria suspender el cobro de un préstamo obtenido mediante estafa digital y preservar la evidencia, reconociendo la hipervulnerabilidad del afectado.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Unidad Jurisdiccional Civil Nº 1 de Cipolletti",
+  "caratula": "NISDIL, OSVALDO MARCELO C/ BANCO DE GALICIA Y BUENOS AIRES S.A. S/ MEDIDA CAUTELAR (AUTÓNOMAS)",
+  "identificador_legal": "Expte. CI-03177-C-2026",
+  "id_legal_norm": "EXPTE. CI-03177-C-2026",
+  "holding": "Corresponde dictar una medida cautelar que ordene al banco abstenerse de cobrar las cuotas de un préstamo no solicitado y de informar al afectado en bases de riesgo crediticio, al acreditarse verosímil la relación de consumo y la hipervulnerabilidad de un jubilado de 65 años afectado por una maniobra de fraude digital.",
+  "puntos_clave": [
+   "Se otorga medida cautelar para suspender el cobro de un préstamo personal obtenido mediante estafa digital.",
+   "Se reconoce la hipervulnerabilidad del consumidor por su edad y escasa familiaridad con herramientas tecnológicas.",
+   "Se ordena al banco preservar los registros digitales, direcciones IP y traza de la validación biométrica."
+  ],
+  "impacto_practico": "Brinda una herramienta procesal a los litigantes para proteger preventivamente a jubilados y consumidores hipervulnerables víctimas de fraudes bancarios digitales, suspendiendo ejecuciones y obligaciones de pago mientras se sustancia el fondo.",
+  "normas_citadas": [
+   "Ley 24.240",
+   "art. 1092 CCyC",
+   "art. 1093 CCyC",
+   "art. 212 CPCC"
+  ],
+  "etiquetas": [
+   "consumidor hipervulnerable",
+   "medida cautelar",
+   "estafa digital",
+   "préstamo bancario",
+   "fraude informático"
+  ],
+  "cita_sugerida": "Unidad Jurisdiccional Civil Nº 1 de Cipolletti, \"Nisdil, Osvaldo Marcelo c/ Banco de Galicia y Buenos Aires S.A. s/ medida cautelar\", 10/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063468-original.pdf"
+  },
+  "fecha": "2026-12-16T16:30:57+00:00",
+  "ingresado": "2026-12-17T07:16:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2fe952a5357c",
+  "url_hash": "2fe952a5357c95e95d82e3456b56d1386884765a96f68c19b581e7f9c9e47f84",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105114-hablar-mas-y-escribir-menos",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prisión preventiva: defensorías bonaerenses exigen audiencias orales",
+  "titulo_original": "Hablar más y escribir menos",
+  "bajada": "Las Defensorías Generales de San Martín, Zárate-Campana y Pergamino dictaron instrucciones generales para obligar a litigar oralmente las prisiones preventivas.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Defensorías Generales de San Martín, Zárate-Campana y Pergamino",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Ante la práctica generalizada de resolver las prisiones preventivas por escrito en la provincia de Buenos Aires, vulnerando el Código Procesal Penal y estándares de defensa efectiva, las Defensorías Generales de San Martín, Zárate-Campana y Pergamino emitieron instrucciones para exigir audiencias orales, públicas y presenciales centradas en el plazo de la cautelar, los riesgos procesales y las condiciones de alojamiento.",
+  "puntos_clave": [
+   "Instrucciones generales de las defensorías departamentales para exigir audiencias orales de prisión preventiva.",
+   "Crítica al trámite escrito por contravenir el artículo 168 bis del Código Procesal Penal bonaerense y estándares internacionales.",
+   "Obligación de debatir tres ejes: duración de la cautelar, riesgos procesales y condiciones de alojamiento."
+  ],
+  "impacto_practico": "Obliga a los defensores públicos de los departamentos judiciales mencionados a requerir audiencias presenciales obligatorias, modificando el modelo escrito predominante y potenciando la contradicción en materia de medidas de coerción.",
+  "normas_citadas": [
+   "art. 168 bis CPP BA",
+   "Ley 13.449"
+  ],
+  "etiquetas": [
+   "prisión preventiva",
+   "oralidad",
+   "defensa pública",
+   "buenos aires",
+   "medidas cautelares"
+  ],
+  "cita_sugerida": "Defensorías Generales de San Martín, Zárate-Campana y Pergamino, Instrucciones Generales sobre audiencias de prisión preventiva, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T16:13:39+00:00",
+  "ingresado": "2026-12-17T07:16:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "749248b12f86",
+  "url_hash": "749248b12f866f998f5b7514b878d064c53f66b96dd0826092dde47531f0914c",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105113-una-estafa-dos-responsables",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad concurrente de banco y telco por vaciamiento por SIM swapping",
+  "titulo_original": "Una estafa, dos responsables",
+  "bajada": "Condenan solidariamente o en forma concurrente a Banco Supervielle y Telecom Argentina a indemnizar a una clienta por una estafa mediante SIM swapping.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional de Primera Instancia en lo Comercial N° 22",
+  "caratula": "c/ BANCO SUPERVIELLE S.A. Y OTRO s/ORDINARIO",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La jueza estableció la responsabilidad concurrente de la entidad bancaria y de la empresa de telecomunicaciones por los daños derivados de un fraude informático por SIM swapping, al considerar que la operadora no acreditó la debida verificación de identidad en el cambio de chip y el banco no adoptó medidas de seguridad suficientes para prevenir operaciones inusuales, declarando la ineficacia de las transacciones por falta de consentimiento.",
+  "puntos_clave": [
+   "Se estableció la responsabilidad concurrente entre el banco y la empresa de telecomunicaciones por el daño sufrido mediante SIM swapping.",
+   "El cumplimiento de normativas mínimas de seguridad por parte del banco no lo exime si no adoptó medidas eficaces frente a operaciones inusuales de gran magnitud.",
+   "Se declaró la ineficacia de las operaciones bancarias y la restitución de los fondos al no mediar consentimiento válido de la actora."
+  ],
+  "impacto_practico": "Permite a los litigantes fundar reclamos conjuntos contra entidades financieras y prestadoras de servicios de telecomunicaciones ante fraudes informáticos, exigiendo la prueba rigurosa de los procedimientos de validación de identidad y seguridad.",
+  "normas_citadas": [
+   "art. 42 CN",
+   "arts. 259 y 260 CCyCN",
+   "art. 53 Ley 24.240",
+   "art. 52 bis Ley 24.240",
+   "art. 1731 CCyCN"
+  ],
+  "etiquetas": [
+   "sim swapping",
+   "estafa bancaria",
+   "responsabilidad concurrente",
+   "defensa del consumidor"
+  ],
+  "cita_sugerida": "Juzgado Nacional de Primera Instancia en lo Comercial N° 22, c/ BANCO SUPERVIELLE S.A. Y OTRO s/ORDINARIO, 15/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063469-original.pdf"
+  },
+  "fecha": "2026-12-16T15:15:53+00:00",
+  "ingresado": "2026-12-17T07:17:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ab81f511a82e",
+  "url_hash": "ab81f511a82e0dfff14d8c31aa44cdf7153663214ea508ba49729f746c5fc40c",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105085-mala-praxis-del-abogado-cuanto-vale-un-juicio-que-pudo-ganarse",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Mala praxis del abogado: el análisis de la pérdida de chance y la cuantificación del daño",
+  "titulo_original": "Mala praxis del abogado: cuánto vale un juicio que pudo ganarse",
+  "bajada": "Análisis sobre la responsabilidad civil de los profesionales liberales ante la negligencia procesal y los criterios para indemnizar la pérdida de chance.",
+  "tipo": "Doctrina",
+  "materia": "Civil y Comercial",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La responsabilidad civil del abogado por negligencia procesal exige acreditar la existencia de un daño y su nexo causal mediante la ponderación de las probabilidades de éxito que tenía el litigio frustrado, configurando una pérdida de chance y no la transferencia automática del monto de la pretensión original.",
+  "puntos_clave": [
+   "La actividad profesional constituye en principio una obligación de medios, siendo subjetiva la responsabilidad según el Código Civil y Comercial.",
+   "La frustración de un proceso por negligencia da lugar a la indemnización por pérdida de chance y no al reembolso automático del total reclamado.",
+   "El magistrado debe evaluar retrospectivamente la viabilidad de la pretensión original ponderando las probabilidades de éxito y evitando el sesgo retrospectivo."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos dimensionar adecuadamente la carga probatoria y los criterios de cuantificación en demandas por mala praxis profesional.",
+  "normas_citadas": [
+   "art. 1768 CCyC",
+   "art. 1724 CCyC",
+   "art. 1725 CCyC",
+   "art. 1738 CCyC",
+   "art. 1739 CCyC"
+  ],
+  "etiquetas": [
+   "mala praxis",
+   "responsabilidad profesional",
+   "pérdida de chance",
+   "obligación de medios"
+  ],
+  "cita_sugerida": "Diario Judicial, Mala praxis del abogado: cuánto vale un juicio que pudo ganarse, 16 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-16T15:04:54+00:00",
+  "ingresado": "2026-12-17T07:17:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9451b282eec8",
   "url_hash": "9451b282eec83b57211a9c76f0ef7e3d5ff9bc6b9d59bde900d54388a0cd846d",
   "fuente": "mpf",
@@ -311,6 +1579,63 @@
   "oficial": {},
   "fecha": "2026-12-16T14:37:10+00:00",
   "ingresado": "2026-12-16T21:03:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9af76b837171",
+  "url_hash": "9af76b83717121282dfd90badc1e65a328ea4c37e01ec5bac4c9587576bee70b",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105112-el-perro-es-de-familia",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Competencia del fuero de familia en disputas por animales de compañía en familias multiespecie",
+  "titulo_original": "El perro es de familia",
+  "bajada": "Un tribunal civil declinó su competencia para resolver la reivindicación de un perro y remitió las actuaciones al fuero de Familia, al considerar que los animales de compañía son seres sintientes integrantes de una familia multiespecie.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Salta",
+  "tribunal": "Juzgado de Primera Instancia en lo Civil y Comercial de Tartagal",
+  "caratula": "B.E.R. contra A.C.J por reivindicación",
+  "identificador_legal": "Expte. Nº EXP - XXXX",
+  "id_legal_norm": null,
+  "holding": "La disputa judicial sobre la tenencia o restitución de un animal de compañía no puede resolverse bajo las reglas estrictas de las acciones reales sobre cosas muebles o la mera cosificación, sino que debe encuadrarse en el fuero de Familia por tratarse de un ser sintiente inserto en una familia multiespecie fundada en la socioafectividad.",
+  "puntos_clave": [
+   "Los animales de compañía no deben ser considerados como cosas muebles ordinarias sino como seres sintientes con tutela jurídica propia.",
+   "Las controversias sobre la tenencia o custodia de animales en el ámbito doméstico corresponden por fuero de atracción a Familia y no a Civil y Comercial.",
+   "Se distingue el fuero de Familia para lazos afectivos de las transacciones comerciales de animales que continúan en el fuero patrimonial."
+  ],
+  "impacto_practico": "Obliga a los litigantes y operadores jurídicos a canalizar las disputas por tenencia o régimen de comunicación de mascotas a través de los juzgados de familia, abandonando las acciones reales de reivindicación de carácter patrimonial.",
+  "normas_citadas": [
+   "art. 227 CCCN",
+   "Ley 14.346",
+   "art. 41 CN"
+  ],
+  "etiquetas": [
+   "familia multiespecie",
+   "seres sintientes",
+   "competencia material",
+   "derecho de familia",
+   "animales de compañía"
+  ],
+  "cita_sugerida": "Juzgado de Primera Instancia en lo Civil y Comercial de Tartagal, B.E.R. c/ A.C.J. s/ reivindicación, 10 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063466-original.pdf"
+  },
+  "fecha": "2026-12-16T13:18:29+00:00",
+  "ingresado": "2026-12-17T07:19:15+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -2667,14 +3992,23 @@
   "oficial": {},
   "fecha": "2026-12-15T03:00:00+00:00",
   "ingresado": "2026-12-15T20:19:37+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105105-registros-extendidos",
+    "titulo": "Registros extendidos",
+    "fecha": "2026-12-15T16:48:02+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T07:19:47+00:00"
  },
  {
   "id": "367534a842f2",
@@ -9062,14 +10396,23 @@
   },
   "fecha": "2026-12-10T15:00:00+00:00",
   "ingresado": "2026-12-11T05:40:30+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67233",
+    "titulo": "Seguridad social (Nacional / Seguridad Social)",
+    "fecha": "2026-12-17T07:09:49+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-17T07:21:06+00:00"
  },
  {
   "id": "f75ba2abb5d9",

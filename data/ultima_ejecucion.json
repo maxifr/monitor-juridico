@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-16T20:55:35+00:00",
- "fin": "2026-12-16T21:09:10+00:00",
- "duracion_s": 814.9,
+ "inicio": "2026-12-17T07:09:22+00:00",
+ "fin": "2026-12-17T07:26:00+00:00",
+ "duracion_s": 997.3,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 158,
- "ya_vistos": 135,
- "prefiltrados": 1,
+ "candidatos": 254,
+ "ya_vistos": 151,
+ "prefiltrados": 73,
  "antiguos": 0,
- "descartados_triage": 8,
- "curados": 14,
- "descartados_ia": 2,
+ "descartados_triage": 4,
+ "curados": 26,
+ "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 8,
- "fusionados": 4,
+ "publicados": 24,
+ "fusionados": 2,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -23,14 +23,13 @@
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "bora": {
-   "candidatos": 0,
-   "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: No se pudo obtener https://www.boletinoficial.gob.ar/seccion/primera: timed out"
+   "candidatos": 79,
+   "nuevos": 7,
+   "ok": true
   },
   "saij": {
    "candidatos": 0,
@@ -52,28 +51,27 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 8,
+   "nuevos": 0,
    "ok": true
   },
   "ijudicial": {
    "candidatos": 10,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 0,
+   "candidatos": 18,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
+   "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 2,
+   "nuevos": 0,
    "ok": true
   },
   "aldia": {
@@ -83,35 +81,49 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 12,
    "ok": true
   },
   "eldial": {
-   "candidatos": 10,
-   "nuevos": 2,
+   "candidatos": 9,
+   "nuevos": 6,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 3,
+   "nuevos": 6,
    "ok": true
   }
  },
  "errores": [
-  "bora: ErrorHTTP: No se pudo obtener https://www.boletinoficial.gob.ar/seccion/primera: timed out",
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
-  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
-  "palabras_derecho: ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
+  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
  ],
  "nuevas": [
-  "81b2bc645683",
-  "9d7adc0128d8",
-  "9451b282eec8",
-  "868dae854bce",
-  "b96cf286fcf1",
-  "c20980b088ab",
-  "e9543f30b00b",
-  "451162c15b7f"
+  "cfc272466cad",
+  "53ad538d545e",
+  "fb62081ee90a",
+  "012ae0748436",
+  "2513a7702741",
+  "94bbda056ec4",
+  "d2d0694cc928",
+  "6d46f3269bda",
+  "7bc584f50b88",
+  "2fe952a5357c",
+  "749248b12f86",
+  "ab81f511a82e",
+  "9af76b837171",
+  "652ec8789350",
+  "374eec52550b",
+  "9f7b4a6767d2",
+  "097edc0ebc47",
+  "691303f815fb",
+  "aa9a44269acd",
+  "df0226e9ed5b",
+  "43775a0a9f5e",
+  "ce733f9b939e",
+  "c16af5ab2a02",
+  "6acec6df81b8"
  ]
 }
