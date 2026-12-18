@@ -372,56 +372,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "ea9531d797ec",
-  "url_hash": "ea9531d797eced9afc4a3cac8108c7ecdc5e41f3462ec84add2842a41d3e045d",
-  "fuente": "infobae",
-  "fuente_nombre": "Infobae Judiciales",
-  "url": "https://www.infobae.com/judiciales/2026/11/30/siempre-supimos-que-wagner-no-habia-actuado-solo-la-reaccion-de-una-amiga-de-micaela-garcia-tras-el-fallo/",
-  "prioridad": 40,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Caso Micaela García: condenan a prisión perpetua a Néstor Pavón como coautor del femicidio",
-  "titulo_original": "“Siempre supimos que Wagner no había actuado solo”: la reacción de una amiga de Micaela García tras el fallo",
-  "bajada": "La Justicia condenó a Néstor Roberto Pavón a prisión perpetua por considerarlo coautor del abuso sexual y femicidio de Micaela García, ocurrido en 2017.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "Entre Ríos",
-  "tribunal": "Tribunal de Juicio",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "El tribunal concluyó que Néstor Roberto Pavón intervino conjuntamente con Sebastián Wagner en el traslado, abuso sexual y homicidio de Micaela García, revirtiendo la condena previa por encubrimiento y sentenciándolo como coautor a prisión perpetua.",
-  "puntos_clave": [
-   "Néstor Roberto Pavón fue condenado a prisión perpetua como coautor del abuso sexual con acceso carnal y homicidio calificado por alevosía, criminis causa y femicidio.",
-   "En un juicio anterior, Pavón había sido responsabilizado únicamente por encubrimiento, pero dicha resolución fue anulada y la Suprema Corte ordenó un nuevo debate.",
-   "El tribunal ordenó la detención inmediata de Pavón y dispuso que continúe con prisión preventiva ante la existencia de riesgo de fuga."
-  ],
-  "impacto_practico": "Permite a los operadores jurídicos analizar la revisión de calificaciones legales en delitos complejos de autoría plural y los criterios sobre prisión preventiva ante riesgos procesales.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "femicidio",
-   "prisión perpetua",
-   "coautoría",
-   "violencia de género"
-  ],
-  "cita_sugerida": "Tribunal de Juicio, caso Micaela García, sentencia de coautoría y prisión perpetua, 2026.",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-11-30T16:59:48+00:00",
-  "ingresado": "2026-12-01T01:54:54+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "e5706de00012",
   "url_hash": "e5706de000128d0149208672e956b02b4409d899170060d2296d82aba51ebb05",
   "fuente": "diario_judicial",
@@ -6506,6 +6456,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/14/ara-san-juan-casacion-escuchara-este-jueves-a-las-partes-antes-de-resolver-los-recursos-contra-la-sentencia/",
     "titulo": "ARA San Juan: Casación escuchará este jueves a las partes antes de resolver los recursos contra la sentencia",
     "fecha": "2026-12-14T21:49:11+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/ara-san-juan-las-causas-del-hundimiento-volvieron-a-debatirse-ante-casacion/",
+    "titulo": "ARA San Juan: las causas del hundimiento volvieron a debatirse ante Casación",
+    "fecha": "2026-12-17T22:15:53+00:00"
    }
   ],
   "verificacion": {
@@ -6517,7 +6474,7 @@
    ]
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-15T10:25:29+00:00"
+  "actualizado": "2026-12-18T06:46:54+00:00"
  },
  {
   "id": "ec88d64886c4",

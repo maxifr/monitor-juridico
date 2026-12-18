@@ -1,5 +1,864 @@
 [
  {
+  "id": "da6ccf5e3f4c",
+  "url_hash": "da6ccf5e3f4c35ab7ec15dd705c45e80c7be3e3ce1be8fb1686de7a016f901eb",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67239",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Se deja sin efecto el auto denegatorio del recurso extraordinario federal",
+  "titulo_original": "Apelacion extraordinaria ante la corte suprema (Nacional / Procesal)",
+  "bajada": "La Corte Suprema dejó sin efecto un auto denegatorio del recurso extraordinario federal vinculado al monto mínimo y al tribunal superior de la causa.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se deja sin efecto el auto denegatorio del recurso extraordinario federal al considerarse que la decisión impugnada provenía del tribunal superior de la causa.",
+  "puntos_clave": [
+   "Se impugnó la decisión mediante el remedio federal",
+   "Se cuestionó el auto denegatorio del recurso extraordinario",
+   "Se evaluó la procedencia respecto al tribunal superior de la causa"
+  ],
+  "impacto_practico": "Permite a los litigantes advertir el criterio de la Corte sobre la denegación de recursos extraordinarios y la exigencia del tribunal superior.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "recurso extraordinario",
+   "csjn",
+   "monto minimo",
+   "tribunal superior"
+  ],
+  "cita_sugerida": "CSJN, Apelación extraordinaria ante la Corte Suprema",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T06:29:48+00:00",
+  "ingresado": "2026-12-18T06:40:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "83a3f03e9a6a",
+  "url_hash": "83a3f03e9a6a2bfd01d2937b80a1ce75881ad767c75160c4e9d17d2330a2fbf9",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67236",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condena por abuso sexual con acceso carnal y homicidio",
+  "titulo_original": "Abuso sexual con acceso carnal (Entre Ríos / Penal)",
+  "bajada": "Imputado acusado de secuestrar, abusar sexualmente y quitar la vida a una joven en la vía pública.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "",
+  "caratula": "Caso Micaela",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se reseña el caso penal por secuestro, abuso sexual con acceso carnal y posterior homicidio de una joven, conocido públicamente como Caso Micaela.",
+  "puntos_clave": [
+   "Imputación por secuestro callejero junto a un coautor.",
+   "Delito de abuso sexual con acceso carnal.",
+   "Ocultamiento del cuerpo y homicidio de la víctima."
+  ],
+  "impacto_practico": "Permite analizar los estándares probatorios y la calificación legal en delitos complejos contra la integridad sexual y la vida.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "abuso sexual",
+   "homicidio",
+   "femicidio",
+   "entre ríos"
+  ],
+  "cita_sugerida": "Caso Micaela, Entre Ríos, Penal.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T06:29:48+00:00",
+  "ingresado": "2026-12-18T06:43:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6aaf0356c03f",
+  "url_hash": "6aaf0356c03ffb4aa5b8f2ea7332be3dab6cb51c5cd743a0aa069d2048358eed",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67237",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad civil por daños y perjuicios derivados de afección respiratoria infantil",
+  "titulo_original": "Daños y perjuicios (Buenos Aires / Civil)",
+  "bajada": "Acción de daños y perjuicios iniciada contra una empresa por los graves episodios de broncoespasmos sufridos por una niña debido a la inhalación de polvo y partículas.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Tribunal de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la procedencia de una acción de daños y perjuicios dirigida contra una empresa por la afección respiratoria sufrida por una menor a raíz de la emanación de polvo y partículas.",
+  "puntos_clave": [
+   "Reclamo por daños y perjuicios debido a enfermedad respiratoria infantil.",
+   "Afectación vinculada a la inhalación regular de polvo y partículas emanadas por la demandada.",
+   "Análisis de la responsabilidad civil y nexo causal en sede civil de Buenos Aires."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de responsabilidad civil extracontractual y daños ambientales o vecinales que afectan la salud.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "daños y perjuicios",
+   "responsabilidad civil",
+   "salud infantil",
+   "broncoespasmos"
+  ],
+  "cita_sugerida": "Jurisprudencia de Buenos Aires en materia Civil, Daños y perjuicios.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T06:29:48+00:00",
+  "ingresado": "2026-12-18T06:43:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3ed5407392dc",
+  "url_hash": "3ed5407392dcddc7ab0cc6ce5046d0c90162abdb7f421df809850dc6712069c5",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16861",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La supresión del estatuto cosificante en el anteproyecto de reforma del CCyCN",
+  "titulo_original": "La supresión del estatuto cosificante en el derecho privado argentino: análisis dogmático del anteproyecto de reforma al código civil y comercial de la nación.",
+  "bajada": "Análisis dogmático sobre el anteproyecto de reforma al Código Civil y Comercial en materia de régimen jurídico de los animales y su reconocimiento como sujetos de derecho.",
+  "tipo": "Doctrina",
+  "materia": "Civil y Comercial",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El trabajo analiza la propuesta legislativa tendiente a dejar atrás la consideración tradicional de los animales como cosas, reconociéndolos como sujetos de derecho con intereses propios y su impacto en el derecho privado y las familias multiespecie.",
+  "puntos_clave": [
+   "Estudio del anteproyecto de reforma del Código Civil y Comercial de la Nación.",
+   "Revisión de la superación de la categoría de cosas aplicada a los animales.",
+   "Impacto normativo en el derecho privado y en el concepto de familias multiespecie."
+  ],
+  "impacto_practico": "Brinda herramientas doctrinales para comprender el alcance de las modificaciones proyectadas sobre el estatus jurídico de los animales en el derecho privado argentino.",
+  "normas_citadas": [
+   "Código Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "derecho animal",
+   "reforma legislativa",
+   "sujetos de derecho",
+   "derecho privado"
+  ],
+  "cita_sugerida": "Doctrina sobre la supresión del estatuto cosificante en el anteproyecto de reforma al Código Civil y Comercial.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T06:29:48+00:00",
+  "ingresado": "2026-12-18T06:44:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "25bd86dee56c",
+  "url_hash": "25bd86dee56cab5e6165178a2d0b2632fdfd11165c3700ab7e3b9f1847d9ac28",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67238",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Riesgos del trabajo: Inconstitucionalidad del DNU 669/19 y sanción procesal",
+  "titulo_original": "Riesgos del trabajo (Buenos Aires / Laboral)",
+  "bajada": "Sentencia en materia laboral sobre riesgos del trabajo, ingreso base mensual, inconstitucionalidad del DNU 669/19 y temeridad y malicia.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Tribunal Superior de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "DNU 669/19",
+  "id_legal_norm": "DECRETO 669/2019",
+  "holding": "Se analizan cuestiones relativas a las prestaciones dinerarias, el ingreso base mensual, la inconstitucionalidad del DNU 669/19 y la aplicación de la sanción procesal por temeridad y malicia en el marco de un recurso extraordinario de inaplicabilidad de ley.",
+  "puntos_clave": [
+   "Cuestionamiento sobre el cálculo de las prestaciones dinerarias y el ingreso base mensual.",
+   "Tratamiento de la inconstitucionalidad del DNU 669/19.",
+   "Análisis de la procedencia de la sanción por temeridad y malicia prevista en el artículo 275 de la LCT."
+  ],
+  "impacto_practico": "Útil para litigantes en el fuero laboral de Buenos Aires para argumentar sobre el cálculo indemnizatorio en riesgos del trabajo y la aplicación de sanciones procesales.",
+  "normas_citadas": [
+   "DNU 669/19",
+   "artículo 275 LCT"
+  ],
+  "etiquetas": [
+   "riesgos del trabajo",
+   "ingreso base mensual",
+   "dnu 669/19",
+   "temeridad y malicia"
+  ],
+  "cita_sugerida": "Jurisprudencia Buenos Aires Laboral - Riesgos del trabajo, DNU 669/19",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T06:29:48+00:00",
+  "ingresado": "2026-12-18T06:42:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "117b1f90f571",
+  "url_hash": "117b1f90f571f68c4f67a9f91e000039c1bd07c92def98873dd2fdc09242ae3a",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67240",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Levantamiento de embargo sin tercería fundado en boleto de compraventa",
+  "titulo_original": "Embargo (Nacional / Comercial)",
+  "bajada": "Análisis sobre la procedencia del levantamiento de embargo mediante la vía incidental y su relación con el boleto de compraventa inmobiliaria.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la procedencia del levantamiento de embargo sin necesidad de deducir tercería, invocando un boleto de compraventa inmobiliaria conforme a la normativa vigente.",
+  "puntos_clave": [
+   "Procedencia del levantamiento de embargo sin tercería",
+   "Oponibilidad del boleto de compraventa inmobiliaria frente al embargo",
+   "Aplicación de los artículos 104 del CPCCN y 1170 del CCCN"
+  ],
+  "impacto_practico": "Permite a los litigantes evaluar la vía procesal adecuada para proteger inmuebles adquiridos mediante boleto frente a medidas cautelares trabadas por terceros acreedores.",
+  "normas_citadas": [
+   "art. 104 CPCCN",
+   "art. 1170 CCCN"
+  ],
+  "etiquetas": [
+   "embargo",
+   "boleto de compraventa",
+   "tercería",
+   "inmuebles"
+  ],
+  "cita_sugerida": "Jurisprudencia Nacional Comercial, Embargo: Levantamiento de embargo sin tercería.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T06:29:48+00:00",
+  "ingresado": "2026-12-18T06:40:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "71c05c4e4251",
+  "url_hash": "71c05c4e425169276fe0e214a4468bb42b1667829ae24755726a90d6854334d9",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/una-estacion-de-servicio-debera-pagarle-mas-de-32-millones-a-una-mujer-que-cayo-en-una-pequena-zanja/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad objetiva de estación de servicio por caída de clienta",
+  "titulo_original": "Una estación de servicio deberá pagarle más de $32 millones a una mujer que cayó en una pequeña zanja",
+  "bajada": "La Cámara Civil confirmó la condena a una estación de servicio por la caída de una clienta en una zanja sin protección y elevó la indemnización.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil (Sala J)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma la responsabilidad objetiva de una estación de servicio bajo las normas de defensa del consumidor ante la caída de una persona en una zanja sin rejilla de desagüe, por incumplir el deber de seguridad en instalaciones abiertas al público, elevándose la reparación por incapacidad psicofísica.",
+  "puntos_clave": [
+   "La responsabilidad del establecimiento comercial es objetiva en el marco de una relación de consumo.",
+   "El deber de seguridad abarca la obligación de mantener las instalaciones en condiciones aptas para evitar riesgos a quienes ingresan.",
+   "Se admitió la indemnización por daño psicológico al acompañante que presenció el hecho por encuadrarse dentro de la misma relación de consumo."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de daños y defensa del consumidor, al ratificar el criterio de responsabilidad objetiva en establecimientos comerciales y la valoración conjunta de la prueba ante caídas en zonas de circulación.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad objetiva",
+   "defensa del consumidor",
+   "estacion de servicio",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala J, diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T03:26:53+00:00",
+  "ingresado": "2026-12-18T06:44:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a4f01a6a8e3a",
+  "url_hash": "a4f01a6a8e3aeab1fb88832916a39a4ab4f6b4ace25c79180d54268572b6c5c3",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/les-reprogramaron-el-vuelo-a-barcelona-a-horas-de-partir-la-justicia-ordeno-indemnizar-a-una-familia/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a aerolínea a indemnizar por reprogramar vuelo a Barcelona a horas de partir",
+  "titulo_original": "Les reprogramaron el vuelo a Barcelona a horas de partir: la Justicia ordenó indemnizar a una familia",
+  "bajada": "La Justicia ordenó a una aerolínea indemnizar a una familia por la reprogramación inconsulta de un vuelo internacional, aplicando el Convenio de Montreal y la ley de defensa del consumidor.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil y Comercial Federal n.° 8",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La modificación unilateral de un vuelo internacional y la falta de una solución adecuada por parte de la aerolínea generan responsabilidad contractual, obligando a indemnizar el daño material por la diferencia de pasajes y gastos sobrevinientes, así como el daño moral, con el límite previsto en el Convenio de Montreal.",
+  "puntos_clave": [
+   "La venta de pasajes a través de plataformas intermediarias no libera a la aerolínea de sus obligaciones contractuales frente al pasajero.",
+   "Se admitió el daño material derivado de la compra de nuevos pasajes y gastos de alojamiento, restando el reintegro histórico efectuado.",
+   "Se otorgó indemnización por daño moral ante la angustia y frustración generadas por el cambio de itinerario, rechazando el daño punitivo por ausencia de conductas de extrema gravedad."
+  ],
+  "impacto_practico": "Permite a los litigantes fundamentar reclamos contra líneas aéreas por reprogramaciones intempestivas, exigiendo el reembolso de pasajes sustitutos y gastos conexos bajo el régimen de consumo y el Convenio de Montreal.",
+  "normas_citadas": [
+   "Convenio de Montreal de 1999"
+  ],
+  "etiquetas": [
+   "transporte aéreo",
+   "reprogramación de vuelos",
+   "daño material",
+   "daño moral",
+   "convenio de montreal"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil y Comercial Federal n.° 8, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T03:26:25+00:00",
+  "ingresado": "2026-12-18T06:45:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4fa2523a40bb",
+  "url_hash": "4fa2523a40bbbc3d6011a512072b7b012eda50d8a47152aea30dd969e5d21c58",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/contrato-a-un-abogado-para-denunciar-una-estafa-y-termino-demandandolo-por-no-hacer-nada-debera-indemnizarla-con-mas-de-13-millones/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a abogado a indemnizar a clienta por no realizar gestiones",
+  "titulo_original": "Contrató a un abogado para denunciar una estafa y terminó demandándolo por no hacer nada: deberá indemnizarla con más de $13 millones",
+  "bajada": "Un juzgado civil y comercial de Olavarría condenó a un letrado a pagar más de 13 millones de pesos por daño material y moral tras comprobarse que cobró fondos para iniciar denuncias por estafa y nunca hizo gestiones.",
+  "tipo": "Noticia",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 2 de Olavarría",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se determinó la responsabilidad profesional de un abogado por incumplimiento contractual al acreditarse que recibió dinero para realizar gestiones judiciales y administrativas que nunca inició. La sentencia ordenó la restitución de los fondos y una indemnización por daño moral, rechazando la pérdida de chance por falta de elementos para asegurar el éxito del reclamo original.",
+  "puntos_clave": [
+   "La jueza comprobó la existencia de la relación profesional y la falta total de presentaciones en fueros judiciales y administrativos.",
+   "Se ordenó la restitución de los fondos percibidos por el letrado junto con el pago de una indemnización por daño moral.",
+   "El reclamo por pérdida de chance fue rechazado por no poder demostrarse que las acciones omitidas habrían garantizado un resultado favorable."
+  ],
+  "impacto_practico": "El fallo refuerza la responsabilidad civil de los profesionales del derecho ante el incumplimiento de la obligación de medios y la importancia de rendir cuentas sobre los fondos recibidos de los clientes.",
+  "normas_citadas": [
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "responsabilidad profesional",
+   "daños y perjuicios",
+   "incumplimiento contractual",
+   "daño moral"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 2 de Olavarría, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T03:26:01+00:00",
+  "ingresado": "2026-12-18T06:45:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "cc8d9b2b6420",
+  "url_hash": "cc8d9b2b64208e43310e881a059dca62259ba8e5393df74e3eadba41f7c19e4e",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352035/20261218",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Créase el Programa de Fiscalización “FiscaFácil” para la digitalización de actas",
+  "titulo_original": "Disposición 990/2026 — Ministerio de Economía - Subsecretaría de Defensa del Consumidor y Lealtad Comercial",
+  "bajada": "La Subsecretaría de Defensa del Consumidor y Lealtad Comercial creó el programa FiscaFácil para modernizar y digitalizar las fiscalizaciones, inspecciones y el labrado de actas.",
+  "tipo": "Norma",
+  "materia": "Consumo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Economía - Subsecretaría de Defensa del Consumidor y Lealtad Comercial",
+  "caratula": "",
+  "identificador_legal": "Disposición 990/2026",
+  "id_legal_norm": "DISPOSICION 990/2026",
+  "holding": "Se dispuso la creación del programa de fiscalización 'FiscaFácil' como medio tecnológico para planificar, organizar y labrar actas de inspección mediante dispositivos móviles en el marco de la normativa de defensa del consumidor y lealtad comercial.",
+  "puntos_clave": [
+   "Creación del programa FiscaFácil para el control y fiscalización mediante dispositivos móviles.",
+   "Digitalización del proceso de labrado de actas de inspección y optimización de la trazabilidad.",
+   "Invitación a las jurisdicciones provinciales y CABA a implementar el programa a través del COFEDEC y COFECI."
+  ],
+  "impacto_practico": "Permite a los operadores y autoridades contar con un sistema digital estandarizado para las inspecciones de lealtad comercial y defensa del consumidor.",
+  "normas_citadas": [
+   "Ley N° 19.511",
+   "Ley N° 24.240",
+   "Decreto N° 891/2017",
+   "Decreto N° 274/2019",
+   "Decreto N° 50/2019",
+   "Resolución N° 56/2026"
+  ],
+  "etiquetas": [
+   "defensa del consumidor",
+   "fiscalización",
+   "lealtad comercial",
+   "digitalización"
+  ],
+  "cita_sugerida": "Disposición 990/2026, Subsecretaría de Defensa del Consumidor y Lealtad Comercial, 17/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Créase el Programa de Fiscalización “FiscaFácil” que servirá como medio tecnológico de planificación",
+   "Establécese que el Programa “FiscaFácil” tiene como objetivo fiscalizar, inspeccionar y verificar el cumplimiento",
+   "La presente disposición entrará en vigencia al día siguiente de su publicación en el Boletín Oficial"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Créase el Programa de Fiscalización “FiscaFácil” que servirá como medio tecnológico de planificación, organización, carga de fiscalizaciones, información, y labrado de actas de inspección en el marco de lo establecido en el ¨Protocolo de Vigilancia de Mercado¨ aprobado por la Resolución N° 56 de fecha 6 de marzo de 2026 de la ex SECRETARÍA DE INDUSTRIA Y COMERCIO del MINISTERIO DE ECONOMÍA, las Leyes Nros. 24.240 y sus modificaciones, 19.511 y sus modificaciones, y el Decreto N° 2",
+  "oficial": {},
+  "fecha": "2026-12-18T03:00:00+00:00",
+  "ingresado": "2026-12-18T06:32:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "abd42fcd2e8a",
+  "url_hash": "abd42fcd2e8a672437b264be5581acaf32518c2523afbf344539319143189c3e",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352036/20261218",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Acreditación de plataforma de notificaciones electrónicas de Andina ART",
+  "titulo_original": "Disposición Conjunta 4/2026 — Superintendencia de Riesgos del Trabajo - Gerencia de Control Prestacional y Gerencia Técnica",
+  "bajada": "Se aprueba la plataforma tecnológica de Andina Aseguradora de Riesgos del Trabajo S.A. para efectuar notificaciones electrónicas a los trabajadores en el marco de la Resolución S.R.T. N° 82/2020.",
+  "tipo": "Norma",
+  "materia": "Laboral",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Superintendencia de Riesgos del Trabajo - Gerencia de Control Prestacional y Gerencia Técnica",
+  "caratula": "",
+  "identificador_legal": "Disposición Conjunta 4/2026",
+  "id_legal_norm": "DISPOSICION CONJUNTA 4/2026",
+  "holding": "La Superintendencia de Riesgos del Trabajo tiene por acreditadas las características técnicas de la plataforma tecnológica propuesta por Andina ART S.A. tras verificar el cumplimiento de los estándares de seguridad, inalterabilidad de datos, confidencialidad e identificación de usuarios exigidos por la normativa vigente para las notificaciones electrónicas a trabajadores.",
+  "puntos_clave": [
+   "Se aprueba la solución tecnológica presentada por Andina ART para el envío de cartas documento digitales y notificaciones a trabajadores.",
+   "Se exige garantizar en todo momento la adhesión voluntaria del trabajador al sistema de notificaciones electrónicas.",
+   "La aseguradora debe informar cualquier modificación futura de la plataforma y la SRT se reserva facultades de auditoría."
+  ],
+  "impacto_practico": "Permite a Andina ART utilizar su propia plataforma tecnológica de notificaciones electrónicas a trabajadores, constituyendo un antecedente operativo para la digitalización de comunicaciones en el sistema de riesgos del trabajo bajo los estándares de la SRT.",
+  "normas_citadas": [
+   "Ley N° 19.549",
+   "Ley N° 24.557",
+   "Decreto Reglamentario Nº 1.759/1972",
+   "Resolución S.R.T. Nº 82/2020",
+   "Resolución S.R.T. Nº 51/2024",
+   "Resolución S.R.T. Nº 75/2024"
+  ],
+  "etiquetas": [
+   "riesgos del trabajo",
+   "notificaciones electrónicas",
+   "art",
+   "srt"
+  ],
+  "cita_sugerida": "Disposición Conjunta 4/2026, Superintendencia de Riesgos del Trabajo - Gerencia de Control Prestacional y Gerencia Técnica, 15/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "la solución propuesta por ANDINA A.R.T. S.A. reúne los niveles de seguridad, inalterabilidad de datos, confidencialidad e identificación de usuarios",
+   "debiendo garantizarse en todo momento la voluntariedad del trabajador respecto a su adhesión al sistema de notificaciones electrónicas",
+   "La presente disposición entrará en vigencia a partir del día siguiente al de su publicación en el Boletín Oficial"
+  ],
+  "extracto_oficial": "ARTÍCULO 1º.- Téngase por acreditadas las características técnicas de la plataforma tecnológica propuesta por ANDINA ASEGURADORA DE RIESGOS DEL TRABAJO SOCIEDAD ANÓNIMA, la cual se adjunta como Anexo DI-2026-118332814-APN-SS#SRT, de acuerdo a los Ingresos de esta SUPERINTENDENCIA DE RIESGOS DEL TRABAJO (S.R.T.) N° 2.475.925 de fecha 08 de septiembre de 2026 y N° 2.619.264 de fecha 21 de septiembre de 2026, en el marco de la Resolución de la S.R.T. N° 82 de fecha 16 de diciembre de 2020, para ef",
+  "oficial": {},
+  "fecha": "2026-12-18T03:00:00+00:00",
+  "ingresado": "2026-12-18T06:33:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "637b3d80503a",
+  "url_hash": "637b3d80503a04b8e0ac0f0ceb4180645acbb81d797cdfa90ab19c91e638baa5",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/trata/mar-del-plata-imputaron-y-dictaron-la-prision-preventiva-a-un-hombre-acusado-de-explotar-laboralmente-y-reducir-a-la-servidumbre-a-cuatro-trabajadores-rurales/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Mar del Plata: prisión preventiva a imputado por trata laboral y servidumbre",
+  "titulo_original": "Mar del Plata: imputaron y dictaron la prisión preventiva a un hombre acusado de explotar laboralmente a cuatro trabajadores rurales",
+  "bajada": "La fiscalía formalizó la investigación y logró la prisión preventiva por 90 días de un hombre acusado de explotar laboralmente a cuatro trabajadores rurales en Mar del Plata.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Unidad Fiscal Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dictó la prisión preventiva e imputó formalmente a un hombre por los delitos de trata de personas con fines de explotación laboral y reducción a la servidumbre, tras comprobarse mediante allanamientos que cuatro trabajadores rurales oriundos de Salta vivían en condiciones indignas, soportaban jornadas extensas sin descanso, pagos míseros, amenazas y retención de documentación.",
+  "puntos_clave": [
+   "Formalización de la investigación y dictado de prisión preventiva por 90 días a pedido de la fiscalía.",
+   "El imputado captaba personas en situación de vulnerabilidad en Salta con promesas falsas de mejores condiciones laborales.",
+   "Se impusieron medidas cautelares como el bloqueo de cuentas y el secuestro de vehículos y maquinaria agrícola."
+  ],
+  "impacto_practico": "Ejemplifica el abordaje fiscal de casos de trata laboral rural mediante medidas cautelares patrimoniales urgentes, rescate articulado con organismos nacionales y solicitud de prisión preventiva basada en el sometimiento psicológico y económico.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "trata de personas",
+   "explotación laboral",
+   "prisión preventiva",
+   "trabajo rural",
+   "mar del plata"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Mar del Plata: imputaron y dictaron la prisión preventiva a un hombre acusado de explotar laboralmente y reducir a la servidumbre a cuatro trabajadores rurales, 17 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T20:59:02+00:00",
+  "ingresado": "2026-12-18T06:35:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "00332ef9f88d",
+  "url_hash": "00332ef9f88db2a4eec8db9aed518fa9e85024a95b0b7596efec1159416e6fb7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/rulo-cambiario-elias-piccirillo-y-martin-migueles-seguiran-bajo-investigacion-tras-fallo-de-la-camara-federal/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Federal confirmó la validez de allanamientos en causa por rulo cambiario",
+  "titulo_original": "Rulo cambiario: Elías Piccirillo y Martín Migueles seguirán bajo investigación tras fallo de la Cámara Federal",
+  "bajada": "La Sala II respaldó la investigación sobre maniobras con dólares oficiales y la utilización de pruebas obtenidas a partir de la declaración de un imputado colaborador.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña, Sala II",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal convalidó los allanamientos y el origen de la investigación por el rulo cambiario, al rechazar los planteos de nulidad de las defensas sobre la prueba obtenida mediante un acuerdo de colaboración y el secuestro de un pendrive, por advertir conexidad y motivos objetivos suficientes vinculados a la maniobra investigada.",
+  "puntos_clave": [
+   "La Cámara Federal ratificó la validez de los allanamientos y del origen de la causa por el rulo cambiario.",
+   "Se convalidó el uso como prueba de la declaración de un imputado colaborador y del contenido de un pendrive secuestrado.",
+   "El tribunal destacó que existían motivos objetivos y puntos de contacto suficientes entre los expedientes para justificar las medidas."
+  ],
+  "impacto_practico": "Permite a los fiscales y jueces utilizar elementos probatorios y datos surgidos de declaraciones de colaboradores en causas conexas, siempre que existan motivos objetivos que justifiquen su conexidad y razonabilidad.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "rulo cambiario",
+   "imputado colaborador",
+   "camara federal",
+   "banco central"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, Sala II, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T19:41:22+00:00",
+  "ingresado": "2026-12-18T06:47:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "72ad0a5c40da",
+  "url_hash": "72ad0a5c40dafd967f66663bcebba865e0fd7061c99a586b7a79258927b4f180",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/criminalidad-economica/procesaron-al-lider-de-una-organizacion-narcocriminal-por-instigar-los-homicidios-de-dos-de-sus-integrantes-ocurridos-en-pilar-y-recoletaprocesaron-al-lider-de-una-organizacion-narcocriminal-por-insti/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Procesan con prisión preventiva al líder de una banda narcocriminal por dos homicidios",
+  "titulo_original": "Prisión preventiva para el ciudadano uruguayo acusado de liderar una organización narcocriminal y ordenar dos homicidios en Pilar y Recoleta",
+  "bajada": "El juez federal Adrián González Charvay procesó al presunto jefe de una organización transnacional por narcotráfico, lavado de activos e instigación de dos homicidios.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Campana",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dictó el procesamiento con prisión preventiva del sindicado líder de una organización narcocriminal y de otros integrantes por los delitos de asociación ilícita, tráfico de estupefacientes, instigación de homicidios agravados y lavado de activos, tras una investigación conjunta que demostró que las muertes respondieron a un ajuste de cuentas por la pérdida de un cargamento de droga.",
+  "puntos_clave": [
+   "El juez federal de Campana procesó con prisión preventiva al presunto líder de una organización narcocriminal como instigador de dos homicidios ocurridos en Pilar y Recoleta.",
+   "La pericia balística permitió determinar que el arma utilizada en ambos crímenes era la misma, vinculando los hechos a un ajuste de cuentas por drogas.",
+   "Se dictaron millonarios embargos y procesamientos por lavado de activos contra los miembros de la banda y testaferros."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los estándares de unificación de causas por conexidad balística en narcocriminalidad y el abordaje patrimonial conjunto con PROCELAC.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcotráfico",
+   "homicidio",
+   "asociación ilícita",
+   "lavado de activos",
+   "prisión preventiva"
+  ],
+  "cita_sugerida": "Juzgado Federal de Campana, procesamiento por asociación ilícita, homicidio y lavado de activos, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T19:33:17+00:00",
+  "ingresado": "2026-12-18T06:34:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9456aff02409",
+  "url_hash": "9456aff02409d09a000dd8be59f05ff88e817703c2970380068855be13072f32",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/17/confirman-el-procesamiento-del-juez-cordobes-abel-sanchez-torres-por-presunto-abuso-de-autoridad-y-lesiones-graves/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman procesamiento del juez cordobés Abel Sánchez Torres por abuso de autoridad y lesiones graves",
+  "titulo_original": "Confirman el procesamiento del juez cordobés Abel Sánchez Torres por presunto abuso de autoridad y lesiones graves",
+  "bajada": "La Cámara Federal de Córdoba ratificó el procesamiento del juez Abel Sánchez Torres por presunto hostigamiento laboral y por una designación irregular en una causa penal.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Córdoba",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Córdoba confirmó el procesamiento de un magistrado por abuso de autoridad, derivado de una integración irregular de tribunal contraria al régimen de subrogancias, y por lesiones graves calificadas por violencia de género debido a hostigamiento laboral sostenido.",
+  "puntos_clave": [
+   "Se confirmó el procesamiento del juez Abel Sánchez Torres por abuso de autoridad y lesiones graves calificadas por violencia de género.",
+   "La imputación incluye la integración irregular de la Sala B de Apelaciones en la causa 'Humanes', violando la Ley 27.439.",
+   "Se valoró prueba documental y médica sobre más de 700 días de licencia psiquiátrica de una secretaria de cámara afectada por hostigamiento."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales analizar los estándares sobre violencia laboral, género y la correcta aplicación de las reglas de subrogancia en el ámbito federal.",
+  "normas_citadas": [
+   "Ley 27.439",
+   "Ley 26.485",
+   "Acuerdo 316/2023"
+  ],
+  "etiquetas": [
+   "violencia de género",
+   "abuzo de autoridad",
+   "subrogancias",
+   "fuero federal"
+  ],
+  "cita_sugerida": "Cámara Federal de Córdoba, procesamiento del juez Abel Sánchez Torres, diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T18:25:28+00:00",
+  "ingresado": "2026-12-18T06:47:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ea9531d797ec",
+  "url_hash": "ea9531d797eced9afc4a3cac8108c7ecdc5e41f3462ec84add2842a41d3e045d",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105128-que-la-memoria-no-quede-en-el-expediente",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condena a prisión perpetua y medidas de reparación simbólica en el caso Micaela García",
+  "titulo_original": "Que la memoria no quede en el expediente",
+  "bajada": "El Tribunal entrerriano condenó por unanimidad a Néstor Pavón a prisión perpetua como coautor del femicidio de Micaela García y dispuso medidas de reparación simbólica y memoria.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Tribunal de Juicios y Apelaciones de Gualeguay",
+  "caratula": "PAVON NESTOR ROBERTO s/ABUSO SEXUAL CON ACCESO CARNAL EN CONCURSO IDEAL CON HOMICIDIO CALIFICADO POR ALEVOSIA, CRIMINIS CAUSA y FEMICIDIO",
+  "identificador_legal": "Legajo Nº 394-I",
+  "id_legal_norm": "LEGAJO No 394-I",
+  "holding": "Se declaró a Néstor Roberto Pavón coautor material y penalmente responsable de abuso sexual con acceso carnal en concurso ideal con homicidio calificado por alevosía, criminis causa y femicidio, imponiéndole la pena de prisión perpetua tras valorar integralmente la prueba y juzgar con perspectiva de género. Asimismo, se adoptaron medidas de reparación simbólica y se invitó al municipio a impulsar homenajes y al servicio penitenciario a ofrecer capacitaciones en la materia.",
+  "puntos_clave": [
+   "Se condenó a Néstor Pavón a prisión perpetua como coautor del femicidio y abuso sexual de Micaela García.",
+   "El tribunal valoró la prueba de forma integral y con perspectiva de género, conforme los estándares de la Convención de Belén do Pará.",
+   "Se dispusieron medidas de reparación simbólica, incluyendo invitaciones a realizar homenajes y actividades formativas en el ámbito penitenciario."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores judiciales sobre la valoración integral de la prueba en casos de violencia de género y la procedencia de medidas de reparación simbólica.",
+  "normas_citadas": [
+   "art. 80, inc. 2, 7 y 11 del Código Penal",
+   "art. 119 del Código Penal",
+   "art. 54 del Código Penal",
+   "art. 45 del Código Penal",
+   "Ley 27.499"
+  ],
+  "etiquetas": [
+   "femicidio",
+   "prisión perpetua",
+   "perspectiva de género",
+   "reparación simbólica",
+   "coautoría"
+  ],
+  "cita_sugerida": "Tribunal de Juicios y Apelaciones de Gualeguay, Legajo Nº 394-I, 'PAVON NESTOR ROBERTO s/ABUSO SEXUAL CON ACCESO CARNAL EN CONCURSO IDEAL CON HOMICIDIO CALIFICADO POR ALEVOSIA, CRIMINIS CAUSA y FEMICIDIO', 16/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063497-original.pdf"
+  },
+  "fecha": "2026-12-17T16:53:48+00:00",
+  "ingresado": "2026-12-01T01:54:54+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/11/30/siempre-supimos-que-wagner-no-habia-actuado-solo-la-reaccion-de-una-amiga-de-micaela-garcia-tras-el-fallo/",
+    "titulo": "“Siempre supimos que Wagner no había actuado solo”: la reacción de una amiga de Micaela García tras el fallo",
+    "fecha": "2026-11-30T16:59:48+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-18T06:36:52+00:00"
+ },
+ {
   "id": "f3265d074d4d",
   "url_hash": "f3265d074d4d2820675a636d5d0ab5d4ff9e9db401eb4b9a78948aa0e10d7c83",
   "fuente": "infobae",
@@ -40,6 +899,61 @@
   "oficial": {},
   "fecha": "2026-12-17T16:50:21+00:00",
   "ingresado": "2026-12-17T17:58:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7325370d0550",
+  "url_hash": "7325370d0550fbf36916db3ea9eda4e730d5a3c11852a0f7bd1b3bdb17095fd6",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105104-el-perro-metio-la-pata",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Inconstitucionalidad del decreto 549/2025 y cálculo de incapacidad en accidente in itinere",
+  "titulo_original": "El perro metió la pata",
+  "bajada": "La Cámara del Trabajo de Viedma ordenó indemnizar a una docente tras un accidente in itinere y declaró inconstitucional la aplicación retroactiva de un baremo posterior que reducía el resarcimiento.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Cámara del Trabajo de Viedma (1ra Circunscripción)",
+  "caratula": "[ACTOR_1] C/ [DEMANDADO_1] S/ ACCIDENTE DE TRABAJO",
+  "identificador_legal": "Expte. N° VI-00347-L-2025",
+  "id_legal_norm": "EXPTE. VI-00347-L-2025",
+  "holding": "El tribunal resolvió que aplicar una nueva tabla de evaluación de incapacidades laborales posterior al hecho lesiona derechos adquiridos al arrojar un resarcimiento menor ante idénticas secuelas físicas, declarando la inconstitucionalidad del artículo 3 del decreto 549/2025 para el caso particular y fijando la incapacidad definitiva ponderando edad y afectación en el oficio.",
+  "puntos_clave": [
+   "Se reconoció el carácter de accidente in itinere de la caída sufrida por la docente a causa de un perro en su trayecto escolar.",
+   "Se declaró la inconstitucionalidad del artículo 3 del decreto 549/2025 por su efecto retroactivo perjudicial en la cuantía indemnizatoria.",
+   "Se fijó una incapacidad laboral permanente del 7,25% ponderando la edad de la trabajadora y la limitación real en su labor cotidiana."
+  ],
+  "impacto_practico": "Permite a los litigantes cuestionar la aplicación retroactiva de baremos posteriores que disminuyan montos indemnizatorios en siniestros anteriores a su vigencia.",
+  "normas_citadas": [
+   "art. 730 del CCyC",
+   "decreto nacional 549/2025"
+  ],
+  "etiquetas": [
+   "accidente de trabajo",
+   "incapacidad laboral",
+   "inconstitucionalidad",
+   "baremos"
+  ],
+  "cita_sugerida": "Cámara del Trabajo de Viedma, [ACTOR_1] c. [DEMANDADO_1] s/ accidente de trabajo, 11/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063457-original.pdf"
+  },
+  "fecha": "2026-12-17T16:39:48+00:00",
+  "ingresado": "2026-12-18T06:37:13+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -143,6 +1057,65 @@
   "oficial": {},
   "fecha": "2026-12-17T15:07:40+00:00",
   "ingresado": "2026-12-17T17:59:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f48f0785307c",
+  "url_hash": "f48f0785307ce8cc69643fbf7b71e796f25e6646267abede667961707ae28f35",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=837317",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Violación al principio de congruencia por exceso en la jurisdicción de la cámara",
+  "titulo_original": "Contrato de seguros y principio de congruencia",
+  "bajada": "La Corte Suprema dejó sin efecto la sentencia que amplió la condena a la aseguradora sin que mediara petición en tal sentido al expresar agravios.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Recurso Queja Nº 2 - CAMPOS, LUIS MARIA c/ LUJAN, MARCOS OSCAR s/DAÑOS Y PERJUICIOS(ACC.TRAN. C/LES. O MUERTE)",
+  "identificador_legal": "CIV 059387/2018/2/RH001",
+  "id_legal_norm": "CIV 59387/2018",
+  "holding": "La Corte Suprema resolvió que la cámara vulneró el principio de congruencia y las garantías de defensa en juicio y de propiedad al condenar a la aseguradora sin limitación alguna, apartándose de los términos en los que quedó circunscripta la apelación por parte del propio asegurado.",
+  "puntos_clave": [
+   "La cámara extendió la condena a la aseguradora más allá de los límites solicitados al expresar agravios.",
+   "El fallo reafirma que el tribunal de alzada no puede exceder el ámbito de su competencia apelada sin violar la defensa en juicio.",
+   "Se destaca la afectación directa e inmediata de las garantías constitucionales de defensa en juicio y de propiedad."
+  ],
+  "impacto_practico": "Permite a los litigantes cuestionar aquellas decisiones de segunda instancia que resuelven cuestiones no planteadas en la expresión de agravios, afectando la congruencia procesal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "principio de congruencia",
+   "contrato de seguro",
+   "daños y perjuicios",
+   "defensa en juicio",
+   "recurso de queja"
+  ],
+  "cita_sugerida": "CSJN, Recurso Queja Nº 2 - CAMPOS, LUIS MARIA c/ LUJAN, MARCOS OSCAR s/DAÑOS Y PERJUICIOS(ACC.TRAN. C/LES. O MUERTE), CIV 059387/2018/2/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la cámara le extendió la condena por la totalidad de la indemnización sin que ello hubiera sido solicitado",
+   "La sentencia apelada se apartó así de los términos de la apelación"
+  ],
+  "extracto_oficial": "La sentencia de primera instancia hizo lugar a la demanda por indemnización de los daños y perjuicios derivados de un accidente de tránsito y extendió la condena a la aseguradora, en los términos y condiciones del contrato de seguro y dispuso la aplicación, sobre la indemnización fijada a valores actuales, de la tasa activa cartera general nominal anual vencida a treinta días del Banco de la Nación Argentina, desde la fecha de producción del perjuicio y hasta su efectivo pago, con excepción de los gastos futuros. La cámara hizo lugar al recurso interpuesto por la demandada en relación con el a",
+  "oficial": {
+   "materia_oficial": "PROCESAL - CIVIL",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8373171"
+  },
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-18T06:30:35+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -260,6 +1233,69 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "4e1f5f5d4a94",
+  "url_hash": "4e1f5f5d4a94a4b22f2befdd6525658e040bb4258e5822e28fe2e69b4ef1fd57",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=837724",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Medidas cautelares contra el Estado en juicios sumarísimos y aplicación de la ley 26.854",
+  "titulo_original": "Medidas cautelares contra el Estado - Juicios sumarísimos",
+  "bajada": "La Corte Suprema revocó un fallo que había negado la apelación de la AFIP en un juicio sumarísimo, al recordar que la ley 26.854 resulta aplicable a toda medida cautelar contra el Estado sin excepciones por la naturaleza del proceso.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Recurso Queja Nº 1 - SINDICATO UNICO DEL PERSONAL ADUANERO DE LA REPUBLICA ARGENTINA c/ ADMINISTRACION FEDERAL DE INGRESOS PUBLICOS (AFIP) s/MEDIDA CAUTELAR",
+  "identificador_legal": "CNT 023900/2024/1/RH001",
+  "id_legal_norm": "CNT 23900/2024",
+  "holding": "El Tribunal determinó que la cámara incurrió en graves defectos de fundamentación al rechazar la apelación del organismo fiscal basándose exclusivamente en las normas de agilidad del juicio sumarísimo del Código Procesal Civil y Comercial de la Nación, omitiendo la aplicación de la ley 26.854 que regula específicamente las medidas cautelares contra el Estado Nacional. Con ello se afectó el derecho de defensa de la demandada a ser escuchada sobre la admisibilidad y procedencia de la cautelar mediante el informe previo.",
+  "puntos_clave": [
+   "La ley 26.854 sobre medidas cautelares contra el Estado es de aplicación general y no excluye a los juicios sumarísimos.",
+   "Resulta arbitrario invocar las normas genéricas del CPCCN para vedar la discusión sobre la admisibilidad cautelar frente al Estado.",
+   "Se debe garantizar a la administración pública la oportunidad de producir el informe sobre el interés público comprometido previsto legalmente."
+  ],
+  "impacto_practico": "Permite a los litigantes y representantes estatales asegurar el cumplimiento del procedimiento de informes previos regulados en la ley 26.854 incluso en procesos de trámite sumarísimo, evitando restricciones indebidas en materia de cautelares contra el Estado.",
+  "normas_citadas": [
+   "art. 498, inc. 6°, del Código Procesal Civil y Comercial de la Nación",
+   "ley 26.854",
+   "artículo 4° de la ley 26.854"
+  ],
+  "etiquetas": [
+   "medidas cautelares",
+   "estado nacional",
+   "juicio sumarísimo",
+   "ley 26.854"
+  ],
+  "cita_sugerida": "CSJN, Recurso Queja Nº 1 - SINDICATO UNICO DEL PERSONAL ADUANERO DE LA REPUBLICA ARGENTINA c/ ADMINISTRACION FEDERAL DE INGRESOS PUBLICOS (AFIP) s/MEDIDA CAUTELAR, CNT 023900/2024/1/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la ley mencionada, cuyo artículo 4° dispone que el juez debe requerir a la demandada que produzca un informe",
+   "no efectúa distinciones basadas en la naturaleza del proceso en el que se dicta la medida cautelar contra el Estado Nacional",
+   "no podía privarse a la demandada de ejercer su derecho a esgrimir las defensas que consideraba pertinentes"
+  ],
+  "extracto_oficial": "La cámara declaró mal concedido el recurso interpuesto por la Administración Federal de Ingresos Públicos (AFIP) contra la resolución de primera instancia que había desestimado las excepciones de falta de legitimación e incompetencia opuestas por el organismo recaudador. Señaló que la decisión que se intentaba cuestionar no resultaba apelable de conformidad con lo prescripto por el artículo 498, inc. 6°, del Código Procesal Civil y Comercial de la Nación y recordó que, en los juicios sumarísimos, “sólo serán apelables la sentencia definitiva y las providencias que decreten o denieguen medidas ",
+  "oficial": {
+   "materia_oficial": "PROCESAL",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8377241"
+  },
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-18T06:31:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "493637f12781",
   "url_hash": "493637f127819b51c6310104cd22f24653388eaa29875ae042c599d99ea407e6",
   "fuente": "palabras_derecho",
@@ -316,6 +1352,128 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "46d8f2921f6d",
+  "url_hash": "46d8f2921f6deac0a808c74d750603237eff53da5e2a81d136f95c66da265663",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=837616",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Prescripción de la acción penal por violación al plazo razonable tras 29 años de trámite recursivo",
+  "titulo_original": "Excesiva duración del trámite recursivo y derecho a ser juzgado en un plazo razonable",
+  "bajada": "La Corte Suprema declaró la extinción de la acción penal por prescripción y sobreseyó al condenado al advertir una demora indebida de más de 29 años en el trámite recursivo.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "MERLOS, PRÓSPERO ALBERTO s/causa nº 110.548",
+  "identificador_legal": "M. 185. L. RHE",
+  "id_legal_norm": "M. 185. L. RHE",
+  "holding": "El Tribunal revocó la sentencia y declaró la extinción de la acción penal por prescripción debido a que la duración del trámite recursivo superó los 29 años, afectando de manera grave el derecho a ser juzgado en un plazo razonable sin que la demora fuera atribuible al imputado ni a la complejidad de la causa.",
+  "puntos_clave": [
+   "La CSJN revocó la sentencia y declaró extinguida la acción penal por prescripción.",
+   "Se consideró violado el derecho a ser juzgado en un plazo razonable tras más de 29 años de trámite recursivo.",
+   "Se descartó una nueva suspensión del trámite para evitar continuar dilatando indebidamente el proceso."
+  ],
+  "impacto_practico": "Permite a los defensores invocar la afectación al plazo razonable y la prolongación injustificada de los recursos extraordinarios o de queja para lograr la declaración de prescripción y el consiguiente sobreseimiento.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "plazo razonable",
+   "prescripción de la acción penal",
+   "recurso de queja",
+   "sobreseimiento"
+  ],
+  "cita_sugerida": "CSJN, \"MERLOS, PRÓSPERO ALBERTO s/causa nº 110.548\", M. 185. L. RHE",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la acción penal podía encontrarse prescripta en los autos principales",
+   "el trámite recursivo se había prolongado por más de 29 años",
+   "salvaguardar el derecho del justiciable a ser juzgado en un plazo razonable"
+  ],
+  "extracto_oficial": "En el marco de un proceso penal y una condena por el delito de homicidio simple la Corte resolvió suspender el trámite del recurso de queja, por advertir que la acción penal podía encontrarse prescripta en los autos principales, con anterioridad a la interposición de la vía impugnativa. Se ordenó al tribunal de origen que se expida sobre la vigencia de la acción y, oportunamente, comunique su resolución final. Luego de repetidos requerimientos del Tribunal se libró nueva consulta al tribunal de origen en relación con la vigencia de la acción y la cámara informó que no se había dictado nueva re",
+  "oficial": {
+   "materia_oficial": "PROCESAL - PENAL",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8376161"
+  },
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-18T06:31:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "44f6384bf64b",
+  "url_hash": "44f6384bf64b468886ee9ceb391034d97a12688882566d082c4d54da478c0daa",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7172/Casacion-Federal-ordeno-sacarle-la-tobillera-a-Cristina-Kirchner-y-flexibilizar-su-regimen-de-visitas",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación ordenó retirar tobillera y flexibilizar visitas a Cristina Kirchner",
+  "titulo_original": "Casación Federal ordenó sacarle la tobillera a Cristina Kirchner y flexibilizar su régimen de visitas",
+  "bajada": "La Sala IV de Casación revocó una resolución de primera instancia y ordenó retirar la tobillera electrónica y flexibilizar el régimen de visitas de la expresidenta, tras valorar su conducta durante un año y medio sin incumplimientos.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal resolvió por mayoría que, luego de un año y seis meses de cumplimiento sostenido y sin registrar infracciones, las restricciones severas y la utilización de la tobillera electrónica resultaban desproporcionadas e innecesarias. Se consideró que la conducta conforme a derecho observada por la condenada amerita la flexibilización de las condiciones de ejecución de la pena, sumado a la existencia de custodia permanente de la Policía Federal y la escasez del recurso tecnológico.",
+  "puntos_clave": [
+   "Se ordenó el retiro de la tobillera electrónica y el cese de la autorización judicial previa para recibir visitas en el domicilio.",
+   "La mayoría sostuvo que el cumplimiento sostenido de las reglas de conducta debe servir para flexibilizar el régimen de ejecución, de la misma manera que el incumplimiento se utiliza para endurecerlo.",
+   "La disidencia postuló que el acatamiento de las normas es una obligación esperable y que en delitos de corrupción la pena posee además una función institucional de reproche."
+  ],
+  "impacto_practico": "Permite a los defensores solicitar la morigeración de condiciones de encierro domiciliario fundados en el cumplimiento sostenido de las reglas de conducta y la carencia de necesidad material de dispositivos de monitoreo electrónico.",
+  "normas_citadas": [
+   "Ley de ejecución penal"
+  ],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "ejecución de la pena",
+   "tobillera electrónica",
+   "cámara de casación penal"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, 17/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-18T06:36:00+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/la-justicia-ordeno-sacarle-la-tobillera-a-cristina-kirchner-y-anulo-las-restricciones-para-las-visitas/",
+    "titulo": "Tras el fallo de la Justicia, le retiraron la tobillera electrónica a Cristina Kirchner",
+    "fecha": "2026-12-17T22:25:04+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-18T06:46:31+00:00"
+ },
+ {
   "id": "2cf1b41185bf",
   "url_hash": "2cf1b41185bf1d04e823795a04dee80fb56d1a7de4fcc8a8b27cc9d5171a4b75",
   "fuente": "palabras_derecho",
@@ -359,6 +1517,129 @@
   "oficial": {},
   "fecha": "2026-12-17T15:00:00+00:00",
   "ingresado": "2026-12-17T17:50:54+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105130-unas-elecciones-distintas",
+    "titulo": "Unas elecciones distintas",
+    "fecha": "2026-12-17T17:13:06+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-18T06:36:38+00:00"
+ },
+ {
+  "id": "05b6f57ef3ef",
+  "url_hash": "05b6f57ef3efcf37fc40599489272b6da433c172d8b044b094087bba6b44e864",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=837615",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "La Corte Suprema resolvió homologar parcialmente un acuerdo transaccional en causa ambiental",
+  "titulo_original": "Daño ambiental y rechazo de un acuerdo transaccional",
+  "bajada": "El Tribunal homologó un acuerdo respecto a derechos individuales pero rechazó su validez sobre el daño ambiental por tratarse de un bien colectivo indisponible.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "NORDI, AMNERIS LELIA c/ BUENOS AIRES, PROVINCIA DE Y OTROS Y OTROS s/DAÑO AMBIENTAL",
+  "identificador_legal": "N. 180. XLVI. ORI",
+  "id_legal_norm": "180. XLVI. ORI",
+  "holding": "La Corte Suprema estableció que las cuestiones relativas a la protección del ambiente no pueden ser objeto de un acuerdo transaccional orientado a satisfacer intereses netamente privados, ya que el ambiente constituye un bien colectivo, de pertenencia comunitaria, de uso común e indivisible que resulta indisponible para las partes.",
+  "puntos_clave": [
+   "El ambiente es un bien colectivo de uso común e indivisible, por lo que no resulta apropiable ni disponible por los particulares.",
+   "Se homologó el acuerdo transaccional exclusivamente en lo referente a los derechos individuales patrimoniales involucrados.",
+   "Se rechazó la homologación en cuanto pretendía consagrar la inexistencia de daño ambiental o impedir futuras acciones de protección."
+  ],
+  "impacto_practico": "Limita la autonomía de la voluntad en procesos ambientales originarios ante la Corte, vedando la posibilidad de transigir sobre la existencia de daño ecológico o bloquear futuras acciones colectivas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "daño ambiental",
+   "acuerdo transaccional",
+   "bienes colectivos",
+   "competencia originaria"
+  ],
+  "cita_sugerida": "CSJN, NORDI, AMNERIS LELIA c/ BUENOS AIRES, PROVINCIA DE Y OTROS Y OTROS s/DAÑO AMBIENTAL, N. 180. XLVI. ORI",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "el ambiente es un bien colectivo, de pertenencia comunitaria, de uso común e indivisible",
+   "no pueden ser objeto de homologación y quedan expresamente fuera del alcance de lo decidido"
+  ],
+  "extracto_oficial": "La actora inició un proceso con el objeto de que se realicen tareas de dragado en el arroyo en cuyas márgenes se encuentra ubicada su propiedad a los efectos de eliminar la obstrucción que lo afecta, de profundizarlo y ensancharlo, para reponer el ambiente a su estado anterior. Luego de varias incidencias, la Corte - en el marco de su competencia originaria- convocó a las partes y a los terceros intervinientes a diversas audiencias. En la última de ellas las partes y los terceros acompañaron un acuerdo transaccional como modo alternativo de solución del conflicto y solicitaron su homologación.",
+  "oficial": {
+   "materia_oficial": "AMBIENTAL",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8376151"
+  },
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-18T06:32:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "64069321e4b3",
+  "url_hash": "64069321e4b3661d0f3c29bb8ad82ba9d036f3f4c03bcfb939c6a2546dc320de",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105083-jubilados-pero-no-iguales",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Equiparación de retenciones de Ganancias para jubilados judiciales bonaerenses",
+  "titulo_original": "Jubilados, pero no iguales",
+  "bajada": "La Justicia admitió un amparo para que el IPS calcule las retenciones del impuesto a las Ganancias sobre los haberes jubilatorios de un ex magistrado aplicando el mismo criterio que rige para los activos.",
+  "tipo": "Fallo",
+  "materia": "Previsional",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado de Primera Instancia en lo Civil y Comercial Nº 23 de La Plata",
+  "caratula": "Boffi Federico Marcelo c/ Instituto de Previsión Social de la Provincia de Buenos Aires s/ amparo",
+  "identificador_legal": "Expte. LP-12082-2021",
+  "id_legal_norm": "EXPTE. LP-12082-2021",
+  "holding": "El Instituto de Previsión Social carece de justificación para aplicar un criterio tributario diferencial a los jubilados del Poder Judicial respecto de los agentes en actividad, por lo que debe adecuar las retenciones sobre los haberes previsionales a los topes y conceptos admitidos para el personal activo.",
+  "puntos_clave": [
+   "Se rechazó la excepción de falta de legitimación pasiva opuesta por el IPS al ser el agente de retención.",
+   "La jubilación no justifica un tratamiento tributario discriminatorio frente a los trabajadores judiciales activos.",
+   "Se ordenó adecuar el cálculo de las retenciones del impuesto a las Ganancias al tratamiento dispensado al personal judicial activo."
+  ],
+  "impacto_practico": "Permite a los jubilados del Poder Judicial bonaerense cuestionar la metodología de retención del impuesto a las Ganancias practicada por el IPS cuando excede los parámetros aplicados a los activos.",
+  "normas_citadas": [
+   "art. 16 CN",
+   "art. 75 inc. 22 CN",
+   "Ley 20.628",
+   "Decreto Ley 9650/80"
+  ],
+  "etiquetas": [
+   "impuesto a las ganancias",
+   "jubilados judiciales",
+   "ips buenos aires",
+   "amparo"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial Nº 23 de La Plata, \"Boffi Federico Marcelo c/ Instituto de Previsión Social de la Provincia de Buenos Aires s/ amparo\", Diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063436-original.pdf"
+  },
+  "fecha": "2026-12-17T14:30:22+00:00",
+  "ingresado": "2026-12-18T06:37:54+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -415,6 +1696,68 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e291e7f27693",
+  "url_hash": "e291e7f27693a688a05fb62cb719a265f30b2c27b3dca328e30af20109143c21",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105124-un-viaje-a-europa-para-medir-el-dano-moral",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cuantificación de daño moral en juicio por violencia de género mediante cotización de viaje",
+  "titulo_original": "Un viaje a Europa para medir el daño moral",
+  "bajada": "Un magistrado civil de Bahía Blanca condenó al pago de 70 millones de pesos por daños derivados de más de dos décadas de violencia de género, utilizando cotizaciones turísticas para calcular el daño moral en concepto de satisfacciones sustitutivas.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial N° 8 de Bahía Blanca",
+  "caratula": "S. M. M. C/ N. A. A. S/ DAÑOS Y PERJUICIOS EXTRACONTRACTUAL (EXC. AUTOM./ESTADO)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado estimó el daño moral aplicando el artículo 1741 del Código Civil y Comercial sobre satisfacciones sustitutivas y compensatorias, tomando como parámetro el costo de un viaje a Europa para la víctima y sus hijos, tras ponderar un contexto de violencia de género continuada de más de veinte años, acreditada mediante condena penal previa y perspectiva de género.",
+  "puntos_clave": [
+   "Se ponderó la violencia de género sistemática durante más de dos décadas a la luz de la Convención de Belém do Pará.",
+   "El daño moral fue cuantificado en 22 millones de pesos utilizando cotizaciones de un sitio de viajes para un viaje a Europa como satisfacción sustitutiva (art. 1741 CCCN).",
+   "Se fijaron rubros adicionales por incapacidad psíquica y frustración del proyecto de vida, totalizando una condena resarcitoria con intereses."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y jueces sobre la cuantificación del daño moral con perspectiva de género y la utilización de parámetros de satisfacción sustitutiva en procesos de daños por violencia familiar.",
+  "normas_citadas": [
+   "art. 1741 CCCN",
+   "Ley 24.632",
+   "art. 354 CPCC",
+   "art. 330 CPCC"
+  ],
+  "etiquetas": [
+   "violencia de género",
+   "daño moral",
+   "satisfacciones sustitutivas",
+   "perspectiva de género",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial N° 8 de Bahía Blanca, \"S. M. M. C/ N. A. A. S/ DAÑOS Y PERJUICIOS EXTRACONTRACTUAL\", 02/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063488-original.pdf"
+  },
+  "fecha": "2026-12-17T14:01:32+00:00",
+  "ingresado": "2026-12-18T06:38:24+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente",
+    "norma descartada: art. 3° de la Convención de Belém do Pará",
+    "norma descartada: art. 7° de la Convención de Belém do Pará"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -528,14 +1871,30 @@
   "oficial": {},
   "fecha": "2026-12-17T12:41:21+00:00",
   "ingresado": "2026-12-17T17:49:02+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "mpf",
+    "fuente_nombre": "Ministerio Público Fiscal",
+    "url": "https://www.fiscales.gob.ar/fiscalias/lomas-de-zamora-imputaron-a-un-hombre-por-amenazar-a-funcionarios-y-autoridades-e-instigar-a-la-violencia-a-traves-de-x/",
+    "titulo": "Lomas de Zamora: imputaron a un hombre por amenazar a funcionarios y autoridades e instigar a la violencia a través de X",
+    "fecha": "2026-12-17T12:41:21+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/17/el-juez-villena-ordeno-cerrar-una-cuenta-de-x-donde-publicaron-amenazas-contra-javier-milei/",
+    "titulo": "El juez Villena ordenó cerrar una cuenta de X donde publicaron amenazas contra Javier Milei",
+    "fecha": "2026-12-17T19:13:26+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-18T06:47:51+00:00"
  },
  {
   "id": "3308e991371f",
@@ -813,6 +2172,65 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "16373c8f7835",
+  "url_hash": "16373c8f7835258ef20731e1984ce9dc97c3c044d8c72adf07ac5eb7a7967ba4",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105121-un-token-tres-prestamos-y-una-cuenta-en-cero",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Estafa bancaria: reconocen daño moral y distribuyen responsabilidad",
+  "titulo_original": "Un token, tres préstamos y una cuenta en cero",
+  "bajada": "La Cámara de Apelaciones reconoció el daño moral y distribuyó la responsabilidad en un 70% para el banco y un 30% para la clienta tras una estafa en cuenta sueldo.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Neuquén",
+  "tribunal": "Sala A de la Cámara Provincial de Apelaciones de Neuquén",
+  "caratula": "(…) C/ BANCO PROVINCIA DEL NEUQUEN S.A. S/ SUMARISIMO LEY 2268",
+  "identificador_legal": "JJUCI2 71277/2021",
+  "id_legal_norm": "JJUCI2 71277/2021",
+  "holding": "La Cámara confirmó parcialmente la sentencia que declaró inexistentes préstamos y transferencias fraudulentas en una cuenta sueldo, admitiendo el reclamo por daño moral al presumir la afectación espiritual ante el vaciamiento de fondos alimentarios, la inclusión en la Central de Deudores y la situación de hipervulnerabilidad de la trabajadora, ponderando concurrentemente una contribución causal parcial de la clienta por la entrega del token.",
+  "puntos_clave": [
+   "Se atribuyó responsabilidad concurrente ante la vulnerabilidad del sistema informático del banco y la entrega de la clave token por parte de la clienta.",
+   "El vaciamiento de una cuenta sueldo y el sobreendeudamiento constituyen indicios suficientes para presumir el daño moral.",
+   "Se destacó la especial protección que merecen los consumidores hipervulnerables y de carácter alimentario frente a fallas de seguridad bancaria."
+  ],
+  "impacto_practico": "Permite a los litigantes fundamentar la procedencia del daño moral en estafas bancarias mediante presunciones derivadas del vaciamiento de cuentas sueldo y la afectación crediticia, sin exigir necesariamente pruebas catastróficas del sufrimiento espiritual.",
+  "normas_citadas": [
+   "art. 52 bis de la Ley de Defensa del Consumidor",
+   "art. 1724 del Código Civil y Comercial",
+   "art. 1738 del Código Civil y Comercial",
+   "art. 1741 del Código Civil y Comercial",
+   "art. 768 inciso c) del CCyC"
+  ],
+  "etiquetas": [
+   "estafa bancaria",
+   "daño moral",
+   "cuenta sueldo",
+   "defensa del consumidor",
+   "homebanking"
+  ],
+  "cita_sugerida": "Sala A de la Cámara Provincial de Apelaciones de Neuquén, (…), C/ BANCO PROVINCIA DEL NEUQUEN S.A. S/ SUMARISIMO LEY 2268, 04/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063480-original.pdf"
+  },
+  "fecha": "2026-12-17T07:49:08+00:00",
+  "ingresado": "2026-12-18T06:38:53+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9f7b4a6767d2",
   "url_hash": "9f7b4a6767d27d41416223351ed235a3fa0f18aced6910aa688057856637a2cf",
   "fuente": "eldial",
@@ -1067,6 +2485,61 @@
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "89039934a37d",
+  "url_hash": "89039934a37df12f75a84f1ac0423c03daecb9fb675639d32a388d16a47fb1db",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105108-la-tragedia-de-lapa-volvio-a-los-tribunales",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Tragedia de LAPA: rechazan demanda por daños contra familiares de víctimas y un medio de comunicación",
+  "titulo_original": "La tragedia de LAPA volvió a los tribunales",
+  "bajada": "La Cámara Civil confirmó el rechazo de una demanda por daños y perjuicios iniciada por un exdirectivo de LAPA contra familiares de víctimas y un medio, al considerar que las críticas sobre su designación en la ANAC y como piloto presidencial versaron sobre asuntos de interés público.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Sala H de la Cámara Nacional de Apelaciones en lo Civil",
+  "caratula": "C., F. M. C/ Arte Gráfico Editorial Argentino S.A. Y Otros S/ Daños Y Perjuicios",
+  "identificador_legal": "Expte. N° 53.212/2021",
+  "id_legal_norm": "EXPTE. 53212/2021",
+  "holding": "La Cámara determinó que las expresiones vertidas en solicitadas y redes sociales, aunque críticas y con juicios de valor severos, no configuran responsabilidad civil por daños al honor, dado que el actor, al ocupar cargos públicos (inspector ANAC y piloto presidencial), debe tolerar un mayor escrutinio ciudadano. Se aplicó la doctrina de la real malicia, concluyendo que las opiniones sobre un tema de indiscutible interés público no requieren veracidad objetiva y que el medio de comunicación no es responsable por publicar solicitadas firmadas e identificadas.",
+  "puntos_clave": [
+   "Los funcionarios públicos deben tolerar críticas intensas y juicios de valor sobre su idoneidad en asuntos de interés público.",
+   "Las opiniones y juicios de valor, por su naturaleza abstracta, no están sujetos a requisitos de veracidad.",
+   "La publicación de solicitadas firmadas e identificadas por sus autores no genera responsabilidad civil para el medio de prensa."
+  ],
+  "impacto_practico": "Establece un precedente relevante sobre los límites de la libertad de expresión frente al derecho al honor de funcionarios públicos, reafirmando la protección de la crítica ciudadana en temas de alto impacto social y la exención de responsabilidad de los medios ante la publicación de solicitadas de terceros.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "libertad de expresión",
+   "daños y perjuicios",
+   "interés público",
+   "real malicia",
+   "honor"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala H, \"C., F. M. C/ Arte Gráfico Editorial Argentino S.A. Y Otros S/ Daños Y Perjuicios\", 10/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063460-original.pdf"
+  },
+  "fecha": "2026-12-17T06:27:18+00:00",
+  "ingresado": "2026-12-18T06:40:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Constitución Nacional"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
