@@ -1,5 +1,589 @@
 [
  {
+  "id": "8737bacc561a",
+  "url_hash": "8737bacc561a4e8df75f683eb126995322565ac74c5db50e392f43af3a0b77c4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/la-camara-federal-rechazo-todos-los-recursos-para-revisar-la-reapertura-de-la-causa-libra/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Federal rechazó recursos contra la confirmación de sobreseimientos en causa $Libra",
+  "titulo_original": "La Cámara Federal rechazó todos los recursos para revisar la reapertura de la causa $Libra",
+  "bajada": "La Sala I de la Cámara Federal rechazó los planteos de la PIA y de particulares para revisar el sobreseimiento de Javier Milei y otros imputados al carecer de legitimación.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Sala I de la Cámara Federal porteña",
+  "caratula": "Causa $Libra",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal determinó que tanto la Procuraduría de Investigaciones Administrativas como los particulares carecían de legitimación y calidad de parte para apelar el sobreseimiento de los imputados, al descartar además que se tratara de un caso de corrupción de funcionarios públicos y confirmar que los recurrentes habían perdido o no revestían el carácter de querellantes ni acreditado perjuicio directo como víctimas.",
+  "puntos_clave": [
+   "Se ratificó la vigencia de los sobreseimientos de Javier Milei, Karina Milei y otros diez imputados en la causa por el token $Libra.",
+   "La Cámara concluyó que la PIA no acreditó la existencia de elementos de corrupción o delitos cometidos por funcionarios en ejercicio de sus funciones.",
+   "Los pretensos querellantes y particulares fueron apartados formalmente de la causa y agotaron sus vías recursivas, careciendo de legitimación para apelar."
+  ],
+  "impacto_practico": "Establece un límite procesal estricto respecto de la legitimación activa de la Procuraduría de Investigaciones Administrativas y de particulares apartados como querellantes para cuestionar sobreseimientos en etapas preliminares.",
+  "normas_citadas": [
+   "Ley de Derechos y Garantías de las Personas Víctimas de Delitos"
+  ],
+  "etiquetas": [
+   "sobreseimiento",
+   "legitimación",
+   "criptomonedas",
+   "cámara federal"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, Sala I, causa $Libra, 18/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T16:51:47+00:00",
+  "ingresado": "2026-12-18T17:45:19+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d6d738b3852a",
+  "url_hash": "d6d738b3852a90975c213a5893311c025e3032cfeecfa710d5ea1769acba2193",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7176/Opinar-no-es-una-infraccion-la-justicia-anulo-la-baja-de-una-asociacion-de-consumidores-por-dichos-de-su-presidente",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Anulan la baja de una asociación de consumidores dispuesta por dichos de su presidente",
+  "titulo_original": "Opinar no es una infracción: la justicia anuló la baja de una asociación de consumidores por dichos de su presidente",
+  "bajada": "La Cámara Federal de La Plata declaró la nulidad de la baja del RENAC de una asociación de consumidores, al considerar que la opinión de su presidente no constituye una infracción legal ni justifica una sanción no prevista.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de La Plata, Sala II",
+  "caratula": "",
+  "identificador_legal": "Disposición 957/2025",
+  "id_legal_norm": "DISPOSICION 957/2025",
+  "holding": "La autoridad administrativa se extralimitó en sus funciones al sancionar con la baja del registro a una asociación de consumidores por las declaraciones públicas de su presidente, vulnerando el principio de legalidad, el régimen taxativo de sanciones y la libertad de expresión.",
+  "puntos_clave": [
+   "Las opiniones emitidas por las autoridades de una asociación de consumidores no constituyen un incumplimiento a la Ley de Defensa del Consumidor.",
+   "La administración no puede imponer sanciones no previstas legalmente ni actuar como un órgano de control ideológico de las opiniones.",
+   "La baja de una asociación del registro equivale a una sanción de clausura indefinida carente de sustento normativo y motivación objetiva."
+  ],
+  "impacto_practico": "Permite a los litigantes y asociaciones cuestionar actos administrativos discrecionales que pretendan sancionar el ejercicio de la libertad de expresión o aplicar sanciones no tipificadas en la normativa de defensa del consumidor.",
+  "normas_citadas": [
+   "Ley de Defensa del Consumidor",
+   "decreto reglamentario n°1798/94",
+   "arts. 56 y 57"
+  ],
+  "etiquetas": [
+   "asociaciones de consumidores",
+   "libertad de expresión",
+   "derecho administrativo",
+   "sanciones",
+   "principio de legalidad"
+  ],
+  "cita_sugerida": "Cámara Federal de La Plata, Sala II, Disposición 957/2025 s/ ADDUC, 18-12-2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T15:00:00+00:00",
+  "ingresado": "2026-12-18T17:37:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "aaa3e41f9de9",
+  "url_hash": "aaa3e41f9de9e55f054fc7b8fbdd108cdaea06d233822428e0cac7de89842ad7",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7174/Conflicto-Rio-Atuel-Mendoza-y-La-Pampa-volveran-a-reunirse-en-la-Corte-en-febrero",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Conflicto Río Atuel: La Pampa y Mendoza volverán a reunirse en la Corte",
+  "titulo_original": "Conflicto Río Atuel: Mendoza y La Pampa volverán a reunirse en la Corte en febrero",
+  "bajada": "La Secretaría de Juicios Originarios fijó una nueva audiencia para el 17 de febrero de 2027 y ordenó a las partes precisar por escrito los condicionamientos que obstaculizan el cumplimiento de la sentencia.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación - Secretaría de Juicios Originarios",
+  "caratula": "LA PAMPA, PROVINCIA DE c/ MENDOZA, PROVINCIA DE s/USO DE AGUAS",
+  "identificador_legal": "CSJ 243/2014 (50-L)/CS1",
+  "id_legal_norm": "CSJ 243/2014",
+  "holding": "La Corte Suprema dispuso convocar a una nueva audiencia y ordenó a las provincias de La Pampa y Mendoza junto con el Estado Nacional informar por escrito los obstáculos que dificultan la ejecución de las negociaciones ordenadas en la resolución de julio de 2020 sobre el caudal del río Atuel.",
+  "puntos_clave": [
+   "La Secretaría de Juicios Originarios convocó a una audiencia para el 17 de febrero de 2027.",
+   "Se ordenó a La Pampa, Mendoza y al Estado Nacional precisar por escrito las diferencias que condicionan el avance de las negociaciones del río Atuel.",
+   "La Pampa reclama el incumplimiento del caudal de 3,2 metros cúbicos por segundo fijado por la Corte, mientras Mendoza aduce crisis hídrica."
+  ],
+  "impacto_practico": "Permite a los litigantes de las jurisdicciones involucradas preparar los informes escritos previos a la feria judicial para exponer los obstáculos técnicos y financieros en la ejecución del fallo sobre el río Atuel.",
+  "normas_citadas": [
+   "Decreto N° 982/2026",
+   "Decreto N° 1560/1973"
+  ],
+  "etiquetas": [
+   "rio atuel",
+   "corte suprema",
+   "la pampa",
+   "mendoza",
+   "uso de aguas"
+  ],
+  "cita_sugerida": "CSJN, LA PAMPA, PROVINCIA DE c/ MENDOZA, PROVINCIA DE s/USO DE AGUAS - CSJ 243/2014 (50-L)/CS1, 16 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T15:00:00+00:00",
+  "ingresado": "2026-12-18T17:36:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0b8b3f99cd15",
+  "url_hash": "0b8b3f99cd15b2eb47c3278b94188a82a2db4f6dad96968dc59d91fef96a5433",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7173/Francia-elimino-definitivamente-del-Codigo-Civil-el-deber-conyugal",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Francia eliminó definitivamente del Código Civil el “deber conyugal”",
+  "titulo_original": "Francia eliminó definitivamente del Código Civil el “deber conyugal”",
+  "bajada": "El Parlamento francés sancionó una reforma para aclarar que la comunidad de vida entre cónyuges no implica obligación alguna de mantener relaciones sexuales.",
+  "tipo": "Norma",
+  "materia": "Derechos Humanos",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Parlamento francés",
+  "caratula": "H.W. c. Francia",
+  "identificador_legal": "demanda n.° 13805/21",
+  "id_legal_norm": "DEMANDA ° 13805/21",
+  "holding": "La modificación legislativa al artículo 215 del Código Civil francés establece expresamente que la comunidad de vida no crea ninguna obligación para los cónyuges de mantener relaciones sexuales, adecuando el derecho interno a la jurisprudencia del TEDH.",
+  "puntos_clave": [
+   "Se modificó el artículo 215 del Código Civil francés para excluir la obligación sexual dentro del matrimonio.",
+   "La reforma responde a la condena del Tribunal Europeo de Derechos Humanos en el caso H.W. c. Francia.",
+   "Se elimina la posibilidad de configurar divorcio por culpa basado en la negativa o ausencia de relaciones sexuales."
+  ],
+  "impacto_practico": "Constituye un precedente relevante sobre la autonomía de la voluntad, la libertad sexual y la incompatibilidad del matrimonio con el consentimiento permanente a actos sexuales.",
+  "normas_citadas": [
+   "artículo 215 del Código Civil francés",
+   "artículo 242 del Código Civil",
+   "artículo 8 del Convenio Europeo de Derechos Humanos"
+  ],
+  "etiquetas": [
+   "derecho de familia",
+   "libertad sexual",
+   "francia",
+   "tedh"
+  ],
+  "cita_sugerida": "Parlamento francés, reforma del Código Civil sobre comunidad de vida, diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T15:00:00+00:00",
+  "ingresado": "2026-12-18T17:39:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e656300deb3d",
+  "url_hash": "e656300deb3d105169f8611df86bb16b7cbbfa5ca1001a9a47b1a4b42263d522",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/martinez-de-giorgi-quedo-a-cargo-de-las-denuncias-por-presuntos-delitos-en-el-pami-de-santa-cruz-y-la-muerte-de-un-exfuncionario/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Investigan corrupción en PAMI Santa Cruz y la muerte de un exfuncionario",
+  "titulo_original": "Martínez de Giorgi quedó a cargo de las denuncias por presuntos delitos en el PAMI de Santa Cruz y la muerte de un exfuncionario",
+  "bajada": "El juez federal Marcelo Martínez de Giorgi unificó dos denuncias por presuntos delitos de corrupción en el PAMI de Santa Cruz y la muerte de un exfuncionario.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal N° 4",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juez federal Marcelo Martínez de Giorgi asumió la competencia sobre dos denuncias penales conexas vinculadas a presuntas irregularidades, aportes compulsivos, retornos y contrataciones direccionadas en la delegación del PAMI en Santa Cruz, así como a las circunstancias de la muerte de un exfuncionario del organismo.",
+  "puntos_clave": [
+   "Se investiga un presunto esquema de aportes obligatorios sobre haberes de trabajadores y retornos de proveedores en el PAMI de Santa Cruz.",
+   "Una de las denuncias, presentada por el abogado Nicolás Rechanik, pide investigar las circunstancias y posibles responsabilidades en torno a la muerte del exfuncionario Maximiliano Kruger.",
+   "El juez federal Marcelo Martínez de Giorgi unificó ambas presentaciones y ordenó las primeras medidas de prueba y ratificaciones."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos seguir el desarrollo de una causa federal compleja que involucra presuntos delitos contra la administración pública y posibles responsabilidades de funcionarios nacionales y provinciales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "pami",
+   "corrupción",
+   "santa cruz",
+   "investigación penal"
+  ],
+  "cita_sugerida": "Juzgado Federal a cargo de Marcelo Martínez de Giorgi, denuncias por presuntos delitos en PAMI Santa Cruz, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T14:25:15+00:00",
+  "ingresado": "2026-12-18T17:46:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "353215c7e2a9",
+  "url_hash": "353215c7e2a933163a73deb389a0504e858087aea45ce9ce8a3dbe1fdb93b2b2",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/la-camara-civil-considero-vulnerado-el-derecho-de-defensa-en-juicio-de-una-heredera-a-quien-no-le-habian-notificado-su-exclusion-de-la-sucesion/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Revocan exclusión hereditaria por vulneración del derecho de defensa de una persona mayor",
+  "titulo_original": "Revocan la exclusión de una heredera de la sucesión de su padre por considerar la falta de notificación una vulneración de su derecho de defensa",
+  "bajada": "La Cámara Civil revocó la exclusión de una heredera al comprobar que no fue debidamente notificada de los actos que afectaban sus derechos, en consonancia con el dictamen fiscal.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La falta de notificación fehaciente de las providencias que privan a una heredera de sus derechos sucesorios vulnera la garantía de defensa en juicio. Además, la situación de vulnerabilidad de una persona mayor impone un trato tuitivo y la aplicación de estándares internacionales, sumado a la comprobación de actos de aceptación tácita de la herencia por la ocupación del inmueble.",
+  "puntos_clave": [
+   "Se consideró vulnerada la garantía de defensa en juicio por la ausencia de notificación fehaciente de la resolución extintiva de derechos sucesorios.",
+   "Se ponderó la condición de vulnerabilidad de la apelante como persona mayor, aplicando estándares protectores de fuente internacional.",
+   "Se confirmó la aceptación tácita de la herencia derivada de la presentación en el expediente y la habitación continuada del inmueble del acervo."
+  ],
+  "impacto_practico": "Permite a los litigantes invocar la nulidad de trámites sucesorios que avancen sin la debida notificación a los herederos presentados, reforzando la protección de personas en situación de vulnerabilidad.",
+  "normas_citadas": [
+   "art. 18 CN",
+   "art. 3313 del antiguo Código Civil",
+   "Ley 27.148",
+   "Ley 27.360"
+  ],
+  "etiquetas": [
+   "derecho de defensa",
+   "sucesiones",
+   "persona mayor",
+   "notificación",
+   "aceptación de herencia"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala I",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T13:40:16+00:00",
+  "ingresado": "2026-12-18T17:35:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "aa05071c2513",
+  "url_hash": "aa05071c251372001350254ab33e8d4acb99b10b8850c69b3cbabf6d90be4c64",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/rosario-6-anos-de-prision-para-un-abogado-que-visitaba-en-prision-a-un-narcotraficante-para-coordinar-el-traslado-de-465-kilos-de-cocaina/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Rosario: 6 años de prisión para abogado que coordinaba narcotráfico desde la cárcel",
+  "titulo_original": "Rosario: 6 años de prisión para un abogado que visitaba en prisión a un narcotraficante para coordinar el traslado de 465 kilos de cocaína",
+  "bajada": "Un tribunal federal condenó mediante juicio abreviado a un abogado que utilizaba falsas visitas profesionales para coordinar el traslado de casi 465 kilos de cocaína desde la cárcel de Ezeiza.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N°3 de Rosario",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se homologó un acuerdo de juicio abreviado que condenó a un letrado a seis años de prisión e inhabilitación por integrar una asociación ilícita y ser coautor de transporte agravado de estupefacientes, tras comprobarse que aprovechaba su condición de abogado para transmitir directivas de un líder narcocriminal preso y coordinar la logística de un cargamento de cocaína.",
+  "puntos_clave": [
+   "Condena de 6 años de prisión a un abogado por asociación ilícita y tráfico de estupefacientes agravado.",
+   "El letrado utilizaba visitas carcelarias fingiendo asistencia jurídica para comunicarse con un narcotraficante y coordinar operaciones desde el penal de Ezeiza.",
+   "El cargamento ilícito de casi 465 kilos de cocaína fue interceptado en julio de 2024 en la ruta nacional N°11 en San Justo."
+  ],
+  "impacto_practico": "Permite a fiscales y jueces ponderar el uso indebido del secreto profesional y las visitas carcelarias como mecanismos de participación criminal en estructuras de narcotráfico organizado.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcotráfico",
+   "asociación ilícita",
+   "juicio abreviado",
+   "transporte de estupefacientes",
+   "abogado"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal Federal N°3 de Rosario, 27/11/2024",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T13:14:13+00:00",
+  "ingresado": "2026-12-18T17:34:24+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "df3138bdd37c",
+  "url_hash": "df3138bdd37caf679902231496f36a26d463b5fbd098c1f8d7184d1c1260652c",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/18/doctrina-los-doctrinarios-medusa-de-la-ia/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Los doctrinarios medusa de la IA: crítica a la pseudociencia jurídica tecnológica",
+  "titulo_original": "Los doctrinarios medusa de la IA",
+  "bajada": "Análisis crítico sobre la proliferación de discursos pseudocientíficos y dogmáticos en la dogmática jurídica vinculada a la inteligencia artificial.",
+  "tipo": "Doctrina",
+  "materia": "Institucional",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "MJ-DOC-19118-AR",
+  "id_legal_norm": "MJ-DOC-19118-AR",
+  "holding": "La autora critica la postura de ciertos operadores jurídicos y doctrinarios que difunden conceptos acríticos, falaces y fantásticos sobre la inteligencia artificial en el derecho, confundiendo correlaciones estadísticas con razonamiento causal y afectando el rigor científico de la disciplina.",
+  "puntos_clave": [
+   "Crítica al uso superficial y efectista de conceptos tecnológicos por parte de ciertos sectores de la doctrina jurídica.",
+   "Advertencia sobre la confusión entre correlaciones estadísticas de los modelos de IA y el verdadero razonamiento causal.",
+   "Necesidad de mayor rigor científico, curaduría editorial y análisis dogmático fundamentado frente al tecnosupremacismo."
+  ],
+  "impacto_practico": "Advierte a los operadores jurídicos sobre los riesgos de adoptar acríticamente discursos pseudocientíficos en materia tecnológica y la importancia de preservar el rigor lógico del derecho.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "inteligencia artificial",
+   "ética profesional",
+   "dogmática jurídica",
+   "tecnología",
+   "responsabilidad del abogado"
+  ],
+  "cita_sugerida": "Faliero, Johanna C., 'Los doctrinarios medusa de la IA', Microjuris, 2026, MJ-DOC-19118-AR.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T11:00:37+00:00",
+  "ingresado": "2026-12-18T17:40:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9296ab119305",
+  "url_hash": "9296ab119305a2c5f5768be74f773c019b0094a54e8261f5dcd8458206c79401",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/18/fallos-uva-un-banco-debe-adecuar-las-cuotas-de-un-credito-prendario-uva-para-que-no-excedan-el-35-de-los-ingresos-del-consumidor/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Créditos UVA: ordenan a un banco limitar las cuotas al 35% de los ingresos de una consumidora",
+  "titulo_original": "UVA: Un banco debe adecuar las cuotas de un crédito prendario UVA, para que no excedan el 35% de los ingresos del consumidor",
+  "bajada": "La Cámara de Apelaciones revocó el fallo de primera instancia y concedió una medida cautelar para adecuar el monto de las cuotas de un mutuo prendario a un tope del 35% de los haberes de la actora, ponderando su situación de hipervulnerabilidad.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara de Apelaciones en lo Contencioso Administrativo, Tributario y de Relaciones de Consumo de la Ciudad Autónoma de Buenos Aires, Sala III",
+  "caratula": "Z. M. c/ Banco Supervielle S.A. s/ incidente de medida cautelar",
+  "identificador_legal": "MJ-JU-M-161839-AR",
+  "id_legal_norm": "MJ-JU-M-161839-AR",
+  "holding": "Se acredita la verosimilitud del derecho y el peligro en la demora cuando la cuota de un crédito prendario UVA absorbe una proporción excesiva de los ingresos del consumidor, tornándose la obligación excesivamente onerosa y afectando sus necesidades básicas, máxime tratándose de una persona en situación de vulnerabilidad.",
+  "puntos_clave": [
+   "Se revoca el rechazo de la medida cautelar y se ordena al banco adecuar la cuota del préstamo prendario UVA para que no supere el 35% de los ingresos de la actora.",
+   "Se valora la asfixia financiera generada por la evolución de las cuotas y la condición de consumidora hipervulnerable (madre de menor, locataria, con CUD y diagnóstico de Trastorno Límite de la Personalidad).",
+   "Se toma como pauta razonable de afectación máxima el límite histórico del 35% previsto en normativa protectora de consumidores financieros."
+  ],
+  "impacto_practico": "Permite a los litigantes fundamentar medidas cautelares en contratos de mutuo UVA demostrando la afectación confiscatoria sobre los ingresos del deudor y la condición de hipervulnerabilidad para lograr un tope en las cuotas.",
+  "normas_citadas": [
+   "art. 4 LDC",
+   "art. 8 bis LDC",
+   "Decreto 767/20"
+  ],
+  "etiquetas": [
+   "créditos uva",
+   "consumidores hipervulnerables",
+   "medida cautelar",
+   "excesiva onerosidad",
+   "mutuo prendario"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Contencioso Administrativo, Tributario y de Relaciones de Consumo de CABA, Sala III, Z. M. c/ Banco Supervielle S.A. s/ incidente de medida cautelar, 21/09/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T09:00:32+00:00",
+  "ingresado": "2026-12-18T17:42:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5596ce86979b",
+  "url_hash": "5596ce86979b43223838dcb8179c68fa38d8c1026184f41e69e990605bc599df",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/18/fallos-regulacion-de-honorarios-los-honorarios-profesionales-no-dependen-exclusivamente-del-monto-del-juicio-ni-de-las-escalas-dispuestas-en-las-normas-arancelarias-sino-de-un-conjunto-de-pautas-pr/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Regulación de honorarios: pautas aplicables y prohibición de aplicación automática de escalas",
+  "titulo_original": "Regulación de honorarios: Los honorarios profesionales no dependen exclusivamente del monto del juicio ni de las escalas dispuestas en las normas arancelarias, sino de un conjunto de pautas precisas",
+  "bajada": "La Cámara Nacional de Apelaciones del Trabajo confirmó una regulación de honorarios en etapa de ejecución, señalando que la retribución profesional no depende exclusivamente del monto del juicio ni de la aplicación mecánica de las normas arancelarias.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo, Sala VII",
+  "caratula": "Gilberto Claudio Alberto c/ ART Interacción S.A. s/ accidente ley – especial",
+  "identificador_legal": "MJ-JU-M-161344-AR",
+  "id_legal_norm": "MJ-JU-M-161344-AR",
+  "holding": "Los honorarios profesionales no deben fijarse mediante la aplicación automática de los porcentuales legales, sino ponderando el mérito, la extensión de la labor cumplida y un conjunto de pautas precisas para evitar soluciones desproporcionadas o injustas.",
+  "puntos_clave": [
+   "La aplicación automática de porcentuales legales puede generar regulaciones desproporcionadas.",
+   "La misión judicial exige apartarse de resultados injustos y valorar las constancias concretas de la causa.",
+   "Se confirmaron los honorarios de la etapa de ejecución al considerarse adecuados a la labor efectivamente desarrollada."
+  ],
+  "impacto_practico": "Permite a los letrados y magistrados fundamentar la adecuación de los honorarios profesionales más allá de las escalas matemáticas, ponderando el trabajo real en cada etapa procesal.",
+  "normas_citadas": [
+   "art. 1255 C.C",
+   "art. 1° de la ley 26.856",
+   "Acordada CSJN N° 15/2013"
+  ],
+  "etiquetas": [
+   "honorarios del abogado",
+   "regulación de honorarios",
+   "base regulatoria",
+   "ejecución de sentencia"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones del Trabajo, Sala VII, \"Gilberto Claudio Alberto c/ ART Interacción S.A. s/ accidente ley – especial\", 7/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T09:00:19+00:00",
+  "ingresado": "2026-12-18T17:43:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3ded6f05a9e0",
+  "url_hash": "3ded6f05a9e041972ba06cb71072543ca134eba43576a77c4debc4132f385e6f",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/18/actualidad-el-senado-aprobo-el-presupuesto-2027-y-el-super-rigi-con-cambios-y-ambos-proyectos-vuelven-a-diputados/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El Senado aprobó el Presupuesto 2027 y el Súper RIGI con modificaciones",
+  "titulo_original": "#Actualidad El Senado aprobó el Presupuesto 2027 y el Súper RIGI con cambios, y ambos proyectos vuelven a Diputados",
+  "bajada": "La Cámara alta dio media sanción con cambios a ambos proyectos del Ejecutivo, por lo que las iniciativas retornan a la Cámara de Diputados.",
+  "tipo": "Noticia",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Senado de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Senado de la Nación aprobó el proyecto de Presupuesto 2027 y el régimen de incentivo para grandes inversiones (Súper RIGI) introduciendo modificaciones respecto de los textos remitidos por la Cámara de Diputados, particularmente en materia de financiamiento universitario y protección de la industria local, obligando a que la cámara de origen se vuelva a pronunciar.",
+  "puntos_clave": [
+   "El Senado aprobó el Presupuesto 2027 fijando el financiamiento universitario en $9,3 billones y reponiendo el tope del 1,9% para el financiamiento de ARCA con fondos coparticipables.",
+   "Se aprobó el Súper RIGI para inversiones mayores a US$ 1.000 millones incorporando reglas de compre nacional, arancel cero para importación de bienes de capital de proveedores locales y controles de dumping.",
+   "Al haberse introducido modificaciones sobre los textos originales, ambos proyectos regresan a la Cámara de Diputados para su tratamiento definitivo."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y legislativos seguir el trámite parlamentario de dos leyes clave de la economía y la administración pública federal, advirtiendo los cambios introducidos en el financiamiento educativo y los incentivos a la inversión.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "presupuesto",
+   "rigi",
+   "congreso",
+   "universidades"
+  ],
+  "cita_sugerida": "Senado de la Nación, Presupuesto 2027 y Súper RIGI, 17 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T08:00:24+00:00",
+  "ingresado": "2026-12-18T17:44:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "da6ccf5e3f4c",
   "url_hash": "da6ccf5e3f4c35ab7ec15dd705c45e80c7be3e3ce1be8fb1686de7a016f901eb",
   "fuente": "eldial",
@@ -1183,6 +1767,65 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "b2d956288c22",
+  "url_hash": "b2d956288c2284ed022a1abf23cb38a439f4d75c5b5e424b3f0f16c5b6465131",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=837841",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Competencia: Acciones de consumo tramitarán ante la justicia provincial",
+  "titulo_original": "Derechos de los consumidores - Cuestiones de competencia",
+  "bajada": "La Corte Suprema determinó que las demandas de consumidores basadas en el derecho común y contratos de ahorro deben tramitar ante la justicia ordinaria provincial.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "PLAN ROMBO S.A. DE AHORRO PARA FINES DETERMINADOS c/ . s/INHIBITORIA",
+  "identificador_legal": "FCB 003669/2020/CS001",
+  "id_legal_norm": "FCB 3669/2020",
+  "holding": "El Tribunal confirmó la sentencia que rechazó la inhibitoria y declaró la incompetencia del fuero federal, al considerar que la controversia se circunscribe a cuestiones de derecho común derivadas de un vínculo contractual de índole comercial y que los consumidores involucrados tienen domicilio en la provincia.",
+  "puntos_clave": [
+   "La pretensión se fundó en los derechos de los consumidores conforme la ley 24.240.",
+   "El debate se centra en cuestiones de derecho común y contratos de ahorro.",
+   "Corresponde la intervención de la justicia ordinaria provincial cuando el grupo representado tiene domicilio local."
+  ],
+  "impacto_practico": "Define la competencia territorial y material en litigios colectivos e individuales de consumo vinculados a planes de ahorro, priorizando la justicia provincial.",
+  "normas_citadas": [
+   "ley 24.240"
+  ],
+  "etiquetas": [
+   "competencia",
+   "consumidores",
+   "planes de ahorro",
+   "justicia provincial"
+  ],
+  "cita_sugerida": "CSJN, PLAN ROMBO S.A. DE AHORRO PARA FINES DETERMINADOS c/ . s/INHIBITORIA, FCB 003669/2020/CS001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la cámara federal rechazó el pedido de inhibitoria deducido por la actora",
+   "el debate de la causa se hallaba centrado en el examen de cuestiones que no excedían el ámbito del derecho común"
+  ],
+  "extracto_oficial": "Los actores –invocando su calidad de consumidores– promovieron ante los tribunales ordinarios de la Provincia de Córdoba una acción individual de consumo y peticionaron que se declare la nulidad de diversas cláusulas de los planes de ahorro suscriptos por los ahorristas, con sustento en que serían cláusulas abusivas en los términos de la ley 24.240 . Posteriormente, Fundación Club de Derecho Argentino –en su carácter de asociación de consumidores– promovió acción colectiva con el fin de que se declare la nulidad parcial de los contratos de adhesión y se aplique a la demandada una multa en conc",
+  "oficial": {
+   "materia_oficial": "COMPETENCIA - CONSUMO",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8378411"
+  },
+  "fecha": "2026-12-17T15:00:00+00:00",
+  "ingresado": "2026-12-18T17:33:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "b2b6918695b6",
   "url_hash": "b2b6918695b68655c7dec4cec091a9b31d9d70428834b20602becf726b0f43f7",
   "fuente": "palabras_derecho",
@@ -1401,14 +2044,23 @@
   },
   "fecha": "2026-12-17T15:00:00+00:00",
   "ingresado": "2026-12-18T06:31:34+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7175/-La-Corte-Suprema-sobreseyo-a-un-condenado-por-homicidio-tras-mas-de-29-anos-de-tramite-recursivo",
+    "titulo": "La Corte Suprema sobreseyó a un condenado por homicidio tras más de 29 años de trámite recursivo",
+    "fecha": "2026-12-18T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-18T17:36:23+00:00"
  },
  {
   "id": "44f6384bf64b",
@@ -20087,6 +20739,13 @@
     "url": "https://www.saij.gob.ar/NV53050",
     "titulo": "La Corte eximió de responsabilidad a periodistas por expresiones de oyentes anónimos en un programa en vivo",
     "fecha": "2026-12-11T16:44:41+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/18/doctrina-el-necesario-debate-sobre-los-limites-a-la-libertad-de-expresion/",
+    "titulo": "El necesario debate sobre los límites a la libertad de expresión",
+    "fecha": "2026-12-18T09:00:41+00:00"
    }
   ],
   "verificacion": {
@@ -20096,7 +20755,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-11T16:44:46+00:00"
+  "actualizado": "2026-12-18T17:42:08+00:00"
  },
  {
   "id": "862771f541e6",
