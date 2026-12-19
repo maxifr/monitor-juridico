@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-19T06:06:27+00:00",
- "fin": "2026-12-19T06:17:30+00:00",
- "duracion_s": 662.4,
+ "inicio": "2026-12-19T16:45:44+00:00",
+ "fin": "2026-12-19T16:46:23+00:00",
+ "duracion_s": 39.3,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 235,
- "ya_vistos": 209,
+ "candidatos": 215,
+ "ya_vistos": 214,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 6,
- "curados": 20,
- "descartados_ia": 0,
+ "descartados_triage": 0,
+ "curados": 1,
+ "descartados_ia": 1,
  "cuarentena": 0,
- "publicados": 18,
- "fusionados": 2,
+ "publicados": 0,
+ "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -23,7 +23,7 @@
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "bora": {
@@ -51,7 +51,7 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "justicia_ar": {
@@ -71,17 +71,18 @@
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 0,
+   "nuevos": 1,
    "ok": true
   },
   "aldia": {
-   "candidatos": 20,
+   "candidatos": 0,
    "nuevos": 0,
-   "ok": true
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 12,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
@@ -91,33 +92,15 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 12,
+   "nuevos": 0,
    "ok": true
   }
  },
  "errores": [
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
-  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
+  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
+  "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
- "nuevas": [
-  "5e4186164b52",
-  "89c22d8493e3",
-  "b325fccbc24f",
-  "e51df8d943c6",
-  "7bcf2d153ae5",
-  "b35e787bd093",
-  "94e41608a498",
-  "e17cfa85b5f6",
-  "77b70f3948fd",
-  "bf04e3c7cd0b",
-  "2cd7d9767782",
-  "b2f501c0fa3c",
-  "90258c4953db",
-  "9b1bfefd650a",
-  "dde684e9a47d",
-  "e460caee3e0c",
-  "044687d56b24",
-  "86079bfbc42e"
- ]
+ "nuevas": []
 }
