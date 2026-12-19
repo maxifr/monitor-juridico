@@ -1,5 +1,533 @@
 [
  {
+  "id": "bf04e3c7cd0b",
+  "url_hash": "bf04e3c7cd0b140ed5d5f555cc1ab11109d8dde6c6906816d7e6cb46a7de2f98",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/19/palmeras-una-pared-con-humedad-y-una-disputa-de-dos-decadas-debera-indemnizar-a-su-vecina-por-dano-moral/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirmaron condena a indemnizar a vecina por daños de palmeras y humedad",
+  "titulo_original": "Palmeras, una pared con humedad y una disputa de dos décadas: deberá indemnizar a su vecina por daño moral",
+  "bajada": "La Cámara Civil y Comercial de Morón confirmó una indemnización por daño moral debido a los perjuicios ocasionados por palmeras linderas y filtraciones de humedad durante años.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de Morón (Sala II)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal de alzada ratificó la condena por daño extrapatrimonial al considerar acreditadas las molestias, filtraciones de humedad y caída de ramas que alteraron la tranquilidad de la propietaria, señalando que el rechazo de los rubros patrimoniales por falta de prueba específica de gastos no enerva la procedencia del daño moral ante un conflicto prolongado en el tiempo.",
+  "puntos_clave": [
+   "Se confirmó una indemnización por daño extrapatrimonial ante molestias prolongadas por humedad y árboles linderos.",
+   "La falta de prueba sobre los desembolsos económicos específicos no impide acoger el reclamo por daño moral si se constató la afectación a la tranquilidad.",
+   "Es procedente fijar un monto superior al inicialmente estimado cuando la demanda supeditó la suma al resultado de la prueba y la valoración judicial."
+  ],
+  "impacto_practico": "Resulta de utilidad para litigantes en materia de derechos reales y vecindad, al delimitar los criterios sobre la prueba de daños patrimoniales frente al reconocimiento de afecciones espirituales por conflictos prolongados.",
+  "normas_citadas": [
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "daño moral",
+   "filtraciones de humedad",
+   "relaciones de vecindad",
+   "cosas riesgosas"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de Morón, Sala II, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-19T04:23:41+00:00",
+  "ingresado": "2026-12-19T06:11:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2cd7d9767782",
+  "url_hash": "2cd7d976778253a19241e91cefc32af9e3143929c0245ccdb23a661f25d177f7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/19/el-giro-de-una-herencia-la-justicia-invalido-el-testamento-que-firmo-una-mujer-cuatro-dias-antes-de-morir/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Invalidan testamento ológrafo firmado por falta de plena capacidad cuatro días antes del deceso",
+  "titulo_original": "El giro de una herencia: la Justicia invalidó el testamento que firmó una mujer cuatro días antes de morir",
+  "bajada": "La Justicia declaró la nulidad de un testamento manuscrito al acreditarse mediante pericia psiquiátrica que la causante padecía un trastorno neurocognitivo severo al momento de firmarlo.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 8 de Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se declara la nulidad de un testamento ológrafo por incapacidad de la testadora al momento de otorgarlo, sustentado en una pericia psiquiátrica que confirmó un cuadro de trastorno neurocognitivo y síntomas psicóticos con prescripción de psicofármacos, desvirtuando la presunción de capacidad para testar frente a prueba concluyente.",
+  "puntos_clave": [
+   "La carga de la prueba de la incapacidad para testar recae en quien impugna, exigiendo elementos serios y concluyentes.",
+   "Una pericia psiquiátrica respaldada en historia clínica prevalece sobre testimonios de terceros que no conocían la evolución médica.",
+   "El uso de psicofármacos y los síntomas de deterioro cognitivo acreditados restan el discernimiento necesario para otorgar testamento."
+  ],
+  "impacto_practico": "Útil para litigantes en juicios sucesorios que deban cuestionar la validez de disposiciones de última voluntad por incapacidad sobreviniente de la causante, jerarquizando la prueba pericial médica y psiquiátrica por sobre los dichos de testigos ocasionales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "testamento ológrafo",
+   "capacidad para testar",
+   "nulidad de testamento",
+   "trastorno neurocognitivo"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 8 de Mar del Plata, Mar del Plata, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-19T04:22:00+00:00",
+  "ingresado": "2026-12-19T06:12:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b2f501c0fa3c",
+  "url_hash": "b2f501c0fa3c4ad1b8351378a85fe03e6dffc25d4d4a1a10e117f3193bbaaae1",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/19/denunciaron-el-robo-en-su-casa-de-un-country-exigieron-una-indemnizacion-pero-la-justicia-rechazo-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan demanda por robo en un country contra empresa de seguridad y administradores",
+  "titulo_original": "Denunciaron el robo en su casa de un country, exigieron una indemnización, pero la Justicia rechazó la demanda",
+  "bajada": "La Justicia desestimó un reclamo por daños y perjuicios de propietarios que sufrieron un robo en su vivienda de un barrio privado al considerar que no se probó la responsabilidad de la vigilancia ni de la administración.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 6 de Quilmes",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se rechazó la demanda de daños y perjuicios porque, si bien se acreditó la existencia del hecho delictivo, los demandantes no lograron demostrar una falla operativa concreta de la empresa de seguridad, un incumplimiento de la administración del country ni la autoría material del joven demandado.",
+  "puntos_clave": [
+   "La existencia de un delito en un country no genera automáticamente responsabilidad civil de la empresa de seguridad ni de la administración sin prueba de un incumplimiento específico.",
+   "El servicio de vigilancia contratado no constituye una garantía absoluta contra la ocurrencia de delitos dentro del predio.",
+   "Aun bajo la óptica de la defensa del consumidor, pesa sobre el reclamante la carga de probar el incumplimiento del servicio y su nexo causal con el perjuicio."
+  ],
+  "impacto_practico": "Útil para abogados litigantes en materia de responsabilidad civil en barrios cerrados, destacando la necesidad de acreditar fallas operativas precisas de la vigilancia o la administración para prosperar en una demanda indemnizatoria.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad civil",
+   "barrio privado",
+   "empresa de seguridad",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 6 de Quilmes, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-19T04:21:01+00:00",
+  "ingresado": "2026-12-19T06:13:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "90258c4953db",
+  "url_hash": "90258c4953db2ddb7014a60e6e7562b674e3f81e66e370bde514f178599e816a",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/19/la-camara-federal-portena-revisara-sobreseimientos-del-entorno-del-tesorero-de-la-afa-pablo-toviggino/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Cámara Federal revisará sobreseimientos del entorno del tesorero de la AFA Pablo Toviggino",
+  "titulo_original": "La Cámara Federal porteña revisará sobreseimientos del entorno del tesorero de la AFA Pablo Toviggino",
+  "bajada": "La Sala I de la Cámara Federal recibió los recursos para revisar los sobreseimientos dictados a familiares y allegados de Pablo Toviggino en una causa por presunto lavado de dinero.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala I de la Cámara Federal resolverá si confirma o revoca los sobreseimientos dictados en favor de familiares y allegados del tesorero de la AFA, tras radicarse la causa en Comodoro Py por decisión de la Corte Suprema.",
+  "puntos_clave": [
+   "La causa principal y sus conexas fueron derivadas a Comodoro Py por disposición de la Corte Suprema.",
+   "La Sala I de la Cámara Federal fijó audiencias para febrero para revisar los sobreseimientos dictados previamente.",
+   "Se investiga un presunto entramado de asociación ilícita, lavado de dinero y facturación apócrifa vinculada a empresas del entorno de la AFA."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer el estado procesal de la revisión de sobreseimientos y la unificación de expedientes conexos bajo la órbita de Comodoro Py.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lavado de dinero",
+   "asociación ilícita",
+   "cámara federal",
+   "sobreseimiento"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, Sala I, sobreseimientos en causa conexa mansión de Pilar, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-19T04:17:09+00:00",
+  "ingresado": "2026-12-19T06:13:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9b1bfefd650a",
+  "url_hash": "9b1bfefd650a3441abe5e1726c9595be06efe5f854d87753a62b75ea26aebde4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/19/la-justicia-rechazo-un-pedido-de-anses-para-restablecer-el-descuento-del-20-sobre-la-pension-de-cristina-kirchner/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazaron un pedido de ANSES para restablecer el descuento del 20% sobre la pensión de Cristina Kirchner",
+  "titulo_original": "La Justicia rechazó un pedido de ANSES para restablecer el descuento del 20% sobre la pensión de Cristina Kirchner",
+  "bajada": "La Justicia Federal de la Seguridad Social mantuvo suspendido de manera provisoria el descuento del 20% aplicado por ANSES sobre la pensión por viudez de la expresidenta.",
+  "tipo": "Noticia",
+  "materia": "Previsional",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de la Seguridad Social N.º 1",
+  "caratula": "",
+  "identificador_legal": "CSS 10171/2025",
+  "id_legal_norm": "CSS 10171/2025",
+  "holding": "La jueza de primera instancia rechazó el recurso de revocatoria interpuesto por ANSES contra la medida cautelar que suspendió los descuentos mensuales sobre la pensión derivada, al considerar que no existía mérito suficiente conforme el artículo 238 del CPCCN, aunque concedió la apelación subsidiaria para su revisión ante la Cámara Federal de la Seguridad Social.",
+  "puntos_clave": [
+   "La titular del Juzgado Federal de la Seguridad Social N.º 1 desestimó la revocatoria de ANSES contra la suspensión de retenciones sobre la pensión.",
+   "El organismo previsional fundamentaba el descuento en el artículo 14 de la Ley 24.241 para recuperar haberes supuestamente percibidos en forma indebida.",
+   "Se concedió la apelación subsidiaria para que la Cámara Federal de la Seguridad Social revise la medida cautelar."
+  ],
+  "impacto_practico": "Permite a los litigantes y asesores previsionales analizar el criterio judicial sobre la suspensión de medidas de recupero de haberes por parte de ANSES mientras se sustancia el proceso principal.",
+  "normas_citadas": [
+   "Ley 24.241",
+   "Art. 238 del CPCCN",
+   "Art. 248 del CPCCN"
+  ],
+  "etiquetas": [
+   "anses",
+   "pension",
+   "medida cautelar",
+   "seguridad social"
+  ],
+  "cita_sugerida": "Juzgado Federal de la Seguridad Social N.º 1, CSS 10171/2025, 4 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-19T00:49:57+00:00",
+  "ingresado": "2026-12-19T06:14:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "dde684e9a47d",
+  "url_hash": "dde684e9a47da35dd890b35c613ebea62418dd82ae3b0f8676d8d43a57e2aaa7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/el-juez-lijo-remitio-a-la-justicia-penal-economica-la-investigacion-patrimonial-sobre-manuel-adorni/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Remiten a Penal Económico la investigación patrimonial sobre Manuel Adorni",
+  "titulo_original": "El juez Lijo remitió a la justicia penal económica la investigación patrimonial sobre Manuel Adorni",
+  "bajada": "El juez Ariel Lijo envió parte de la causa contra Manuel Adorni al fuero Penal Económico tras descartar el enriquecimiento ilícito, mientras mantiene abierta la investigación por vuelos privados.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Criminal y Correccional Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juez federal Ariel Lijo remitió la investigación patrimonial sobre Manuel Adorni a la Justicia Nacional en lo Penal Económico, luego de que el fiscal Gerardo Pollicita descartara el enriquecimiento ilícito y la omisión maliciosa, al considerar que los fondos cuestionados correspondían a una etapa previa y podrían configurar un posible delito de evasión fiscal ante ARCA.",
+  "puntos_clave": [
+   "Se descartó el delito de enriquecimiento ilícito tras analizar la evolución patrimonial entre diciembre de 2023 y junio de 2026.",
+   "El expediente fue remitido al fuero Penal Económico ante la hipótesis de una posible evasión de tributos nacionales vinculada a criptomonedas y fondos previos.",
+   "La investigación por presunta malversación de caudales públicos relacionada con vuelos privados continúa a cargo del juez Ariel Lijo."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos advertir el criterio fiscal y judicial respecto de la delimitación entre el enriquecimiento en la función pública y los posibles delitos tributarios derivados de fondos anteriores no declarados.",
+  "normas_citadas": [
+   "Ganancias",
+   "Bienes Personales"
+  ],
+  "etiquetas": [
+   "enriquecimiento ilícito",
+   "penal económico",
+   "evasión fiscal",
+   "criptomonedas"
+  ],
+  "cita_sugerida": "Juzg. Nac. Crim. y Corr. Fed., investigación patrimonial sobre Manuel Adorni, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-19T00:42:51+00:00",
+  "ingresado": "2026-12-19T06:14:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5e4186164b52",
+  "url_hash": "5e4186164b5223b091924645d78cfba57f7374a1c0d264dfdcb55bf2d16660db",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/crimen-organizado/condenaron-a-tres-anos-de-prision-en-suspenso-a-un-joven-que-se-vinculo-con-el-estado-islamico-y-difundia-propaganda-yihadista/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan a tres años de prisión en suspenso a joven vinculado al Estado Islámico",
+  "titulo_original": "Condenaron a tres años de prisión en suspenso a un joven que se vinculó con el Estado Islámico y difundía propaganda yihadista",
+  "bajada": "El Tribunal Oral Federal de General Roca homologó un juicio abreviado contra un joven de 23 años por integrar agrupaciones vinculadas al Estado Islámico y difundir propaganda yihadista.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal de General Roca",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal condenó a tres años de prisión de ejecución condicional a un joven por integrar agrupaciones destinadas a imponer ideas por la fuerza y alentar la discriminación y el odio, tras homologar un acuerdo de juicio abreviado que excluyó la agravante de terrorismo por la prueba reunida.",
+  "puntos_clave": [
+   "Homologación de juicio abreviado por el artículo 213 bis del Código Penal y la Ley 23.592.",
+   "Exclusión de la agravante de aterrorizar a la población por falta de acreditación de extremos legales.",
+   "Imposición de reglas de conducta y tratamiento médico y psicológico durante el plazo de la condena condicional."
+  ],
+  "impacto_practico": "Ilustra los criterios de calificación legal y prueba en causas por asociación vinculada al terrorismo y difusión de propaganda extremista, así como los límites probatorios para la aplicación de la agravante del artículo 41 quinquies.",
+  "normas_citadas": [
+   "art. 213 bis del Código Penal",
+   "art. 3, segundo párrafo, de la Ley N°23.592",
+   "art. 41 quinquies del Código Penal"
+  ],
+  "etiquetas": [
+   "terrorismo",
+   "juicio abreviado",
+   "delitos penales",
+   "incitación al odio"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal Federal de General Roca, sentencia del 16 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T21:08:24+00:00",
+  "ingresado": "2026-12-19T06:07:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e460caee3e0c",
+  "url_hash": "e460caee3e0caaea6a8b6760fdc707a6f71a6b5264f39f8e37533daeaf933391",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/causa-andis-spagnuolo-apelo-el-fallo-de-lijo-y-busca-invalidar-las-pruebas-que-sustentaron-su-procesamiento/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa ANDIS: Spagnuolo apela fallo de Lijo y busca invalidar pruebas",
+  "titulo_original": "Causa ANDIS: Spagnuolo apeló el fallo de Lijo y busca invalidar las pruebas que sustentaron su procesamiento",
+  "bajada": "El extitular de la ANDIS apeló el rechazo a su pedido de excluir audios y anular allanamientos tras una pericia con observaciones técnicas.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La defensa de Diego Spagnuolo apeló la decisión del juez federal Ariel Lijo que rechazó excluir del expediente unos audios cuestionados por una pericia acústica y anular las medidas de prueba posteriores, bajo la doctrina de los frutos del árbol venenoso y la arbitrariedad.",
+  "puntos_clave": [
+   "La pericia acústica de Gendarmería detectó cortes, ediciones y regrabaciones en los audios atribuidos a Spagnuolo.",
+   "La defensa sostiene que las grabaciones viciaron los allanamientos y el posterior procesamiento del exfuncionario.",
+   "El juez Lijo y la fiscalía consideraron que las grabaciones no fueron la única prueba de cargo ni comprometen el resto de la investigación."
+  ],
+  "impacto_practico": "Permite a los litigantes analizar los límites de la nulidad por exclusión probatoria cuando surgen pericias sobre la autenticidad de registros de audio iniciales.",
+  "normas_citadas": [
+   "art. 123 del Código Procesal Penal de la Nación",
+   "art. 172 del Código Procesal Penal de la Nación",
+   "art. 224 del Código Procesal Penal de la Nación"
+  ],
+  "etiquetas": [
+   "nulidad procesal",
+   "prueba ilícita",
+   "andis",
+   "pericia acústica"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Criminal y Correccional Federal, Causa ANDIS, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T20:45:20+00:00",
+  "ingresado": "2026-12-19T06:16:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "044687d56b24",
+  "url_hash": "044687d56b2440205e1c37d13469156bd17fe86e4528c1cbdaeb21180c3114b2",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/ordenaron-profundizar-una-investigacion-por-la-venta-de-tierras-en-la-frontera-entre-argentina-y-chile/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Ordenan profundizar investigación por venta de tierras en frontera con Chile",
+  "titulo_original": "Ordenaron profundizar una investigación por la venta de tierras en la frontera entre Argentina y Chile",
+  "bajada": "La Cámara Federal porteña anuló la falta de mérito a ex funcionarios y ordenó profundizar la investigación sobre una presunta maniobra mediante fideicomiso para eludir restricciones a la compra de tierras rurales por capitales extranjeros.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal resolvió anular la falta de mérito que beneficiaba a ex funcionarios y ordenó profundizar la investigación respecto de una compleja trama societaria y el uso de un fideicomiso para presuntamente simular titularidad argentina y eludir los límites legales a la adquisición de campos fronterizos por capitales extranjeros.",
+  "puntos_clave": [
+   "Se investiga la venta de más de 60.000 hectáreas en Santa Cruz a través de un fideicomiso.",
+   "La Cámara declaró la nulidad de la falta de mérito de ex funcionarios y ordenó nuevas medidas de prueba.",
+   "Se analiza si se violaron las restricciones legales a la adquisición de tierras rurales por capitales extranjeros."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos advertir los estándares de revisión sobre estructuras fiduciarias utilizadas en la adquisición de tierras rurales en zonas de seguridad de frontera.",
+  "normas_citadas": [
+   "Ley 26.737"
+  ],
+  "etiquetas": [
+   "tierras rurales",
+   "frontera",
+   "fideicomiso",
+   "extranjerización",
+   "cámara federal"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, investigación sobre venta de tierras en zona de frontera, diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T20:19:46+00:00",
+  "ingresado": "2026-12-19T06:16:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "86079bfbc42e",
+  "url_hash": "86079bfbc42ec6b403d31bf3ee905b248709674cb81a2269f554c3fe6f146500",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/18/la-corte-dejo-firme-la-condena-de-un-funcionario-de-milei-por-hechos-de-corrupcion-durante-el-kirchnerismo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte dejó firme condena por negociaciones incompatibles",
+  "titulo_original": "La Corte dejó firme la condena de un funcionario de Milei por hechos de corrupción durante el kirchnerismo",
+  "bajada": "El máximo tribunal desestimó el recurso extraordinario interpuesto por la defensa de Alberto Raúl Baduán, dejando firme su condena por hechos de corrupción.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "CFP 15906/2009",
+  "id_legal_norm": "CFP 15906/2009",
+  "holding": "La Corte Suprema de Justicia de la Nación desestimó por inadmisible el recurso extraordinario interpuesto mediante la aplicación del artículo 280 del Código Procesal Civil y Comercial de la Nación, dejando firme la condena a tres años de prisión condicional e inhabilitación especial perpetua por el delito de negociaciones incompatibles con el ejercicio de la función pública.",
+  "puntos_clave": [
+   "La Corte Suprema aplicó el artículo 280 del CPCCN para desestimar el recurso extraordinario.",
+   "Se confirmó la condena por negociaciones incompatibles con la función pública (artículo 265 del Código Penal).",
+   "Los hechos investigados involucraron irregularidades en contrataciones para obras de remodelación del ISER entre 2004 y 2006."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos advertir la aplicación del artículo 280 de la normativa procesal en causas de corrupción de larga data y consolida el criterio sobre negociaciones incompatibles con la función pública.",
+  "normas_citadas": [
+   "artículo 265 del Código Penal",
+   "Decreto 512/2025",
+   "artículo 280 del Código Procesal Civil y Comercial de la Nación",
+   "Decreto 1321/2004",
+   "artículo 15 de la Ley 48"
+  ],
+  "etiquetas": [
+   "corrupción",
+   "negociaciones incompatibles",
+   "corte suprema",
+   "recurso extraordinario"
+  ],
+  "cita_sugerida": "CSJN, causa CFP 15906/2009",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T17:34:26+00:00",
+  "ingresado": "2026-12-19T06:17:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "8737bacc561a",
   "url_hash": "8737bacc561a4e8df75f683eb126995322565ac74c5db50e392f43af3a0b77c4",
   "fuente": "infobae",
@@ -48,6 +576,62 @@
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "89c22d8493e3",
+  "url_hash": "89c22d8493e3815bbdca8d961ba8dddd70bbbae4d1e730e7294a82df332d5c36",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105086-cambio-de-patrocinio-y-transaccion-que-queda-del-pacto-de-cuota-litis",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cambio de patrocinio y transacción: efectos jurídicos del pacto de cuota litis",
+  "titulo_original": "Cambio de patrocinio y transacción: qué queda del pacto de cuota litis",
+  "bajada": "Análisis de las consecuencias jurídicas del cambio de patrocinio profesional y los acuerdos transaccionales sobre el pacto de cuota litis en el marco de la legislación nacional.",
+  "tipo": "Doctrina",
+  "materia": "Civil y Comercial",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Diario Judicial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El pacto de cuota litis vincula la retribución profesional al resultado económico del litigio. La revocación del patrocinio o la celebración de una transacción no extinguen por sí mismas las obligaciones patrimoniales del cliente, salvo culpa del letrado, debiendo distinguirse la base de cálculo convencional de los regímenes arancelarios aplicables.",
+  "puntos_clave": [
+   "El artículo 6 de la Ley 27.423 fija un límite general del 30% para el pacto de cuota litis, elevándose al 40% si el letrado asume costas y gastos.",
+   "La revocación del patrocinio no anula el contrato de honorarios, salvo que medie culpa del profesional determinada por autoridad competente.",
+   "La transacción celebrada por el cliente no perjudica automáticamente el crédito del abogado, aplicándose los principios de buena fe y las pautas legales ante maniobras abusivas."
+  ],
+  "impacto_practico": "Permite a los profesionales del derecho dimensionar los efectos de la revocación del mandato y los acuerdos transaccionales sobre sus honorarios condicionados, guiando la redacción precisa de los convenios.",
+  "normas_citadas": [
+   "Ley 27.423",
+   "Ley 27.802",
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "pacto de cuota litis",
+   "honorarios",
+   "revocación de mandato",
+   "transacción"
+  ],
+  "cita_sugerida": "Diario Judicial, Cambio de patrocinio y transacción: qué queda del pacto de cuota litis, 18 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-18T15:16:20+00:00",
+  "ingresado": "2026-12-19T06:07:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Ley 20.744"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -267,6 +851,118 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "b325fccbc24f",
+  "url_hash": "b325fccbc24f08750470aa097e8743ca777b4d1acbee5d3b0700e70bbe35644f",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105143-una-terapia-delictiva",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Firme condena a psicólogo por abuso sexual simple bajo el pretexto de terapia",
+  "titulo_original": "Una terapia delictiva",
+  "bajada": "La Corte Suprema rechazó por inadmisible el recurso de la defensa y dejó firme la condena a prisión condicional e inhabilitación perpetua a un psicólogo que cometió abuso sexual contra una paciente mediante una inventada 'terapia del abrazo'.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "GARCIA ERBIN, HECTOR HUGO s/ Queja",
+  "identificador_legal": "CSJ 2222/2026/RH1",
+  "id_legal_norm": "CSJ 2222/2026",
+  "holding": "La Corte Suprema desestimó por vía del artículo 280 del CPCCN el recurso de hecho interpuesto por la defensa, validando de este modo las instancias condenatorias previas que impusieron pena privativa de la libertad condicional e inhabilitación perpetua a un profesional de la salud mental por abuso sexual simple agravado por el contexto terapéutico.",
+  "puntos_clave": [
+   "La Corte Suprema desestimó la queja de la defensa aplicando el artículo 280 del Código Procesal Civil y Comercial de la Nación.",
+   "Quedó firme la condena de dos años y seis meses de prisión de ejecución condicional e inhabilitación especial perpetua.",
+   "El tribunal validó el encuadre por abuso sexual simple cometido aprovechando la vulnerabilidad de una paciente en el marco de una relación terapéutica."
+  ],
+  "impacto_practico": "Permite consolidar la jurisprudencia en materia de delitos contra la integridad sexual cometidos por profesionales de la salud aprovechando el contexto asimétrico de la relación terapéutica, dejando firmes las accesorias de inhabilitación perpetua.",
+  "normas_citadas": [
+   "art. 280 del Código Procesal Civil y Comercial de la Nación",
+   "art. 286 del Código Procesal Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "abuso sexual",
+   "profesionales de la salud",
+   "inhabilitación perpetua",
+   "recurso de queja"
+  ],
+  "cita_sugerida": "CSJN, CSJ 2222/2026/RH1, \"GARCIA ERBIN, HECTOR HUGO s/ Queja\", 17/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063511-original.pdf"
+  },
+  "fecha": "2026-12-18T14:21:54+00:00",
+  "ingresado": "2026-12-19T06:08:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e51df8d943c6",
+  "url_hash": "e51df8d943c63eed1212bebb618bca0e9f6e624621f636fb56a35450223463de",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105142-la-ia-no-hace-procuracion",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prohibición del uso de inteligencia artificial y robots para la gestión automatizada de expedientes",
+  "titulo_original": "La IA no hace procuración",
+  "bajada": "El Poder Judicial de Río Negro prohibió el acceso automatizado a sus plataformas mediante agentes de inteligencia artificial o robots, exigiendo operación exclusivamente personal.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Comité de Informatización de la Gestión Judicial del Poder Judicial de Río Negro",
+  "caratula": "",
+  "identificador_legal": "MOVIMIENTO NÚMERO: I-03234-2026",
+  "id_legal_norm": "MOVIMIENTO NUMERO: I-03234-2026",
+  "holding": "Se establece que el acceso a los sistemas informáticos y de gestión de expedientes es estrictamente personal e intransferible, prohibiendo el uso de programas, robots o agentes de inteligencia artificial para realizar consultas o descargas en nombre de los usuarios, con el fin de resguardar la disponibilidad del servicio y la confidencialidad de los datos sensibles.",
+  "puntos_clave": [
+   "Carácter personal e intransferible de las credenciales y sesiones de acceso a los sistemas judiciales.",
+   "Prohibición expresa de utilizar agentes de inteligencia artificial, robots o navegadores automatizados para consultas o descargas de expedientes.",
+   "Facultad de la Dirección General de Sistemas para limitar temporalmente operaciones o interrumpir sesiones ante riesgos concretos."
+  ],
+  "impacto_practico": "Impide a abogados y auxiliares de justicia utilizar software de automatización o web scraping para el control masivo de causas, obligando a la gestión manual y personal.",
+  "normas_citadas": [
+   "Acordada Nº 16/2016",
+   "Acordada Nº 15/2024",
+   "Acordada Nº 22/2025"
+  ],
+  "etiquetas": [
+   "inteligencia artificial",
+   "gestion judicial",
+   "procuracion",
+   "rio negro",
+   "informatizacion"
+  ],
+  "cita_sugerida": "Comité de Informatización de la Gestión Judicial del Poder Judicial de Río Negro, MOVIMIENTO NÚMERO: I-03234-2026, 17/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063513-original.pdf"
+  },
+  "fecha": "2026-12-18T14:18:02+00:00",
+  "ingresado": "2026-12-19T06:08:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "353215c7e2a9",
   "url_hash": "353215c7e2a933163a73deb389a0504e858087aea45ce9ce8a3dbe1fdb93b2b2",
   "fuente": "mpf",
@@ -323,6 +1019,65 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "7bcf2d153ae5",
+  "url_hash": "7bcf2d153ae5bf4565a38569f3020a4d45553d43618adeb716d9d9c16181c221",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105078-la-caducidad-no-despego",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Transporte aéreo: mediación prejudicial y cómputo de la caducidad",
+  "titulo_original": "La caducidad no despegó",
+  "bajada": "La Cámara confirmó el rechazo de la caducidad en un reclamo por vuelos cancelados durante la pandemia, al considerar que la mediación obligatoria interrumpió el plazo previsto en el Convenio de Montreal.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, Sala III",
+  "caratula": "Vieyra, Marcos Nicolás c/ Aerolíneas Argentinas SA s/ daños y perjuicios",
+  "identificador_legal": "Causa n° 20730/2022",
+  "id_legal_norm": "CAUSA 20730/2022",
+  "holding": "El inicio de la mediación prejudicial obligatoria constituye una actuación que evidencia el ejercicio de la acción de responsabilidad y, por ende, resulta apta para impedir o interrumpir el plazo de caducidad de dos años previsto en el artículo 35 del Convenio de Montreal, computándose el plazo en este supuesto desde el levantamiento de la feria judicial extraordinaria dispuesta por la Corte Suprema tras el inicio de la pandemia.",
+  "puntos_clave": [
+   "El plazo de caducidad de dos años del artículo 35 del Convenio de Montreal comenzó a computarse desde el levantamiento de la feria judicial extraordinaria (4 de agosto de 2020).",
+   "La promoción de la mediación prejudicial obligatoria actúa como hecho impeditivo o interruptivo de la caducidad al constituir una exteriorización formal del reclamo indemnizatorio.",
+   "Se confirman las costas de ambas instancias a la aerolínea demandada vencida en el planteo de caducidad."
+  ],
+  "impacto_practico": "Permite a los litigantes sostener que el inicio de la instancia de mediación prejudicial suspende o interrumpe los plazos de caducidad en demandas por incumplimiento de contratos de transporte aéreo internacional regidos por el Convenio de Montreal.",
+  "normas_citadas": [
+   "art. 35 del Convenio de Montreal",
+   "Ley 26.451",
+   "Ley 26.589",
+   "art. 68 del Código Procesal Civil y Comercial de la Nación",
+   "art. 279 del Código Procesal Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "transporte aéreo",
+   "caducidad",
+   "convenio de montreal",
+   "mediación prejudicial",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "CNCivComFed, Sala III, \"Vieyra, Marcos Nicolás c/ Aerolíneas Argentinas SA s/ daños y perjuicios\", 10/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063430-original.pdf"
+  },
+  "fecha": "2026-12-18T13:20:21+00:00",
+  "ingresado": "2026-12-19T06:09:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "aa05071c2513",
   "url_hash": "aa05071c251372001350254ab33e8d4acb99b10b8850c69b3cbabf6d90be4c64",
   "fuente": "mpf",
@@ -368,6 +1123,65 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b35e787bd093",
+  "url_hash": "b35e787bd09364f928277cd93523a71effcd8e6d8832aa8cac3d62317784e92e",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105141-una-eleccion-sin-restricciones",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara de Salta revoca restricción al derecho al voto y precisa apoyos en capacidad jurídica",
+  "titulo_original": "Una elección sin restricciones",
+  "bajada": "La Cámara modificó una sentencia de primera instancia que limitaba el sufragio y la administración de dinero de una joven, estableciendo un sistema de apoyos proporcional y autónomo.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Salta",
+  "tribunal": "Cámara de Apelaciones en lo Civil y Comercial de Salta, Sala Segunda",
+  "caratula": "L., C. I. POR PROCESO DE RESTRICCIÓN DE LA CAPACIDAD",
+  "identificador_legal": "Expediente Nº 771361/22",
+  "id_legal_norm": "EXPEDIENTE No 771361/22",
+  "holding": "Las restricciones al derecho al voto de las personas con discapacidad deben ser excepcionales, evaluadas de manera individualizada y respaldadas por informes interdisciplinarios. Asimismo, la capacidad de administración de pequeñas sumas de dinero y la intervención de apoyos deben fijarse de manera precisa para fomentar la autonomía y evitar la inseguridad jurídica.",
+  "puntos_clave": [
+   "El derecho al sufragio de personas con discapacidad es regla y su limitación exige estricta justificación excepcional.",
+   "La administración de pequeñas sumas de dinero debe reconocerse y estimularse para favorecer la autonomía.",
+   "Se eliminó la exigencia de autorización judicial previa para intervenir en procesos judiciales en defensa propia."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores judiciales al delimitar con precisión las modalidades de apoyo (representación, complemento o voluntarias) y resguardar derechos electorales y fundamentales.",
+  "normas_citadas": [
+   "art. 7, inc. J, ley 26.657",
+   "Ley 26.994",
+   "Ley 26.378",
+   "Ley 27.044",
+   "Ley 26.657"
+  ],
+  "etiquetas": [
+   "restricción de capacidad",
+   "derecho al sufragio",
+   "sistema de apoyos",
+   "discapacidad",
+   "autonomía personal"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil y Comercial de Salta, Sala Segunda, \"L., C. I. por proceso de restricción de la capacidad\", Expte. Nº 771361/22",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063510-original.pdf"
+  },
+  "fecha": "2026-12-18T12:09:13+00:00",
+  "ingresado": "2026-12-19T06:09:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -574,6 +1388,66 @@
   "oficial": {},
   "fecha": "2026-12-18T08:00:24+00:00",
   "ingresado": "2026-12-18T17:44:16+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "94e41608a498",
+  "url_hash": "94e41608a498e553b61a6baacb7592805282ec34c0b0649911f716387b954ef8",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105120-el-descanso-era-de-palabra",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reconocen horas extras y despido indirecto por pausa diaria interrumpida",
+  "titulo_original": "El descanso era de palabra",
+  "bajada": "La Cámara del Trabajo condenó a Farmcity S.A. al pago de diferencias salariales e indemnizaciones tras constatar que el descanso diario no se gozaba libremente.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo, Sala VII",
+  "caratula": "MUSTAZZA, ALEJANDRO GABRIEL C/ FARMCITY S.A. S/DESPIDO",
+  "identificador_legal": "Causa Nº 19.315/2020",
+  "id_legal_norm": "CAUSA No 19315/2020",
+  "holding": "El tiempo de pausa o almuerzo en el que el trabajador es interrumpido para atender tareas del establecimiento constituye jornada efectiva a disposición del empleador. La falta de pago de horas extras derivadas de esta circunstancia justifica el despido indirecto por injuria laboral de gravedad.",
+  "puntos_clave": [
+   "La pausa diaria en la que el trabajador permanece a disposición y atiende requerimientos computa como tiempo de trabajo efectivo.",
+   "La falta de exhibición por parte del empleador de planillas horarias impide desvirtuar el reclamo sobre los lapsos de descanso.",
+   "El impago parcial de salarios en concepto de horas extras configura una injuria laboral suficiente para justificar el despido indirecto."
+  ],
+  "impacto_practico": "Útil para litigantes en materia laboral al fundar reclamaciones de horas extras basadas en la falta de goce real de los descansos y la carga probatoria sobre planillas de fichaje.",
+  "normas_citadas": [
+   "art. 14 CCT 414/05",
+   "art. 201 LCT",
+   "art. 242 LCT",
+   "art. 2 ley 25323",
+   "art. 80 LCT",
+   "art. 245 LCT"
+  ],
+  "etiquetas": [
+   "horas extras",
+   "despido indirecto",
+   "descanso",
+   "jornada laboral",
+   "prueba testimonial"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones del Trabajo, Sala VII, \"Mustazza, Alejandro Gabriel c/ Farmcity S.A. s/ despido\", 15/12/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063478-original.pdf"
+  },
+  "fecha": "2026-12-18T07:12:14+00:00",
+  "ingresado": "2026-12-19T06:10:28+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -1321,6 +2195,65 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "e17cfa85b5f6",
+  "url_hash": "e17cfa85b5f60e343dddba64eb2c7d0e6f74364d2759811ec0c32d8209727b8c",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105126-a-escrito-revuelto-recurso-rechazado",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazo de recurso extraordinario federal por incumplimiento de la Acordada 4/2007 de la CSJN",
+  "titulo_original": "A escrito revuelto, recurso rechazado",
+  "bajada": "La Sala Penal de la Corte de Justicia de Catamarca denegó un recurso extraordinario federal al advertir múltiples deficiencias formales y sustanciales en la presentación del defensor, conforme a la Acordada 4/2007.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Catamarca",
+  "tribunal": "Corte de Justicia de Catamarca - Sala Penal",
+  "caratula": "I., K. L. s/ rec. Extraordinario c/ sent. Nº 27/26 de expte. Corte Nº XXX",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Corresponde denegar el recurso extraordinario federal si el escrito de interposición y su carátula incumplen los recaudos de la Acordada 4/2007 de la CSJN —tales como la correcta individualización de la sentencia impugnada, la constitución de domicilio en la Capital Federal y la demostración directa de la cuestión federal—, impidiendo la comprensión cabal de los agravios.",
+  "puntos_clave": [
+   "La defensa incurrió en confusiones al individualizar la sentencia recurrida en la carátula y omitió constituir domicilio en la Capital Federal.",
+   "El memorial no logró demostrar la relación directa e inmediata entre el agravio por la pena fijada y la garantía constitucional invocada.",
+   "Se aplicaron las previsiones de la Acordada 4/2007 de la CSJN, denegando el recurso extraordinario con costas."
+  ],
+  "impacto_practico": "Advierte a los litigantes sobre la rigurosidad formal exigida en la confección de la carátula y el memorial del recurso extraordinario federal bajo los lineamientos de la Acordada 4/2007 de la CSJN.",
+  "normas_citadas": [
+   "Ley 48 art. 14",
+   "Acordada 4/2007 CSJN",
+   "Código Penal arts. 40 y 41",
+   "Código Procesal Penal de Catamarca arts. 536 y 537"
+  ],
+  "etiquetas": [
+   "recurso extraordinario federal",
+   "acordada 4/2007",
+   "requisitos formales",
+   "individualización de la pena"
+  ],
+  "cita_sugerida": "Corte de Justicia de Catamarca, Sala Penal, Auto Interlocutorio Nº 57, 11/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063493-original.pdf"
+  },
+  "fecha": "2026-12-17T18:32:01+00:00",
+  "ingresado": "2026-12-19T06:10:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "9456aff02409",
   "url_hash": "9456aff02409d09a000dd8be59f05ff88e817703c2970380068855be13072f32",
   "fuente": "infobae",
@@ -1365,6 +2298,60 @@
   "oficial": {},
   "fecha": "2026-12-17T18:25:28+00:00",
   "ingresado": "2026-12-18T06:47:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "77b70f3948fd",
+  "url_hash": "77b70f3948fd84a881ee662ac76bd7b9dc63dd45056046c4f18519ade2be36c9",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105133-del-cine-a-la-condena",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a documentalista por expresiones lesivas al honor en causa iniciada por familia Martínez de Hoz",
+  "titulo_original": "Del cine a la condena",
+  "bajada": "El Juzgado Civil N° 96 condenó al productor Mariano Aiello a abonar cinco millones de pesos por daño moral debido a expresiones agraviantes contra integrantes de la familia Martínez de Hoz, distinguiendo los ataques personales de la investigación histórica.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil N° 96",
+  "caratula": "Martinez de Hoz, José Alfredo y otro c/ Aiello, Mariano s/Daños y Perjuicios",
+  "identificador_legal": "Expte. n° 61801/2018",
+  "id_legal_norm": "EXPTE. 61801/2018",
+  "holding": "El magistrado determinó que la revisión y debate sobre interpretaciones históricas se encuentra amparada por la libertad de investigación y no debe ser dirimida en los estrados judiciales, pero condenó al demandado por exceder el marco del debate al proferir descalificaciones e injurias personales contra los descendientes de la familia.",
+  "puntos_clave": [
+   "Los tribunales no deben constituirse en academias de la historia para resolver disputas sobre interpretaciones del pasado.",
+   "Se distingue legítima investigación y debate histórico de los agravios y descalificaciones personales hacia particulares.",
+   "Se fijó una indemnización de cinco millones de pesos en concepto de daño moral y se ordenó el cese de futuras manifestaciones lesivas."
+  ],
+  "impacto_practico": "Constituye un precedente relevante sobre los límites entre la libertad de expresión, la divulgación histórica y la protección del honor frente a ataques personales en medios y redes sociales.",
+  "normas_citadas": [
+   "Ley 947"
+  ],
+  "etiquetas": [
+   "honor",
+   "libertad de expresión",
+   "daños y perjuicios",
+   "daño moral"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil N° 96, \"Martinez de Hoz, José Alfredo y otro c/ Aiello, Mariano s/Daños y Perjuicios\", diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063499-original.pdf"
+  },
+  "fecha": "2026-12-17T17:29:05+00:00",
+  "ingresado": "2026-12-19T06:11:27+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -5786,14 +6773,23 @@
   "oficial": {},
   "fecha": "2026-12-15T15:00:00+00:00",
   "ingresado": "2026-12-15T20:21:57+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/18/la-justicia-suspendio-dos-articulos-de-la-reforma-laboral-que-regulan-los-honorarios-de-abogados-y-el-pago-de-indemnizaciones/",
+    "titulo": "La Justicia suspendió dos artículos de la reforma laboral que regulan los honorarios de abogados y el pago de indemnizaciones",
+    "fecha": "2026-12-18T22:34:59+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-19T06:16:00+00:00"
  },
  {
   "id": "75b235ceda77",
@@ -20028,6 +21024,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/04/ordenaron-que-la-afa-informe-sobre-todos-los-pagos-al-jefe-de-los-arbitros-federico-beligoy-desde-2019/",
     "titulo": "Ordenaron que la AFA informe sobre todos los pagos al jefe de los árbitros Federico Beligoy desde 2019",
     "fecha": "2026-12-04T18:14:25+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/18/el-fiscal-ramiro-gonzalez-formulo-la-accion-penal-contra-federico-beligoy-por-presunto-lavado-de-activos/",
+    "titulo": "El fiscal Ramiro González formuló la acción penal contra Federico Beligoy por presunto lavado de activos",
+    "fecha": "2026-12-18T23:27:43+00:00"
    }
   ],
   "verificacion": {
@@ -20037,7 +21040,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-04T20:42:56+00:00"
+  "actualizado": "2026-12-19T06:15:15+00:00"
  },
  {
   "id": "6a4c385b83f1",

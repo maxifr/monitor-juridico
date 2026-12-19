@@ -1,24 +1,24 @@
 {
- "inicio": "2026-12-18T17:31:49+00:00",
- "fin": "2026-12-18T17:46:36+00:00",
- "duracion_s": 887.0,
+ "inicio": "2026-12-19T06:06:27+00:00",
+ "fin": "2026-12-19T06:17:30+00:00",
+ "duracion_s": 662.4,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 235,
- "ya_vistos": 208,
+ "ya_vistos": 209,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 12,
- "curados": 15,
- "descartados_ia": 1,
+ "descartados_triage": 6,
+ "curados": 20,
+ "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 12,
+ "publicados": 18,
  "fusionados": 2,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "csjn_noticias": {
@@ -51,12 +51,12 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 4,
+   "nuevos": 1,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 8,
+   "nuevos": 0,
    "ok": true
   },
   "ijudicial": {
@@ -66,7 +66,7 @@
   },
   "palabras_derecho": {
    "candidatos": 18,
-   "nuevos": 4,
+   "nuevos": 0,
    "ok": true
   },
   "pensamiento_penal": {
@@ -76,12 +76,12 @@
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 6,
+   "nuevos": 0,
    "ok": true
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 12,
    "ok": true
   },
   "eldial": {
@@ -91,7 +91,7 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 3,
+   "nuevos": 12,
    "ok": true
   }
  },
@@ -101,17 +101,23 @@
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
  ],
  "nuevas": [
-  "b2d956288c22",
-  "aa05071c2513",
-  "353215c7e2a9",
-  "aaa3e41f9de9",
-  "d6d738b3852a",
-  "0b8b3f99cd15",
-  "df3138bdd37c",
-  "9296ab119305",
-  "5596ce86979b",
-  "3ded6f05a9e0",
-  "8737bacc561a",
-  "e656300deb3d"
+  "5e4186164b52",
+  "89c22d8493e3",
+  "b325fccbc24f",
+  "e51df8d943c6",
+  "7bcf2d153ae5",
+  "b35e787bd093",
+  "94e41608a498",
+  "e17cfa85b5f6",
+  "77b70f3948fd",
+  "bf04e3c7cd0b",
+  "2cd7d9767782",
+  "b2f501c0fa3c",
+  "90258c4953db",
+  "9b1bfefd650a",
+  "dde684e9a47d",
+  "e460caee3e0c",
+  "044687d56b24",
+  "86079bfbc42e"
  ]
 }
