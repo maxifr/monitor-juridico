@@ -13742,5 +13742,35 @@
   "estado": "descartado_ia",
   "fecha": "2026-12-19T16:46:23+00:00",
   "fuente": "pensamiento_penal"
+ },
+ "4b4c4b75429324f8fb83f0010bbb4d412f6adcbdd81c77f3e35d42003f881c72": {
+  "estado": "publicado",
+  "fecha": "2026-12-20T06:11:30+00:00",
+  "novedad": "4b4c4b754293",
+  "fuente": "infobae"
+ },
+ "41833de181bd348baaddd57990d159979eede949d3a1b3cc64b049adcbcf29f9": {
+  "estado": "publicado",
+  "fecha": "2026-12-20T06:12:00+00:00",
+  "novedad": "41833de181bd",
+  "fuente": "infobae"
+ },
+ "5194144c753a092127ac3aa3d49b98d85731339502d0c2d0b9ca723319c8ee24": {
+  "estado": "publicado",
+  "fecha": "2026-12-20T06:12:30+00:00",
+  "novedad": "5194144c753a",
+  "fuente": "infobae"
+ },
+ "c91c8809c7cc3fbe0ef2cc303d55c92ab0e9aea2cdaa55776df338a357f3b5d7": {
+  "estado": "publicado",
+  "fecha": "2026-12-20T06:13:00+00:00",
+  "novedad": "c91c8809c7cc",
+  "fuente": "infobae"
+ },
+ "d6c47674ec1c9f82821a65af826bbae5bd5e866217ac3696807154d2c6838df8": {
+  "estado": "fusionado",
+  "fecha": "2026-12-20T06:13:15+00:00",
+  "novedad": "bfb0d6fd8c84",
+  "fuente": "infobae"
  }
 }
