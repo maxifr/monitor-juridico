@@ -1,12 +1,4 @@
 {
- "2026-12-06": {
-  "tarea:RespuestaTriage": 2,
-  "texto": 24,
-  "gemini-3.5-flash-lite": 24,
-  "tarea:FichaCurada": 6,
-  "embedding": 6,
-  "tarea:VeredictoDuplicado": 16
- },
  "2026-12-07": {
   "tarea:RespuestaTriage": 2,
   "texto": 22,
@@ -153,5 +145,13 @@
   "reintento:RespuestaTriage": 1,
   "embedding": 5,
   "tarea:VeredictoDuplicado": 13
+ },
+ "2026-12-20": {
+  "tarea:RespuestaTriage": 1,
+  "texto": 5,
+  "gemini-3.5-flash-lite": 5,
+  "tarea:FichaCurada": 1,
+  "embedding": 1,
+  "tarea:VeredictoDuplicado": 3
  }
 }

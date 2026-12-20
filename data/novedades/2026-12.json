@@ -1,5 +1,59 @@
 [
  {
+  "id": "f1cdf17b097f",
+  "url_hash": "f1cdf17b097f7c62e1d48bdf98d6320cb6f0368a6f1511a2876d7fd4d418e454",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7177/Tres-anos-del-DNU-70/2023-bajo-el-examen-judicial",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Tres años de vigencia del DNU 70/2023 y su derrotero judicial",
+  "titulo_original": "Tres años del DNU 70/2023 bajo el examen judicial",
+  "bajada": "A tres años del dictado del DNU 70/2023, se analiza el estado de su control judicial, la fragmentación de la litigiosidad y los primeros pronunciamientos de fondo de la Corte Suprema.",
+  "tipo": "Noticia",
+  "materia": "Constitucional",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Contencioso Administrativo Federal",
+  "caratula": "",
+  "identificador_legal": "DNU 70/2023",
+  "id_legal_norm": "DECRETO 70/2023",
+  "holding": "El recorrido jurisprudencial del DNU 70/2023 a tres años de su dictado muestra la inadmisibilidad de procesos colectivos generales, la fragmentación de causas por fueros y materias, y las primeras intervenciones de la Corte Suprema en materia de legitimación activa y control de los presupuestos de necesidad y urgencia.",
+  "puntos_clave": [
+   "Se rechazó la tramitación de un proceso colectivo general que pretendía cuestionar la totalidad del DNU 70/2023.",
+   "La fragmentación de acciones derivó en la distribución de causas a distintos fueros según la temática involucrada.",
+   "La Corte Suprema comenzó a emitir pronunciamientos de fondo sobre aspectos singulares como la Ley de Tierras y la medicina prepaga."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos comprender el mapa de judicialización y competencia federal del DNU 70/2023 tras tres años de litigiosidad.",
+  "normas_citadas": [
+   "DNU 70/2023",
+   "Ley 26.122",
+   "art. 99, inc. 3°, Constitución Nacional"
+  ],
+  "etiquetas": [
+   "dnu 70/2023",
+   "control judicial",
+   "procesos colectivos",
+   "corte suprema"
+  ],
+  "cita_sugerida": "DNU 70/2023 bajo examen judicial, Palabras del Derecho, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-20T15:00:00+00:00",
+  "ingresado": "2026-12-20T17:03:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "4b4c4b754293",
   "url_hash": "4b4c4b75429324f8fb83f0010bbb4d412f6adcbdd81c77f3e35d42003f881c72",
   "fuente": "infobae",
