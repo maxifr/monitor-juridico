@@ -1,5 +1,1097 @@
 [
  {
+  "id": "f1dbeee1a172",
+  "url_hash": "f1dbeee1a1728cb6cf4442632f1759656c4117b4c7fd82d068cea44c74be95a1",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16862",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El animal como bien jurídico propio y la condena por los pingüinos",
+  "titulo_original": "Los pingüinos de punta tombo y el animal como bien jurídico propio. a propósito de la confirmación por el superior tribunal de justicia de chubut de la condena en la causa “la regina”.",
+  "bajada": "El Superior Tribunal de Justicia de Chubut confirmó la condena a tres años de prisión de ejecución condicional por la muerte de pingüinos en Punta Tombo.",
+  "tipo": "Doctrina",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Chubut",
+  "tribunal": "Superior Tribunal de Justicia de Chubut",
+  "caratula": "Causa La Regina",
+  "identificador_legal": "Causa La Regina",
+  "id_legal_norm": null,
+  "holding": "El Superior Tribunal de Justicia de Chubut ratificó la condena a un productor agropecuario por la destrucción de nidos y muerte de pingüinos aplicando el delito de daño agravado del Código Penal y la Ley 14.346, evidenciando el debate sobre la protección del animal como bien jurídico propio.",
+  "puntos_clave": [
+   "Confirmación de condena a tres años de prisión de ejecución condicional.",
+   "Aplicación de daño agravado del Código Penal y de la Ley 14.346.",
+   "Tensión doctrinal sobre la consideración del animal como bien jurídico propio."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites normativos actuales en materia de crueldad animal frente a las figuras tradicionales de daño.",
+  "normas_citadas": [
+   "Ley 14.346"
+  ],
+  "etiquetas": [
+   "crueldad animal",
+   "punta tombo",
+   "derecho penal",
+   "bien juridico"
+  ],
+  "cita_sugerida": "Doctrina sobre la Causa La Regina, STJ Chubut, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T07:10:35+00:00",
+  "ingresado": "2026-12-21T07:22:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Código Penal"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c7024613a0b8",
+  "url_hash": "c7024613a0b860295f1e8a7475258d6555712c37a495e6e549dbee94069795e8",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67293",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Competencia territorial y domicilio de la ART en materia laboral",
+  "titulo_original": "Competencia territorial (Nacional / Laboral)",
+  "bajada": "Análisis sobre la competencia territorial aplicable en demandas contra aseguradoras de riesgos del trabajo tras las reformas legales.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se examinan las reglas de competencia territorial aplicables en materia laboral en relación al domicilio de la ART, conforme al régimen de la Ley 18.345, la Ley 27.348 y las modificaciones introducidas por la Ley 27.802.",
+  "puntos_clave": [
+   "Determinación del tribunal competente en función del domicilio de la ART y el lugar de prestación de servicios.",
+   "Aplicación e interpretación del artículo 24 de la Ley 18.345 en el marco de la reforma laboral.",
+   "Impacto de la normativa especial sobre riesgos del trabajo en la radicación de las causas."
+  ],
+  "impacto_practico": "Orienta a los litigantes sobre la correcta elección del fuero y jurisdicción territorial al entablar demandas laborales que involucran a aseguradoras de riesgos del trabajo.",
+  "normas_citadas": [
+   "Ley 18.345",
+   "Ley 27.802",
+   "Ley 27.348"
+  ],
+  "etiquetas": [
+   "competencia territorial",
+   "art",
+   "reforma laboral",
+   "despido"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones del Trabajo, Competencia territorial, Ley 27.802.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T07:10:35+00:00",
+  "ingresado": "2026-12-21T07:20:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "aea1d4ded722",
+  "url_hash": "aea1d4ded722bf40e4c37622f019bfd9816596073378b54fc8d8102fbc46797e",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67294",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prescripción de la acción penal tras una demora de 29 años y actos interruptores",
+  "titulo_original": "Proceso penal (Nacional / Penal)",
+  "bajada": "Análisis sobre la prescripción de la causa penal en etapa recursiva tras una prolongada duración y el deber de acatamiento a los precedentes de la CSJN.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza la prescripción de la acción penal en una causa con veintinueve años de duración en etapa recursiva, ponderando los efectos de los actos interruptores a la luz de la doctrina y los precedentes de la Corte Suprema.",
+  "puntos_clave": [
+   "Revisión de la prescripción de la acción penal tras una duración de 29 años.",
+   "Examen de los actos interruptores de la prescripción en etapa recursiva.",
+   "Aplicación del deber de leal acatamiento a los precedentes de la CSJN."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales evaluar los límites temporales de la persecución penal y el alcance de los actos interruptores en procesos excesivamente prolongados.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prescripción penal",
+   "actos interruptores",
+   "etapa recursiva",
+   "csjn"
+  ],
+  "cita_sugerida": "Corte Suprema de Justicia de la Nación, Proceso penal, Jurisprudencia Nacional Penal.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T07:10:35+00:00",
+  "ingresado": "2026-12-21T07:19:19+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "56d18aabfb4e",
+  "url_hash": "56d18aabfb4eee31742ce68fd50f29fe976814babc27f07f4862ee43912497fe",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67295",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Homologación de acuerdo sobre dragado en el arroyo Tarariras",
+  "titulo_original": "Homologación de acuerdo (Nacional / Ambiental)",
+  "bajada": "Se homologó un acuerdo judicial en el marco de una demanda ambiental contra Hidrovía S.A., el Estado Nacional y la Provincia de Buenos Aires.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal procedió a la homologación de un acuerdo vinculado a la realización de tareas de dragado en el arroyo Tarariras, en el marco de una causa ambiental contra diversos coargumentados.",
+  "puntos_clave": [
+   "Homologación de acuerdo judicial en materia ambiental.",
+   "Demanda dirigida contra Hidrovía S.A., el Estado Nacional y la Provincia de Buenos Aires.",
+   "Objeto centrado en la realización de tareas de dragado en el arroyo Tarariras."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer el avance y culminación por vía de acuerdo de procesos de recomposición ambiental vinculados a obras hídricas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "ambiental",
+   "dragado",
+   "acuerdo",
+   "homologación"
+  ],
+  "cita_sugerida": "Homologación de acuerdo, Jurisprudencia Ambiental, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T07:10:35+00:00",
+  "ingresado": "2026-12-21T07:18:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "399243a03535",
+  "url_hash": "399243a035355f5da88a8d9338f8ad01c9769a3e3a751ce9aa0de2255eb05d4a",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67291",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Acción de reivindicación de animal de compañía tras ruptura de unión convivencial",
+  "titulo_original": "Reivindicación (Salta / Civil)",
+  "bajada": "Demanda de reivindicación interpuesta por la actora para obtener la restitución de su perro tras el cese de la unión convivencial.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Salta",
+  "tribunal": "Tribunal de Salta",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la acción de reivindicación sobre un animal de compañía a raíz de la ruptura de una unión convivencial, ponderándose la inscripción en el carné sanitario a nombre del demandado.",
+  "puntos_clave": [
+   "Ejercicio de la acción de reivindicación sobre un animal de compañía.",
+   "Consecuencias jurídicas de la ruptura de la unión convivencial respecto de bienes semovientes o mascotas.",
+   "Valor probatorio de la inscripción en el carné sanitario del animal."
+  ],
+  "impacto_practico": "Útil para litigantes en asuntos de familia y civiles que abordan la restitución de animales de compañía tras el fin de una convivencia.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "reivindicación",
+   "unión convivencial",
+   "animales de compañía",
+   "salta"
+  ],
+  "cita_sugerida": "Jurisprudencia / Salta / Civil. Reivindicación.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T07:10:35+00:00",
+  "ingresado": "2026-12-21T07:21:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0dd6fea2801f",
+  "url_hash": "0dd6fea2801fa19664649221ed442fe156adb06df44656dea2d28995093bdddb",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67292",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Interrupción de la prescripción por petición judicial y requisitos de la demanda",
+  "titulo_original": "Prescripción (Nacional / Procesal)",
+  "bajada": "Análisis sobre la interrupción de la prescripción mediante petición judicial conforme al Código Civil y Comercial y las exigencias formales del Código Procesal.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se examinan los recaudos necesarios de la demanda y la petición judicial para lograr la eficacia interruptiva de la prescripción conforme a la normativa de fondo y procesal aplicable.",
+  "puntos_clave": [
+   "Alcance de la petición judicial como causal de interrupción de la prescripción.",
+   "Aplicación del artículo 2546 del Código Civil y Comercial de la Nación.",
+   "Exigencias formales de la demanda según el ordenamiento procesal."
+  ],
+  "impacto_practico": "Permite a los litigantes evaluar la eficacia interruptiva de escritos postulatorios defectuosos o incompletos frente al plazo de prescripción liberatoria.",
+  "normas_citadas": [
+   "art. 2546 del Código Civil y Comercial de la Nación",
+   "art. 330 del CPCCN"
+  ],
+  "etiquetas": [
+   "prescripción",
+   "interrupción",
+   "demanda",
+   "código civil y comercial"
+  ],
+  "cita_sugerida": "Jurisprudencia / Nacional / Procesal",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T07:10:35+00:00",
+  "ingresado": "2026-12-21T07:21:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8f27a454b82f",
+  "url_hash": "8f27a454b82f6a00b3d81b1b058cff1cc76c625fa576ce3064d3cc86aaf4c00f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/tips-juridicos-puede-haber-sentencias-contradictorias-en-un-mismo-tribunal/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sentencias contradictorias en un mismo tribunal: el rol del recurso de inaplicabilidad",
+  "titulo_original": "Tips Jurídicos: ¿Puede haber sentencias contradictorias en un mismo Tribunal?",
+  "bajada": "Análisis sobre la existencia de fallos contradictorios entre salas de una misma cámara y la aplicación del recurso de inaplicabilidad de la ley y los fallos plenarios.",
+  "tipo": "Doctrina",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La divergencia interpretativa entre distintas salas de un mismo tribunal puede generar fallos contradictorios, situación para la cual el ordenamiento prevé el recurso de inaplicabilidad de la ley y los fallos plenarios obligatorios a fin de unificar la jurisprudencia.",
+  "puntos_clave": [
+   "La existencia de salas en una misma cámara puede derivar en interpretaciones normativas dispares que generan incertidumbre jurídica.",
+   "El recurso de inaplicabilidad de la ley, regulado en los artículos 288 a 303 del CPCCN, permite someter la contradicción a decisión plenaria.",
+   "Los fallos plenarios dictados como consecuencia del recurso resultan obligatorios para la cámara y los juzgados de su fuero."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer los requisitos y plazos para interponer el recurso de inaplicabilidad de la ley ante divergencias jurisprudenciales de sala, buscando la unificación de criterios.",
+  "normas_citadas": [
+   "arts. 288 a 303 CPCCN",
+   "art. 288 CPCCN",
+   "art. 289 CPCCN",
+   "Ley 27.500",
+   "Ley 26.589",
+   "art. 303 CPCCN"
+  ],
+  "etiquetas": [
+   "jurisprudencia",
+   "recurso de inaplicabilidad de la ley",
+   "fallos plenarios",
+   "cpccn"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Comercial, análisis sobre recurso de inaplicabilidad de la ley y fallos plenarios, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T07:02:48+00:00",
+  "ingresado": "2026-12-21T07:22:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9fda696134a0",
+  "url_hash": "9fda696134a0e22df21e5c704be0d06cd8cf0ee2d9f89da889778bba7bc2e7b6",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/fisuras-malas-reparaciones-y-perdidas-de-agua-le-gano-el-juicio-a-la-constructora-por-fallas-en-una-piscina/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a constructora por fallas en piscina y fijan responsabilidad concurrente",
+  "titulo_original": "Fisuras, malas reparaciones y pérdidas de agua: le ganó el juicio a la constructora por fallas en una piscina",
+  "bajada": "Un juzgado civil y comercial de Zárate condenó a una constructora a pagar una indemnización por daños en una piscina, al atribuirle el 50% de la responsabilidad por vicios constructivos y problemas en el suelo.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 4 de Zárate",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado determinó la responsabilidad concurrente entre la constructora y factores ajenos —como el tránsito de maquinaria y la falta de compactación adecuada tras extraer un árbol—, distribuyendo los perjuicios en partes iguales y regulando indemnización por daños materiales, daño moral y privación de uso.",
+  "puntos_clave": [
+   "Se estableció la responsabilidad concurrente de la constructora en un 50% por deficiencias constructivas y preparación inadecuada del suelo.",
+   "La pericia arquitectónica y las actas notariales fueron determinantes para acreditar las fisuras, desprendimientos y hundimientos.",
+   "Se rechazó el reclamo por daño psicológico ante la falta de acreditación pericial y se admitió el daño moral y privación de uso."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de contratos de construcción y vicios ocultos, al ponderar la prueba pericial sobre obras ya reparadas y la aplicación de responsabilidades concurrentes.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "incumplimiento contractual",
+   "vicios ocultos",
+   "responsabilidad civil",
+   "daño moral",
+   "pericia arquitectónica"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 4 de Zárate, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T06:56:33+00:00",
+  "ingresado": "2026-12-21T07:23:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e375a690be82",
+  "url_hash": "e375a690be82590abef03637754ced80d6a630146fa21bb6639c5e0acef32640",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/la-justicia-ordeno-a-una-prepaga-cubrir-un-tratamiento-de-fertilidad-para-una-mujer-sola/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prepaga debe cubrir tratamiento de fertilidad a mujer sola",
+  "titulo_original": "La Justicia ordenó a una prepaga cubrir un tratamiento de fertilidad para una mujer sola",
+  "bajada": "La Justicia ordenó a una empresa de medicina prepaga financiar un tratamiento de fertilización in vitro y la criopreservación de embriones para una afiliada sin pareja.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil y Comercial Federal n.° 2",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juzgado determinó que las empresas de medicina prepaga deben brindar cobertura integral de reproducción médicamente asistida sin exigir una patología clínica previa ni excluir a las personas por su estado civil o ausencia de pareja, conforme a la normativa vigente.",
+  "puntos_clave": [
+   "La ausencia de pareja no constituye un impedimento legal para acceder a la cobertura de técnicas de reproducción asistida.",
+   "No es exigible acreditar una patología clínica de infertilidad cuando existe indicación médica y se cumplen los requisitos legales.",
+   "La criopreservación de embriones se encuentra alcanzada por la obligación legal de cobertura, fijándose un límite judicial de tres años a cargo de la prepaga."
+  ],
+  "impacto_practico": "Permite a los litigantes y profesionales del derecho exigir la cobertura integral de tratamientos de fertilización de alta complejidad para personas sin pareja, neutralizando defensas basadas en la falta de patología o estado civil.",
+  "normas_citadas": [
+   "Ley de reproducción médicamente asistida"
+  ],
+  "etiquetas": [
+   "fertilización asistida",
+   "medicina prepaga",
+   "derecho a la salud",
+   "amparo"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil y Comercial Federal n.° 2, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T06:55:40+00:00",
+  "ingresado": "2026-12-21T07:23:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "43b96fde1792",
+  "url_hash": "43b96fde17926ac9d47a9038485c93b7f18a56d90f439637df8135442f2c4cc5",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/fueron-a-instalarle-un-decodificador-y-le-rompieron-la-tv-cinco-anos-despues-la-justicia-ordeno-indemnizarla/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a empresa de TV por romper televisor durante visita técnica",
+  "titulo_original": "Fueron a instalarle un decodificador y le rompieron la TV: cinco años después, la Justicia ordenó indemnizarla",
+  "bajada": "La Justicia ordenó indemnizar a una usuaria de 74 años tras comprobarse que un técnico dañó irreversiblemente su televisor al instalar un decodificador.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 4 de Junín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó en primera instancia a una empresa de televisión paga por la rotura de un televisor durante una visita técnica, aplicando el deber de responder en el marco de una relación de consumo, las cargas probatorias dinámicas ante la falta de registros aportados por la proveedora, y admitiendo la procedencia de daño moral y daño punitivo.",
+  "puntos_clave": [
+   "Se aplicaron normas de protección al consumidor y la teoría de las cargas probatorias dinámicas, reprochando a la empresa no aportar registros operativos de la visita técnica.",
+   "Se fijó la indemnización por el valor de reposición del equipo tomando como referencia el precio de un aparato de similares características al momento de la sentencia.",
+   "Se admitieron los rubros de daño moral y daño punitivo ante la falta de una respuesta adecuada, las demoras y el trato displicente durante los reclamos."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos que intervienen en juicios de consumo, al ratificar la importancia de las cargas probatorias dinámicas cuando el proveedor omite aportar constancias de sus servicios técnicos y la procedencia de la multa civil ante la falta de trato digno.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "relacion de consumo",
+   "dano punitivo",
+   "dano moral",
+   "cargas probatorias dinamicas"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 4 de Junín, 21/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T06:53:05+00:00",
+  "ingresado": "2026-12-21T07:24:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "da1c15d9f2fb",
+  "url_hash": "da1c15d9f2fbdd93d834298cb265f61f6222669504d521304fad987692bfc924",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352074/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27839: Aprobación de la Enmienda al Protocolo de Montevideo sobre el Comercio de Servicios del MERCOSUR",
+  "titulo_original": "Ley 27839 — Protocolos: Aprobación.",
+  "bajada": "El Congreso de la Nación aprobó la enmienda al Protocolo de Montevideo sobre el comercio de servicios del MERCOSUR, la cual fue promulgada de hecho el 17 de diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación Argentina",
+  "caratula": "",
+  "identificador_legal": "Ley 27839",
+  "id_legal_norm": "LEY 27839",
+  "holding": "La norma ratifica la enmienda al Protocolo de Montevideo sobre el Comercio de Servicios del MERCOSUR, incluyendo sus listas de compromisos específicos, suscrita en Río de Janeiro el 7 de diciembre de 2023, integrando el instrumento internacional al ordenamiento jurídico nacional.",
+  "puntos_clave": [
+   "Aprobación legislativa de la enmienda al Protocolo de Montevideo sobre comercio de servicios.",
+   "Incorporación de las listas de compromisos específicos suscritas en el marco del MERCOSUR.",
+   "Promulgación de hecho de la ley tras el vencimiento del plazo constitucional previsto en el artículo 80 de la CN."
+  ],
+  "impacto_practico": "Establece el marco jurídico vigente para las obligaciones comerciales en servicios dentro del bloque regional, afectando las condiciones de acceso y compromisos asumidos por el Estado argentino.",
+  "normas_citadas": [
+   "art. 80 de la Constitución Nacional",
+   "Ley 27839"
+  ],
+  "etiquetas": [
+   "mercosur",
+   "comercio exterior",
+   "servicios",
+   "tratados internacionales"
+  ],
+  "cita_sugerida": "Ley 27839, B.O. 21/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase la ENMIENDA AL PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR",
+   "ha quedado promulgada de hecho el día 17 de diciembre de 2026"
+  ],
+  "extracto_oficial": "Aprobación.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:15:45+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d88b11bef0fd",
+  "url_hash": "d88b11bef0fdd7a59146ed9665a841048ace7f17ffd43e6bb3cb06edd26ba7d4",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352083/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1512/2026: Asueto para la Administración Pública Nacional",
+  "titulo_original": "Decreto 1512/2026 — Asueto: Otórgase asueto al personal de la Administración Pública Nacional.",
+  "bajada": "Se otorga asueto administrativo al personal de la Administración Pública Nacional para los días 24 y 31 de diciembre de 2026, excluyendo a las instituciones bancarias y entidades financieras.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1512/2026",
+  "id_legal_norm": "DECRETO 1512/2026",
+  "holding": "El Poder Ejecutivo Nacional dispuso el otorgamiento de asueto administrativo al personal de la Administración Pública Nacional los días 24 y 31 de diciembre de 2026, con el fin de facilitar los preparativos y desplazamientos familiares propios de las festividades, instruyendo a los organismos a mantener la continuidad de los servicios esenciales y excluyendo expresamente a las instituciones bancarias y entidades financieras.",
+  "puntos_clave": [
+   "Se otorga asueto al personal de la Administración Pública Nacional los días 24 y 31 de diciembre de 2026.",
+   "Se instruye a los organismos estatales a garantizar la continuidad de los servicios esenciales.",
+   "La medida aclara expresamente que no alcanza a las instituciones bancarias y entidades financieras."
+  ],
+  "impacto_practico": "Permite al personal de la Administración Pública Nacional organizar sus actividades y traslados durante las vísperas de Navidad y Año Nuevo, previendo la continuidad de los servicios esenciales y exceptuando al sector financiero.",
+  "normas_citadas": [
+   "Ley N° 27.399",
+   "artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL"
+  ],
+  "etiquetas": [
+   "asueto",
+   "administracion publica nacional",
+   "decreto",
+   "navidad",
+   "anio nuevo"
+  ],
+  "cita_sugerida": "Decreto 1512/2026, Poder Ejecutivo Nacional, 18 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Otórgase asueto al personal de la ADMINISTRACIÓN PÚBLICA NACIONAL los días 24 y 31 de diciembre de 2026",
+   "Instrúyese a los distintos organismos para que implementen las medidas necesarias a efectos de mantener la continuidad de los servicios esenciales",
+   "Aclárase que la presente medida no alcanza a las instituciones bancarias y entidades financieras"
+  ],
+  "extracto_oficial": "Otórgase asueto al personal de la Administración Pública Nacional. ARTÍCULO 1°.- Otórgase asueto al personal de la ADMINISTRACIÓN PÚBLICA NACIONAL los días 24 y 31 de diciembre de 2026. ARTÍCULO 2°.- Instrúyese a los distintos organismos para que implementen las medidas necesarias a efectos de mantener la continuidad de los servicios esenciales. ARTÍCULO 3°.- Aclárase que la presente medida no alcanza a las instituciones bancarias y entidades financieras. ARTÍCULO 4°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILE",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:18:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d778690cebb2",
+  "url_hash": "d778690cebb23bdcc655f9327158e846a27cbbccaf23525ca018bf088ecf968d",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352069/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27834: Prevención de Ludopatía y Regulación de Apuestas en Línea",
+  "titulo_original": "Ley 27834 — Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea: Disposiciones.",
+  "bajada": "Se sancionó la ley nacional que regula y prohíbe la publicidad de juegos de azar y apuestas en línea, estableciendo estrictos mecanismos de verificación biométrica para proteger a menores y prevenir la ludopatía.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación Argentina",
+  "caratula": "",
+  "identificador_legal": "Ley 27834",
+  "id_legal_norm": "LEY 27834",
+  "holding": "El Congreso de la Nación estableció una regulación federal integral sobre los juegos de azar y apuestas en línea, prohibiendo de manera general su publicidad, promoción y patrocinio en múltiples soportes y medios, vedando el acceso a menores mediante validación biométrica obligatoria vinculada al RENAPER, y declarando la prevención de la ludopatía como una cuestión prioritaria de salud pública.",
+  "puntos_clave": [
+   "Prohibición absoluta de publicidad, patrocinio y bonos de bienvenida para juegos de azar y apuestas en línea en cualquier medio o plataforma.",
+   "Obligación para los operadores y billeteras virtuales de implementar sistemas de validación biométrica de identidad y edad conectados con el RENAPER.",
+   "Declaración de la prevención y abordaje integral de la ludopatía como política pública prioritaria de salud mental."
+  ],
+  "impacto_practico": "Obliga a las plataformas de apuestas, operadores y prestadores de servicios de pago a adecuar sus sistemas tecnológicos bajo exigentes estándares de validación de identidad y suprime por completo las estrategias comerciales y de patrocinio en medios masivos y eventos.",
+  "normas_citadas": [
+   "ley 23.849",
+   "ley 24.240",
+   "ley 25.326",
+   "ley 26.061",
+   "ley 26.657",
+   "ley 26.934"
+  ],
+  "etiquetas": [
+   "ludopatía",
+   "apuestas en línea",
+   "protección de menores",
+   "verificación biométrica",
+   "salud pública"
+  ],
+  "cita_sugerida": "Ley 27.834, Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea, Boletín Oficial de la República Argentina.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Prohíbase la publicidad, promoción y patrocinio de los juegos de azar y de apuestas en línea.",
+   "Los operadores/licenciatarios de la explotación de juegos de apuestas en línea deben poseer en sus sitios",
+   "Declárase de interés nacional y de manera prioritaria a la prevención y el abordaje integral"
+  ],
+  "extracto_oficial": "Disposiciones.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:12:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bb44a939e0d0",
+  "url_hash": "bb44a939e0d066c38ed940284715f11cdecb68564e55432738c6018f63926561",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352072/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27.837: Modificaciones al Código Penal sobre delitos rurales",
+  "titulo_original": "Ley 27837 — Código Penal de la Nación: Modificación.",
+  "bajada": "Se incorpora el artículo 150 bis para penar la invasión de establecimientos rurales y el artículo 184 bis para sancionar severamente el daño agravado a la producción agropecuaria.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27837",
+  "id_legal_norm": "LEY 27837",
+  "holding": "La ley tipifica expresamente la intrusión en establecimientos rurales con penas de prisión de uno a dos años según agravantes, y el daño a la infraestructura, cultivos, ganado o instalaciones productivas con penas de dos a diez años de prisión y multas, contemplando calidades especiales del autor y modalidades comisivas agravadas.",
+  "puntos_clave": [
+   "Incorrección del artículo 150 bis al Código Penal tipificando el ingreso ilegítimo a establecimientos rurales.",
+   "Creación del artículo 184 bis sancionando el daño al ciclo productivo, materias primas e infraestructura rural.",
+   "Establecimiento de agravantes específicas por participación de funcionarios públicos, pluralidad de personas o afectación severa de la producción."
+  ],
+  "impacto_practico": "Permite a fiscales y jueces encuadrar penalmente conductas de intrusión rural y sabotaje o daño grave a la producción agropecuaria e infraestructura de los establecimientos con figuras específicas y agravantes determinadas.",
+  "normas_citadas": [
+   "Artículo 150 bis del Código Penal de la Nación",
+   "Artículo 184 bis del Código Penal de la Nación",
+   "Artículo 80 de la Constitución Nacional",
+   "Ley 27.837"
+  ],
+  "etiquetas": [
+   "delitos rurales",
+   "codigo penal",
+   "propiedad rural",
+   "daño agravado"
+  ],
+  "cita_sugerida": "Ley 27.837, Código Penal de la Nación - Modificación sobre delitos rurales, B.O. 21/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Incorpórase como artículo 150 bis del Código Penal de la Nación, el siguiente",
+   "Incorpórase como artículo 184 bis al título VI, capítulo VII, del Código Penal de la Nación, el siguiente"
+  ],
+  "extracto_oficial": "Modificación.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:14:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b973cc4b6513",
+  "url_hash": "b973cc4b6513423af65fd2c04c5932eda6950e4d12d408a873baf7bfd39b3b91",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352075/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27840: Aprobación del acuerdo de transferencia penal de menores a CABA",
+  "titulo_original": "Ley 27840 — Acuerdos: Aprobación.",
+  "bajada": "Se aprueba el acuerdo suscripto el 3 de julio de 2026 para la transferencia de la función judicial en materia criminal y correccional de menores a la Ciudad Autónoma de Buenos Aires.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "H. Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27840",
+  "id_legal_norm": "LEY 27840",
+  "holding": "Por medio de la Ley 27.840, el Congreso de la Nación aprobó el acuerdo de transferencia de la función judicial en materia criminal y correccional de menores del ámbito nacional a la Justicia de la Ciudad Autónoma de Buenos Aires, suscripto el 3 de julio de 2026.",
+  "puntos_clave": [
+   "Aprobación legislativa del acuerdo de transferencia de la justicia penal de menores nacional a CABA.",
+   "El convenio original fue suscripto el 3 de julio de 2026 entre el Ministerio de Justicia de la Nación y el de la Ciudad.",
+   "La norma fue promulgada de hecho el 17 de diciembre de 2026 conforme al artículo 80 de la Constitución Nacional."
+  ],
+  "impacto_practico": "Permite avanzar con el traspaso de competencias jurisdiccionales en materia penal juvenil a la órbita de la Ciudad Autónoma de Buenos Aires.",
+  "normas_citadas": [
+   "art. 80 CN",
+   "Ley 27.840"
+  ],
+  "etiquetas": [
+   "traspaso de competencias",
+   "justicia penal juvenil",
+   "caba",
+   "ley"
+  ],
+  "cita_sugerida": "Ley 27.840, B.O. 21/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el ACUERDO DE TRANSFERENCIA DE LA FUNCIÓN JUDICIAL EN MATERIA CRIMINAL Y CORRECCIONAL DE MENORES",
+   "ha quedado promulgada de hecho el día 17 de diciembre de 2026"
+  ],
+  "extracto_oficial": "Aprobación.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:16:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a52c1f93462c",
+  "url_hash": "a52c1f93462c56b4e6b93e7b34ae707fa97f79243a127992b64c5184fcb1f279",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352071/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27.836: Transferencia a título gratuito de inmueble estatal a la provincia del Chaco",
+  "titulo_original": "Ley 27836 — Inmuebles: Transferencia.",
+  "bajada": "Se dispone la transferencia a título gratuito a favor de la provincia del Chaco del inmueble del ex Centro de Acopio y Embarque Barranqueras con cargo de explotación logística.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Honorable Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27836",
+  "id_legal_norm": "LEY 27836",
+  "holding": "El Congreso de la Nación sancionó la transferencia dominial a título gratuito de un inmueble del Estado nacional a la provincia del Chaco, sujeta al cargo de destinarlo a la modernización y explotación del Centro de Logística, Acopio y Embarque Multimodal en el Puerto de Barranqueras, bajo pena de reversión en caso de incumplimiento.",
+  "puntos_clave": [
+   "Transferencia dominial gratuita a favor de la provincia del Chaco de un inmueble de la ex Junta Nacional de Granos.",
+   "Imposición de un cargo específico para la explotación logística y portuaria con plazo de cumplimiento de diez años.",
+   "Establecimiento de una cláusula de reversión del dominio a favor del Estado nacional por incumplimiento o abandono."
+  ],
+  "impacto_practico": "Permite a la provincia del Chaco incorporar formalmente el predio para el desarrollo portuario y logístico, estableciendo un marco dominial condicionado que los asesores legales estatales deben monitorear.",
+  "normas_citadas": [
+   "artículo 80 de la Constitución Nacional",
+   "Ley Nº 27.836"
+  ],
+  "etiquetas": [
+   "transferencia de inmuebles",
+   "estado nacional",
+   "provincia del chaco",
+   "puerto de barranqueras"
+  ],
+  "cita_sugerida": "Ley 27.836, Boletín Oficial de la República Argentina, 21 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Transfiérase a título gratuito a la provincia del Chaco el inmueble propiedad del Estado nacional",
+   "La transferencia dispuesta en el artículo anterior se efectúa con el cargo de que la provincia beneficiaria destine el inmueble exclusivamente",
+   "El incumplimiento del cargo impuesto, su desnaturalización o el abandono del inmueble, producirá la reversión del dominio a favor del Estado nacional."
+  ],
+  "extracto_oficial": "Transferencia.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:13:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6f000e470464",
+  "url_hash": "6f000e470464cdfd01e32f069d5be4ba9c214b08c31ac4fa75865b0adda0c2d8",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352070/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación de la Ley de Impuesto al Valor Agregado: incorporación de productos de mandioca",
+  "titulo_original": "Ley 27835 — Ley de Impuesto al Valor Agregado: Modificación.",
+  "bajada": "Se modifica la Ley de Impuesto al Valor Agregado para incorporar diversos productos derivados de la mandioca al tratamiento diferencial previsto en la norma.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "H. Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27835",
+  "id_legal_norm": "LEY 27835",
+  "holding": "Se incorpora la fécula, harina, fariña y demás productos alimenticios elaborados a base de farináceos de mandioca al cuarto párrafo del artículo 28 de la Ley de Impuesto al Valor Agregado.",
+  "puntos_clave": [
+   "Inclusión de fécula, harina y fariña de mandioca en el régimen del artículo 28 de la Ley de IVA.",
+   "Alcance extensivo a productos de panadería, pastelería y galletería elaborados a base de farináceos de mandioca.",
+   "Vigencia aplicable a los hechos imponibles que se perfeccionen a partir del primer día del segundo mes inmediato siguiente al de su publicación."
+  ],
+  "impacto_practico": "Permite a los operadores económicos y contribuyentes aplicar la alícuota diferenciada del impuesto sobre las operaciones relativas a los productos de mandioca especificados en la norma.",
+  "normas_citadas": [
+   "artículo 28 de la Ley de Impuesto al Valor Agregado",
+   "Ley 27835",
+   "artículo 80 de la Constitución Nacional"
+  ],
+  "etiquetas": [
+   "impuesto al valor agregado",
+   "mandioca",
+   "reforma tributaria",
+   "alícuota diferencial"
+  ],
+  "cita_sugerida": "Ley 27.835, Boletín Oficial de la República Argentina, 21 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Incorpórase como punto 10 del inciso a) del cuarto párrafo del artículo 28 de la Ley de Impuesto al Valor Agregado",
+   "surtirán efectos para los hechos imponibles que se perfeccionen a partir del primer día del segundo mes inmediato siguiente"
+  ],
+  "extracto_oficial": "Modificación.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:12:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2f63c09c008e",
+  "url_hash": "2f63c09c008e55806db3789432900453ed13e180ad5819040666b561ad6846b2",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352073/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27838: Aprobación del Acuerdo de Libre Comercio entre los Estados de la AELC y el Mercosur",
+  "titulo_original": "Ley 27838 — Acuerdos: Aprobación.",
+  "bajada": "Se aprueba el Acuerdo de Libre Comercio celebrado entre los Estados de la AELC y el Mercosur el 16 de septiembre de 2025.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Honorable Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27838",
+  "id_legal_norm": "LEY 27838",
+  "holding": "El Congreso de la Nación sancionó la Ley 27838 que aprueba el Acuerdo de Libre Comercio entre los Estados de la AELC y el Mercosur, el cual fue promulgado de hecho el 17 de diciembre de 2026.",
+  "puntos_clave": [
+   "Aprobación parlamentaria del tratado internacional de libre comercio entre Mercosur y AELC.",
+   "El acuerdo consta de dieciséis capítulos y diecinueve anexos.",
+   "Promulgación de hecho conforme al artículo 80 de la Constitución Nacional."
+  ],
+  "impacto_practico": "Permite la entrada en vigor y aplicación del marco normativo internacional de libre comercio entre el Mercosur y los Estados de la AELC para operadores comerciales y autoridades de aplicación.",
+  "normas_citadas": [
+   "artículo 80 de la Constitución Nacional",
+   "Ley Nº 27.838"
+  ],
+  "etiquetas": [
+   "comercio internacional",
+   "mercosur",
+   "tratado internacional",
+   "ley"
+  ],
+  "cita_sugerida": "Ley 27.838, Congreso de la Nación, 26 de noviembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Acuerdo de Libre Comercio entre los Estados de la AELC y el Mercosur",
+   "ha quedado promulgada de hecho el día 17 de diciembre de 2026"
+  ],
+  "extracto_oficial": "Aprobación.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:14:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2b5fa7b9e368",
+  "url_hash": "2b5fa7b9e368848adc6279dc3f967b94341ad67d6e3e6497d732b83e108e897c",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352076/20261221",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27.841: Aprobación del Cuarto Convenio de Transferencia de Competencias Penales",
+  "titulo_original": "Ley 27841 — Convenio: Aprobación.",
+  "bajada": "Se aprueba el cuarto convenio de transferencia progresiva de competencias penales de la justicia nacional a la Ciudad Autónoma de Buenos Aires.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "H. Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27841",
+  "id_legal_norm": "LEY 27841",
+  "holding": "Por medio de la Ley 27.841 el Congreso de la Nación aprueba el Cuarto Convenio de Transferencia Progresiva de Competencias Penales de la Justicia Nacional al Poder Judicial de la CABA, suscripto el 3 de julio de 2026.",
+  "puntos_clave": [
+   "Aprobación del Cuarto Convenio de Transferencia Progresiva de Competencias Penales.",
+   "Traspaso de competencias de la justicia nacional al Poder Judicial de la CABA.",
+   "Promulgación de hecho operada el 17 de diciembre de 2026 conforme al artículo 80 de la Constitución Nacional."
+  ],
+  "impacto_practico": "Permite continuar con el proceso de traspaso de competencias penales de la Nación a la órbita de la Ciudad Autónoma de Buenos Aires, modificando la distribución de causas y la competencia material de los tribunales.",
+  "normas_citadas": [
+   "art. 80 CN",
+   "Ley 27841"
+  ],
+  "etiquetas": [
+   "competencia penal",
+   "justicia nacional",
+   "caba",
+   "convenio de transferencia"
+  ],
+  "cita_sugerida": "Ley 27.841, Boletín Oficial del 21 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el CUARTO CONVENIO DE TRANSFERENCIA PROGRESIVA DE COMPETENCIAS PENALES",
+   "ha quedado promulgada de hecho el día 17 de diciembre de 2026"
+  ],
+  "extracto_oficial": "Aprobación.",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T07:17:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3802e64cd6f1",
+  "url_hash": "3802e64cd6f1079d44bae3a34c5aec1b272bdc45b726a53899d67e3b4dc15d93",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/20/de-la-lucha-contra-el-ebola-al-contrabando-de-divisas-en-argentina-la-increible-historia-de-la-hermana-helena-wolo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Conceden probation a religiosa ex sobreviviente de ébola por contrabando de divisas en Ezeiza",
+  "titulo_original": "De la lucha contra el ébola al contrabando de divisas en Argentina: la increíble historia de la hermana Helena Wolo",
+  "bajada": "El TOPE N° 1 resolvió otorgar la suspensión de juicio a prueba a Helena Satia Wolo, implicada en intentar sacar divisas sin declarar, imponiendo decomiso de fondos y tareas comunitarias.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Penal Económico N° 1 de la Ciudad de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral en lo Penal Económico N° 1 concedió la suspensión de juicio a prueba a una imputada por tentativa de contrabando de divisas, con la conformidad fiscal y pese a la oposición del organismo querellante, fijando como reglas de conducta el decomiso del dinero excedente y la realización de tareas comunitarias.",
+  "puntos_clave": [
+   "Se otorgó la suspensión de juicio a prueba por el término de un año con el consentimiento del fiscal Santiago Roldán.",
+   "El juez Diego García Berro determinó que la oposición de la querella eliminaba la exigencia de reparación económica como requisito, manteniendo las tareas comunitarias.",
+   "Se impuso el decomiso a favor del Estado de la totalidad del dinero secuestrado que excedía el límite legal permitido de 10.000 dólares."
+  ],
+  "impacto_practico": "Útil para analizar los requisitos de procedencia de la probation en delitos aduaneros ante la anuencia fiscal y el rol de los organismos querellantes como ARCA.",
+  "normas_citadas": [
+   "Ley de Aduanas (N° 22.415)"
+  ],
+  "etiquetas": [
+   "contrabando",
+   "probation",
+   "penal económico",
+   "decomiso",
+   "divisas"
+  ],
+  "cita_sugerida": "TOPE N° 1, causa por infracción a la Ley N° 22.415, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-20T18:23:43+00:00",
+  "ingresado": "2026-12-21T07:24:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "f1cdf17b097f",
   "url_hash": "f1cdf17b097f7c62e1d48bdf98d6320cb6f0368a6f1511a2876d7fd4d418e454",
   "fuente": "palabras_derecho",
@@ -555,14 +1647,23 @@
   "oficial": {},
   "fecha": "2026-12-19T00:42:51+00:00",
   "ingresado": "2026-12-19T06:14:39+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/20/se-define-que-juzgado-investigara-a-manuel-adorni-por-evasion-tras-el-cierre-de-la-causa-por-enriquecimiento-ilicito/",
+    "titulo": "Se define qué juzgado investigará a Manuel Adorni por evasión, tras el cierre de la causa por enriquecimiento ilícito",
+    "fecha": "2026-12-20T20:41:20+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-21T07:24:38+00:00"
  },
  {
   "id": "5e4186164b52",
