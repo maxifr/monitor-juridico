@@ -1,26 +1,25 @@
 {
- "inicio": "2026-12-21T07:09:59+00:00",
- "fin": "2026-12-21T07:25:11+00:00",
- "duracion_s": 912.6,
+ "inicio": "2026-12-21T20:55:54+00:00",
+ "fin": "2026-12-21T21:05:39+00:00",
+ "duracion_s": 584.9,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 223,
- "ya_vistos": 123,
- "prefiltrados": 66,
+ "candidatos": 243,
+ "ya_vistos": 216,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 13,
- "curados": 21,
- "descartados_ia": 0,
+ "descartados_triage": 7,
+ "curados": 20,
+ "descartados_ia": 1,
  "cuarentena": 0,
- "publicados": 20,
- "fusionados": 1,
+ "publicados": 12,
+ "fusionados": 7,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
-   "candidatos": 0,
+   "candidatos": 20,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
+   "ok": true
   },
   "csjn_noticias": {
    "candidatos": 20,
@@ -29,7 +28,7 @@
   },
   "bora": {
    "candidatos": 88,
-   "nuevos": 22,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -52,12 +51,12 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 4,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 0,
+   "nuevos": 8,
    "ok": true
   },
   "ijudicial": {
@@ -67,7 +66,7 @@
   },
   "palabras_derecho": {
    "candidatos": 18,
-   "nuevos": 0,
+   "nuevos": 4,
    "ok": true
   },
   "pensamiento_penal": {
@@ -88,42 +87,33 @@
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 6,
+   "nuevos": 3,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 6,
+   "nuevos": 8,
    "ok": true
   }
  },
  "errores": [
-  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html",
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "d778690cebb2",
-  "6f000e470464",
-  "a52c1f93462c",
-  "bb44a939e0d0",
-  "2f63c09c008e",
-  "da1c15d9f2fb",
-  "b973cc4b6513",
-  "2b5fa7b9e368",
-  "d88b11bef0fd",
-  "56d18aabfb4e",
-  "aea1d4ded722",
-  "c7024613a0b8",
-  "0dd6fea2801f",
-  "399243a03535",
-  "f1dbeee1a172",
-  "8f27a454b82f",
-  "9fda696134a0",
-  "e375a690be82",
-  "43b96fde1792",
-  "3802e64cd6f1"
+  "1810495868f5",
+  "717e45332e03",
+  "d0a1b4c9da87",
+  "3790aeb5115a",
+  "39ff27bb3a9d",
+  "fa63bfc13376",
+  "daff21d1e52e",
+  "67c5b78ce771",
+  "dbbd6bd9db5d",
+  "8ac31d73b1fe",
+  "d13946eb2865",
+  "2c8f9ee02b01"
  ]
 }

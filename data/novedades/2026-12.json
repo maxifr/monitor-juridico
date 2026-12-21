@@ -1,5 +1,592 @@
 [
  {
+  "id": "fa63bfc13376",
+  "url_hash": "fa63bfc133763cfbcf4f612c4396d62417aad58d2cd3e559d47800745d9cd973",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7179/Reforma-del-mapa-judicial-bonaerense-un-repaso-por-los-proyectos-que-ingresaron-a-la-legislatura-provincial",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Reforma del mapa judicial bonaerense: proyectos de creación y unificación",
+  "titulo_original": "Reforma del mapa judicial bonaerense: un repaso por los proyectos que ingresaron a la legislatura provincial",
+  "bajada": "Ingresaron a la Legislatura bonaerense seis proyectos para crear nuevos departamentos judiciales, suprimir el de Necochea y modificar la distribución territorial.",
+  "tipo": "Noticia",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Legislatura de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Ley 5.827",
+  "id_legal_norm": "LEY 5827",
+  "holding": "Se presentaron seis iniciativas legislativas destinadas a modificar la organización territorial del Poder Judicial de la Provincia de Buenos Aires mediante la creación de cinco nuevos departamentos judiciales, la supresión de uno existente y la redistribución de competencias de otros nueve, buscando descentralizar el servicio de justicia y atender el crecimiento demográfico.",
+  "puntos_clave": [
+   "Se propone la creación de cinco nuevos departamentos judiciales: La Costa, Tigre, Malvinas Argentinas–Pilar, Olavarría y San Vicente–Cañuelas.",
+   "Se proyecta la supresión del Departamento Judicial Necochea y la unificación de sus partidos con el Departamento Judicial Mar del Plata.",
+   "El Departamento Judicial La Plata experimentaría una reducción significativa de su competencia territorial, abarcando únicamente tres municipios."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer las iniciativas legislativas en curso que modificarían la competencia territorial, la radicación de causas y la estructura del Poder Judicial en la provincia de Buenos Aires.",
+  "normas_citadas": [
+   "Ley 5.827"
+  ],
+  "etiquetas": [
+   "mapa judicial",
+   "poder judicial",
+   "reforma judicial",
+   "provincia de buenos aires"
+  ],
+  "cita_sugerida": "Legislatura de la Provincia de Buenos Aires, proyectos de reforma del mapa judicial bonaerense, Ley 5.827.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T20:59:33+00:00",
+  "ingresado": "2026-12-21T20:59:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "daff21d1e52e",
+  "url_hash": "daff21d1e52ee1b011f65389ef32e01df220c88c51691ad8a965f35b4844c869",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16869",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Medidas de abrigo y derecho de defensa de los progenitores",
+  "titulo_original": "Medidas de abrigo y derecho de defensa de los progenitores. la necesidad de una intervención jurídica oportuna.",
+  "bajada": "Análisis doctrinal sobre la necesidad de garantizar el derecho de defensa y asistencia jurídica oportuna a los progenitores en las medidas de abrigo.",
+  "tipo": "Doctrina",
+  "materia": "Familia",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El trabajo examina el ejercicio del derecho de defensa de los progenitores en el contexto de medidas de abrigo, destacando que la protección del niño debe compatibilizarse con una intervención estatal que asegure información, participación y asistencia letrada oportuna y no tardía.",
+  "puntos_clave": [
+   "Necesidad de intervención jurídica oportuna para los progenitores durante las medidas de abrigo.",
+   "Importancia de la información, participación y asistencia letrada efectiva.",
+   "Cuestionamiento de la intervención tardía de la defensa próxima al vencimiento de la medida."
+  ],
+  "impacto_practico": "Brinda elementos de análisis a defensores, asesores y operadores judiciales en materia de familia para cuestionar intervenciones estatales tardías y asegurar el debido proceso en la protección de vínculos familiares.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "medida de abrigo",
+   "derecho de defensa",
+   "derecho de familia",
+   "progenitores"
+  ],
+  "cita_sugerida": "Doctrina: Medidas de abrigo y derecho de defensa de los progenitores, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T20:56:19+00:00",
+  "ingresado": "2026-12-21T21:00:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "67c5b78ce771",
+  "url_hash": "67c5b78ce771e4ec5c96c2a30bea55c2099bbfad13f6af97ce1954b74d01bad2",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/reves-para-el-rey-de-la-salada-anularon-un-fallo-que-lo-beneficio-y-quedo-a-un-paso-de-ser-procesado-nuevamente/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Anularon la falta de mérito del 'Rey de La Salada' y ordenan nuevo pronunciamiento",
+  "titulo_original": "Revés para el “Rey de La Salada”: anularon un fallo que lo benefició y quedó a un paso de ser procesado nuevamente",
+  "bajada": "La Cámara Federal de Casación Penal revocó el fallo que había beneficiado a Jorge Omar Castillo y otros imputados, reactivando la investigación por asociación ilícita, lavado y evasión.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal determinó que la existencia de actividades comerciales formalmente legítimas no impide que se utilicen como instrumentos para ejecutar u ocultar maniobras delictivas, y que en la etapa de instrucción basta un juicio de probabilidad positiva para dictar procesamiento, anulando la falta de mérito dictada por la instancia anterior.",
+  "puntos_clave": [
+   "La Sala IV de Casación anuló la falta de mérito que favorecía al 'Rey de La Salada' y otros 20 imputados.",
+   "Se investiga un circuito de comercialización con marcas falsificadas, evasión tributaria y lavado de activos mediante empresas y compra de bienes.",
+   "El tribunal sostuvo que la actuación en estructuras empresariales formales no presume la licitud de las conductas investigadas."
+  ],
+  "impacto_practico": "Permite a los fiscales sostener imputaciones por lavado de activos y asociación ilícita sobre estructuras comerciales formales y obliga a revisar los criterios de exigencia probatoria en etapas de instrucción.",
+  "normas_citadas": [
+   "Ley de Marcas"
+  ],
+  "etiquetas": [
+   "asociación ilícita",
+   "lavado de activos",
+   "evasión fiscal",
+   "casación penal"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, causa s/ anulación de falta de mérito de Jorge Omar Castillo, diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T20:49:06+00:00",
+  "ingresado": "2026-12-21T21:01:03+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "dbbd6bd9db5d",
+  "url_hash": "dbbd6bd9db5d5f55e393fb64093a773bcbae273394edace7c7c2c945c0b4db66",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/casacion-convalido-el-rechazo-de-embargos-en-el-caso-mackentor-vinculado-a-crimenes-de-lesa-humanidad/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación confirmó el rechazo de embargos en la causa Mackentor por crímenes de lesa humanidad",
+  "titulo_original": "Casación convalidó el rechazo de embargos en el caso Mackentor, vinculado a crímenes de lesa humanidad",
+  "bajada": "La Sala IV de la Cámara Federal de Casación Penal declaró inadmisibles los recursos de la querella contra el rechazo de medidas cautelares millonarias en el marco de la reparación económica por la intervención de la empresa durante la dictadura.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal confirmó la decisión que rechazó una serie de embargos solicitados por la querella al concluir que el rechazo de medidas cautelares no constituye sentencia definitiva ni resolución equiparable, y que los recurrentes no demostraron un agravio de imposible reparación ulterior, peligro en la demora ni arbitrariedad, limitándose a expresar un mero juicio discrepante.",
+  "puntos_clave": [
+   "La Cámara Federal de Casación Penal ratificó el rechazo de embargos preventivos solicitados por la querella contra el Estado Nacional, Supercemento S.A. y otros bienes en el caso Mackentor.",
+   "El tribunal determinó que la resolución sobre medidas cautelares no constituye sentencia definitiva ni resolución equiparable a tal, descartando además la configuración de una cuestión federal bajo la doctrina Di Nunzio.",
+   "Se consideró que la querella no acreditó un peligro actual en la demora ni rebatió adecuadamente las limitaciones legales para afectar fondos públicos presupuestarios."
+  ],
+  "impacto_practico": "Establece un límite procesal estricto para la procedencia de medidas cautelares y embargos millonarios en etapas de reparación económica por crímenes de lesa humanidad, exigiendo la demostración concreta de arbitrariedad y peligro en la demora.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "lesa humanidad",
+   "embargos",
+   "casación penal",
+   "reparación económica",
+   "medidas cautelares"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, caso Mackentor, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T19:54:18+00:00",
+  "ingresado": "2026-12-21T21:01:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8ac31d73b1fe",
+  "url_hash": "8ac31d73b1fec00a2fa5be5bd30ecceeb5dc889904281c089137f31cbd706f71",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/un-juez-de-casacion-se-aparto-de-la-causa-por-evasion-donde-estan-procesados-tapia-y-toviggino/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación: aceptan inhibición de juez en causa por evasión a Tapia y Toviggino",
+  "titulo_original": "Un juez de Casación se apartó de la causa por evasión donde están procesados Tapia y Toviggino",
+  "bajada": "La Sala I de la Cámara Federal de Casación Penal aceptó la inhibición del juez Diego Barroetaveña en la causa contra directivos de la AFA por presunta apropiación indebida de tributos.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal aceptó la inhibición del magistrado Diego Barroetaveña al configurarse una situación de violencia moral motivada por una denuncia en el Consejo de la Magistratura tras intervenir en expedientes vinculados a la AFA, dejando expedito el tribunal para resolver recursos sobre la inexistencia de delito.",
+  "puntos_clave": [
+   "La Sala I de la Cámara Federal de Casación Penal aceptó la inhibición del juez Diego Barroetaveña.",
+   "El magistrado invocó violencia moral y temor fundado de parcialidad tras una denuncia en el Consejo de la Magistratura vinculada a su intervención en asuntos de la AFA.",
+   "Los jueces Daniel Petrone y Alejandro Slokar quedaron habilitados para resolver los planteos defensivos sobre falta de acción."
+  ],
+  "impacto_practico": "Permite que los jueces restantes de la Sala I resuelvan los recursos pendientes de la defensa de la AFA sin la necesidad de convocar a un tercer magistrado, destrabando el análisis sobre la exigibilidad de la deuda tributaria.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "inhibición",
+   "casación penal",
+   "evasión fiscal",
+   "afa",
+   "imparcialidad"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala I, causa s/ evasión tributaria, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T19:32:27+00:00",
+  "ingresado": "2026-12-21T21:02:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d13946eb2865",
+  "url_hash": "d13946eb2865f190b82b4e16ddd7c40269c69214957af19b4885790df12ba527",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/la-justicia-de-santa-cruz-confirmo-la-prision-preventiva-de-lazaro-baez-por-lavado-de-activos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman prisión preventiva de Lázaro Báez por lavado de activos",
+  "titulo_original": "La justicia de Santa Cruz confirmó la prisión preventiva de Lázaro Báez por lavado de activos",
+  "bajada": "El Tribunal de Revisión confirmó la medida de coerción por 180 días y restricciones de contacto para evitar interferencias en la investigación.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Santa Cruz",
+  "tribunal": "Tribunal de Revisión de la Oficina Judicial de Comodoro Rivadavia",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirmó la prisión preventiva por 180 días y la prohibición de contacto para Lázaro Báez en una causa por lavado de activos y administración de bienes sujetos a medidas cautelares, al determinarse que el encierro carcelario previo no neutralizaba el riesgo de influir sobre terceros o coordinar acciones patrimoniales desde la prisión.",
+  "puntos_clave": [
+   "Se confirmó la prisión preventiva por 180 días en el marco de una investigación por presunto lavado de activos y asociación ilícita.",
+   "Los jueces ratificaron la prohibición de visitas y comunicaciones para evitar interferencias en la producción de prueba y coimputados.",
+   "La fiscalía sustentó el riesgo procesal en hallazgos documentales y escuchas que evidenciarían la dirección de bienes afectados por decomisos desde la cárcel."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores del sistema acusatorio para analizar los criterios sobre riesgos procesales de interferencia probatoria y la procedencia de prisión preventiva en concursos de causas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión preventiva",
+   "lavado de activos",
+   "asociación ilícita",
+   "sistema acusatorio"
+  ],
+  "cita_sugerida": "Tribunal de Revisión de la Oficina Judicial de Comodoro Rivadavia, causa por lavado de activos, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T17:17:54+00:00",
+  "ingresado": "2026-12-21T21:04:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2c8f9ee02b01",
+  "url_hash": "2c8f9ee02b01ca1bf83e2dc5b39301eb9add9525b274704f7f6491814203159f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/21/identificaron-a-la-mujer-que-amenanzo-a-los-jueces-que-le-sacaron-la-tobillera-electronica-a-cristina-kirchner/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Identificaron a sospechosa por amenazas a jueces de Casación tras fallo sobre Cristina Kirchner",
+  "titulo_original": "Identificaron a la mujer que amenanzó a los jueces que le sacaron la tobillera electrónica a Cristina Kirchner",
+  "bajada": "El fiscal Gerardo Pollicita pidió la indagatoria de una mujer acusada de amenazar a los jueces Mariano Borinsky y Diego Barroetaveña luego de que flexibilizaran la prisión domiciliaria de la expresidenta.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La justicia federal impulsa la indagatoria de una mujer imputada por realizar llamadas intimidatorias y enviar correos electrónicos contra los magistrados de la Sala IV de la Cámara Federal de Casación Penal, tras emitir una resolución que retiró la tobillera electrónica y el régimen estricto de visitas a la expresidenta Cristina Fernández de Kirchner.",
+  "puntos_clave": [
+   "La Sala IV de Casación revocó restricciones y el uso de tobillera electrónica en el arresto domiciliario de Cristina Fernández de Kirchner.",
+   "El fiscal federal Gerardo Pollicita solicitó la indagatoria de la mujer identificada por efectuar llamadas amenazantes a los jueces.",
+   "La defensa logró modificar las pautas de conducta tras argumentar cumplimiento adecuado durante un año y medio y la existencia de custodia policial permanente."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites y requisitos de la prisión domiciliaria, así como el tratamiento judicial ante amenazas a magistrados derivadas de decisiones de alto impacto institucional.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "amenazas",
+   "casación penal",
+   "tobillera electrónica"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, 17/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T16:43:47+00:00",
+  "ingresado": "2026-12-21T21:04:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "717e45332e03",
+  "url_hash": "717e45332e033350e1300789173d04071923149567033d66dfcd1b7c140b0bbc",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/condenan-a-11-anos-de-prision-a-un-ciudadano-surinames-por-liderar-una-red-narco-que-enviaba-cocaina-a-europa-y-traia-extasis-con-correos-humanos/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan a 11 años de prisión a líder de red narco transnacional",
+  "titulo_original": "Condenan a 11 años de prisión a un ciudadano surinamés por liderar una red narco que enviaba cocaína a Europa y traía éxtasis con correos humanos",
+  "bajada": "El Tribunal Oral Federal de Posadas condenó a un ciudadano de Surinam a 11 años de prisión por organizar una red que enviaba cocaína a Europa mediante correos humanos e ingresaba éxtasis al país.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal de Posadas",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se homologaron acuerdos de juicio abreviado contra los integrantes de una organización narcocriminal transnacional, condenando al organizador a 11 años de prisión por tráfico ilícito agravado, falsificación de documentos y desobediencia, además de ordenar el decomiso de un inmueble en Caballito y vehículos utilizados para la actividad ilícita.",
+  "puntos_clave": [
+   "Condena a 11 años de prisión para el organizador y financista de una red de tráfico transnacional de estupefacientes.",
+   "Decomiso de un departamento en el barrio porteño de Caballito utilizado para el acopio y acondicionamiento de sustancias.",
+   "Penas impuestas a otros seis integrantes de la banda mediante la modalidad de juicio abreviado."
+  ],
+  "impacto_practico": "Útil para litigantes y fiscales en el análisis de investigaciones sobre narcocriminalidad transnacional, técnicas especiales de investigación, utilización de juicios abreviados y aplicación de medidas cautelares de decomiso sobre bienes inmuebles.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcotráfico",
+   "juicio abreviado",
+   "decomiso",
+   "estupefacientes"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal de Posadas, 16 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T16:42:31+00:00",
+  "ingresado": "2026-12-21T20:57:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1810495868f5",
+  "url_hash": "1810495868f54612e6ae561fe80277033284541be2d684a8f213301634b06fd4",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/trata/lomas-de-zamora-imputan-y-dictan-prision-preventiva-a-cuatro-extranjeros-acusados-de-reclutar-jovenes-en-situacion-de-calle-de-caba-para-combatir-en-rusia/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Prisión preventiva para cinco acusados de reclutar jóvenes para combatir en Rusia",
+  "titulo_original": "Imputan y dictan prisión preventiva a cuatro extranjeros y una argentina acusados de reclutar jóvenes en situación de calle para combatir en Rusia",
+  "bajada": "La Unidad Fiscal Lomas de Zamora logró la prisión preventiva de cuatro extranjeros y una argentina acusados de integrar una red internacional que captaba jóvenes en situación de calle para enviarlos a combatir en las fuerzas armadas rusas.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Unidad Fiscal Lomas de Zamora",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dictó la prisión preventiva de cuatro ciudadanos extranjeros y una mujer argentina, imputados como coautores del delito de trata de personas con fines de explotación bajo la modalidad de trabajos o servicios forzados, agravada por diversos incisos, al comprobarse que reclutaban a jóvenes en situación de calle en CABA mediante engaños y promesas de sumas en dólares para enviarlos a la guerra en Rusia.",
+  "puntos_clave": [
+   "Imputación de cuatro extranjeros y una mujer argentina por trata de personas con fines de explotación laboral.",
+   "El ardid consistía en captar jóvenes en extrema vulnerabilidad en CABA ofreciendo grandes sumas de dinero para combatir en Rusia.",
+   "Intervención coordinada de la Unidad Fiscal Lomas de Zamora, la PROTEX y la PSA que permitió detectar al menos siete víctimas."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los criterios de calificación legal y el alcance del delito de trata de personas agravado bajo la modalidad de trabajos o servicios forzados frente a redes de reclutamiento internacional.",
+  "normas_citadas": [
+   "arts. 145 bis y 145 ter del Código Penal",
+   "art. 2, inciso b, de la Ley 26.364"
+  ],
+  "etiquetas": [
+   "trata de personas",
+   "prisión preventiva",
+   "explotación laboral",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Unidad Fiscal Lomas de Zamora, 21 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T15:03:46+00:00",
+  "ingresado": "2026-12-21T20:56:48+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/21/acusaron-a-cuatro-extranjeros-y-una-argentina-de-reclutar-jovenes-en-situacion-de-calle-para-combatir-para-rusia/",
+    "titulo": "Acusaron a cuatro extranjeros y una argentina de reclutar jóvenes en situación de calle para combatir para Rusia",
+    "fecha": "2026-12-21T19:15:45+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-21T21:04:13+00:00"
+ },
+ {
+  "id": "39ff27bb3a9d",
+  "url_hash": "39ff27bb3a9d78c960649bb8f8dc15bb1dbb87e70d37787136b5f698212ae1a9",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7178/Se-promulgaron-las-leyes-que-transfieren-nuevas-competencias-penales-de-la-Justicia-Nacional-a-la-Ciudad-de-Buenos-Aires",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Promulgación de leyes de transferencia de competencias penales a la Ciudad",
+  "titulo_original": "Se promulgaron las leyes que transfieren nuevas competencias penales de la Justicia Nacional a la Ciudad de Buenos Aires",
+  "bajada": "Se promulgaron las leyes que aprueban el traspaso de la Justicia Nacional de Menores y el Cuarto Convenio de Transferencia Progresiva de Competencias Penales a la Ciudad Autónoma de Buenos Aires.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se publicaron las leyes 27.840 y 27.841, que aprueban los convenios de transferencia de la justicia de menores y nuevas competencias penales ordinarias a la Ciudad Autónoma de Buenos Aires, subordinando su vigencia a la efectiva transferencia de los recursos correspondientes.",
+  "puntos_clave": [
+   "La Ley 27.840 aprueba el traspaso de la función judicial en materia criminal y correccional de menores para delitos no federales de adolescentes de 14 a 17 años.",
+   "La Ley 27.841 aprueba el Cuarto Convenio de Transferencia Progresiva de Competencias Penales, incluyendo delitos contra el honor, integridad sexual, libertad y tránsito.",
+   "Las causas en trámite continúan en la Justicia Nacional hasta su conclusión, y la entrada en vigencia del traspaso requiere además la transferencia de recursos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el nuevo esquema de distribución de competencias penales entre la Nación y la Ciudad, advirtiendo que las causas anteriores siguen en el fuero nacional y que el traspaso operativo queda condicionado a la asignación presupuestaria.",
+  "normas_citadas": [
+   "Ley 27.840",
+   "Ley 27.841",
+   "Artículo 80 de la Constitución Nacional",
+   "Artículo 129 de la Constitución Nacional",
+   "Ley 24.588",
+   "Ley 27.801"
+  ],
+  "etiquetas": [
+   "transferencia de competencias",
+   "justicia de menores",
+   "ciudad autónoma de buenos aires",
+   "derecho penal",
+   "autonomía porteña"
+  ],
+  "cita_sugerida": "Congreso de la Nación, Leyes 27.840 y 27.841, Boletín Oficial de la República Argentina, 21 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T15:00:00+00:00",
+  "ingresado": "2026-12-21T20:58:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3790aeb5115a",
+  "url_hash": "3790aeb5115a0027185c950bc92cbeb99676564b54705e4e0f876b89423f7e1a",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7180/Reforma-a-la-Ley-de-Inteligencia-la-Justicia-rechazo-el-amparo-colectivo-del-CELS-contra-el-DNU-941/2025",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazaron amparo colectivo del CELS contra el DNU 941/2025 de reforma a la Ley de Inteligencia",
+  "titulo_original": "Reforma a la Ley de Inteligencia: la Justicia rechazó el amparo colectivo del CELS contra el DNU 941/2025",
+  "bajada": "La Justicia desestimó la acción al considerar que el planteo es abstracto, carece de agravios concretos y la invocación genérica de personas aproxima la demanda a una acción popular.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Contencioso Administrativo Federal N° 2",
+  "caratula": "Centro de Estudios Legales y Sociales (MC) c/ EN - DNU 941/25 s/ Amparo Ley 16.986",
+  "identificador_legal": "Expte. CAF 8/2026",
+  "id_legal_norm": "CAF 8/2026",
+  "holding": "El tribunal rechazó el amparo colectivo por ausencia de caso judicial y falta de legitimación activa adecuada, al advertir que los cuestionamientos contra el DNU eran abstractos, carecían de agravios actuales y no delimitaban debidamente un colectivo con intereses individuales homogéneos.",
+  "puntos_clave": [
+   "Se desestimó el amparo colectivo interpuesto por el CELS contra el DNU 941/2025.",
+   "El magistrado fundamentó que no se configuran agravios concretos y actuales, sino cuestionamientos de índole abstracta y conjetural.",
+   "Se recordó que el ordenamiento jurídico argentino no admite acciones populares ni controles de constitucionalidad generales de carácter consultivo."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos que analizan los requisitos de admisibilidad de las acciones colectivas y la legitimación activa en materia de control judicial de decretos de necesidad y urgencia.",
+  "normas_citadas": [
+   "art. 99, inc. 3°, CN",
+   "art. 116 CN",
+   "Ley N° 25.520",
+   "Ley N° 16.986",
+   "art. 337 CPCCN",
+   "Ley N° 26.122"
+  ],
+  "etiquetas": [
+   "amparo colectivo",
+   "ley de inteligencia",
+   "legitimación activa",
+   "dnu"
+  ],
+  "cita_sugerida": "Juzgado Contencioso Administrativo Federal N° 2, 'Centro de Estudios Legales y Sociales (MC) c/ EN - DNU 941/25 s/ Amparo Ley 16.986', 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T15:00:00+00:00",
+  "ingresado": "2026-12-21T20:58:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "f1dbeee1a172",
   "url_hash": "f1dbeee1a1728cb6cf4442632f1759656c4117b4c7fd82d068cea44c74be95a1",
   "fuente": "eldial",
@@ -687,10 +1274,69 @@
   "oficial": {},
   "fecha": "2026-12-21T03:00:00+00:00",
   "ingresado": "2026-12-21T07:12:10+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38075",
+    "titulo": "Ley contra la ludopatía: prohíben la publicidad de apuestas en línea, sponsoreos deportivos y el uso de tarjetas de crédito.",
+    "fecha": "2026-12-21T20:56:19+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-21T21:00:55+00:00"
+ },
+ {
+  "id": "d0a1b4c9da87",
+  "url_hash": "d0a1b4c9da8742e9d166ee3395cb12e77c6f0d14d5ed01aeb8fac91d8c6af7de",
+  "fuente": "justicia_ar",
+  "fuente_nombre": "Justicia.ar",
+  "url": "https://www.justicia.ar/novedades/6893/2026/12/planes-pilotos-de-mediacion-judicial-se-extenderan-durante-todo-2027",
+  "prioridad": 84,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Prórroga de planes pilotos de mediación judicial en Santiago del Estero para 2027",
+  "titulo_original": "Planes pilotos de mediación judicial se extenderán durante todo 2027",
+  "bajada": "La Sala de Superintendencia prorrogó la mediación obligatoria en asuntos patrimoniales y de familia para todo el año 2027 en todos los centros judiciales provinciales.",
+  "tipo": "Norma",
+  "materia": "Civil y Comercial",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Santiago del Estero",
+  "tribunal": "Sala de Superintendencia del Poder Judicial de Santiago del Estero",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se dispuso prorrogar desde el 1 de enero hasta el 31 de diciembre de 2027 los planes pilotos de mediación obligatoria en cuestiones patrimoniales y de familia en todas las circunscripciones judiciales de la provincia, estableciendo además una nueva competencia cuantitativa para el CEMARC entre cinco y ochenta millones de pesos.",
+  "puntos_clave": [
+   "Prorroga la mediación obligatoria en familia y asuntos patrimoniales para el año 2027.",
+   "Abarca procedimientos ordinarios y sumarios en todas las circunscripciones judiciales de la provincia.",
+   "Establece una nueva competencia cuantitativa para el CEMARC entre cinco y ochenta millones de pesos."
+  ],
+  "impacto_practico": "Obliga a los litigantes de Santiago del Estero en materias civil, comercial y de familia a agotar la instancia de mediación previa durante el año 2027 bajo los parámetros de cuantía establecidos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mediación obligatoria",
+   "santiago del estero",
+   "derecho procesal",
+   "cemarc"
+  ],
+  "cita_sugerida": "Sala de Superintendencia del Poder Judicial de Santiago del Estero, prórroga de mediación judicial 2027",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T03:00:00+00:00",
+  "ingresado": "2026-12-21T20:57:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -745,14 +1391,30 @@
   "oficial": {},
   "fecha": "2026-12-21T03:00:00+00:00",
   "ingresado": "2026-12-21T07:14:13+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7181/Modificaciones-al-codigo-penal-se-incorporaron-nuevos-delitos-rurales",
+    "titulo": "Modificaciones al código penal: se incorporaron nuevos delitos rurales",
+    "fecha": "2026-12-21T15:00:00+00:00"
+   },
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38077",
+    "titulo": "Endurecen penas por vandalismo rural: hasta 10 años de prisión para quienes destruyan silobolsas, cultivos o infraestructura agropecuaria.",
+    "fecha": "2026-12-21T20:56:19+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-21T21:00:39+00:00"
  },
  {
   "id": "b973cc4b6513",
@@ -1654,6 +2316,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/20/se-define-que-juzgado-investigara-a-manuel-adorni-por-evasion-tras-el-cierre-de-la-causa-por-enriquecimiento-ilicito/",
     "titulo": "Se define qué juzgado investigará a Manuel Adorni por evasión, tras el cierre de la causa por enriquecimiento ilícito",
     "fecha": "2026-12-20T20:41:20+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/21/el-juez-en-lo-penal-economico-javier-lopez-biscayart-investigara-a-manuel-adorni-por-los-bitcoins-no-declarados/",
+    "titulo": "El juez en lo penal económico Javier López Biscayart quedó a cargo de la causa por los bitcoins no declarados de Manuel Adorni",
+    "fecha": "2026-12-21T15:07:38+00:00"
    }
   ],
   "verificacion": {
@@ -1663,7 +2332,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-21T07:24:38+00:00"
+  "actualizado": "2026-12-21T21:05:39+00:00"
  },
  {
   "id": "5e4186164b52",
@@ -15134,14 +15803,23 @@
   "oficial": {},
   "fecha": "2026-12-11T03:00:00+00:00",
   "ingresado": "2026-12-11T05:41:00+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/21/el-sistema-acusatorio-avanza-en-el-noa-comenzara-a-regir-en-tucuman-santiago-del-estero-y-catamarca-en-abril/",
+    "titulo": "El sistema acusatorio avanza en el NOA: comenzará a regir en Tucumán, Santiago del Estero y Catamarca en abril",
+    "fecha": "2026-12-21T19:16:54+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-21T21:03:24+00:00"
  },
  {
   "id": "753d9a7ab7b6",
@@ -17347,6 +18025,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/10/causa-libra-la-pia-apelo-el-sobreseimiento-y-pidio-reabrir-la-investigacion/",
     "titulo": "Causa $Libra: la PIA apeló el sobreseimiento y pidió reabrir la investigación",
     "fecha": "2026-12-10T17:13:13+00:00"
+   },
+   {
+    "fuente": "mpf",
+    "fuente_nombre": "Ministerio Público Fiscal",
+    "url": "https://www.fiscales.gob.ar/corrupcion/la-procuraduria-de-investigaciones-administrativas-presento-un-nuevo-recurso-de-queja-en-la-causa-libra/",
+    "titulo": "La Procuraduría de Investigaciones Administrativas presentó un nuevo recurso de queja en la causa $LIBRA",
+    "fecha": "2026-12-21T19:10:06+00:00"
    }
   ],
   "verificacion": {
@@ -17356,7 +18041,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-11T06:06:38+00:00"
+  "actualizado": "2026-12-21T20:56:44+00:00"
  },
  {
   "id": "f1b87875b121",
