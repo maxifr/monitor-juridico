@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-22T07:29:36+00:00",
- "fin": "2026-12-22T07:42:54+00:00",
- "duracion_s": 797.2,
+ "inicio": "2026-12-22T18:57:54+00:00",
+ "fin": "2026-12-22T19:07:19+00:00",
+ "duracion_s": 565.0,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 240,
- "ya_vistos": 135,
- "prefiltrados": 74,
+ "candidatos": 241,
+ "ya_vistos": 217,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 12,
- "curados": 19,
- "descartados_ia": 0,
+ "descartados_triage": 7,
+ "curados": 17,
+ "descartados_ia": 1,
  "cuarentena": 0,
- "publicados": 14,
- "fusionados": 5,
+ "publicados": 12,
+ "fusionados": 4,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -23,12 +23,12 @@
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 1,
    "ok": true
   },
   "bora": {
    "candidatos": 84,
-   "nuevos": 13,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -51,12 +51,12 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 3,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 0,
+   "nuevos": 8,
    "ok": true
   },
   "ijudicial": {
@@ -65,14 +65,15 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 18,
-   "nuevos": 1,
+   "candidatos": 19,
+   "nuevos": 4,
    "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 1,
-   "ok": true
+   "nuevos": 0,
+   "ok": true,
+   "reintento": true
   },
   "aldia": {
    "candidatos": 0,
@@ -82,17 +83,17 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
    "candidatos": 10,
-   "nuevos": 4,
+   "nuevos": 3,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 4,
+   "nuevos": 5,
    "ok": true
   }
  },
@@ -103,19 +104,17 @@
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "544c6f681a43",
-  "db9b91df7bc6",
-  "503d9b7ae960",
-  "c20069eda2c5",
-  "649f59d3a92d",
-  "9a995a370322",
-  "86ba81282711",
-  "b1200dc47fae",
-  "bc5a4215df75",
-  "86d207d9959f",
-  "7ee8808d2f9b",
-  "01a1b2a606c6",
-  "9ae5b65dba25",
-  "85d1525b1244"
+  "c6b9609fe5d9",
+  "fe59e44015b8",
+  "e8336cb2ac6a",
+  "89b0e614a1aa",
+  "47375b8451c1",
+  "86ce23ecfe66",
+  "1e4d1f3a93ac",
+  "948dea4a4751",
+  "bb7cf3d4a82a",
+  "dbf10dec6509",
+  "fe0b64c6e972",
+  "ad41e5d27da4"
  ]
 }

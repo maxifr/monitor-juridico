@@ -1,5 +1,587 @@
 [
  {
+  "id": "dbf10dec6509",
+  "url_hash": "dbf10dec6509186b57c58f51a5061777166f8dc264337d383a7306e24df649b7",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38079",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Nueva regulación sobre destrucción total y pérdida económica en seguros de automotores",
+  "titulo_original": "Seguros de automotores y motovehículos: la resolución 542/2026 de la superintendencia de seguros de la nación distingue la destrucción total de la pérdida total económica y regula su indemnización.",
+  "bajada": "La Superintendencia de Seguros de la Nación dictó la resolución 542/2026 que diferencia la destrucción total de la pérdida total económica e introduce pautas indemnizatorias.",
+  "tipo": "Norma",
+  "materia": "Civil y Comercial",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Superintendencia de Seguros de la Nación",
+  "caratula": "",
+  "identificador_legal": "Resolución 542/2026",
+  "id_legal_norm": "RESOLUCION 542/2026",
+  "holding": "La Resolución 542/2026 modifica el régimen de seguros de automotores y motovehículos al establecer un umbral de siniestro total del 80% del valor de plaza del vehículo. Asimismo, introduce una distinción jurídica y operativa entre destrucción total con baja registral y la pérdida total económica, fijando plazos máximos para la indemnización o reparación en este último supuesto.",
+  "puntos_clave": [
+   "Se fija un umbral de siniestro total que no podrá superar el 80% del valor de plaza del vehículo.",
+   "Se distingue entre destrucción total por imposibilidad material y pérdida total económica con vehículo reparable.",
+   "Se establece un plazo máximo de 30 días corridos desde la aceptación del siniestro para indemnizar o reparar."
+  ],
+  "impacto_practico": "Permite a asegurados y letrados conocer el nuevo marco regulatorio aplicable a los siniestros automotor, los plazos de cumplimiento para las compañías y los límites en las coberturas de pérdida total económica.",
+  "normas_citadas": [
+   "Resolución 542/2026"
+  ],
+  "etiquetas": [
+   "seguros",
+   "destrucción total",
+   "automotores",
+   "superintendencia de seguros"
+  ],
+  "cita_sugerida": "Superintendencia de Seguros de la Nación, Resolución 542/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T18:58:21+00:00",
+  "ingresado": "2026-12-22T19:05:01+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bb7cf3d4a82a",
+  "url_hash": "bb7cf3d4a82a7fe1c21bbeade8c47683bbf79b0db4c3424e2e8e90cf3469eef6",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38080",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Pensiones no contributivas: dejan sin efecto restablecimiento de pagos",
+  "titulo_original": "Pensiones no contributivas por invalidez laboral: la resolución 3942/2026 de la secretaría nacional de discapacidad deja sin efecto el restablecimiento del pago en determinados casos.",
+  "bajada": "La Secretaría Nacional de Discapacidad emitió la Resolución 3942/2026 que deja sin efecto el restablecimiento de pensiones no contributivas por invalidez laboral en determinados casos.",
+  "tipo": "Norma",
+  "materia": "Previsional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría Nacional de Discapacidad",
+  "caratula": "",
+  "identificador_legal": "Resolución 3942/2026",
+  "id_legal_norm": "RESOLUCION 3942/2026",
+  "holding": "Se deja sin efecto el restablecimiento del pago de pensiones no contributivas por invalidez laboral respecto de los titulares individualizados en los anexos de la norma, tras revocarse la sentencia de amparo por la Cámara Federal de Tucumán y constatarse falta o insuficiencia de documentación.",
+  "puntos_clave": [
+   "Se dejan sin efecto las resoluciones previas de la ex ANDIS que restablecían pagos de pensiones.",
+   "La medida responde a la revocación de una sentencia de amparo por parte de la Cámara Federal de Tucumán.",
+   "Los beneficiarios afectados cuentan con un plazo de 30 días hábiles para solicitar la rehabilitación del beneficio."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y letrados patrocinantes conocer la vigencia de las suspensiones en pensiones no contributivas y advertir el plazo de 30 días hábiles para requerir la rehabilitación administrativa.",
+  "normas_citadas": [
+   "Resolución 3942/2026",
+   "Resolución 12.621/2025",
+   "Resolución 13.901/2025"
+  ],
+  "etiquetas": [
+   "pensiones no contributivas",
+   "discapacidad",
+   "seguridad social",
+   "suspensión de pagos"
+  ],
+  "cita_sugerida": "Secretaría Nacional de Discapacidad, Resolución 3942/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T18:58:21+00:00",
+  "ingresado": "2026-12-22T19:04:25+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "948dea4a4751",
+  "url_hash": "948dea4a475165c09f6405e62604a141d1bd7e6a9025ea6fc17f20a5eebb40b4",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67323",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Medida cautelar sobre uso de reconocimiento facial y datos biométricos",
+  "titulo_original": "Medida cautelar innovativa (Nacional / Laboral)",
+  "bajada": "Análisis de una medida cautelar innovativa respecto al control de asistencia mediante reconocimiento facial y la protección de datos personales.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se evalúa la procedencia de una medida cautelar innovativa en el marco de las facultades de control del empleador y la protección de datos biométricos del trabajador.",
+  "puntos_clave": [
+   "Cuestionamiento del uso de reconocimiento facial para control de asistencia.",
+   "Tensión entre facultades de control patronal y protección de datos personales.",
+   "Análisis de los requisitos para la procedencia de una medida cautelar innovativa."
+  ],
+  "impacto_practico": "Útil para litigantes y asesores en derecho laboral que deban lidiar con el uso de nuevas tecnologías de control y biometría en el ámbito de trabajo.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "datos biométricos",
+   "reconocimiento facial",
+   "medida cautelar",
+   "contrato de trabajo"
+  ],
+  "cita_sugerida": "Jurisprudencia Nacional Laboral, Medida cautelar innovativa, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T18:58:21+00:00",
+  "ingresado": "2026-12-22T19:04:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fe0b64c6e972",
+  "url_hash": "fe0b64c6e97265ae8f1b4e7d050547c654803b656feb19ba0014ce08668503da",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/juicio-de-los-cuadernos-el-tribunal-escucha-testigos-en-la-previa-del-receso-de-verano/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Juicio de los cuadernos: habilitan la feria judicial y prevén cuatro audiencias en enero",
+  "titulo_original": "Juicio de los cuadernos: el Tribunal habilitó la feria y habrá cuatro audiencias la última semana de enero",
+  "bajada": "El Tribunal Oral Federal 7 habilitó la feria de enero y continuará con la ronda de testigos propuestos por las defensas en el marco del juicio por los cuadernos de la corrupción.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 7",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal 7 resolvió habilitar la feria judicial de enero para llevar adelante cuatro audiencias destinadas a escuchar a los testigos propuestos por las defensas, en una jornada donde declararon testigos y expertos vinculados a la firma Electroingeniería sobre sistemas contables y extracciones de dinero.",
+  "puntos_clave": [
+   "El Tribunal Oral Federal 7 habilitó la feria judicial de enero de 2027 para realizar cuatro audiencias adicionales.",
+   "Declararon testigos y peritos informáticos y contables propuestos por la defensa de los acusados de Electroingeniería.",
+   "Se debatió la incorporación y obligatoriedad de declarar de un testigo vinculado a listas de prioridades de pago en Vialidad Nacional."
+  ],
+  "impacto_practico": "Informa a los operadores jurídicos sobre el ritmo procesal y la habilitación de la feria de enero en el debate oral del caso Cuadernos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "cuadernos",
+   "electroingenieria",
+   "feria judicial",
+   "testigos"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 7, causa Cuadernos, diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T18:54:19+00:00",
+  "ingresado": "2026-12-22T19:05:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "fe59e44015b8",
+  "url_hash": "fe59e44015b83b3a54718a164ba53da7098efc5b910a82c42ad968feb92a284a",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/violencia-institucional/san-martin-condenan-a-un-agente-penitenciario-por-las-agresiones-a-un-detenido/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "San Martín: condenan a un agente penitenciario por severidades ilegales",
+  "titulo_original": "San Martín: condenan a un agente penitenciario por las agresiones a un detenido",
+  "bajada": "El TOF N°3 de San Martín condenó a un agente del Servicio Penitenciario Federal a dos años de prisión en suspenso y cuatro de inhabilitación por agredir a un detenido en el Complejo Penitenciario Federal II de Marcos Paz.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N°3 de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal condenó a un celador del Servicio Penitenciario Federal como autor del delito de severidades ilegales, al tener por probadas las agresiones físicas cometidas contra un detenido alojado en régimen de aislamiento, valorando informes médicos, el Protocolo de Estambul y los testimonios recabados durante el debate.",
+  "puntos_clave": [
+   "Condena de dos años de prisión en suspenso y cuatro de inhabilitación especial para ejercer la función pública.",
+   "Acreditación de las agresiones mediante informes médicos y la aplicación del Protocolo de Estambul.",
+   "Valoración del testimonio de la víctima detenida bajo custodia estatal en un contexto de encierro."
+  ],
+  "impacto_practico": "Releva criterios de persecución penal en casos de violencia institucional carcelaria, destacando la importancia de la prueba médica y los estándares internacionales para investigar malos tratos en contextos de encierro.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "violencia institucional",
+   "servicio penitenciario",
+   "severidades ilegales",
+   "protocolo de estambul"
+  ],
+  "cita_sugerida": "TOF N°3 de San Martín, condena a agente penitenciario por severidades ilegales, 14 de diciembre.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T15:46:10+00:00",
+  "ingresado": "2026-12-22T18:59:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c6b9609fe5d9",
+  "url_hash": "c6b9609fe5d9d46fb463bfaa2d1f5538bac816a8c7e7cfdffdfc2d85ea289e61",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/mar-del-plata-dictaron-180-dias-de-prision-preventiva-a-un-hombre-acusado-de-comercializar-marihuana-y-extasis/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Mar del Plata: prisión preventiva e investigación por narcotráfico",
+  "titulo_original": "Mar del Plata: dictaron 180 días de prisión preventiva a un hombre acusado de comercializar marihuana y éxtasis",
+  "bajada": "Dictaron 180 días de prisión preventiva a un hombre acusado de comercializar marihuana y éxtasis tras una serie de allanamientos.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Unidad Fiscal Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juzgado de garantías dispuso la prisión preventiva por 180 días y fijó un plazo de un año para la investigación solicitada por la fiscalía, tras el secuestro de estupefacientes y el despliegue de maniobras de abastecimiento.",
+  "puntos_clave": [
+   "Formalización de la investigación penal contra un hombre de 48 años por comercio de estupefacientes.",
+   "Incautación de 160 plantas de marihuana, 23 kilos de esa sustancia y más de 1.200 comprimidos de éxtasis.",
+   "El juez de Garantías dispuso prisión preventiva por 180 días y un plazo de un año para la pesquisa."
+  ],
+  "impacto_practico": "Illustra los criterios de la fiscalía federal y los juzgados de garantías en materia de medidas de coerción y plazos de investigación en causas de narcotráfico.",
+  "normas_citadas": [
+   "artículo 5°, incisos a y c, de la ley 23.737"
+  ],
+  "etiquetas": [
+   "narcotráfico",
+   "prisión preventiva",
+   "estupefacientes",
+   "mar del plata"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Mar del Plata: dictaron 180 días de prisión preventiva a un hombre acusado de comercializar marihuana y éxtasis, 22 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T15:25:40+00:00",
+  "ingresado": "2026-12-22T18:58:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e8336cb2ac6a",
+  "url_hash": "e8336cb2ac6af6caea82f83da129cd4d3104798c672a087d94f8c2f35c14c7f9",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/dictaminan-en-favor-de-anonimizar-en-el-boletin-oficial-y-en-portales-judiciales-los-datos-de-personas-sobreseidas-o-absueltas/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Dictaminan a favor de anonimizar datos de sobreseídos en portales judiciales y Boletín Oficial",
+  "titulo_original": "Dictaminan en favor de anonimizar en el Boletín Oficial y en portales judiciales, los datos de personas sobreseídas o absueltas",
+  "bajada": "El fiscal Fabián Canda dictaminó en favor de proteger con confidencialidad los datos de personas absueltas o sobreseídas publicados en el CIJ y el Boletín Oficial para evitar un efecto análogo al registro de antecedentes.",
+  "tipo": "Dictamen",
+  "materia": "Constitucional",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Fiscalía en lo Civil y Comercial y Contencioso Administrativo Federal N°8",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Ministerio Público Fiscal sostuvo que mantener visibles los datos personales de personas sobreseídas o absueltas en bases de datos de acceso público genera un efecto análogo a un registro de antecedentes penales. Por ello, tanto el Centro de Información Judicial como el Boletín Oficial actúan como cesionarios de datos personales y tienen la obligación solidaria de resguardar la confidencialidad conforme a la Ley de Protección de Datos Personales y el Código Penal.",
+  "puntos_clave": [
+   "Se equiparó la exposición pública indefinida de sentencias a un registro de antecedentes penales prohibido.",
+   "El Centro de Información Judicial y el Boletín Oficial fueron considerados cesionarios de datos personales.",
+   "Se ordenó la anonimización y sustitución por iniciales de los datos de personas desvinculadas de procesos penales."
+  ],
+  "impacto_practico": "Brinda un argumento sólido a litigantes que promueven acciones de hábeas data para lograr la desindexación o anonimización de sentencias y edictos penales favorables en portales de difusión pública.",
+  "normas_citadas": [
+   "art. 7, inc. 4 de la Ley 25.326",
+   "art. 51 del Código Penal",
+   "art. 11 de la LPDP"
+  ],
+  "etiquetas": [
+   "habeas data",
+   "proteccion de datos personales",
+   "sobreseimiento",
+   "boletin oficial",
+   "csjn"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, dictamen de la Fiscalía en lo Civil y Comercial y Contencioso Administrativo Federal N°8",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T15:12:40+00:00",
+  "ingresado": "2026-12-22T18:59:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "86ce23ecfe66",
+  "url_hash": "86ce23ecfe661a9934590da5633a83fb09fed864647939b61a94813579c985af",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7184/Aporte-Solidario-y-Extraordinario-la-Camara-Federal-ordeno-devolverle-a-Enrique-Pineyro-el-tributo-pagado-por-sus-bienes-en-el-exterior",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Aporte Solidario: ordenan devolver a Enrique Piñeyro tributo por bienes en el exterior",
+  "titulo_original": "Aporte Solidario y Extraordinario: la Cámara Federal ordenó devolverle a Enrique Piñeyro el tributo pagado por sus bienes en el exterior",
+  "bajada": "La Cámara Federal revocó la sentencia de primera instancia y ordenó al fisco reintegrar las sumas pagadas por bienes en el exterior al comprobar que el contribuyente perdió su residencia fiscal antes de la vigencia de la Ley 27.605.",
+  "tipo": "Fallo",
+  "materia": "Tributario",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal, Sala III",
+  "caratula": "Piñeyro, Enrique c/ EN-AFIP-DGI s/ proceso de conocimiento",
+  "identificador_legal": "Expte. CAF 4775/2021/CA1",
+  "id_legal_norm": "CAF 4775/2021",
+  "holding": "El tribunal determinó que la fecha de corte del 31 de diciembre de 2019 prevista en la Ley 27.605 no puede aplicarse como una ficción legal absoluta que ignore la pérdida real y probada de la residencia fiscal ocurrida con anterioridad a la entrada en vigencia del tributo. Por lo tanto, al no ser residente al 18 de diciembre de 2020, el sujeto sólo debe tributar por los bienes situados en el país, correspondiendo la devolución de lo abonado por activos en el extranjero.",
+  "puntos_clave": [
+   "Se admitió parcialmente la demanda al acreditarse la pérdida de residencia fiscal argentina y adquisición de residencia en España en abril de 2020.",
+   "La fecha de corte del 31 de diciembre de 2019 no puede operar como una ficción legal absoluta que desvirtúe la situación fáctica al momento del hecho imponible.",
+   "Se ordenó la restitución del tributo y de los intereses resarcitorios proporcionales correspondientes a los bienes situados en el exterior."
+  ],
+  "impacto_practico": "Útil para litigantes y contribuyentes que cuestionan la aplicación retroactiva o rígida de los criterios de residencia en el Aporte Solidario y Extraordinario frente a cambios de domicilio fiscal acreditados antes de la vigencia de la Ley 27.605.",
+  "normas_citadas": [
+   "Ley 27.605",
+   "Ley de Impuesto a las Ganancias"
+  ],
+  "etiquetas": [
+   "aporte solidario",
+   "residencia fiscal",
+   "bienes en el exterior",
+   "impuestos"
+  ],
+  "cita_sugerida": "Cám. Nac. Cont. Adm. Fed., Sala III, \"Piñeyro, Enrique c/ EN-AFIP-DGI s/ proceso de conocimiento\", 22/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-22T19:02:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "47375b8451c1",
+  "url_hash": "47375b8451c184b8fd276655811a1b04037279f928845ab1901d3903b54880c4",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7187/La-Corte-Suprema-declaro-inconstitucional-la-clausula-que-permitia-a-Insfran-volver-a-presentarse-como-candidato-a-gobernador",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Insfrán presentarse como gobernador",
+  "titulo_original": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Insfrán volver a presentarse como candidato a gobernador",
+  "bajada": "La Corte Suprema declaró por unanimidad la inconstitucionalidad de la cláusula transitoria cuarta de la Constitución de Formosa que habilitaba a Gildo Insfrán a competir por un noveno mandato consecutivo.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Confederación Frente Amplio Formoseño c/ Formosa, Provincia de s/ acción declarativa de inconstitucionalidad",
+  "identificador_legal": "CSJ 2218/2025",
+  "id_legal_norm": "CSJ 2218/2025",
+  "holding": "El máximo tribunal determinó que la cláusula transitoria constituyó un artilugio para eludir la sentencia previa de 2024 que invalidaba la reelección indefinida en la provincia, vulnerando el principio republicano de gobierno, la periodicidad de los mandatos y la alternancia en el poder.",
+  "puntos_clave": [
+   "La Corte Suprema declaró inconstitucional la cláusula transitoria cuarta de la Constitución de la Provincia de Formosa.",
+   "Se consideró que la norma local procuró eludir el fallo de diciembre de 2024 que prohibía la reelección indefinida.",
+   "La decisión reafirmó que el poder constituyente provincial debe respetar los principios republicanos y de alternancia."
+  ],
+  "impacto_practico": "Invalida la habilitación electoral del actual gobernador y vicegobernador de Formosa para el período 2027-2031, fijando un límite estricto al fraude a la Constitución mediante cláusulas transitorias locales.",
+  "normas_citadas": [
+   "art. 31 CN",
+   "art. 132 de la Constitución provincial",
+   "art. 156 de la Constitución provincial"
+  ],
+  "etiquetas": [
+   "corte suprema",
+   "reelección indefinida",
+   "derecho electoral",
+   "sistema republicano",
+   "formosa"
+  ],
+  "cita_sugerida": "CSJN, CSJ 2218/2025, Confederación Frente Amplio Formoseño c/ Formosa, Provincia de s/ acción declarativa de inconstitucionalidad, 22 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-22T19:01:30+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-freno-la-intencion-de-gildo-insfran-de-competir-por-novena-vez-consecutiva-por-la-gobernacion-en-formosa/",
+    "titulo": "La Corte Suprema frenó la intención de Gildo Insfrán de competir por novena vez consecutiva por la Gobernación en Formosa",
+    "fecha": "2026-12-22T17:01:20+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-22T19:06:09+00:00"
+ },
+ {
+  "id": "1e4d1f3a93ac",
+  "url_hash": "1e4d1f3a93acf3d324d64e5315ff7967f0c8c9963aaa10a11ba37d20cfb0c641",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7183/Rio-Negro-prohibio-el-uso-de-agentes-de-inteligencia-artificial-en-sus-sistemas-de-gestion-judicial",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Río Negro prohibió el uso de IA y agentes automatizados en sus sistemas de gestión judicial",
+  "titulo_original": "Río Negro prohibió el uso de agentes de inteligencia artificial en sus sistemas de gestión judicial",
+  "bajada": "El Poder Judicial de Río Negro prohibió el uso de agentes de inteligencia artificial y herramientas automatizadas para operar sistemas informáticos judiciales, con el fin de preservar la seguridad, la confidencialidad y la disponibilidad del servicio.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Comité de Informatización de la Gestión Judicial del Poder Judicial de Río Negro",
+  "caratula": "",
+  "identificador_legal": "Acordada N° 15/2024",
+  "id_legal_norm": "ACORDADA 15/2024",
+  "holding": "Se prohibió a usuarios internos y externos operar los sistemas informáticos judiciales mediante agentes de inteligencia artificial, robots o navegadores automatizados, aun con supervisión humana, para evitar comprometer la disponibilidad del servicio y resguardar la confidencialidad de datos sensibles y actuaciones reservadas.",
+  "puntos_clave": [
+   "Prohibición absoluta de utilizar agentes de inteligencia artificial, robots o navegadores automatizados para realizar consultas o descargas en los sistemas judiciales.",
+   "La medida rige de manera independiente a que se empleen equipos propios o ajenos, o medie supervisión humana en cada paso.",
+   "Se establece la prohibición de compartir credenciales de acceso y de eludir controles o límites de uso de los sistemas informáticos."
+  ],
+  "impacto_practico": "Obliga a los profesionales y operadores jurídicos a desistir del uso de herramientas de automatización o procuración electrónica basadas en IA para interactuar con los sistemas de Río Negro, bajo apercibimiento de restricciones de acceso y de imputar toda actividad al titular de la credencial.",
+  "normas_citadas": [
+   "Acordada N° 15/2024"
+  ],
+  "etiquetas": [
+   "inteligencia artificial",
+   "gestión judicial",
+   "río negro",
+   "seguridad informática"
+  ],
+  "cita_sugerida": "Comité de Informatización de la Gestión Judicial del Poder Judicial de Río Negro, 17-12-2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-22T19:03:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ad41e5d27da4",
+  "url_hash": "ad41e5d27da432506a30a6d3926f69faf59b9163546b581b7a69b6caa75501c0",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/investigan-si-los-paquetes-explosivos-enviados-a-ypf-y-parques-nacionales-tuvieron-los-mismos-autores/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Investigan similitudes en paquetes explosivos enviados a YPF y Parques Nacionales",
+  "titulo_original": "Investigan si los paquetes explosivos enviados a YPF y Parques Nacionales tuvieron los mismos autores",
+  "bajada": "La Justicia analiza si los artefactos explosivos enviados al presidente de YPF y al director de Parques Nacionales comparten autores y motivación.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal a cargo de Ariel Lijo",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La investigación judicial en curso bajo secreto de sumario busca determinar la conexión entre los paquetes explosivos hallados en el edificio central de YPF y en una planta de Correo Argentino, los cuales presentaban dispositivos detonantes similares y una misma inscripción manuscrita alusiva a la anarquía.",
+  "puntos_clave": [
+   "Se hallaron artefactos explosivos improvisados dirigidos a autoridades de YPF y Parques Nacionales.",
+   "Los dispositivos contenían el mismo mensaje manuscrito con referencias a la anarquía y la tierra salvaje.",
+   "Interviene el juez federal Ariel Lijo, quien decretó el secreto de sumario y ordenó pericias sobre cámaras y los elementos secuestrados."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y fuerzas de seguridad seguir el desarrollo de una causa federal por intimidación pública y posible atentado con explosivos, centrada en la autoría y el móvil ideológico.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "explosivos",
+   "investigación penal",
+   "secreto de sumario",
+   "anarquía"
+  ],
+  "cita_sugerida": "Juzgado Federal a cargo de Ariel Lijo, investigación sobre paquetes explosivos a YPF y Parques Nacionales, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T14:44:29+00:00",
+  "ingresado": "2026-12-22T19:06:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "bc5a4215df75",
   "url_hash": "bc5a4215df759caae5997af49e8545a01da27c8ad19deea2a7de137304c64749",
   "fuente": "eldial",
@@ -413,6 +995,58 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "89b0e614a1aa",
+  "url_hash": "89b0e614a1aa3a62ef23469717d6bfbea883a461d74a66917f1c4ef70f1d808a",
+  "fuente": "justicia_ar",
+  "fuente_nombre": "Justicia.ar",
+  "url": "https://www.justicia.ar/novedades/6903/2026/12/registro-de-datos-de-genero-y-procedencia-profesional-en-el-procedimiento-de-seleccion-de-magistradosas",
+  "prioridad": 84,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Creación del Registro de Datos de Género y Procedencia Profesional",
+  "titulo_original": "Registro de datos de Género y Procedencia Profesional en el procedimiento de Selección de Magistrados/as",
+  "bajada": "El Consejo de la Magistratura dispuso la creación de una herramienta digital para consultar estadísticas de género y procedencia profesional en concursos de magistrados desde 2020.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Consejo de la Magistratura de la Nación",
+  "caratula": "",
+  "identificador_legal": "Resolución N° 12/2023",
+  "id_legal_norm": "RESOLUCION 12/2023",
+  "holding": "El Plenario del Consejo de la Magistratura aprobó por unanimidad la creación del Registro de Datos de Género y Procedencia Profesional en el Procedimiento de Selección de Magistrados/as mediante la Resolución N° 12/2023, implementando una herramienta digital de acceso público para recopilar y visualizar datos estadísticos a partir de los concursos iniciados en 2020.",
+  "puntos_clave": [
+   "Se creó el Registro de Datos de Género y Procedencia Profesional mediante la Resolución N° 12/2023.",
+   "El registro funciona como una herramienta digital de fácil acceso y visualización pública.",
+   "La herramienta recopila y actualiza estadísticas sobre los procedimientos de selección desde el año 2020."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y postulantes consultar estadísticas oficiales sobre la participación de género y procedencia profesional en los concursos de magistrados.",
+  "normas_citadas": [
+   "Resolución N° 12/2023"
+  ],
+  "etiquetas": [
+   "consejo de la magistratura",
+   "género",
+   "magistrados",
+   "selección"
+  ],
+  "cita_sugerida": "Consejo de la Magistratura de la Nación, Resolución N° 12/2023",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T03:00:00+00:00",
+  "ingresado": "2026-12-22T19:00:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -3050,6 +3684,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/21/el-juez-en-lo-penal-economico-javier-lopez-biscayart-investigara-a-manuel-adorni-por-los-bitcoins-no-declarados/",
     "titulo": "El juez en lo penal económico Javier López Biscayart quedó a cargo de la causa por los bitcoins no declarados de Manuel Adorni",
     "fecha": "2026-12-21T15:07:38+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/22/la-fiscalia-impulso-la-investigacion-contra-manuel-adorni-por-supuesta-evasion-tributaria/",
+    "titulo": "La fiscalía impulsó la investigación contra Manuel Adorni por supuesta evasión tributaria",
+    "fecha": "2026-12-22T16:35:56+00:00"
    }
   ],
   "verificacion": {
@@ -3059,7 +3700,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-21T21:05:39+00:00"
+  "actualizado": "2026-12-22T19:06:27+00:00"
  },
  {
   "id": "5e4186164b52",
@@ -18829,6 +19470,13 @@
     "url": "https://www.fiscales.gob.ar/corrupcion/la-procuraduria-de-investigaciones-administrativas-presento-un-nuevo-recurso-de-queja-en-la-causa-libra/",
     "titulo": "La Procuraduría de Investigaciones Administrativas presentó un nuevo recurso de queja en la causa $LIBRA",
     "fecha": "2026-12-21T19:10:06+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/21/la-pia-insiste-con-un-nuevo-recurso-de-queja-para-reclamar-la-reapertura-de-la-causa-libra/",
+    "titulo": "La PIA insiste con un nuevo recurso de queja para reclamar la reapertura de la causa $LIBRA",
+    "fecha": "2026-12-22T15:06:50+00:00"
    }
   ],
   "verificacion": {
@@ -18838,7 +19486,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-21T20:56:44+00:00"
+  "actualizado": "2026-12-22T19:06:36+00:00"
  },
  {
   "id": "f1b87875b121",
@@ -19843,6 +20491,13 @@
     "url": "https://www.saij.gob.ar/LNS0007891",
     "titulo": "El Congreso reformó la Carta Orgánica del Banco Central y prohibió el financiamiento directo al Estado",
     "fecha": "2026-12-09T15:00:00+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7185/La-derogacion-del-articulo-61-de-la-Ley-de-Administracion-Financiera-y-el-fin-de-la-opinion-tecnica-previa-sobre-la-deuda-externa",
+    "titulo": "La derogación del artículo 61 de la Ley de Administración Financiera y el fin de la opinión técnica previa sobre la deuda externa",
+    "fecha": "2026-12-22T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -19852,7 +20507,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-10T02:43:20+00:00"
+  "actualizado": "2026-12-22T19:02:50+00:00"
  },
  {
   "id": "81eeb6d738b4",
