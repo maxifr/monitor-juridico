@@ -1,5 +1,542 @@
 [
  {
+  "id": "bc5a4215df75",
+  "url_hash": "bc5a4215df759caae5997af49e8545a01da27c8ad19deea2a7de137304c64749",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67322",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Pronto pago laboral en concurso preventivo y controversia sobre créditos",
+  "titulo_original": "Concurso preventivo (Ciudad de Buenos Aires / Comercial)",
+  "bajada": "La concursada apela la decisión sobre pronto pago laboral y la extensión del crédito indemnizatorio.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la procedencia del pronto pago laboral en el marco del concurso preventivo y la aplicación de los artículos 245 y 247 de la Ley de Contrato de Trabajo, discutiéndose la extensión del crédito y la existencia de cosa juzgada.",
+  "puntos_clave": [
+   "Revisión de la procedencia del pronto pago laboral en proceso concursal.",
+   "Aplicación de los artículos 245 y 247 de la Ley de Contrato de Trabajo.",
+   "Análisis de la controversia sobre la extensión del crédito y cosa juzgada."
+  ],
+  "impacto_practico": "Útil para litigantes en concursos preventivos que discuten la procedencia y alcance del pronto pago de créditos laborales y indemnizatorios.",
+  "normas_citadas": [
+   "art. 16 de la Ley de Concursos y Quiebras",
+   "artículo 245 LCT",
+   "artículo 247 LCT"
+  ],
+  "etiquetas": [
+   "pronto pago laboral",
+   "concurso preventivo",
+   "ley de contratos de trabajo",
+   "indemnización por despido"
+  ],
+  "cita_sugerida": "Jurisprudencia Comercial CABA, Concurso preventivo - Pronto pago laboral, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T07:30:00+00:00",
+  "ingresado": "2026-12-22T07:38:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b1200dc47fae",
+  "url_hash": "b1200dc47fae37967d2c1466cae2c8bb90aac896391469add824219d0a5205f5",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67321",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Procedencia del recurso de la querella y revocación de sobreseimiento",
+  "titulo_original": "Proceso penal (Ciudad de Buenos Aires / Procesal Penal)",
+  "bajada": "Se deja sin efecto el sobreseimiento del imputado ante la procedencia del recurso de la querella.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se admite el recurso interpuesto por la querella, dejándose sin efecto el sobreseimiento dictado y disponiendo la tramitación procesal correspondiente respecto al requerimiento de elevación a juicio.",
+  "puntos_clave": [
+   "Procedencia del recurso de apelación deducido por la querella",
+   "Revocación del sobreseimiento dictado en primera instancia",
+   "Trámite sobre el requerimiento de elevación a juicio y vista a la defensa"
+  ],
+  "impacto_practico": "Permite a los letrados querellantes sostener su pretensión punitiva y la elevación a juicio aun ante el sobreseimiento previo, garantizando el traslado a la defensa.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "sobreseimiento",
+   "querella",
+   "proceso penal",
+   "recurso"
+  ],
+  "cita_sugerida": "Jurisprudencia de Ciudad de Buenos Aires / Procesal Penal, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T07:30:00+00:00",
+  "ingresado": "2026-12-22T07:38:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "86d207d9959f",
+  "url_hash": "86d207d9959f321b16b6e70b4ff5b52902b6f38f43de4f0d8f9fb07d47b155bf",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67320",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Riesgos del trabajo: indemnización por muerte del trabajador por COVID-19",
+  "titulo_original": "Riesgos del trabajo (Nacional / Laboral)",
+  "bajada": "Síntesis sobre un fallo en materia de riesgos del trabajo vinculado a indemnización por muerte y derechohabientes.",
+  "tipo": "Noticia",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analizan cuestiones relativas a riesgos del trabajo, indemnización por muerte del trabajador a causa de COVID-19, pago por consignación, cosa juzgada administrativa, interés superior del niño y distribución de la indemnización.",
+  "puntos_clave": [
+   "Indemnización por muerte del trabajador derivada de COVID-19.",
+   "Aplicación del principio del interés superior del niño en la distribución.",
+   "Cuestiones sobre pago por consignación y cosa juzgada administrativa."
+  ],
+  "impacto_practico": "Permite conocer criterios aplicados en materia de riesgos del trabajo para supuestos de fallecimiento por COVID-19 y la protección de los derechohabientes menores.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "riesgos del trabajo",
+   "covid-19",
+   "indemnización",
+   "derechohabientes"
+  ],
+  "cita_sugerida": "elDial.com - 2026-12-22",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T07:30:00+00:00",
+  "ingresado": "2026-12-22T07:39:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7ee8808d2f9b",
+  "url_hash": "7ee8808d2f9b1a3aae00dc7f5f1577fa925537c10e3daa4cbd7f24845e556c02",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67319",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad civil por mala praxis de psicólogo en informe psicodiagnóstico",
+  "titulo_original": "Daños y perjuicios (Buenos Aires / Civil)",
+  "bajada": "Se determinó la responsabilidad profesional de un psicólogo por emitir juicios y apreciaciones subjetivas sin sustento técnico en un informe psicodiagnóstico.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara Civil",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El profesional incurrió en mala praxis al elaborar un informe psicodiagnóstico basado en opiniones personales y subjetivas carentes de sustento profesional teórico.",
+  "puntos_clave": [
+   "Responsabilidad profesional en el ámbito de la psicología.",
+   "Exigencia de rigor científico y técnico en informes psicodiagnósticos.",
+   "Prohibición de emitir apreciaciones subjetivas sin sustento teórico."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y peritos sobre los límites y recaudos metodológicos en la emisión de informes psicodiagnósticos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mala praxis",
+   "psicologia",
+   "daños y perjuicios",
+   "informe psicodiagnostico"
+  ],
+  "cita_sugerida": "Cámara Civil (Buenos Aires), Daños y perjuicios - Mala praxis psicólogo",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T07:30:00+00:00",
+  "ingresado": "2026-12-22T07:39:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "01a1b2a606c6",
+  "url_hash": "01a1b2a606c6b0f1e05210ced3deacbd2f852c70404623d93f87ca7512417d4d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/mi-vida-cambio-para-siempre-denuncio-mala-praxis-en-una-resonancia-y-la-justicia-ordeno-a-una-clinica-indemnizar-a-una-paciente/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad médica: condenan a clínica por mala praxis en resonancia magnética",
+  "titulo_original": "“Mi vida cambió para siempre”: denunció mala praxis en una resonancia y la Justicia ordenó a una clínica indemnizar a una paciente",
+  "bajada": "La Cámara Civil revocó el rechazo de primera instancia y ordenó indemnizar a una paciente que desarrolló síndrome de dolor regional complejo tras una defectuosa aplicación intravenosa de contraste.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala H",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara estableció que la falta de registro clínico sobre una complicación durante una práctica médica no puede beneficiar al prestador, quien se encuentra en mejor posición probatoria. Asimismo, determinó que constituye negligencia continuar con la administración de contraste ante un cuadro de dolor agudo e inesperado sin la debida evaluación médica previa.",
+  "puntos_clave": [
+   "Se atribuyó responsabilidad civil subjetiva a un centro de diagnóstico por la defectuosa técnica de punción e inyección de gadolinio.",
+   "La Cámara aplicó la teoría de las cargas probatorias dinámicas al valorar la ausencia de registros internos sobre el incidente denunciado.",
+   "Se fijó una indemnización compuesta por incapacidad psicofísica, daño moral y gastos médicos, aplicando intereses mixtos."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigios sobre mala praxis médica y responsabilidad de centros de salud, especialmente en lo relativo al deber de documentación de incidentes y la valoración de pericias médicas frente al dolor agudo durante prácticas de diagnóstico.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mala praxis",
+   "responsabilidad médica",
+   "daño perjuicios",
+   "carga probatoria"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala H, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T07:00:53+00:00",
+  "ingresado": "2026-12-22T07:41:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9ae5b65dba25",
+  "url_hash": "9ae5b65dba253c59dd31278ece1bf6788b33acc348c1664ecc68faaf6fe83fcb",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/tropezo-hace-25-anos-en-una-vereda-y-ahora-la-justicia-rechazo-su-demanda-porque-no-pudo-probar-el-accidente/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan demanda de daños por caída en vereda tras 25 años por falta de prueba",
+  "titulo_original": "Tropezó hace 25 años en una vereda y ahora la Justicia rechazó su demanda porque no pudo probar el accidente",
+  "bajada": "La Justicia civil desestimó un reclamo indemnizatorio por una caída ocurrida en 2001 al concluir que la actora no logró acreditar el nexo causal entre el desperfecto alegado y las lesiones.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 5 de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Bajo la normativa del Código Civil derogado, la responsabilidad extracontractual por daños derivados del estado de las cosas requiere la prueba fehaciente del perjuicio, el vicio o riesgo y la relación causal directa. La sola aportación de fotografías de una vereda irregular y registros médicos que sólo reflejan dichos de la paciente no resultan suficientes para acreditar la mecánica de un accidente en la vía pública sin testigos presenciales ni pericias contemporáneas.",
+  "puntos_clave": [
+   "Se exige prueba concreta de la mecánica del accidente y del nexo causal entre el desperfecto de la vereda y el daño.",
+   "Las fotografías genéricas sin identificación precisa del lugar ni actas notariales o pericias contemporáneas son insuficientes.",
+   "Los registros médicos que sólo reproducen la versión de la víctima no acreditan por sí solos el lugar ni las circunstancias del hecho."
+  ],
+  "impacto_practico": "Advierte a los litigantes sobre la necesidad de producir prueba pericial técnica y testimonial presencial contemporánea en demandas de daños por el estado de la infraestructura urbana.",
+  "normas_citadas": [
+   "Código Civil"
+  ],
+  "etiquetas": [
+   "daños y perjuicios",
+   "responsabilidad civil",
+   "caída en vereda",
+   "nexo causal",
+   "carga de la prueba"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 5 de San Martín, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T06:59:30+00:00",
+  "ingresado": "2026-12-22T07:41:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "85d1525b1244",
+  "url_hash": "85d1525b124466a3873b1cc498770efe6dc24a6df09f68eca93f32ec3b016ae8",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/un-paciente-psiquiatrico-cayo-desde-la-terraza-de-la-clinica-donde-estaba-internado-la-justicia-ordeno-indemnizarlo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad de clínica psiquiátrica por caída de paciente desde la terraza",
+  "titulo_original": "Un paciente psiquiátrico cayó desde la terraza de la clínica donde estaba internado: la Justicia ordenó indemnizarlo",
+  "bajada": "La Justicia ordenó indemnizar a un paciente psiquiátrico y a su pareja tras sufrir múltiples fracturas al caer desde una terraza de un establecimiento de salud mental.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 2 de Pergamino",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se atribuyó responsabilidad civil a una institución de salud mental por incumplimiento del deber de seguridad al no garantizar condiciones de cuidado y vigilancia adecuadas, permitiendo que un paciente con esquizofrenia paranoide sufriera una caída desde una terraza durante un episodio de delirios, aplicando también las normativas de defensa del consumidor y las obligaciones propias de los establecimientos de internación.",
+  "puntos_clave": [
+   "La clínica fue declarada rebelde por no comparecer al proceso a pesar de haber sido debidamente notificada.",
+   "Se fijó una indemnización por incapacidad sobreviniente calculada tomando como referencia el salario mínimo vital y móvil vigente en octubre de 2026.",
+   "Se admitió el daño moral tanto para el paciente como para su pareja, pero se rechazó el reclamo por daño psicológico al no constatarse un agravamiento del cuadro psiquiátrico de base."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores jurídicos sobre la responsabilidad objetiva y el deber de seguridad de los establecimientos de salud mental frente a conductas autolesivas o accidentes de pacientes internados.",
+  "normas_citadas": [
+   "Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "responsabilidad civil",
+   "salud mental",
+   "daño moral",
+   "deber de seguridad",
+   "mala praxis"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 2 de Pergamino, 25 de julio de 2022 (sentencia difundida en diciembre de 2026)",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T06:58:39+00:00",
+  "ingresado": "2026-12-22T07:42:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "db9b91df7bc6",
+  "url_hash": "db9b91df7bc6264db8606d9f6dc73db0d9efc5a05b5a1de0e62c4ca73bdba2e2",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352194/20261222",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Apruébase el Protocolo de Fiscalización Integral - Electrónica para Registros Seccionales",
+  "titulo_original": "Disposición 300/2026 — Ministerio de Justicia - Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios",
+  "bajada": "Se aprueba el protocolo de auditoría electrónica para los Registros Seccionales del automotor, sistematizando los controles funcionales, registrales y de prevención de lavado de activos.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios",
+  "caratula": "",
+  "identificador_legal": "Disposición 300/2026",
+  "id_legal_norm": "DISPOSICION 300/2026",
+  "holding": "Se aprueba el Protocolo de Fiscalización Integral - Electrónica para estandarizar los procedimientos de auditoría remota que realiza el Departamento de Inspecciones, optimizando la capacidad operativa y complementando los controles presenciales en el marco del proceso de digitalización del sistema registral.",
+  "puntos_clave": [
+   "Aprobación del Protocolo de Fiscalización Integral - Electrónica aplicable por el Departamento de Inspecciones.",
+   "Uso de motores de búsqueda y sistemas informáticos como SURA, SURA CENTRAL, SITE y ACE para el control registral.",
+   "Establecimiento de criterios uniformes para la selección de muestras, valoración de hallazgos y trazabilidad en GDE."
+  ],
+  "impacto_practico": "Permite a los auditores y organismos de control fiscalizar de manera remota y estandarizada a los Registros Seccionales mediante herramientas digitales, asegurando la trazabilidad de la evidencia y el cumplimiento normativo.",
+  "normas_citadas": [
+   "Decreto-Ley N° 6.582/58",
+   "Ley N° 25.246",
+   "Ley N° 25.326",
+   "Decreto N° 335/88"
+  ],
+  "etiquetas": [
+   "registros seccionales",
+   "auditoría electrónica",
+   "fiscalización",
+   "automotor"
+  ],
+  "cita_sugerida": "Disposición 300/2026, Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios, 16 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Apruébase el “Protocolo de Fiscalización Integral - Electrónica”",
+   "la presente entrará en vigencia a partir del día de su dictado",
+   "será de aplicación obligatoria para los agentes del DEPARTAMENTO DE INSPECCIONES"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Apruébase el “Protocolo de Fiscalización Integral - Electrónica” que, como Anexo (IF-2026-117359078-APN-DT#MJ), forma parte integrante de la presente Disposición. ARTÍCULO 2°.- Establécese que el protocolo aprobado por el artículo 1° será de aplicación obligatoria para los agentes del DEPARTAMENTO DE INSPECCIONES dependiente de la DIRECCIÓN TÉCNICA en la ejecución de las auditorías electrónicas sobre los Registros Seccionales en todas sus competencias. ARTÍCULO 3°.- Facúltase a la",
+  "oficial": {},
+  "fecha": "2026-12-22T03:00:00+00:00",
+  "ingresado": "2026-12-22T07:32:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "544c6f681a43",
+  "url_hash": "544c6f681a43c9b14ab6749be09c2f10afd59d40da6d2ee93f33f1264b828a0f",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352175/20261222",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Plan de Modernización y Reorganización Integral de la Inspección General de Justicia",
+  "titulo_original": "Resolución 612/2026 — Ministerio de Justicia",
+  "bajada": "El Ministerio de Justicia aprobó el Plan de Modernización y Reorganización Integral de la Inspección General de Justicia para transicionar hacia un ecosistema registral digital, interoperable y sin papel.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Justicia",
+  "caratula": "",
+  "identificador_legal": "Resolución 612/2026",
+  "id_legal_norm": "RESOLUCION 612/2026",
+  "holding": "Se aprueba el Plan de Modernización y Reorganización Integral de la Inspección General de Justicia estructurado en tres ejes (transformación digital, evolución institucional del archivo y adecuación normativa), encomendando a la IGJ la presentación de un cronograma de implementación en el plazo de treinta días corridos.",
+  "puntos_clave": [
+   "Creación del Plan de Modernización y Reorganización Integral de la IGJ bajo la órbita del Ministerio de Justicia.",
+   "Establecimiento de tres ejes estratégicos: transformación digital registral, reorganización y digitalización del Archivo General, y consolidación normativa.",
+   "Implementación del Sistema Online de Documentación Abierta (SODA) y digitalización de trámites a distancia."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y sociedades comerciales interactuar con un sistema registral 100% digital, interoperable con diversos organismos estatales como ARCA, UIF, CNV y RENAPER.",
+  "normas_citadas": [
+   "Ley N° 15.930",
+   "Ley N° 19.550",
+   "Ley N° 22.315",
+   "Ley N° 22.520",
+   "Decreto N° 70/2023"
+  ],
+  "etiquetas": [
+   "inspeccion general de justicia",
+   "modernizacion del estado",
+   "digitalizacion",
+   "sociedades comerciales"
+  ],
+  "cita_sugerida": "Ministerio de Justicia, Resolución 612/2026, Boletín Oficial 22/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Créase el “PLAN DE MODERNIZACIÓN Y REORGANIZACIÓN INTEGRAL DE LA INSPECCIÓN GENERAL DE JUSTICIA”",
+   "Apruébanse los lineamientos generales del “PLAN DE MODERNIZACIÓN Y REORGANIZACIÓN INTEGRAL DE LA INSPECCIÓN GENERAL DE JUSTICIA”",
+   "La presente medida entrará en vigencia a partir del día de su publicación en el Boletín Oficial"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Créase el “PLAN DE MODERNIZACIÓN Y REORGANIZACIÓN INTEGRAL DE LA INSPECCIÓN GENERAL DE JUSTICIA”, como marco político, institucional y sistemático destinado a ordenar, sistematizar y guiar la implementación gradual y efectiva del proceso de transformación digital e institucional del organismo. ARTÍCULO 2°.- Apruébanse los lineamientos generales del “PLAN DE MODERNIZACIÓN Y REORGANIZACIÓN INTEGRAL DE LA INSPECCIÓN GENERAL DE JUSTICIA” que, como ANEXO I (IF-2026-102946705-APN-IGJ#MJ",
+  "oficial": {},
+  "fecha": "2026-12-22T03:00:00+00:00",
+  "ingresado": "2026-12-22T07:31:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "503d9b7ae960",
+  "url_hash": "503d9b7ae960577ab8d8f09181bd79044a433c22ad563c9ff4894d321ed8ae67",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352195/20261222",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Aprobación del circuito de inscripción e integración de Certificadores Licenciados",
+  "titulo_original": "Disposición 549/2026 — Ministerio de Justicia - Subsecretaría de Gestión Administrativa",
+  "bajada": "Se aprueba el circuito de inscripción, integración y habilitación de Certificadores Licenciados para la prestación de servicios de firma digital con custodia centralizada de claves en el ámbito del Ministerio de Justicia.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Justicia - Subsecretaría de Gestión Administrativa",
+  "caratula": "",
+  "identificador_legal": "Disposición 549/2026",
+  "id_legal_norm": "DISPOSICION 549/2026",
+  "holding": "Se establece formalmente el procedimiento de adhesión, evaluación, integración técnica y habilitación para los Certificadores Licenciados interesados en proveer servicios de firma digital con custodia centralizada de claves en los sistemas del Ministerio de Justicia, cumpliendo con la encomienda dispuesta por la Resolución N° 583/2026.",
+  "puntos_clave": [
+   "Aprobación del circuito de inscripción, integración y habilitación de Certificadores Licenciados con custodia centralizada de claves.",
+   "Aprobación del Formulario de Solicitud de Adhesión como herramienta obligatoria para los prestadores interesados.",
+   "Aprobación del Modelo Informe Técnico Homologación Firma Digital para regular las evaluaciones técnicas correspondientes."
+  ],
+  "impacto_practico": "Permite a los prestadores de servicios de firma digital conocer el procedimiento estandarizado para su incorporación técnica y homologación en los sistemas y registros del Ministerio de Justicia.",
+  "normas_citadas": [
+   "Ley N° 25.506",
+   "Decreto N° 182/2019",
+   "Resolución N° 583/2026"
+  ],
+  "etiquetas": [
+   "firma digital",
+   "ministerio de justicia",
+   "certificadores licenciados",
+   "custodia centralizada"
+  ],
+  "cita_sugerida": "Ministerio de Justicia - Subsecretaría de Gestión Administrativa, Disposición 549/2026, Boletín Oficial 22 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Apruébase el “Circuito de Inscripción, Integración y Habilitación de Certificadores Licenciados",
+   "Apruébase el “Formulario de Solicitud de Adhesión”",
+   "Apruébase el “Modelo Informe Técnico Homologación Firma Digital”"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Apruébase el “Circuito de Inscripción, Integración y Habilitación de Certificadores Licenciados para la Prestación de Servicios de Firma Digital con Custodia Centralizada de Claves”, que como Anexo I (IF-2026-120706357-APN-SSGA#MJ) forma parte integrante de la presente medida. ARTÍCULO 2°.- Apruébase el “Formulario de Solicitud de Adhesión”, que como Anexo II (IF-2026-119737414-APN-DGTIYT#MJ) forma parte integrante de la presente medida. ARTÍCULO 3°.- Apruébase el “Modelo Informe",
+  "oficial": {},
+  "fecha": "2026-12-22T03:00:00+00:00",
+  "ingresado": "2026-12-22T07:33:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "fa63bfc13376",
   "url_hash": "fa63bfc133763cfbcf4f612c4396d62417aad58d2cd3e559d47800745d9cd973",
   "fuente": "palabras_derecho",
@@ -470,6 +1007,60 @@
   "actualizado": "2026-12-21T21:04:13+00:00"
  },
  {
+  "id": "c20069eda2c5",
+  "url_hash": "c20069eda2c5921ee377c2273fe13620968da707f16df43644544f6ac335eb1f",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7182/La-Corte-bonaerense-rechazo-la-reestructuracion-del-mapa-judicial-y-propuso-un-proyecto-propio",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte bonaerense rechazó la reestructuración del mapa judicial y propuso un proyecto propio",
+  "titulo_original": "La Corte bonaerense rechazó la reestructuración del mapa judicial y propuso un proyecto propio",
+  "bajada": "La Suprema Corte, la Procuración General y los colegios de magistrados y abogados presentaron un dictamen conjunto ante la Comisión Permanente del Mapa Judicial que rechaza suprimir departamentales y propone la creación de más de cien órganos.",
+  "tipo": "Noticia",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Ley 15.044",
+  "id_legal_norm": "LEY 15044",
+  "holding": "La Suprema Corte de Justicia de la Provincia de Buenos Aires, junto con la Procuración General y entidades de magistrados y abogados, presentó un dictamen ante la Comisión Permanente del Mapa Judicial rechazando los proyectos legislativos de supresión de los departamentos judiciales de Necochea y Pergamino, y formulando una propuesta integral que incluye la creación de al menos 119 nuevos órganos, reformas normativas, la implementación de la doble instancia laboral y el pedido de autarquía presupuestaria.",
+  "puntos_clave": [
+   "Se presentó un dictamen conjunto en rechazo a la supresión y reestructuración por anexión de los departamentos judiciales de Necochea y Pergamino.",
+   "El proyecto elaborado por la Suprema Corte y el Ministerio Público propone la creación de al menos 119 nuevos órganos y dependencias judiciales.",
+   "Se reclama a la Legislatura el tratamiento del proyecto de autarquía judicial y la puesta en marcha de la doble instancia en el fuero laboral."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos e institucionales conocer la postura oficial de la cúpula judicial bonaerense frente a los proyectos legislativos de modificación territorial y la planificación de nuevos órganos en la provincia.",
+  "normas_citadas": [
+   "Ley 15.044",
+   "Ley 15.057",
+   "art. 15 de la Constitución provincial"
+  ],
+  "etiquetas": [
+   "mapa judicial",
+   "suprema corte",
+   "poder judicial",
+   "buenos aires"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de la Provincia de Buenos Aires, dictamen conjunto sobre el mapa judicial, 21 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T15:00:00+00:00",
+  "ingresado": "2026-12-22T07:34:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "39ff27bb3a9d",
   "url_hash": "39ff27bb3a9d78c960649bb8f8dc15bb1dbb87e70d37787136b5f698212ae1a9",
   "fuente": "palabras_derecho",
@@ -583,6 +1174,119 @@
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9a995a370322",
+  "url_hash": "9a995a3703223d4545e90ab4830998df245005da30d798db47faeff3de3f1dd9",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105155-a-pensar-en-los-menores-en-conflicto-con-la-ley",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Río Negro: STJ elevó proyectos de Código Procesal Penal Juvenil y mediación",
+  "titulo_original": "A pensar en los menores en conflicto con la ley",
+  "bajada": "El Superior Tribunal de Justicia de Río Negro remitió a la Legislatura dos iniciativas para adecuar la normativa provincial al nuevo Régimen Penal Juvenil e incorporar la mediación penal.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Superior Tribunal de Justicia de Río Negro",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Superior Tribunal de Justicia impulsó un proyecto de Código Procesal Penal Juvenil y la incorporación de la mediación penal para adecuar la justicia provincial a la Ley Nacional 27.801, estableciendo un procedimiento específico para adolescentes que prioriza la fase socioeducativa, la celeridad y la privación de la libertad como último recurso, además de regular la mediación penal para delitos con penas máximas de hasta 15 años bajo estrictas exclusiones.",
+  "puntos_clave": [
+   "Se remitió a la Legislatura un proyecto de Código Procesal Penal Juvenil que exige especialización a los operadores judiciales y fija una fase socioeducativa obligatoria.",
+   "Se excluyen del fuero juvenil el juicio por jurados y la intervención de querellantes particulares, estableciendo el carácter reservado de los procesos.",
+   "Se propuso incorporar la mediación penal a la Ley de Métodos Autocompositivos para delitos cuya pena máxima no supere los 15 años de prisión, excluyendo casos de violencia de género y familiar."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y legisladores provinciales analizar la nueva arquitectura procesal penal juvenil y el uso de métodos autocompositivos en Río Negro en consonancia con la ley nacional.",
+  "normas_citadas": [
+   "Ley Nacional 27.801",
+   "Ley P 5450"
+  ],
+  "etiquetas": [
+   "penal juvenil",
+   "mediación penal",
+   "río negro",
+   "régimen penal juvenil"
+  ],
+  "cita_sugerida": "Superior Tribunal de Justicia de Río Negro, proyectos de Código Procesal Penal Juvenil y mediación penal, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-21T13:37:59+00:00",
+  "ingresado": "2026-12-22T07:35:41+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "86ba81282711",
+  "url_hash": "86ba81282711d3748bd7bd0402d204469ded741a7ade317fa1ccde2bce0624c0",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105139-meta-perdio-otra-batalla-por-la-publicidad-personalizada",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Tribunal General de la UE desestima recurso de Meta sobre publicidad personalizada",
+  "titulo_original": "Meta perdió otra batalla por la publicidad personalizada",
+  "bajada": "El Tribunal General de la Unión Europea ratificó la decisión del Comité Europeo de Protección de Datos que prohíbe a Meta utilizar información personal de Facebook e Instagram para publicidad comportamental.",
+  "tipo": "Fallo",
+  "materia": "Derechos Humanos",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Tribunal General de la Unión Europea (Sala Séptima)",
+  "caratula": "",
+  "identificador_legal": "Asunto T-8/24",
+  "id_legal_norm": "ASUNTO T-8/24",
+  "holding": "Los jueces determinaron que Meta no demostró la imposibilidad de ofrecer sus servicios de redes sociales sin recurrir al tratamiento de datos personales para la personalización publicitaria, descartando que dicha práctica se encuentre amparada por la ejecución de un contrato o por un interés legítimo bajo el RGPD.",
+  "puntos_clave": [
+   "El Tribunal General desestimó el recurso de nulidad planteado por Meta Platforms Ireland contra la decisión urgente del Comité Europeo de Protección de Datos.",
+   "Se ratificó que la personalización de anuncios no constituye una prestación indispensable para el funcionamiento de las redes sociales Facebook e Instagram.",
+   "Se avaló la intervención urgente del Comité para extender la prohibición del uso de datos con fines publicitarios a todo el Espacio Económico Europeo."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y autoridades de control en materia de protección de datos, al fijar criterios estrictos sobre la licitud del tratamiento de datos personales en plataformas digitales bajo el RGPD.",
+  "normas_citadas": [
+   "Artículo 263 TFUE",
+   "Artículo 6, apartado 1, del Reglamento (UE) 2016/679 (RGPD)",
+   "Artículo 66, apartado 2, del RGPD"
+  ],
+  "etiquetas": [
+   "protección de datos",
+   "publicidad personalizada",
+   "rgpd",
+   "meta"
+  ],
+  "cita_sugerida": "Tribunal General de la Unión Europea, Asunto T-8/24, Meta Platforms Ireland c. Comité Europeo de Protección de Datos, 9 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063507-original.pdf"
+  },
+  "fecha": "2026-12-21T12:26:21+00:00",
+  "ingresado": "2026-12-22T07:36:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -1281,6 +1985,13 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38075",
     "titulo": "Ley contra la ludopatía: prohíben la publicidad de apuestas en línea, sponsoreos deportivos y el uso de tarjetas de crédito.",
     "fecha": "2026-12-21T20:56:19+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105158-game-over-para-las-apuestas-sin-control",
+    "titulo": "Game over para las apuestas sin control",
+    "fecha": "2026-12-21T18:23:59+00:00"
    }
   ],
   "verificacion": {
@@ -1290,7 +2001,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-21T21:00:55+00:00"
+  "actualizado": "2026-12-22T07:35:29+00:00"
  },
  {
   "id": "d0a1b4c9da87",
@@ -1405,6 +2116,13 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38077",
     "titulo": "Endurecen penas por vandalismo rural: hasta 10 años de prisión para quienes destruyan silobolsas, cultivos o infraestructura agropecuaria.",
     "fecha": "2026-12-21T20:56:19+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105145-cosecharas-tu-condena",
+    "titulo": "Cosecharás tu condena",
+    "fecha": "2026-12-21T09:11:47+00:00"
    }
   ],
   "verificacion": {
@@ -1414,7 +2132,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-21T21:00:39+00:00"
+  "actualizado": "2026-12-22T07:37:30+00:00"
  },
  {
   "id": "b973cc4b6513",
@@ -1689,14 +2407,23 @@
   "oficial": {},
   "fecha": "2026-12-21T03:00:00+00:00",
   "ingresado": "2026-12-21T07:17:42+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105156-cuarto-capitulo-para-la-mudanza-penal-a-la-ciudad",
+    "titulo": "Cuarto capítulo para la mudanza penal a la Ciudad",
+    "fecha": "2026-12-21T18:17:58+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-22T07:35:38+00:00"
  },
  {
   "id": "3802e64cd6f1",
@@ -4713,14 +5440,23 @@
   },
   "fecha": "2026-12-17T15:00:00+00:00",
   "ingresado": "2026-12-18T06:30:35+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105151-choque-de-intereses",
+    "titulo": "Choque de intereses",
+    "fecha": "2026-12-21T10:24:20+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-22T07:37:04+00:00"
  },
  {
   "id": "ba4f5dab8c7f",
@@ -5064,6 +5800,13 @@
     "url": "https://www.palabrasdelderecho.com.ar/articulo/7175/-La-Corte-Suprema-sobreseyo-a-un-condenado-por-homicidio-tras-mas-de-29-anos-de-tramite-recursivo",
     "titulo": "La Corte Suprema sobreseyó a un condenado por homicidio tras más de 29 años de trámite recursivo",
     "fecha": "2026-12-18T15:00:00+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105150-justicia-a-paso-de-tortuga",
+    "titulo": "Justicia a paso de tortuga",
+    "fecha": "2026-12-21T10:11:34+00:00"
    }
   ],
   "verificacion": {
@@ -5073,7 +5816,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-18T17:36:23+00:00"
+  "actualizado": "2026-12-22T07:37:17+00:00"
  },
  {
   "id": "44f6384bf64b",
@@ -15561,6 +16304,60 @@
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "649f59d3a92d",
+  "url_hash": "649f59d3a92d9aa268698fb268eb704c14a9ff254296a6ed7e0ab512d1f8b2fe",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/legislacion/92238-ley-14499-santa-fe-reforma-seguridad-publica-bajo-cuestionamiento-su-impacto",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Santa Fe: sancionan la Ley 14.499 de reforma en seguridad pública",
+  "titulo_original": "Ley 14.499 de Santa Fe: una reforma de seguridad pública bajo cuestionamiento por su impacto en las garantías procesales",
+  "bajada": "La norma modifica cinco leyes provinciales, incluyendo el Código Procesal Penal, generando debates sobre su constitucionalidad.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Santa Fe",
+  "tribunal": "Legislatura de la Provincia de Santa Fe",
+  "caratula": "",
+  "identificador_legal": "Ley 14.499",
+  "id_legal_norm": "LEY 14499",
+  "holding": "Se sancionó y promulgó la Ley 14.499 en Santa Fe, la cual reforma cinco normas provinciales, entre ellas el Código Procesal Penal. La normativa introduce modificaciones en materia de allanamientos sin autorización previa y medidas privativas de la libertad, generando cuestionamientos de profesionales del derecho respecto de su compatibilidad con las garantías procesales y el derecho de defensa.",
+  "puntos_clave": [
+   "La Ley 14.499 reforma cinco normas provinciales, incluyendo el Código Procesal Penal.",
+   "Se cuestionan aspectos vinculados a allanamientos urgentes sin orden previa y medidas privativas de la libertad.",
+   "Durante el debate legislativo se excluyeron la declaración de imputados sin abogado obligatorio y las zonas con facultades policiales ampliadas."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores públicos anticipar planteos de inconstitucionalidad en relación con los allanamientos urgentes sin orden previa y el juicio en ausencia previstos por la nueva normativa procesal.",
+  "normas_citadas": [
+   "Ley 14.499"
+  ],
+  "etiquetas": [
+   "seguridad pública",
+   "código procesal penal",
+   "garantías procesales",
+   "santa fe"
+  ],
+  "cita_sugerida": "Ley 14.499 de la Provincia de Santa Fe, sancionada el 19/11/2026 y promulgada el 30/11/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Ley 14499.pdf"
+  },
+  "fecha": "2026-12-11T03:45:25+00:00",
+  "ingresado": "2026-12-22T07:34:45+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
