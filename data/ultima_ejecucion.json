@@ -1,34 +1,35 @@
 {
- "inicio": "2026-12-23T07:08:40+00:00",
- "fin": "2026-12-23T07:30:03+00:00",
- "duracion_s": 1283.0,
+ "inicio": "2026-12-23T18:50:23+00:00",
+ "fin": "2026-12-23T19:02:52+00:00",
+ "duracion_s": 749.3,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 233,
- "ya_vistos": 109,
- "prefiltrados": 80,
+ "candidatos": 220,
+ "ya_vistos": 191,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 9,
- "curados": 35,
- "descartados_ia": 0,
+ "descartados_triage": 8,
+ "curados": 21,
+ "descartados_ia": 1,
  "cuarentena": 0,
- "publicados": 29,
- "fusionados": 6,
+ "publicados": 15,
+ "fusionados": 5,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
-   "candidatos": 20,
-   "nuevos": 6,
-   "ok": true
+   "candidatos": 0,
+   "nuevos": 0,
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 3,
    "ok": true
   },
   "bora": {
    "candidatos": 88,
-   "nuevos": 8,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -50,13 +51,13 @@
    "error": "ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
   },
   "mpf": {
-   "candidatos": 20,
-   "nuevos": 2,
+   "candidatos": 17,
+   "nuevos": 5,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 3,
+   "nuevos": 4,
    "ok": true
   },
   "ijudicial": {
@@ -66,14 +67,13 @@
   },
   "palabras_derecho": {
    "candidatos": 19,
-   "nuevos": 0,
+   "nuevos": 5,
    "ok": true
   },
   "pensamiento_penal": {
-   "candidatos": 0,
-   "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 525 en https://www.pensamientopenal.com.ar/rss.xml"
+   "candidatos": 10,
+   "nuevos": 2,
+   "ok": true
   },
   "aldia": {
    "candidatos": 0,
@@ -83,56 +83,42 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
    "candidatos": 8,
-   "nuevos": 3,
+   "nuevos": 1,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 9,
    "ok": true
   }
  },
  "errores": [
+  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html",
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
-  "pensamiento_penal: ErrorHTTP: HTTP 525 en https://www.pensamientopenal.com.ar/rss.xml",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "0b7673629145",
-  "ca199385527d",
-  "1c9e16088a11",
-  "3343426526b5",
-  "1b4ecf13042e",
-  "64cd284eb841",
-  "dab4f068fad6",
-  "8a7bb4e32024",
-  "d52cc4f3c8a4",
-  "8bf263e6ee97",
-  "daab8a3af7c0",
-  "eeaff41865d3",
-  "1bebf7ac340f",
-  "c9cc54fc0c21",
-  "193a62af6d09",
-  "b43c6205f674",
-  "ee65a1eb8d97",
-  "255e05adfdda",
-  "1efdeb3bf34f",
-  "e2483f1d923e",
-  "92096c914aa8",
-  "6511e6fe13e8",
-  "c43408bfe253",
-  "589906c582bd",
-  "066f903fc239",
-  "eb169569d0dc",
-  "b024c21aacff",
-  "1be36247ffaf",
-  "ed091c6aebcc"
+  "8d272434621d",
+  "ca0a27f7d594",
+  "3a2755fd8436",
+  "3d559dcd2762",
+  "3a10b8260f74",
+  "5fd268a58fc4",
+  "57fd6fd4b511",
+  "112fbaa7b2db",
+  "494ba0b44679",
+  "92cc2c3c756e",
+  "581ba87cc30a",
+  "998731381181",
+  "632d00c3c70f",
+  "1eebbdfbb55e",
+  "630d81ba7bd3"
  ]
 }

@@ -1,5 +1,741 @@
 [
  {
+  "id": "92cc2c3c756e",
+  "url_hash": "92cc2c3c756ea4052f7e1430f1ce2edba05bb471fad6e2e726514868159decbe",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38086",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Feriado judicial los días 24 y 31 de diciembre de 2026",
+  "titulo_original": "Feriado judicial los días 24 y 31 de diciembre de 2026.",
+  "bajada": "La Corte Suprema de Justicia de la Nación declaró feriado judicial para los días 24 y 31 de diciembre de 2026 en todo el país.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Corte Suprema de Justicia de la Nación dispuso feriado judicial para los días 24 y 31 de diciembre de 2026 para todos los tribunales federales y nacionales de la República Argentina, adhiriendo de esta manera al asueto establecido por el Poder Ejecutivo Nacional aplicable a la Administración Pública Nacional.",
+  "puntos_clave": [
+   "Declaración de feriado judicial para el 24 de diciembre de 2026.",
+   "Declaración de feriado judicial para el 31 de diciembre de 2026.",
+   "Alcance a todos los tribunales federales y nacionales del país en consonancia con el Poder Ejecutivo Nacional."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos programar plazos procesales y audiencias teniendo en cuenta la suspensión de actividades en los tribunales federales y nacionales durante esas fechas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "feriado judicial",
+   "csjn",
+   "plazos procesales",
+   "asueto"
+  ],
+  "cita_sugerida": "Corte Suprema de Justicia de la Nación, feriado judicial 24 y 31 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T18:50:56+00:00",
+  "ingresado": "2026-12-23T18:58:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3a2755fd8436",
+  "url_hash": "3a2755fd84363cef35a7aa272d4938c70defbb23a085189fd78e807b44263c13",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/criminalidad-economica/rosario-imputaron-al-lider-de-los-menores-por-trafico-de-estupefacientes-y-lavado-de-activos-y-le-dictaron-prision-preventiva-por-un-ano/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Rosario: imputaron al líder de 'Los Menores' por narcotráfico y lavado",
+  "titulo_original": "Rosario: imputaron al líder de \"Los Menores\" por tráfico de estupefacientes y lavado de activos y le dictaron prisión preventiva por un año",
+  "bajada": "El Ministerio Público Fiscal formalizó la investigación contra Matías Gazzani como jefe de la banda criminal 'Los Menores' y el juez le dictó prisión preventiva por un año.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Garantías de Rosario",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se formalizó la investigación y se dictó prisión preventiva por un año al presunto líder de una organización narcocriminal dedicada al tráfico de estupefacientes y lavado de activos, tras una investigación conjunta entre fiscales federales y provinciales.",
+  "puntos_clave": [
+   "Imputación a Matías Gazzani como jefe de la organización narcocriminal 'Los Menores'.",
+   "Delitos atribuidos: organización del comercio de estupefacientes agravado y lavado de activos agravado.",
+   "El juez federal de Garantías dispuso la prisión preventiva del imputado por el plazo de un año."
+  ],
+  "impacto_practico": "Útil para operadores judiciales en causas de narcocriminalidad compleja y lavado de activos, al detallar el funcionamiento de estructuras delictivas operando desde establecimientos penitenciarios y los criterios de imputación conjunta.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcotráfico",
+   "lavado de activos",
+   "prisión preventiva",
+   "rosario",
+   "procunar"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Rosario: imputaron al líder de Los Menores por tráfico de estupefacientes y lavado de activos, 23 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T18:33:16+00:00",
+  "ingresado": "2026-12-23T18:52:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "581ba87cc30a",
+  "url_hash": "581ba87cc30a9e22ec21d3deb1a2163bbf21f24e74f6fc2686b4ed1db7925240",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/enriquecimiento-ilicito-paso-a-comodoro-py-la-causa-contra-facundo-leal-por-el-hallazgo-de-us-26-millones-en-sus-casas/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Enriquecimiento ilícito: la causa contra Facundo Leal pasó a Comodoro Py",
+  "titulo_original": "Enriquecimiento ilícito: pasó a Comodoro Py la causa contra Facundo Leal por el hallazgo de U$S 2,6 millones en sus casas",
+  "bajada": "La Cámara Federal de San Martín determinó que la investigación por enriquecimiento ilícito y lavado de activos contra el ex titular de ARSAT, Facundo Leal, tramite en los tribunales de Comodoro Py.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de San Martín",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de San Martín confirmó la incompetencia del Juzgado Federal de San Isidro y dispuso que la causa por enriquecimiento ilícito contra el exfuncionario Facundo Leal tramite en Comodoro Py, al concluir que las funciones públicas que habrían generado el incremento patrimonial se desarrollaron principalmente en la Ciudad de Buenos Aires y que no existen elementos que vinculen directamente el dinero secuestrado con las maniobras investigadas en el expediente original de ARSAT.",
+  "puntos_clave": [
+   "La Cámara Federal de San Martín avaló el criterio de declinar competencia territorial hacia Comodoro Py.",
+   "El caso se originó a partir del hallazgo de más de 2,6 millones de dólares en efectivo en domicilios de Palermo y Mendoza.",
+   "El camarista Alberto Lugones sostuvo que la competencia debe fijarse en el lugar donde se habría producido el presunto incremento patrimonial."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los criterios de asignación de competencia territorial en causas de corrupción y enriquecimiento ilícito cuando confluyen múltiples jurisdicciones y cargos desempeñados en CABA y la provincia de Buenos Aires.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "enriquecimiento ilícito",
+   "competencia",
+   "comodoro py",
+   "arsat"
+  ],
+  "cita_sugerida": "Cámara Federal de San Martín, causa contra Facundo Leal, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T18:24:28+00:00",
+  "ingresado": "2026-12-23T18:58:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "998731381181",
+  "url_hash": "9987313811815199202ddd12a96759a57f7b2c954e5af5c4c8bdd60aa5acc0e7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/grabois-va-camino-a-juicio-por-la-toma-del-instituto-peron-la-justicia-rechazo-revertir-su-procesamiento/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación declaró inadmisibles recursos de Juan Grabois y quedó más cerca del juicio oral",
+  "titulo_original": "Grabois va camino a juicio por la toma del Instituto Perón: la Justicia rechazó revertir su procesamiento",
+  "bajada": "La Sala III de la Cámara Federal de Casación Penal desestimó los planteos de la defensa y ratificó el procesamiento del dirigente y diputado nacional por la usurpación del Instituto Perón y resistencia a la autoridad.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala III",
+  "caratula": "",
+  "identificador_legal": "Decreto 346/2025",
+  "id_legal_norm": "DECRETO 346/2025",
+  "holding": "La Cámara Federal de Casación Penal declaró inadmisibles los recursos de queja interpuestos contra el procesamiento al determinar que las resoluciones impugnadas no constituyen sentencia definitiva ni equiparable a tal, dejando expedito el camino hacia el juicio oral.",
+  "puntos_clave": [
+   "La Sala III de Casación rechazó las quejas de la defensa contra el procesamiento por usurpación y resistencia a la autoridad.",
+   "El tribunal consideró que las resoluciones recurridas no configuran sentencias definitivas.",
+   "El expediente avanza hacia la etapa de debate oral tras confirmarse los procesamientos y embargos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos advertir el criterio restrictivo de la Casación Federal respecto de la admisibilidad de recursos contra procesamientos que no revistan el carácter de sentencia definitiva.",
+  "normas_citadas": [
+   "artículo 150 del Código Penal",
+   "artículo 239",
+   "Decreto 346/2025"
+  ],
+  "etiquetas": [
+   "procesamiento",
+   "juicio oral",
+   "usurpación",
+   "casación penal",
+   "resistencia a la autoridad"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala III, causa sobre toma del Instituto Perón, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T18:18:46+00:00",
+  "ingresado": "2026-12-23T18:59:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ca0a27f7d594",
+  "url_hash": "ca0a27f7d594fc82b5fe11e614e584e28914c630be05f8d25401929886b77523",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/violencia-institucional/la-procuvin-formulo-recomendaciones-al-spf-para-mejorar-la-atencion-medica-y-prevenir-muertes-en-el-penal-de-ezeiza/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Recomendaciones de la PROCUVIN al SPF para mejorar la atención médica y prevenir muertes en Ezeiza",
+  "titulo_original": "La PROCUVIN formuló recomendaciones al SPF para mejorar la atención médica y prevenir muertes en el penal de Ezeiza",
+  "bajada": "La PROCUVIN formuló recomendaciones al Servicio Penitenciario Federal tras constatar múltiples deficiencias en la atención médica y en la prevención de muertes en el Complejo Penitenciario Federal I de Ezeiza.",
+  "tipo": "Dictamen",
+  "materia": "Constitucional",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuraduría de Violencia Institucional (PROCUVIN)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Ministerio Público Fiscal, a través de la PROCUVIN, estableció que el Estado debe extremar los recaudos en la atención médico-asistencial, unificar historias clínicas y mejorar los protocolos de prevención de suicidios y abordaje de personas con conductas autolesivas en contexto de encierro, tras registrar un alto índice de fallecimientos en el penal de Ezeiza.",
+  "puntos_clave": [
+   "Se investigaron 24 fallecimientos ocurridos entre julio de 2025 y julio de 2026 en el penal de Ezeiza.",
+   "Se detectaron fallas en la cobertura médica de guardia y en la confección y unificación de historias clínicas.",
+   "Se recomendó evitar el aislamiento de detenidos con antecedentes de conductas autolesivas y unificar los registros con el programa PRISMA."
+  ],
+  "impacto_practico": "Permite a operadores jurídicos y defensores públicos exigir mejores condiciones de atención sanitaria y cuestionar medidas de aislamiento en supuestos de internos con vulnerabilidad psíquica.",
+  "normas_citadas": [
+   "Resolución D.N. N°1.922/2010"
+  ],
+  "etiquetas": [
+   "procuvin",
+   "violencia institucional",
+   "servicio penitenciario federal",
+   "atención médica",
+   "muertes en contexto de encierro"
+  ],
+  "cita_sugerida": "PROCUVIN, recomendaciones al Servicio Penitenciario Federal sobre el Complejo Penitenciario Federal I de Ezeiza, 23 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T18:09:42+00:00",
+  "ingresado": "2026-12-23T18:52:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "632d00c3c70f",
+  "url_hash": "632d00c3c70fb39372acc6f82e393d37f037030c04ddc65dc12e9bcc372bb0c3",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/el-juez-mariano-borinsky-integrara-la-sala-i-de-casacion-en-los-expedientes-vinculados-con-la-afa/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Mariano Borinsky integrará la Sala I de Casación en causas vinculadas a la AFA",
+  "titulo_original": "El juez Mariano Borinsky integrará la Sala I de Casación en los expedientes vinculados con la AFA",
+  "bajada": "El magistrado reemplazará a Diego Barroetaveña en los expedientes que involucran a la AFA y sus autoridades tras su inhibición.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala I de la Cámara Federal de Casación Penal integró al juez Mariano Borinsky para intervenir en las causas contra la AFA y sus directivos, tras aceptarse la inhibición de Diego Barroetaveña por temor de parcialidad y violencia moral derivada de una denuncia ante el Consejo de la Magistratura.",
+  "puntos_clave": [
+   "El juez Diego Barroetaveña se apartó de las causas vinculadas a la AFA invocando temor de parcialidad y violencia moral.",
+   "La Sala I deberá resolver recursos de queja presentados por la defensa de Claudio Tapia y la AFA contra su procesamiento por presunta apropiación indebida de tributos.",
+   "La investigación penal analiza una presunta deuda impositiva y de seguridad social que ascendería a más de 19 mil millones de pesos."
+  ],
+  "impacto_practico": "Define la composición del tribunal que resolverá la continuidad de la causa penal contra la cúpula de la AFA, incluyendo la validez de los procesamientos y embargos vigentes.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "casación penal",
+   "afa",
+   "claudio tapia",
+   "inhibición",
+   "apropiación indebida de tributos"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala I, integración en causas AFA, 23 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T17:13:49+00:00",
+  "ingresado": "2026-12-23T19:00:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3d559dcd2762",
+  "url_hash": "3d559dcd27628ea58a7db06a2b366c746d18eaced3ebedf119e3ec1aa96e9654",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/la-procuracion-general-de-la-nacion-aprobo-la-guia-de-buenas-practicas-en-materia-de-investigaciones-por-desvio-de-opioides-sinteticos-fabricados-licitamente/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Aprobaron la guía de investigación por desvío de opioides sintéticos",
+  "titulo_original": "Aprobaron la “Guía de buenas prácticas en materia de investigaciones por desvío de opioides sintéticos fabricados lícitamente”",
+  "bajada": "La Procuración General aprobó una guía de buenas prácticas elaborada por PROCUNAR para investigar el desvío de opioides sintéticos fabricados lícitamente.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuración General de la Nación",
+  "caratula": "",
+  "identificador_legal": "Resolución PGN N°106/2026",
+  "id_legal_norm": "PGN 106/2026",
+  "holding": "Se aprobó un protocolo de actuación y herramientas prácticas para fiscales destinado a investigar y perseguir el desvío de opioides sintéticos de uso médico o veterinario hacia mercados ilegales, priorizando la trazabilidad, la cooperación interinstitucional y el abordaje patrimonial más allá de la mera incautación.",
+  "puntos_clave": [
+   "Aprobación de la Guía de buenas prácticas mediante la Resolución PGN N°106/2026.",
+   "Enfoque en la trazabilidad y la persecución penal multijurisdiccional del fentanilo y remifentanilo.",
+   "Uso de herramientas especiales como entrega controlada, agentes encubiertos e investigación patrimonial."
+  ],
+  "impacto_practico": "Proporciona a fiscales y equipos de investigación criterios de actuación, herramientas técnicas y estrategias para desarticular redes organizadas en el desvío de sustancias farmacéuticas controladas.",
+  "normas_citadas": [
+   "Resolución PGN N°106/2026",
+   "Resolución PGN N°27/2025"
+  ],
+  "etiquetas": [
+   "opioides sintéticos",
+   "fentanilo",
+   "procunar",
+   "narcocriminalidad",
+   "investigación penal"
+  ],
+  "cita_sugerida": "Procuración General de la Nación, Resolución PGN N°106/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T17:08:41+00:00",
+  "ingresado": "2026-12-23T18:53:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1eebbdfbb55e",
+  "url_hash": "1eebbdfbb55e835d395979a84965885c1fa4edf84f61e36288713a4485af5fbe",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/causa-andis-el-juez-lijo-cito-a-diego-spagnuolo-para-que-amplie-su-declaracion-indagatoria/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa Andis: el juez Lijo citó a ampliar indagatoria a Diego Spagnuolo",
+  "titulo_original": "Causa Andis: el juez Lijo citó a Diego Spagnuolo para que amplíe su declaración indagatoria",
+  "bajada": "El juez federal Ariel Lijo citó al extitular de la ANDIS, Diego Spagnuolo, y a otros exfuncionarios para ampliar sus declaraciones indagatorias en la causa por presunta corrupción en compras de medicamentos.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal",
+  "caratula": "Causa Andis",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado avanzó con las citaciones a pedido del fiscal Franco Picardi, tras la declaración de más de 30 empresarios, en una investigación que apunta a maniobras de corrupción, simulación de competencia y sobreprecios en el Programa Federal Incluir Salud.",
+  "puntos_clave": [
+   "El juez Ariel Lijo convocó a ampliar indagatoria al ex titular de ANDIS Diego Spagnuolo y a otros exfuncionarios.",
+   "La investigación del fiscal Franco Picardi indaga sobre presuntas maniobras de desviación de fondos y sobreprecios en contrataciones de medicamentos de alto costo.",
+   "El expediente analiza un esquema de coordinación entre empresas y funcionarios que habría beneficiado a determinadas firmas con órdenes de compra millonarias."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer el avance de la causa penal sobre contrataciones en la Agencia Nacional de Discapacidad y la situación procesal de los imputados.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "corrupción",
+   "andis",
+   "indagatoria",
+   "sobreprecios",
+   "medicamentos"
+  ],
+  "cita_sugerida": "Juzgado Federal, Causa Andis, dic. 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T15:45:13+00:00",
+  "ingresado": "2026-12-23T19:01:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "57fd6fd4b511",
+  "url_hash": "57fd6fd4b511b2c5c3487055cc52698100a5e531a06b7d4c069a959812914e35",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7190/Super-RIGI-las-claves-de-la-ley-que-amplia-los-beneficios-para-grandes-inversiones",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Súper RIGI: sanción de la ley que amplía beneficios para grandes inversiones",
+  "titulo_original": "Súper RIGI: las claves de la ley que amplía los beneficios para grandes inversiones",
+  "bajada": "El Congreso convirtió en ley el Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias, fijando un piso de USD 1.000 millones y reduciendo Ganancias al 15%.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Expte. 5-P.E.-2026",
+  "id_legal_norm": "EXPTE. 5-P.E.-2026",
+  "holding": "El Congreso de la Nación sancionó el Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias ('Súper RIGI'), que establece un piso mínimo de inversión de USD 1.000 millones, alícuotas reducidas en el Impuesto a las Ganancias al 15%, estabilidad normativa por 30 años y acceso a arbitraje internacional para proyectos tecnológicos, industriales y de infraestructura estratégica.",
+  "puntos_clave": [
+   "Se exige una inversión mínima de USD 1.000 millones, comprometiendo al menos el 20% en los primeros dos años.",
+   "Se establece una alícuota reducida del 15% en el Impuesto a las Ganancias y del 7% en dividendos (reducida al 3,5% a los cuatro años).",
+   "Se otorga estabilidad normativa, tributaria, aduanera, cambiaria y de seguridad social por un plazo de 30 años desde la adhesión."
+  ],
+  "impacto_practico": "Permite a los grandes inversores en sectores de alta tecnología e infraestructura acceder a un esquema fiscal, aduanero y cambiario de excepción, con estabilidad jurídica por tres décadas y resolución de controversias mediante arbitraje internacional.",
+  "normas_citadas": [
+   "Ley 27.742",
+   "Ley 27.401",
+   "Ley 27.802"
+  ],
+  "etiquetas": [
+   "inversiones",
+   "régimen fiscal",
+   "estabilidad 30 años",
+   "arbitraje internacional"
+  ],
+  "cita_sugerida": "Congreso de la Nación, Ley del Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias, Expte. 5-P.E.-2026, 23 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T15:00:00+00:00",
+  "ingresado": "2026-12-23T18:55:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "494ba0b44679",
+  "url_hash": "494ba0b44679525c45192653524319bcf3567065e971ca647740f64f41d1b3fd",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7188/Sin-clara-fundamentacion-en-la-demanda-no-hay-condena-solidaria",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocan condena solidaria por falta de fundamentación precisa en la demanda",
+  "titulo_original": "Sin clara fundamentación en la demanda no hay condena solidaria",
+  "bajada": "La Cámara Nacional de Apelaciones del Trabajo revocó una condena solidaria al advertir que la actora no fundamentó concretamente su pretensión bajo el artículo 30 de la LCT, y aplicó el régimen de intereses de la Ley N° 27.802.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo, Sala X",
+  "caratula": "QUIÑONES, MARICEL C/ PROJECT PHARMA S.A. (EX TECNO COMERCIAL S.A.) Y OTROS s/ DESPIDO",
+  "identificador_legal": "Expediente N°: 15.089/2018",
+  "id_legal_norm": "EXPEDIENTE : 15089/2018",
+  "holding": "El tribunal revocó parcialmente la sentencia de primera instancia y dejó sin efecto la condena solidaria impuesta a una empresa bajo el artículo 30 de la Ley de Contrato de Trabajo, por considerar que la actora fundó su demanda en una supuesta intermediación fraudulenta y se limitó a invocar la solidaridad en subsidio mediante apreciaciones dogmáticas, violando el principio de congruencia y el derecho de defensa. Asimismo, confirmó la extensión de responsabilidad a los herederos del expresidente por irregularidades registrales y modificó el régimen de intereses adecuándolo a la Ley N° 27.802.",
+  "puntos_clave": [
+   "La falta de exposición clara y concreta sobre el objeto del reclamo solidario en la demanda viola el principio de congruencia.",
+   "Se confirmó la responsabilidad solidaria de los herederos del expresidente de la firma por mal desempeño derivado de irregularidades registrales.",
+   "Se modificó el esquema de actualización de créditos laborales para aplicarse el régimen de la Ley N° 27.802 en causas sin sentencia firme."
+  ],
+  "impacto_practico": "Obliga a los litigantes a fundar de manera precisa y concreta los supuestos de solidaridad en el escrito de inicio para evitar la afectación del principio de congruencia y el derecho de defensa.",
+  "normas_citadas": [
+   "art. 30 de la LCT",
+   "art. 80 de la Ley de Contrato de Trabajo",
+   "Ley N° 27.802",
+   "art. 55 de la Ley N° 27.802"
+  ],
+  "etiquetas": [
+   "solidaridad laboral",
+   "principio de congruencia",
+   "intereses",
+   "despido"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones del Trabajo, Sala X, \"QUIÑONES, MARICEL C/ PROJECT PHARMA S.A. (EX TECNO COMERCIAL S.A.) Y OTROS s/ DESPIDO\", Expte. N° 15.089/2018",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T15:00:00+00:00",
+  "ingresado": "2026-12-23T18:56:24+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "112fbaa7b2db",
+  "url_hash": "112fbaa7b2dbd6867d29cde7ff786de402ad3a0a1c027007ff71d35eee13f95d",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-$9,3-billones-y-superavit-financiero-proyectado",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sanción del Presupuesto 2027 con superávit financiero y acuerdo universitario",
+  "titulo_original": "El Congreso sancionó el Presupuesto 2027 con un acuerdo universitario de $9,3 billones y superávit financiero proyectado",
+  "bajada": "El Congreso convirtió en ley el Presupuesto General de la Administración Nacional para el Ejercicio Fiscal 2027, que prevé erogaciones por $202,1 billones, superávit financiero y un financiamiento universitario de $9,3 billones.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Expte. 13-J.G.M.-2026",
+  "id_legal_norm": "EXPTE. 13-J.G.M.-2026",
+  "holding": "El Congreso de la Nación sancionó la Ley de Presupuesto General de la Administración Nacional para el Ejercicio Fiscal 2027 tras aceptar las modificaciones del Senado, fijando un cálculo de recursos y gastos, un superávit financiero proyectado, un esquema consensuado de financiamiento universitario y diversas disposiciones sobre deuda, cajas previsionales provinciales y regímenes tributarios.",
+  "puntos_clave": [
+   "Se aprobó el Presupuesto 2027 con un gasto total proyectado de $202,1 billones y un resultado financiero positivo de $246.741 millones.",
+   "Se fijó un acuerdo de financiamiento universitario por $9,3 billones, compuesto por fondos específicos y la prórroga de aportes patronales.",
+   "Se incorporaron disposiciones sobre asistencia a cajas previsionales provinciales, reestructuración de deuda, fondos fiduciarios y modificaciones a la Ley de Protección de Datos Personales."
+  ],
+  "impacto_practico": "Permite conocer la pauta de gastos, recursos, asignaciones por jurisdicción y autorizaciones de crédito público aprobadas para el ejercicio fiscal 2027, así como las normas complementarias sobre deuda y regímenes especiales.",
+  "normas_citadas": [
+   "art. 81 CN",
+   "Decreto 969/24",
+   "Ley 25.326",
+   "Ley 26.215"
+  ],
+  "etiquetas": [
+   "presupuesto 2027",
+   "congreso de la nación",
+   "financiamiento universitario",
+   "superávit financiero"
+  ],
+  "cita_sugerida": "Ley de Presupuesto General de la Administración Nacional para el Ejercicio Fiscal 2027, sancionada el 22 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T15:00:00+00:00",
+  "ingresado": "2026-12-23T18:55:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3a10b8260f74",
+  "url_hash": "3a10b8260f740b88b28fa926ff98c955b164c794ddd4b9d34fc7452d1e9ba816",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/condenas-de-hasta-8-anos-y-9-meses-de-prision-para-cuatro-integrantes-de-una-organizacion-que-traficaba-cocaina-en-veleros-hacia-europa/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan a cuatro integrantes de una organización que traficaba cocaína en veleros",
+  "titulo_original": "Condenas de hasta 8 años y 9 meses de prisión para cuatro integrantes de una organización que traficaba cocaína en veleros hacia Europa",
+  "bajada": "El Tribunal Oral en lo Criminal Federal N°1 de La Plata impuso penas de hasta 8 años y 9 meses de prisión a cuatro miembros de una red narcocriminal transnacional.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N°1 de La Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal condenó a penas de entre 6 años y 3 meses y 8 años y 9 meses de prisión a cuatro imputados por el delito de tráfico ilícito de estupefacientes en la modalidad de transporte y almacenamiento, agravado por la intervención de tres o más personas, tras un operativo en el que se incautó más de una tonelada y media de cocaína lista para ser enviada a Europa en veleros.",
+  "puntos_clave": [
+   "Condenas de hasta 8 años y 9 meses de prisión para cuatro acusados como coautores de tráfico ilícito de estupefacientes agravado.",
+   "El tribunal declaró extinguida por prescripción la acción penal por lavado de activos y tenencia ilegítima de armas de uso civil.",
+   "Se dispuso el decomiso de los bienes incautados y la destrucción de más de una tonelada y media de cocaína secuestrada."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los criterios de condena y decomiso en causas de narcocriminalidad transnacional y transporte marítimo de estupefacientes.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcotráfico",
+   "cocaína",
+   "tribunal oral federal",
+   "decomiso",
+   "organización criminal"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal Federal N°1 de La Plata, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T14:23:00+00:00",
+  "ingresado": "2026-12-23T18:53:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "630d81ba7bd3",
+  "url_hash": "630d81ba7bd38859edc7199d77141ce92720b2a82fe5073cf37a94d835e13262",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/revocaron-la-inhibicion-de-bienes-de-abel-furlan-y-soledad-calle-duena-del-departamento-vecino-al-de-cfk/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocan la inhibición de bienes de Abel Furlán y Soledad Calle",
+  "titulo_original": "Revocaron la inhibición de bienes de Abel Furlán y Soledad Calle, dueña del departamento vecino al de CFK",
+  "bajada": "La Cámara Federal dejó sin efecto la inhibición general de bienes, el bloqueo de cajas de seguridad y la prohibición de innovar que pesaban sobre el ex titular de la UOM y otra imputada en una causa por supuesta defraudación.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal de Apelaciones revocó las medidas cautelares patrimoniales al considerar que los acusados ya prestaron declaración indagatoria, que la inhibición general de bienes tiene carácter excepcional y que no se justificaron de manera concreta ni su necesidad ni su alcance ante la falta de peligro procesal inminente.",
+  "puntos_clave": [
+   "La Cámara Federal porteña revocó la inhibición general de bienes, el bloqueo de cajas de seguridad y la prohibición de innovar.",
+   "Los magistrados Eduardo Farah y Roberto Boico señalaron que la medida cautelar patrimonial posee carácter excepcional y requiere fundamentación rigurosa sobre su necesidad.",
+   "La investigación se centra en contratos celebrados entre la UOM y la obra social con la firma USEM S.A. durante la gestión de Abel Furlán."
+  ],
+  "impacto_practico": "Permite a los defensores técnicos cuestionar medidas cautelares patrimoniales dictadas sin la debida fundamentación de peligro procesal una vez concretada la declaración indagatoria.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "inhibicion de bienes",
+   "camara federal",
+   "uom",
+   "medidas cautelares"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, revocación de inhibición de bienes en causa UOM, 23/12/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T13:27:57+00:00",
+  "ingresado": "2026-12-23T19:02:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5fd268a58fc4",
+  "url_hash": "5fd268a58fc42f65555dd585e37b3072d4ea2f9ee285bb4bdc19cb78447104ca",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/mar-del-plata-imputaron-a-tres-personas-por-maniobras-de-defraudacion-al-pami-a-traves-de-la-venta-de-recetas-apocrifas/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Mar del Plata: imputan a tres personas por defraudación al PAMI con recetas apócrifas",
+  "titulo_original": "Mar del Plata: imputaron a tres personas por maniobras de defraudación al PAMI a través de la venta de recetas apócrifas",
+  "bajada": "La fiscalía federal formalizó la investigación contra tres imputados por comercializar recetas electrónicas truchas del PAMI a través de Telegram.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Unidad Fiscal Mar del Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se formalizó la investigación penal contra tres personas por defraudación contra la administración pública en 326 hechos, acceso indebido a sistema informático y falsificación de recetas, tras utilizar datos de afiliados y médicos prestadores para vender prescripciones médicas con cobertura estatal mediante una aplicación de mensajería.",
+  "puntos_clave": [
+   "Se imputó a tres personas por defraudación a la administración pública en 326 hechos, acceso indebido a sistema informático y falsificación de recetas.",
+   "La maniobra consistía en la venta de recetas electrónicas apócrifas del PAMI a través de Telegram utilizando datos sustraídos de afiliados y médicos prestadores.",
+   "El juez de Garantías fijó un plazo de 180 días de investigación y dictó reglas de conducta que incluyen prohibición de salida del país."
+  ],
+  "impacto_practico": "Ilustra el uso de herramientas de investigación como el agente revelador y la trazabilidad de billeteras virtuales en delitos complejos de defraudación informática contra obras sociales estatales.",
+  "normas_citadas": [
+   "artículo 29 de la Ley N°23.737",
+   "artículo 210 del Código Procesal Penal Federal"
+  ],
+  "etiquetas": [
+   "defraudación",
+   "pami",
+   "recetas apócrifas",
+   "ministerio público fiscal",
+   "delito informático"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Mar del Plata, imputación por defraudación al PAMI, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T11:44:53+00:00",
+  "ingresado": "2026-12-23T18:54:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "e2483f1d923e",
   "url_hash": "e2483f1d923e5ee4feb304d5c8ce0caa4a0268380936b47b149f0fa0f7276abd",
   "fuente": "eldial",
@@ -482,6 +1218,59 @@
   "oficial": {},
   "fecha": "2026-12-23T03:00:00+00:00",
   "ingresado": "2026-12-23T07:15:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8d272434621d",
+  "url_hash": "8d272434621d4424bb1eab5137ac88f5032f1873e3b27851fe52ca2079c900fa",
+  "fuente": "csjn_noticias",
+  "fuente_nombre": "CSJN — Noticias institucionales",
+  "url": "https://www.csjn.gov.ar/novedades/detalle/16222",
+  "prioridad": 98,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Actualización del valor de la UMA a partir de noviembre de 2026",
+  "titulo_original": "Actualización del valor de la UMA",
+  "bajada": "La Corte Suprema fijó el nuevo valor de la Unidad de Medida Arancelaria en $112.037 desde el 1° de noviembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "Resolución de la Secretaría General de Administración N° 3576/2026",
+  "id_legal_norm": "RESOLUCION DE LA SECRETARIA GENERAL DE ADMINISTRACION 3576/2026",
+  "holding": "La Corte Suprema actualizó el valor de la UMA a la suma de $112.037 a partir del 1 de noviembre de 2026, conforme a la Acordada N° 37/2026 y a fin de reflejar las modificaciones salariales dispuestas por el Tribunal.",
+  "puntos_clave": [
+   "Se fijó la UMA en $112.037 desde el 1° de noviembre de 2026.",
+   "La medida se instrumentó mediante la resolución de la Secretaría General de Administración N° 3576/2026.",
+   "El valor se actualiza en consonancia con las modificaciones salariales de la Corte Suprema."
+  ],
+  "impacto_practico": "Permite a los profesionales calcular de manera actualizada los honorarios regulados judiciales conforme a la nueva Unidad de Medida Arancelaria.",
+  "normas_citadas": [
+   "Acordada N° 37/2026",
+   "Resolución de la Secretaría General de Administración N° 3576/2026"
+  ],
+  "etiquetas": [
+   "uma",
+   "honorarios",
+   "corte suprema",
+   "aranceles"
+  ],
+  "cita_sugerida": "CSJN, Resolución de la Secretaría General de Administración N° 3576/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T18:51:34+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
@@ -1639,6 +2428,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-avalo-la-suspension-de-las-elecciones-directas-para-el-parlasur/",
     "titulo": "La Corte Suprema avaló la suspensión de las elecciones directas para el Parlasur",
     "fecha": "2026-12-22T22:49:26+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7191/Elecciones-al-Parlasur-la-Corte-Suprema-convalido-la-facultad-del-Poder-Ejecutivo-para-suspender-parcialmente-tratados-internacionales-sin-aval-del-Congreso",
+    "titulo": "Elecciones al Parlasur: la Corte Suprema convalidó la facultad del Poder Ejecutivo para suspender parcialmente tratados internacionales sin aval del Congreso",
+    "fecha": "2026-12-23T18:57:01+00:00"
    }
   ],
   "verificacion": {
@@ -1648,7 +2444,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-23T07:26:28+00:00"
+  "actualizado": "2026-12-23T18:57:06+00:00"
  },
  {
   "id": "86ce23ecfe66",
@@ -2128,14 +2924,23 @@
   "oficial": {},
   "fecha": "2026-12-22T14:44:29+00:00",
   "ingresado": "2026-12-22T19:06:48+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/23/paquetes-bomba-en-ypf-y-parques-nacionales-ordenaron-la-captura-del-principal-sospechoso/",
+    "titulo": "Paquetes bomba en YPF y Parques Nacionales: ordenaron la captura del principal sospechoso",
+    "fecha": "2026-12-23T17:32:02+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-23T18:59:54+00:00"
  },
  {
   "id": "255e05adfdda",
@@ -8197,6 +9002,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/17/la-justicia-ordeno-sacarle-la-tobillera-a-cristina-kirchner-y-anulo-las-restricciones-para-las-visitas/",
     "titulo": "Tras el fallo de la Justicia, le retiraron la tobillera electrónica a Cristina Kirchner",
     "fecha": "2026-12-17T22:25:04+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7192/Caso-CFK-la-tutela-de-la-dignidad-humana-frente-a-las-condiciones-de-detencion-",
+    "titulo": "Caso CFK: la tutela de la dignidad humana frente a las condiciones de detención",
+    "fecha": "2026-12-23T15:00:00+00:00"
    }
   ],
   "verificacion": {
@@ -8208,7 +9020,7 @@
    ]
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-18T06:46:31+00:00"
+  "actualizado": "2026-12-23T18:56:54+00:00"
  },
  {
   "id": "2cf1b41185bf",
@@ -12161,14 +12973,23 @@
   "oficial": {},
   "fecha": "2026-12-15T14:13:09+00:00",
   "ingresado": "2026-12-15T20:17:49+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "pensamiento_penal",
+    "fuente_nombre": "Pensamiento Penal",
+    "url": "https://www.pensamientopenal.com.ar/miscelaneas/92253-lesa-humanidad-argentina-causa-causa-mapa-381-sentencias-dictadas-2006-noviembre",
+    "titulo": "Lesa humanidad en Argentina, causa por causa: el mapa de 381 sentencias dictadas desde 2006 hasta noviembre de 2026",
+    "fecha": "2026-12-22T23:09:24+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-23T18:57:45+00:00"
  },
  {
   "id": "e189b1a7c39b",
@@ -29425,6 +30246,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/16/juicio-hotesur-los-sauces-en-vivo-continua-la-lectura-de-la-acusacion-contra-cristina-y-maximo-kirchner/",
     "titulo": "Juicio Hotesur-Los Sauces: la UIF describió la ruta del dinero de la obra pública hacia la familia Kirchner",
     "fecha": "2026-12-16T16:57:24+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/21/juicio-hotesur-los-sauces-en-vivo-se-acerca-el-final-de-la-lectura-de-la-acusacion-contra-cristina-y-maximo-kirchner/",
+    "titulo": "Juicio Hotesur-Los Sauces: CFK creó y mantuvo una estructura para ejecutar el blanqueo del dinero, según la UIF",
+    "fecha": "2026-12-23T15:45:20+00:00"
    }
   ],
   "verificacion": {
@@ -29434,7 +30262,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-16T21:08:55+00:00"
+  "actualizado": "2026-12-23T19:01:05+00:00"
  },
  {
   "id": "ffe67eb14b39",
