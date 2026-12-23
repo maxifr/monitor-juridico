@@ -152,14 +152,14 @@
   "reintento:VeredictoDuplicado": 10
  },
  "2026-12-22": {
-  "tarea:RespuestaTriage": 1,
-  "texto": 65,
-  "gemini-3.5-flash-lite": 65,
-  "tarea:FichaCurada": 17,
-  "embedding": 16,
-  "tarea:VeredictoDuplicado": 39,
-  "error:503": 8,
-  "reintento:FichaCurada": 5,
-  "reintento:VeredictoDuplicado": 3
+  "tarea:RespuestaTriage": 3,
+  "texto": 212,
+  "gemini-3.5-flash-lite": 212,
+  "tarea:FichaCurada": 52,
+  "embedding": 51,
+  "tarea:VeredictoDuplicado": 129,
+  "error:503": 28,
+  "reintento:FichaCurada": 10,
+  "reintento:VeredictoDuplicado": 18
  }
 }

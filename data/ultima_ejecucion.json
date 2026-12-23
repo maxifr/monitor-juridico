@@ -1,34 +1,34 @@
 {
- "inicio": "2026-12-22T18:57:54+00:00",
- "fin": "2026-12-22T19:07:19+00:00",
- "duracion_s": 565.0,
+ "inicio": "2026-12-23T07:08:40+00:00",
+ "fin": "2026-12-23T07:30:03+00:00",
+ "duracion_s": 1283.0,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 241,
- "ya_vistos": 217,
- "prefiltrados": 0,
+ "candidatos": 233,
+ "ya_vistos": 109,
+ "prefiltrados": 80,
  "antiguos": 0,
- "descartados_triage": 7,
- "curados": 17,
- "descartados_ia": 1,
+ "descartados_triage": 9,
+ "curados": 35,
+ "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 12,
- "fusionados": 4,
+ "publicados": 29,
+ "fusionados": 6,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 6,
    "ok": true
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 1,
+   "nuevos": 0,
    "ok": true
   },
   "bora": {
-   "candidatos": 84,
-   "nuevos": 0,
+   "candidatos": 88,
+   "nuevos": 8,
    "ok": true
   },
   "saij": {
@@ -51,12 +51,12 @@
   },
   "mpf": {
    "candidatos": 20,
-   "nuevos": 3,
+   "nuevos": 2,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 8,
+   "nuevos": 3,
    "ok": true
   },
   "ijudicial": {
@@ -66,14 +66,14 @@
   },
   "palabras_derecho": {
    "candidatos": 19,
-   "nuevos": 4,
+   "nuevos": 0,
    "ok": true
   },
   "pensamiento_penal": {
-   "candidatos": 10,
+   "candidatos": 0,
    "nuevos": 0,
-   "ok": true,
-   "reintento": true
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 525 en https://www.pensamientopenal.com.ar/rss.xml"
   },
   "aldia": {
    "candidatos": 0,
@@ -83,17 +83,17 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 11,
    "ok": true
   },
   "eldial": {
-   "candidatos": 10,
+   "candidatos": 8,
    "nuevos": 3,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 11,
    "ok": true
   }
  },
@@ -101,20 +101,38 @@
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
+  "pensamiento_penal: ErrorHTTP: HTTP 525 en https://www.pensamientopenal.com.ar/rss.xml",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "c6b9609fe5d9",
-  "fe59e44015b8",
-  "e8336cb2ac6a",
-  "89b0e614a1aa",
-  "47375b8451c1",
-  "86ce23ecfe66",
-  "1e4d1f3a93ac",
-  "948dea4a4751",
-  "bb7cf3d4a82a",
-  "dbf10dec6509",
-  "fe0b64c6e972",
-  "ad41e5d27da4"
+  "0b7673629145",
+  "ca199385527d",
+  "1c9e16088a11",
+  "3343426526b5",
+  "1b4ecf13042e",
+  "64cd284eb841",
+  "dab4f068fad6",
+  "8a7bb4e32024",
+  "d52cc4f3c8a4",
+  "8bf263e6ee97",
+  "daab8a3af7c0",
+  "eeaff41865d3",
+  "1bebf7ac340f",
+  "c9cc54fc0c21",
+  "193a62af6d09",
+  "b43c6205f674",
+  "ee65a1eb8d97",
+  "255e05adfdda",
+  "1efdeb3bf34f",
+  "e2483f1d923e",
+  "92096c914aa8",
+  "6511e6fe13e8",
+  "c43408bfe253",
+  "589906c582bd",
+  "066f903fc239",
+  "eb169569d0dc",
+  "b024c21aacff",
+  "1be36247ffaf",
+  "ed091c6aebcc"
  ]
 }

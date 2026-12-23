@@ -1,5 +1,1219 @@
 [
  {
+  "id": "e2483f1d923e",
+  "url_hash": "e2483f1d923e5ee4feb304d5c8ce0caa4a0268380936b47b149f0fa0f7276abd",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67327",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Verificación de créditos por aportes previsionales y legitimación del organismo",
+  "titulo_original": "Verificación de créditos (Nacional / Comercial)",
+  "bajada": "Apelación del organismo recaudador sobre verificación de créditos y aportes previsionales de trabajadores autónomos.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza la legitimación del organismo recaudador y el valor de las certificaciones de deuda y su presunción de legitimidad en el marco de la verificación de créditos.",
+  "puntos_clave": [
+   "Revisión de resolución sobre verificación de créditos",
+   "Legitimación del organismo recaudador",
+   "Presunción de legitimidad de las certificaciones de deuda"
+  ],
+  "impacto_practico": "Útil para litigantes en procesos concursales que deban discutir la verificación de créditos de origen previsional.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "verificación de créditos",
+   "concursos",
+   "aportes previsionales",
+   "autónomos"
+  ],
+  "cita_sugerida": "CNCom, Incidente de Revisión - Verificación de créditos",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T07:09:21+00:00",
+  "ingresado": "2026-12-23T07:23:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 1,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "92096c914aa8",
+  "url_hash": "92096c914aa8c96abb84ad130cc0d50fd706fd00c7e470e041a2544a8512797f",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67326",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sobreseimiento en causa por estafa ante error comercial en publicación",
+  "titulo_original": "Estafa (Nacional / Penal)",
+  "bajada": "Se confirma el rechazo del recurso de apelación y el sobreseimiento al tratarse de un conflicto de índole comercial por error en la publicación.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma el sobreseimiento del imputado al determinarse que la entrega de una mercadería diferente a la publicada obedeció a un error en la publicación y constituyó un conflicto de índole comercial sin relevancia penal.",
+  "puntos_clave": [
+   "Sobreseimiento del imputado por estafa",
+   "Ausencia de dolo penal ante error en la publicación",
+   "Atipicidad de la conducta por tratarse de un conflicto comercial"
+  ],
+  "impacto_practico": "Permite a la defensa sostener la atipicidad penal y la vía comercial ante discrepancias en contrataciones electrónicas por errores en publicaciones.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "estafa",
+   "sobreseimiento",
+   "derecho penal",
+   "conflicto comercial"
+  ],
+  "cita_sugerida": "Jurisprudencia / Nacional / Penal. Estafa. Sobreseimiento.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T07:09:21+00:00",
+  "ingresado": "2026-12-23T07:23:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6511e6fe13e8",
+  "url_hash": "6511e6fe13e83abc7e2f10937f21eaf351ebb2eff5e41fe7b1e501f0fa610e5e",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67324",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Homicidio simple por dolo eventual bajo comisión por omisión",
+  "titulo_original": "Homicidio simple cometido mediante dolo eventual, bajo la modalidad de comisión por omisión (Santa Fe / Civil)",
+  "bajada": "Imputación a profesionales de la salud por la muerte de un paciente en internación domiciliaria.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Santa Fe",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se investiga la responsabilidad penal de médicos, psiquiatras, psicólogos y personal de enfermería por homicidio simple mediante dolo eventual en modalidad de comisión por omisión respecto a un paciente bajo internación domiciliaria.",
+  "puntos_clave": [
+   "Imputación a equipo médico y de enfermería por homicidio simple",
+   "Calificación legal bajo dolo eventual y comisión por omisión",
+   "Contexto de responsabilidad en internación domiciliaria"
+  ],
+  "impacto_practico": "Permite analizar los criterios de atribución de responsabilidad penal por omisión a profesionales de la salud en el ámbito de la internación domiciliaria.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "dolo eventual",
+   "comision por omision",
+   "internacion domiciliaria",
+   "homicidio simple",
+   "responsabilidad medica"
+  ],
+  "cita_sugerida": "Jurisprudencia de Santa Fe, Homicidio simple cometido mediante dolo eventual, bajo la modalidad de comisión por omisión.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T07:09:21+00:00",
+  "ingresado": "2026-12-23T07:24:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c43408bfe253",
+  "url_hash": "c43408bfe2530bd5c815637d145c8b42df46a313a790d45a8f9b228204904258",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/tropezo-en-el-anden-y-cayo-a-las-vias-de-la-estacion-retiro-la-camara-civil-elevo-la-indemnizacion/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Civil eleva indemnización a pasajera que cayó a las vías en Retiro",
+  "titulo_original": "Tropezó en el andén y cayó a las vías de la estación Retiro: la Cámara Civil elevó la indemnización",
+  "bajada": "La Cámara Nacional de Apelaciones en lo Civil elevó a $11,25 millones la indemnización para una pasajera que tropezó en un andén defectuoso de la estación Retiro y cayó a las vías.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala F",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma la responsabilidad objetiva de la empresa ferroviaria por el deficiente estado de las instalaciones de la estación y se elevan las indemnizaciones por incapacidad física y daño moral, al haberse acreditado la condición de pasajera y la mecánica del accidente mediante testigos, registros médicos y el uso de la tarjeta SUBE.",
+  "puntos_clave": [
+   "La obligación de seguridad de la empresa de transporte comprende la permanencia y circulación en los andenes e instalaciones.",
+   "La responsabilidad del operador ferroviario es objetiva y requiere probar una eximición que en el caso no fue acreditada.",
+   "La acreditación de la condición de pasajero y del hecho dañoso puede realizarse mediante la congruencia de testimonios, registros del SAME, historias clínicas y datos de la tarjeta SUBE."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de daños y perjuicios contra empresas de transporte, al ratificar los alcances de la responsabilidad objetiva por deficiencias edilicias en andenes y los parámetros de prueba para acreditar el hecho.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "transporte ferroviario",
+   "responsabilidad objetiva",
+   "daños y perjuicios",
+   "accidente en anden"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala F, diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T05:47:31+00:00",
+  "ingresado": "2026-12-23T07:25:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "589906c582bd",
+  "url_hash": "589906c582bd8f3e3f1cf9787c6a9ad8db1424881a7bfe556d0422fae21e3e99",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/condenaron-a-una-vecina-por-injurias-en-un-grupo-de-whatsapp-contra-la-administradora-del-consorcio/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenaron a una vecina por injurias en WhatsApp a administradora",
+  "titulo_original": "Condenaron a una vecina por injurias en un grupo de WhatsApp contra la administradora del consorcio",
+  "bajada": "La Cámara Civil elevó a 1,5 millones de pesos la indemnización por daño moral para una administradora de consorcio agraviada por mensajes difusos en un grupo de chat.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala F",
+  "caratula": "",
+  "identificador_legal": "Juzgado Nacional en lo Civil n.° 95",
+  "id_legal_norm": "JUZGADO NACIONAL EN LO CIVIL ° 95",
+  "holding": "El tribunal de segunda instancia determinó que los audios y textos difundidos en un grupo de WhatsApp de propietarios, en los cuales se atribuían conductas deshonestas a la administradora, excedieron el derecho de crítica y afectaron su reputación profesional, justificando la elevación de la indemnización por daño moral.",
+  "puntos_clave": [
+   "Se elevó de $600.000 a $1,5 millones la indemnización por daño moral.",
+   "Los mensajes difundidos en el grupo de WhatsApp excedieron el derecho a la crítica legítima.",
+   "El daño moral se infirió de las características del hecho y su impacto en el ámbito laboral de la actora."
+  ],
+  "impacto_practico": "Advierte sobre los límites legales de las críticas y expresiones vertidas en redes de mensajería grupal como WhatsApp respecto de administradores y vecinos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "daño moral",
+   "honor",
+   "whatsapp",
+   "consortium"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala F, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T05:47:11+00:00",
+  "ingresado": "2026-12-23T07:25:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "eeaff41865d3",
+  "url_hash": "eeaff41865d36841dd23a5865d748d0a4273a032a479a00534cab7f25a0ae8af",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352286/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Régimen contable simplificado y exención en Ganancias para asociaciones civiles en Chaco",
+  "titulo_original": "Resolución General Conjunta 5940/2026 — Ministerio de Gobierno, Justicia, Trabajo y Derechos Humanos de la Provincia del Chaco y Agencia de Recaudación y Control Aduanero: Asociaciones civiles y simples asociaciones inscriptas y sujetas al control y/o a la fiscalización de la Inspección Gene...",
+  "bajada": "Se establece un procedimiento simplificado para que las asociaciones civiles y simples asociaciones de la Provincia del Chaco (Categoría I) cumplan con las obligaciones fiscales ante ARCA y obtengan el certificado de exención en el impuesto a las ganancias.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Gobierno, Justicia, Trabajo y Derechos Humanos de la Provincia del Chaco y Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General Conjunta 5940/2026",
+  "id_legal_norm": "RESOLUCION GENERAL CONJUNTA 5940/2026",
+  "holding": "Las asociaciones civiles y simples asociaciones inscriptas en la Inspección General de Personas Jurídicas y Registro Público de Comercio del Chaco encuadradas en la Categoría I podrán presentar el Estado de Recursos y Gastos mediante el régimen simplificado ante ARCA, el cual sustituye a los estados contables tradicionales para la obtención del certificado de exención del impuesto a las ganancias.",
+  "puntos_clave": [
+   "Las entidades de la Categoría I del Chaco quedan exceptuadas de presentar estados contables bajo normas técnicas vigentes ante ARCA.",
+   "Se instrumenta el uso del Estado de Recursos y Gastos y el cuadro de Composición Patrimonial como declaración jurada sustitutiva.",
+   "Se otorga un plazo extraordinario hasta el 31 de diciembre de 2027 para regularizar ejercicios anteriores mediante este régimen."
+  ],
+  "impacto_practico": "Facilita a las asociaciones civiles y simples asociaciones de menor dimensión económica en la Provincia del Chaco el cumplimiento formal ante la ARCA y la tramitación de la exención de Ganancias.",
+  "normas_citadas": [
+   "Ley N° 26.994",
+   "Ley Provincial N° 1.903-C",
+   "Ley N° 3.969-A",
+   "Resolución General N° 2.681",
+   "Resolución General N° 4.626",
+   "Decreto N° 862/2019"
+  ],
+  "etiquetas": [
+   "asociaciones civiles",
+   "impuesto a las ganancias",
+   "arca",
+   "chaco",
+   "régimen simplificado"
+  ],
+  "cita_sugerida": "Resolución General Conjunta 5940/2026, Ministerio de Gobierno, Justicia, Trabajo y Derechos Humanos de la Provincia del Chaco y ARCA, 21/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "presentarán ante la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO el Estado de Recursos y Gastos",
+   "quedan excluidas de lo dispuesto por el presente artículo las entidades que no cuenten con un órgano de fiscalización",
+   "esta resolución general conjunta entrará en vigencia el día de su publicación en el Boletín Oficial"
+  ],
+  "extracto_oficial": "Asociaciones civiles y simples asociaciones inscriptas y sujetas al control y/o a la fiscalización de la Inspección Gene... ARTÍCULO 1°.- Las asociaciones civiles y simples asociaciones inscriptas y sujetas al control y/o a la fiscalización de la INSPECCIÓN GENERAL DE PERSONAS JURÍDICAS Y REGISTRO PÚBLICO DE COMERCIO, organismo dependiente del MINISTERIO DE GOBIERNO, JUSTICIA, TRABAJO Y DERECHOS HUMANOS de la Provincia del Chaco, comprendidas en la Categoría I a que se refiere el artículo 1° de la Disposición General (IGPJyRPC) N° 10 del 16 de septiembre de 2026, presentarán ante la AGENCIA DE",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:17:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "dab4f068fad6",
+  "url_hash": "dab4f068fad6e51e7051abb83a8d1b49d64a78e58707c361d4524c56748f10ea",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352242/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1525/2026 — Modificación del Decreto N° 617/2025 sobre Impuestos a los Combustibles",
+  "titulo_original": "Decreto 1525/2026 — Combustibles: Decreto N° 617/2025. Modificación.",
+  "bajada": "Se difieren nuevamente los incrementos en los montos de los impuestos sobre los combustibles líquidos y al dióxido de carbono para nafta y gasoil.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1525/2026",
+  "id_legal_norm": "DECRETO 1525/2026",
+  "holding": "El Poder Ejecutivo Nacional dispuso prorrogar los efectos de los incrementos remanentes en los impuestos sobre los combustibles líquidos y al dióxido de carbono correspondientes a las actualizaciones de los años 2024, 2025 y los tres primeros trimestres de 2026, estableciendo que dichos incrementos surtirán efectos para los hechos imponibles que se perfeccionen a partir del 1° de febrero de 2027.",
+  "puntos_clave": [
+   "Se prorroga el incremento de los impuestos a los combustibles líquidos y al dióxido de carbono.",
+   "La postergación abarca las actualizaciones de los años 2024, 2025 y los primeros tres trimestres de 2026.",
+   "La medida produce efectos para los hechos imponibles perfeccionados desde el 1° de febrero de 2027."
+  ],
+  "impacto_practico": "Permite a los operadores económicos y consumidores conocer el nuevo plazo en el cual se trasladarán las actualizaciones tarifarias pendientes de los impuestos a los combustibles.",
+  "normas_citadas": [
+   "Ley N° 23.966",
+   "Decreto N° 501/18",
+   "Decreto N° 617/25",
+   "Constitución Nacional"
+  ],
+  "etiquetas": [
+   "combustibles",
+   "impuestos",
+   "decreto",
+   "actualización fiscal"
+  ],
+  "cita_sugerida": "Decreto 1525/2026, Boletín Oficial de la República Argentina, 23 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "surtirá efectos respecto de la nafta sin plomo, la nafta virgen y el gasoil para los hechos imponibles que se perfeccionen desde el 1° de febrero de 2027, inclusive",
+   "Las disposiciones del presente decreto entrarán en vigencia a partir del 1° de enero de 2027, inclusive"
+  ],
+  "extracto_oficial": "Decreto N° 617/2025. Modificación. ARTÍCULO 1°.- Sustitúyese en el inciso i. del primer párrafo del artículo 1° del Decreto N° 617 del 28 de agosto de 2025 y sus modificatorios la expresión “entre el 1° de agosto y el 31 de diciembre de 2026” por “entre el 1° de agosto de 2026 y el 31 de enero de 2027”. ARTÍCULO 2°.- Sustitúyese el segundo párrafo del artículo 1° del Decreto N° 617 del 28 de agosto de 2025 y sus modificatorios por el siguiente: “El incremento total en los montos de impuesto a que se refiere el primer párrafo de",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:14:25+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "daab8a3af7c0",
+  "url_hash": "daab8a3af7c03bd25c7c8df803eefabf32c888cdb4109d2d9fc298dbf8190a19",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352285/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Régimen de Simplificación para Asociaciones Civiles y Fundaciones en Córdoba y su articulación con ARCA",
+  "titulo_original": "Resolución General Conjunta 5939/2026 — Ministerio de Economía de la Provincia de Córdoba y Agencia de Recaudación y Control Aduanero: Régimen de Simplificación para Asociaciones Civiles y Fundaciones de Reducida Escala Económica.",
+  "bajada": "Se establece un procedimiento simplificado para que asociaciones civiles y fundaciones de reducida escala económica en Córdoba cumplan con obligaciones ante la ARCA.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Economía de la Provincia de Córdoba y Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General Conjunta 5939/2026",
+  "id_legal_norm": "RESOLUCION GENERAL CONJUNTA 5939/2026",
+  "holding": "Las asociaciones civiles y fundaciones de reducida escala económica de la Provincia de Córdoba comprendidas en el régimen provincial simplificado podrán cumplir con sus obligaciones fiscales ante la ARCA mediante la presentación del Estado de Recursos y Gastos en reemplazo de los estados contables tradicionales, utilizando el servicio Presentación Única de Balances.",
+  "puntos_clave": [
+   "Las entidades alcanzadas presentarán ante la ARCA el Estado de Recursos y Gastos previsto por la normativa provincial.",
+   "La Dirección General de Inspección de Personas Jurídicas confeccionará el formulario de declaración jurada Nº 1266 para informar las altas al organismo nacional.",
+   "La norma rige desde su publicación y se aplica a los ejercicios económicos iniciados a partir del 1 de enero de 2026."
+  ],
+  "impacto_practico": "Permite a los contadores y representantes legales de asociaciones civiles y fundaciones de menor escala económica en Córdoba cumplir con el régimen de exención de ganancias y obligaciones informativas simplificando la confección y presentación de balances.",
+  "normas_citadas": [
+   "Ley Nº 26.994",
+   "Ley Provincial Nº 8.652",
+   "Ley Provincial Nº 11.144",
+   "Resolución General (IPJ) Nº 012/2026",
+   "Resolución General Nº 2.681 (AFIP)",
+   "Resolución General Nº 4.626 (AFIP)"
+  ],
+  "etiquetas": [
+   "asociaciones civiles",
+   "fundaciones",
+   "arca",
+   "impuesto a las ganancias",
+   "córdoba"
+  ],
+  "cita_sugerida": "Resolución General Conjunta 5939/2026, Ministerio de Economía de la Provincia de Córdoba y Agencia de Recaudación y Control Aduanero",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "presentarán ante la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO el Estado de Recursos y Gastos",
+   "entrará en vigencia el día de su publicación en el Boletín Oficial",
+   "podrán regularizar tal situación mediante la presentación"
+  ],
+  "extracto_oficial": "Régimen de Simplificación para Asociaciones Civiles y Fundaciones de Reducida Escala Económica. ARTÍCULO 1º.- Las asociaciones civiles y fundaciones inscriptas y sujetas al control y/o a la fiscalización de la DIRECCIÓN GENERAL DE INSPECCIÓN DE PERSONAS JURÍDICAS, organismo dependiente de la SECRETARÍA DE POLÍTICA ECONÓMICA del MINISTERIO DE ECONOMÍA de la Provincia de Córdoba, comprendidas en el Régimen de Simplificación para Asociaciones Civiles y Fundaciones de Reducida Escala Económica instituido por la Ley Provincial Nº 11.144, cuyos ingresos brutos anuales del ejercicio económico no",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:16:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d52cc4f3c8a4",
+  "url_hash": "d52cc4f3c8a4c9259829438eb22af6cc98aac48b44d45e3dbd3c4b60eff24563",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352278/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Restricción de concurrencia administrativa a estadios por 24 meses",
+  "titulo_original": "Resolución 1318/2026 — Ministerio de Seguridad Nacional",
+  "bajada": "El Ministerio de Seguridad Nacional dispuso la prohibición de ingreso a espectáculos deportivos por veinticuatro meses a siete personas involucradas en incidentes durante el traslado de parcialidades.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Seguridad Nacional",
+  "caratula": "",
+  "identificador_legal": "Resolución 1318/2026",
+  "id_legal_norm": "RESOLUCION 1318/2026",
+  "holding": "Se aplica la medida restrictiva de concurrencia administrativa a eventos deportivos en todo el territorio nacional, por el plazo de veinticuatro meses, con fundamento en facultades legales y reglamentarias orientadas a la prevención de la violencia en espectáculos futbolísticos.",
+  "puntos_clave": [
+   "Restricción de concurrencia administrativa por el plazo de 24 meses.",
+   "Aplicación del programa Tribuna Segura en todo el territorio nacional.",
+   "Medida adoptada a solicitud de la provincia de Santa Fe tras incidentes en traslado de hinchas."
+  ],
+  "impacto_practico": "Permite a las autoridades de seguridad impedir el acceso de los individuos sancionados a cualquier estadio de fútbol del país mediante el sistema Tribuna Segura.",
+  "normas_citadas": [
+   "Ley N° 22.520",
+   "Ley N° 20.655",
+   "Decreto N° 246/2017",
+   "Decreto Nº 50/2019",
+   "Resolución MS N° 354/2017"
+  ],
+  "etiquetas": [
+   "tribuna segura",
+   "derecho de admision",
+   "espectaculos deportivos",
+   "ministerio de seguridad"
+  ],
+  "cita_sugerida": "Ministerio de Seguridad Nacional, Resolución 1318/2026, 21 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Aplícase la “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional",
+   "por el plazo de VEINTICUATRO (24) meses, en los términos de los artículos 2° y 3° de la Resolución MS Nº 354/17"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Aplícase la “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional a VARGAS, Gianluca con D.N.I. N° 49.156.842; CORNEJO, Emanuel con D.N.I. N° 39.515.148; SOTELO, Adrián Ezequiel con D.N.I. N° 41.573.746; ORTIZ, Ramón Eduardo con D.N.I. N° 30.714.662; VARGAS, Marcelo Simón con D.N.I. N° 30.028.966; ABATE, Felipe Martin con D.N.I. N° 43.322.573 y GONZALEZ, Pedro Oscar con D.N.I. N° 29.444.873 por el plazo de VEINTICUATRO (24) meses, en l",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:15:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8bf263e6ee97",
+  "url_hash": "8bf263e6ee979f8471e7fb273a19141857f7ddd112c6c9de88922eee0d22e5bc",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352284/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ARCA: Adecuación del régimen de intercambio automático de información de cuentas financieras (CRS y FATCA)",
+  "titulo_original": "Resolución General 5938/2026 — Agencia de Recaudación y Control Aduanero: Procedimiento. Intercambio automático de información relativo a cuentas financieras. Resolución General N° 4.056, sus mo...",
+  "bajada": "La ARCA sustituyó la Resolución General N° 4.056 para incorporar al ordenamiento local las modificaciones al Estándar Común de Reporte (CRS) de la OCDE.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5938/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5938/2026",
+  "holding": "Se adecua el régimen de información y de Debida Diligencia para instituciones financieras incorporando los productos de dinero electrónico, monedas digitales de bancos centrales e inversiones indirectas en criptoactivos, estableciendo que las modificaciones se aplicarán desde el 1° de enero de 2027.",
+  "puntos_clave": [
+   "Se sustituye integralmente la Resolución General N° 4.056 y sus modificatorias, adoptando las modificaciones al Estándar Común de Reporte (CRS) de la OCDE.",
+   "Se amplia el alcance del régimen incorporando dinero electrónico, monedas digitales de bancos centrales y ciertas inversiones indirectas en criptoactivos.",
+   "Se determina la aplicación de las modificaciones a partir del 1° de enero de 2027, manteniendo la presentación del año 2026 conforme al régimen original."
+  ],
+  "impacto_practico": "Obliga a las instituciones financieras y agentes intervinientes a adecuar sus procedimientos de debida diligencia y sistemas de reporte conforme a los nuevos estándares internacionales de intercambio automático de información fiscal.",
+  "normas_citadas": [
+   "Resolución General N° 4.056",
+   "Decreto Nº 618/1997",
+   "Decreto N° 953/2024",
+   "Decreto N° 13/2025"
+  ],
+  "etiquetas": [
+   "intercambio de información",
+   "arca",
+   "crs",
+   "fatca",
+   "entidades financieras"
+  ],
+  "cita_sugerida": "Agencia de Recaudación y Control Aduanero, Resolución General 5938/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Establecer un régimen de información que deberán cumplir los sujetos comprendidos en el artículo 2º",
+   "la República Argentina suscribió el 1 de julio de 2025 la declaración de adhesión a la Adenda al AMAC-CRS",
+   "resulta procedente determinar que las modificaciones resulten aplicables a partir del 1° de enero de 2027"
+  ],
+  "extracto_oficial": "Procedimiento. Intercambio automático de información relativo a cuentas financieras. Resolución General N° 4.056, sus mo... A - ALCANCE ARTÍCULO 1°.- Establecer un régimen de información que deberán cumplir los sujetos comprendidos en el artículo 2º de la presente, respecto de las cuentas consideradas declarables en los términos del artículo 5°, a cuyos fines deberán observar los requisitos, formas, plazos y demás condiciones previstas en esta resolución general. Asimismo, los referidos sujetos obligados deberán aplicar las reglas de Debida Diligencia establecidas por las “Normas Comunes en Ma",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:16:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8a7bb4e32024",
+  "url_hash": "8a7bb4e3202468f7c7edab2f7e77dad65c11fc4586ac664a35b357fe77b89b08",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352272/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Fijan vencimiento de la tasa anual de la Inspección General de Justicia para 2026",
+  "titulo_original": "Resolución 639/2026 — Ministerio de Justicia",
+  "bajada": "El Ministerio de Justicia estableció el 29 de diciembre de 2026 como fecha límite para el pago de la tasa anual de sociedades por acciones.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Justicia",
+  "caratula": "",
+  "identificador_legal": "Resolución 639/2026",
+  "id_legal_norm": "RESOLUCION 639/2026",
+  "holding": "Se fija el 29 de diciembre de 2026 como fecha de vencimiento para el pago de la tasa anual correspondiente al período 2026 para sociedades por acciones inscriptas en la Inspección General de Justicia, operando la aplicación de multas en caso de incumplimiento a partir de dicha fecha.",
+  "puntos_clave": [
+   "Se fija el vencimiento de la tasa anual de la IGJ para el período 2026.",
+   "La fecha límite establecida es el 29 de diciembre de 2026.",
+   "El vencimiento acarrea la aplicación de multas según el artículo 7 de la Decisión Administrativa N° 46/2001 en caso de omisión."
+  ],
+  "impacto_practico": "Permite a los representantes legales y administradores de sociedades por acciones conocer la fecha exacta de exigibilidad de la tasa anual de la IGJ para evitar sanciones pecuniarias.",
+  "normas_citadas": [
+   "Ley N° 22.520",
+   "Ley N° 22.315",
+   "Decreto N° 1493/1982",
+   "Decisión Administrativa N° 46/2001",
+   "Resolución 639/2026"
+  ],
+  "etiquetas": [
+   "inspección general de justicia",
+   "tasa anual",
+   "sociedades por acciones",
+   "vencimiento"
+  ],
+  "cita_sugerida": "Ministerio de Justicia, Resolución 639/2026, Boletín Oficial, 23 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Fíjase el día 29 de diciembre de 2026 como fecha de vencimiento",
+   "la presente resolución entrará en vigencia el día de su publicación en el BOLETÍN OFICIAL"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Fíjase el día 29 de diciembre de 2026 como fecha de vencimiento para el pago de la tasa anual correspondiente al período 2026, establecida por el artículo 4° de la Decisión Administrativa N° 46/2001. ARTÍCULO 2°.- Vencida la fecha establecida en el artículo anterior, será de aplicación la multa prevista en el artículo 7° de la Decisión Administrativa N° 46/2001. ARTÍCULO 3°.- La presente resolución entrará en vigencia el día de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:15:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "64cd284eb841",
+  "url_hash": "64cd284eb841c3c297581982ac6eb86b8feb6b14123cc2d4b35857728f3b147e",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352241/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1524/2026 - Bono Extraordinario Previsional para enero de 2027",
+  "titulo_original": "Decreto 1524/2026 — Seguridad Social: Bono Extraordinario Previsional.",
+  "bajada": "Se otorga un bono extraordinario previsional de hasta $70.000 para el mes de enero de 2027 destinado a jubilados y pensionados de menores ingresos.",
+  "tipo": "Norma",
+  "materia": "Previsional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1524/2026",
+  "id_legal_norm": "DECRETO 1524/2026",
+  "holding": "El Poder Ejecutivo Nacional dispuso el otorgamiento de un bono extraordinario previsional de hasta setenta mil pesos ($70.000) abonadero en enero de 2027, dirigido a titulares de prestaciones contributivas de la ANSES, beneficiarios de la PUAM y pensiones no contributivas, con el fin de mitigar los efectos adversos en los haberes previsionales.",
+  "puntos_clave": [
+   "Se establece un bono extraordinario de hasta $70.000 a pagarse en enero de 2027.",
+   "El beneficio alcanza a jubilados, pensionados, titulares de PUAM y pensiones no contributivas a cargo de la ANSES.",
+   "El bono tiene carácter no remunerativo, no sufre descuentos y no es computable para ningún otro concepto."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y previsionales conocer el alcance, los montos y los beneficiarios del bono extraordinario dispuesto para el mensual de enero de 2027.",
+  "normas_citadas": [
+   "Ley N° 24.241",
+   "Ley N° 26.425",
+   "Ley N° 27.260",
+   "Ley N° 27.609",
+   "Decreto N° 160/05",
+   "Decreto N° 274/24"
+  ],
+  "etiquetas": [
+   "bono extraordinario",
+   "previsional",
+   "anses",
+   "haberes",
+   "jubilados"
+  ],
+  "cita_sugerida": "Decreto 1524/2026, Poder Ejecutivo Nacional, 22 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Otórgase un BONO EXTRAORDINARIO PREVISIONAL por un monto máximo de PESOS SETENTA MIL",
+   "el BONO EXTRAORDINARIO PREVISIONAL que se otorga por el presente decreto tendrá carácter de no remunerativo"
+  ],
+  "extracto_oficial": "Bono Extraordinario Previsional. ARTÍCULO 1°.- Otórgase un BONO EXTRAORDINARIO PREVISIONAL por un monto máximo de PESOS SETENTA MIL ($70.000) a los beneficiarios enunciados en el artículo 2° del presente decreto y cuyos haberes previsionales se encuentren comprendidos dentro de los parámetros establecidos en los artículos 3° y 4° de la presente medida, que se abonará en el mes de enero de 2027. ARTÍCULO 2º.- El BONO EXTRAORDINARIO PREVISIONAL instituido en el artículo 1º será liquidado por titular, en las condiciones estableci",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:13:53+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1bebf7ac340f",
+  "url_hash": "1bebf7ac340f7a09f716b03d4a554caaf72fa6c277dd5648480adcd7caa79554",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352287/20261223",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Resolución Conjunta 73/2026: Ampliación de emisión de Letra del Tesoro Nacional Intransferible",
+  "titulo_original": "Resolución Conjunta 73/2026 — Ministerio de Economía - Secretaría de Finanzas y Secretaría de Hacienda",
+  "bajada": "Se dispone la ampliación de la emisión de una Letra del Tesoro Nacional Intransferible en dólares estadounidenses para cancelar servicios de intereses conforme a la ley de presupuesto.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Finanzas y Secretaría de Hacienda",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 73/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 73/2026",
+  "holding": "Se autoriza la ampliación de emisión de la Letra del Tesoro Nacional Intransferible en Dólares Estadounidenses con vencimiento el 15 de septiembre de 2031 por un valor nominal de USD 5.454.886, destinada a cancelar el sesenta por ciento del servicio del octavo cupón de interés de otra letra en cartera del BCRA, en cumplimiento de lo establecido en el artículo 55 de la ley 27.798.",
+  "puntos_clave": [
+   "Ampliación de emisión de Letra del Tesoro Nacional Intransferible por USD 5.454.886.",
+   "Entrega a la par al Banco Central de la República Argentina (BCRA) para cancelar servicios de intereses.",
+   "Implementación en el marco del artículo 55 de la ley 27.798 y facultades de la Secretaría de Finanzas y Secretaría de Hacienda."
+  ],
+  "impacto_practico": "Permite al Ministerio de Economía cumplir con el reemplazo parcial de los servicios de intereses de letras intransferibles en cartera del BCRA mediante la emisión de nuevos títulos públicos conforme a la ley de presupuesto.",
+  "normas_citadas": [
+   "ley 24.156",
+   "ley 27.798",
+   "decreto 1344/2007",
+   "decreto 820/2020",
+   "decreto 1391/2026"
+  ],
+  "etiquetas": [
+   "crédito público",
+   "letras intransferibles",
+   "tesoro nacional",
+   "bcra"
+  ],
+  "cita_sugerida": "Resolución Conjunta 73/2026, Secretaría de Finanzas y Secretaría de Hacienda, 21/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Dispónese la ampliación de la emisión de la Letra del Tesoro Nacional Intransferible",
+   "para ser entregada al Banco Central de la República Argentina"
+  ],
+  "extracto_oficial": "ARTÍCULO 1º.- Dispónese la ampliación de la emisión de la “Letra del Tesoro Nacional Intransferible en Dólares Estadounidenses vencimiento 15 de septiembre de 2031”, emitida originalmente mediante el artículo 1° de la resolución conjunta 54 del 7 de septiembre de 2026 de la Secretaría de Finanzas y de la Secretaría de Hacienda, ambas del Ministerio de Economía (RESFC-2026-54-APN-SH#MEC), por un monto de valor nominal original dólares estadounidenses cinco millones cuatrocientos cincuenta y cuat",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-23T07:17:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "066f903fc239",
+  "url_hash": "066f903fc239d8d460d848031e500b7a2ea1787f68d64902983a5e317caa59ce",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-desestimo-los-recursos-de-luis-chocobar-y-debera-enfrentar-un-nuevo-juicio-oral/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema desestimó los recursos de Luis Chocobar y deberá enfrentar un nuevo juicio oral",
+  "titulo_original": "La Corte Suprema desestimó los recursos de Luis Chocobar y deberá enfrentar un nuevo juicio oral",
+  "bajada": "La Corte Suprema desestimó los recursos extraordinarios presentados por la defensa de Luis Chocobar, por lo que el exagente deberá enfrentar un nuevo juicio oral por la muerte de Juan Pablo Kukoc.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Corte Suprema desestimó los recursos extraordinarios presentados por la defensa al aplicar el artículo 280 del Código Procesal Civil y Comercial de la Nación y al considerar, adhiriendo al dictamen del procurador general de la Nación interino, que no se trataba de una sentencia definitiva.",
+  "puntos_clave": [
+   "La Corte Suprema desestimó los recursos de la defensa de Luis Chocobar mediante la aplicación del artículo 280 del CPCCN y el rechazo por falta de sentencia definitiva.",
+   "El tribunal no se pronunció sobre el fondo ni descartó la posible afectación al principio de non bis in idem alegada por la defensa.",
+   "El caso vuelve a la órbita de origen para la realización de un nuevo debate oral y público tras la anulación de la condena previa de 2021."
+  ],
+  "impacto_practico": "Permite que continúe el trámite hacia un nuevo debate oral y público contra el exagente tras la anulación de su condena anterior por parte de la Cámara de Casación.",
+  "normas_citadas": [
+   "artículo 280 del Código Procesal Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "homicidio",
+   "exceso en el cumplimiento del deber",
+   "recurso extraordinario",
+   "juicio oral"
+  ],
+  "cita_sugerida": "CSJN, Chocobar, Luis s/ recurso extraordinario, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T21:44:49+00:00",
+  "ingresado": "2026-12-23T07:26:36+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "eb169569d0dc",
+  "url_hash": "eb169569d0dc4bc9dda7fa8e492f629c1bf226daff335213ec5302039f46ced4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-dejo-firme-el-sobreseimiento-de-domingo-cavallo-por-la-venta-del-predio-de-la-rural/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Corte Suprema dejó firme el sobreseimiento de Domingo Cavallo por la venta de La Rural",
+  "titulo_original": "La Corte Suprema dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio de La Rural",
+  "bajada": "La Corte Suprema desestimó el recurso fiscal y confirmó la extinción de la acción penal por violación al plazo razonable en la causa por la venta del predio ferial de Palermo.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "Decreto 2699/1991",
+  "id_legal_norm": "DECRETO 2699/1991",
+  "holding": "La Corte Suprema desestimó la queja del Ministerio Público Fiscal por falta de fundamentación autónoma, al considerar que el recurrente omitió realizar un análisis concreto y circunstanciado de las actuaciones y de las dilaciones procesales. El Tribunal ratificó que el derecho a ser juzgado en un plazo razonable rige durante todo el proceso —incluidas las etapas recursivas hasta obtener sentencia firme— y que la extensión de casi tres décadas vulneró dicha garantía constitucional.",
+  "puntos_clave": [
+   "La Corte Suprema dejó firme el sobreseimiento de Domingo Cavallo y otros exfuncionarios por el paso del tiempo y la afectación del plazo razonable.",
+   "Se desestimó el recurso de queja del fiscal general por adolecer de falta de fundamentación autónoma respecto a la supuesta complejidad del caso.",
+   "El tribunal reafirmó que la garantía del plazo razonable abarca toda la sustanciación de la causa hasta alcanzar una sentencia firme."
+  ],
+  "impacto_practico": "Permite a las defensas invocar la garantía del plazo razonable ante procesos prolongados indebidamente por la inactividad estatal, exigiendo a los fiscales una crítica concreta y fundada al recurrir fallos de cámara.",
+  "normas_citadas": [
+   "art. 18 CN",
+   "art. 261 del Código Penal",
+   "Decreto 2699/1991"
+  ],
+  "etiquetas": [
+   "plazo razonable",
+   "sobreseimiento",
+   "peculado",
+   "corte suprema"
+  ],
+  "cita_sugerida": "CSJN, Causa por la venta del predio de La Rural, 22/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T21:39:49+00:00",
+  "ingresado": "2026-12-23T07:27:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b024c21aacff",
+  "url_hash": "b024c21aacffc06fb45da88f6700fa8869b8db506a850dbd03f69b77ec1e5e31",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-confirmo-los-sobreseimientos-de-rodriguez-larreta-y-otros-ex-funcionarios-por-la-concesion-del-paseo-del-bajo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte confirmó los sobreseimientos por la concesión del Paseo del Bajo",
+  "titulo_original": "La Corte confirmó los sobreseimientos de Rodríguez Larreta y otros exfuncionarios por la concesión del Paseo del Bajo",
+  "bajada": "La Corte Suprema desestimó un recurso y dejó firmes los sobreseimientos de Horacio Rodríguez Larreta y otros exfuncionarios en la causa por el direccionamiento de la concesión del Paseo del Bajo.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Corte Suprema rechazó el recurso de la fiscalía sin entrar a analizar el fondo, confirmando los sobreseimientos al no advertir arbitrariedad y al mantenerse los argumentos previos de las instancias anteriores sobre la inexistencia de relevancia penal en las modificaciones licitatorias.",
+  "puntos_clave": [
+   "La Corte Suprema desestimó el recurso de la fiscalía sin ingresar al fondo del asunto.",
+   "Se ratificaron los sobreseimientos de exfuncionarios nacionales y de la Ciudad investigados por supuesta administración fraudulenta.",
+   "Las instancias previas descartaron la maniobra delictiva al comprobar que las modificaciones en los pliegos se emitieron antes de las ofertas y obedecieron a necesidades operativas de financiamiento."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores contar con un precedente de la Corte sobre los límites entre irregularidades administrativas y tipos penales en licitaciones públicas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "sobreseimiento",
+   "paseo del bajo",
+   "licitación",
+   "administración fraudulenta"
+  ],
+  "cita_sugerida": "CSJN, sobreseimientos por la concesión del Paseo del Bajo, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T21:12:11+00:00",
+  "ingresado": "2026-12-23T07:28:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "193a62af6d09",
+  "url_hash": "193a62af6d090f27a81414f745d32fb3f1920c14d598a3148a104856faef9f39",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105134-tres-o-seis-meses-para-que-caduque-un-amparo-de-salud",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Plazo de caducidad de instancia en amparo de salud: rige el plazo general de seis meses",
+  "titulo_original": "¿Tres o seis meses para que caduque un amparo de salud?",
+  "bajada": "El Juzgado Civil y Comercial Federal N° 7 rechazó un pedido de caducidad de instancia en un amparo de salud al determinar que no le es aplicable el plazo abreviado de tres meses previsto para los juicios sumarísimos, sino la regla general de seis meses.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil y Comercial Federal N° 7",
+  "caratula": "T., F. F. N. L. c/ AMEBPBA s/ amparo de salud",
+  "identificador_legal": "Causa 18.522/02",
+  "id_legal_norm": "CAUSA 18522/02",
+  "holding": "El tribunal resolvió que el artículo 310 del Código Procesal Civil y Comercial de la Nación no contempla un plazo específico de caducidad para los amparos regidos por la ley 16.986. Al no encuadrar en los supuestos del inciso 2 (juicios sumarísimos, ejecutivos, ejecuciones especiales o incidentes), corresponde aplicar el plazo general de seis meses del inciso 1. Asimismo, se destacó que la caducidad es de interpretación restrictiva y, en caso de duda sobre afectación al derecho a la salud, debe privilegiarse la subsistencia del proceso.",
+  "puntos_clave": [
+   "En los amparos de salud no rige el plazo de caducidad de tres meses propio de los juicios sumarísimos.",
+   "Se aplica el plazo general de seis meses del artículo 310 inciso 1 del CPCCN al no estar previsto el amparo en los supuestos especiales.",
+   "La caducidad de instancia es de interpretación restrictiva y debe privilegiarse la subsistencia del proceso en resguardo del derecho a la salud."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores de amparos de salud sostener que el plazo aplicable para la perención es el de seis meses y no el de tres, evitando la caducidad prematura del proceso.",
+  "normas_citadas": [
+   "art. 43 CN",
+   "art. 310 CPCCN",
+   "art. 311 CPCCN",
+   "Ley 16.986",
+   "arts. 68 y 69 CPCCN"
+  ],
+  "etiquetas": [
+   "caducidad de instancia",
+   "amparo de salud",
+   "plazos procesales",
+   "derecho a la salud"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil y Comercial Federal N° 7, «T., F. F. N. L. c/ AMEBPBA s/ amparo de salud», 17/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063501-original.pdf"
+  },
+  "fecha": "2026-12-22T21:01:15+00:00",
+  "ingresado": "2026-12-23T07:18:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1be36247ffaf",
+  "url_hash": "1be36247ffaf7cfcf0314af78cf7b966d9334c06268193d6a151ae3ce697b00b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/casacion-le-nego-la-libertad-asistida-a-un-condenado-por-el-secuestro-del-joven-cristian-schaerer/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación confirmó el rechazo de la libertad asistida a un condenado por el caso Schaerer",
+  "titulo_original": "Casación le negó la libertad asistida a un condenado por el secuestro del joven Cristian Schaerer",
+  "bajada": "La Cámara Federal de Casación Penal declaró inadmisible el recurso de la defensa y ratificó la negativa al régimen de libertad asistida para Ángel Pedro Barbieri, condenado a 25 años de prisión por el secuestro extorsivo de Cristian Schaerer.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala III",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala III de la Cámara Federal de Casación Penal confirmó la denegatoria del régimen de libertad asistida a un condenado por secuestro extorsivo, al ponderar la gravedad extrema del hecho, el carácter continuo de sus efectos debido a la desaparición prolongada de la víctima y la falta de colaboración para dar con su paradero, prevaleciendo dichos criterios por sobre los informes penitenciarios favorables y el cumplimiento del requisito temporal.",
+  "puntos_clave": [
+   "La Cámara Federal de Casación Penal ratificó el rechazo de la libertad asistida a Ángel Pedro Barbieri.",
+   "El tribunal valoró la gravedad del delito y la persistencia de los efectos del secuestro al mantenerse el paradero desconocido de la víctima.",
+   "Se ponderó la falta de aporte de información para hallar a Cristian Schaerer, desestimando la pretensión defensista pese al dictamen favorable del Consejo Correccional."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores judiciales al delimitar los criterios restrictivos sobre beneficios penitenciarios en delitos graves de efectos permanentes, donde la ausencia de la víctima y la falta de colaboración pesan decisivamente frente a informes carcelarios favorables.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "libertad asistida",
+   "secuestro extorsivo",
+   "cámara federal de casación penal",
+   "ejecución de la pena"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala III, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T20:14:51+00:00",
+  "ingresado": "2026-12-23T07:28:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b43c6205f674",
+  "url_hash": "b43c6205f6746cee5b0686e30622a8ddb0f1d21edf9c1e0225e2640d6d554b15",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105167-las-cuotas-las-decide-el-juez",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La facultad de abonar condenas laborales en cuotas corresponde al juez",
+  "titulo_original": "Las cuotas las decide el juez",
+  "bajada": "El Tribunal del Trabajo de Formosa determinó que el fraccionamiento de pago previsto en el artículo 277 de la LCT es una potestad judicial y no un derecho potestativo del empleador.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Formosa",
+  "tribunal": "Tribunal del Trabajo de Formosa, Sala I",
+  "caratula": "S., G. M. c/ A., E. A. y/o Q.R.J.R. s/ acción común",
+  "identificador_legal": "Expte. N.º 440 - Año 2025",
+  "id_legal_norm": "EXPTE. o 440 - ANO 2025",
+  "holding": "La posibilidad de cancelar condenas laborales en cuotas introducida en la LCT constituye una potestad de la magistratura y requiere la acreditación de una dificultad económica real, no pudiendo concederse cuando la conducta del deudor evidencia especulación y demoras incompatibles con la buena fe.",
+  "puntos_clave": [
+   "El fraccionamiento de la condena laboral es una atribución discrecional de la magistratura y no un derecho unilateral del deudor.",
+   "La norma procesal y de fondo faculta al juez a modalizar la sentencia para evitar perjuicios innecesarios, requiriendo acreditación fehaciente de insolvencia.",
+   "La demora injustificada en solicitar el pago en cuotas tras la notificación de la liquidación revela una conducta especulativa contraria a la buena fe."
+  ],
+  "impacto_practico": "Limita la pretensión de los empleadores condenados de fraccionar unilateralmente las deudas laborales invocando genéricamente su condición de MiPyME, exigiendo la prueba rigurosa de incapacidad financiera y una conducta procesal de buena fe.",
+  "normas_citadas": [
+   "art. 277 de la LCT",
+   "art. 163, inc. 7 del CPCC",
+   "art. 869 del CCCN",
+   "art. 508 del CPCC"
+  ],
+  "etiquetas": [
+   "condena laboral",
+   "pago en cuotas",
+   "ley de contrato de trabajo",
+   "modalización de la sentencia",
+   "buena fe"
+  ],
+  "cita_sugerida": "Tribunal del Trabajo de Formosa, Sala I, \"S., G. M. c/ A., E. A. y/o Q.R.J.R. s/ acción común\", 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063538-original.pdf"
+  },
+  "fecha": "2026-12-22T19:50:17+00:00",
+  "ingresado": "2026-12-23T07:20:04+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ee65a1eb8d97",
+  "url_hash": "ee65a1eb8d97c58359a35b45bec61cd3306ac4aeedee4502dce886d0d85b1dce",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105127-mira-quien-mira-lo-que-miras",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Alcance del término consumidor en la ley estadounidense de privacidad en video",
+  "titulo_original": "Mirá quién mira lo que mirás",
+  "bajada": "La Corte Suprema de EE. UU. resolvió por unanimidad que un usuario califica como consumidor bajo la Video Privacy Protection Act si adquiere cualquier bien o servicio de un proveedor de video, sin que sea requisito que dicho bien o servicio tenga naturaleza audiovisual.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Supreme Court of the United States",
+  "caratula": "Salazar v. Paramount Global, dba 247Sports",
+  "identificador_legal": "No. 25-459",
+  "id_legal_norm": "NO. 25-459",
+  "holding": "La Corte Suprema determinó que la definición legal de consumidor abarca a cualquier adquirente, comprador o suscriptor de bienes o servicios de un proveedor de video, independientemente de que la prestación comercial principal no sea un contenido audiovisual. El tribunal interpretó que la norma distingue claramente los requisitos subjetivos para ser considerado consumidor de aquellos datos específicos protegidos sobre material de video.",
+  "puntos_clave": [
+   "La protección de la ley abarca a cualquier suscriptor de bienes o servicios del proveedor, no exigiéndose que la suscripción sea estrictamente sobre material de video.",
+   "El estatuto protege la revelación inconsentida de información que identifique a la persona solicitando material audiovisual específico.",
+   "La omisión de modificadores restrictivos en la definición legal de consumidor evidencia la intención legislativa de otorgarle un alcance general."
+  ],
+  "impacto_practico": "El precedente resulta relevante para el análisis de la responsabilidad de plataformas digitales y proveedores de contenidos audiovisuales en internet frente al uso de herramientas de seguimiento publicitario, como el píxel de Meta, y la interpretación de normativas de privacidad de datos.",
+  "normas_citadas": [
+   "18 U. S. C. §2710",
+   "Video Privacy Protection Act of 1988"
+  ],
+  "etiquetas": [
+   "privacidad",
+   "consumidor",
+   "proteccion de datos",
+   "videoprivacy",
+   "eeuu"
+  ],
+  "cita_sugerida": "Supreme Court of the United States, Salazar v. Paramount Global, No. 25-459, 9 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063495-original.pdf"
+  },
+  "fecha": "2026-12-22T19:47:27+00:00",
+  "ingresado": "2026-12-23T07:20:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ed091c6aebcc",
+  "url_hash": "ed091c6aebccb159a5ab5a02cff0ab2cd3a3d74279ab859212726ac354439b83",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/22/2001-tres-ex-policias-que-agredieron-a-integrantes-de-madres-de-plaza-de-mayo-deberan-pagar-una-compensacion-millonaria/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Homologan acuerdo y sobreseerán a tres ex policías por represión a Madres de Plaza de Mayo en 2001",
+  "titulo_original": "2001: tres ex policías que agredieron a integrantes de Madres de Plaza de Mayo deberán pagar una compensación millonaria",
+  "bajada": "El TOF 6 homologó un acuerdo de reparación integral entre tres exintegrantes de la Policía Federal y las víctimas de la represión del 20 de diciembre de 2001, que contempla una compensación económica y disculpas públicas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal N° 6",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal homologó el acuerdo de reparación integral presentado por las defensas y respaldado por la fiscalía y los damnificados, aplicando el artículo 59 inciso 6° del Código Penal ante un delito de vejaciones, ponderando el paso del tiempo, las disculpas públicas y la entrega de una compensación económica destinada a entidades sociales.",
+  "puntos_clave": [
+   "El TOF 6 homologó un acuerdo de reparación integral para tres ex policías acusados por vejaciones cometidas el 20 de diciembre de 2001.",
+   "Los imputados ofrecieron disculpas públicas y una suma conjunta de 20 mil dólares destinada a cuatro instituciones sociales elegidas por los damnificados.",
+   "Cumplida la acreditación del pago, el tribunal procederá a declarar la extinción de la acción penal y el sobreseimiento de los acusados."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores evaluar la aplicación de la reparación integral (art. 59 inc. 6° CP) en causas por vejaciones o delitos de lesa humanidad conexos, valorando la satisfacción moral y patrimonial acordada con las víctimas.",
+  "normas_citadas": [
+   "art. 59, inciso 6°, del Código Penal"
+  ],
+  "etiquetas": [
+   "reparación integral",
+   "extinción de la acción penal",
+   "delitos de lesa humanidad",
+   "policía federal",
+   "sobreseimiento"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal N° 6, acuerdo de reparación integral, 22/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T19:44:01+00:00",
+  "ingresado": "2026-12-23T07:29:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c9cc54fc0c21",
+  "url_hash": "c9cc54fc0c2197b3483c76a4a4810a44063b6b16cc7d465944e1289c3806d35e",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/bahia-blanca-donaron-5-millones-de-pesos-para-la-cirugia-de-un-adolescente-tras-un-acuerdo-de-reparacion-integral-en-un-caso-de-contrabando/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Bahía Blanca: donación millonaria por acuerdo de reparación integral en contrabando",
+  "titulo_original": "Bahía Blanca: donaron 5 millones de pesos para la cirugía de un adolescente tras un acuerdo de reparación integral en un caso de contrabando",
+  "bajada": "Un imputado por contrabando donó 5 millones de pesos para la cirugía de un adolescente en el marco de un acuerdo de reparación integral.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Garantías de Bahía Blanca",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se homologó un acuerdo de reparación integral en el cual el imputado por contrabando realizó una donación dineraria con fin asistencial para la cirugía de un adolescente, lo que permitió declarar su sobreseimiento por resultar una solución razonable y proporcional.",
+  "puntos_clave": [
+   "Se aplicó un acuerdo de reparación integral en un caso de contrabando de mercadería ilegal.",
+   "El imputado donó 5 millones de pesos destinados a la cirugía de un adolescente con parálisis braquial obstétrica.",
+   "El juez federal de garantías homologó el acuerdo y dictó el sobreseimiento del acusado."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales visualizar la aplicación práctica de la reparación integral con fines asistenciales y sociales en delitos económicos o aduaneros de menor gravedad para culminar la acción penal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "reparación integral",
+   "contrabando",
+   "sobreseimiento",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "MPF, Bahía Blanca, acuerdo de reparación integral en causa por contrabando, 12 de mayo.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-22T19:19:49+00:00",
+  "ingresado": "2026-12-23T07:18:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "dbf10dec6509",
   "url_hash": "dbf10dec6509186b57c58f51a5061777166f8dc264337d383a7306e24df649b7",
   "fuente": "eldial",
@@ -363,6 +1577,80 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "ca199385527d",
+  "url_hash": "ca199385527d3ac5496feae05b7f18b431d57ea9a4e268482802e6dc25c15b53",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=838645",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Validez de la Declaración Conjunta sobre el Parlamento del Mercosur y elección de parlamentarios",
+  "titulo_original": "Funcionamiento del Parlamento del Mercosur - Protocolo Constitutivo",
+  "bajada": "La Corte Suprema revocó la sentencia que ordenaba convocar a elecciones de parlamentarios del Mercosur, al convalidar la validez de la Declaración Conjunta y la suspensión de las disposiciones transitorias.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "PARTIDO JUSTICIALISTA ORDEN NACIONAL Y OTROS c/ PODER EJECUTIVO NACIONAL -ESTADO NACIONAL s/AMPARO - SOLICITA ACCIÓN DE INCONSTITUCIONALIDAD",
+  "identificador_legal": "CNE 003059/2019/CS001",
+  "id_legal_norm": "CNE 3059/2019",
+  "holding": "La Corte Suprema resolvió por mayoría que la Declaración Conjunta relativa al funcionamiento del Parlamento del Mercosur resulta válida y vinculante por haber sido suscripta por los representantes legítimos del Estado en el ámbito internacional, sin requerir un procedimiento adicional de derecho interno. Asimismo, destacó que pesaba sobre la Argentina la obligación internacional de abstenerse de realizar actos que frustraran el objeto y fin de la enmienda pendiente de ratificación.",
+  "puntos_clave": [
+   "La Declaración Conjunta firmada por los ministros de relaciones exteriores es válida y vinculante sin necesidad de un procedimiento adicional.",
+   "No se configuró una vulneración manifiesta a una norma fundamental del derecho interno en los términos del artículo 46 de la Convención de Viena.",
+   "La Argentina tenía el deber de abstenerse de realizar actos que frustraran el objeto del Protocolo Adicional pendiente de ratificación."
+  ],
+  "impacto_practico": "Establece el alcance de las facultades del Poder Ejecutivo en la celebración y suspensión de acuerdos internacionales en el marco del Mercosur y delimita la aplicación de la Convención de Viena sobre el Derecho de los Tratados.",
+  "normas_citadas": [
+   "Ley 26.146",
+   "artículo 46 de la Convención de Viena",
+   "artículo 57 de la Convención de Viena",
+   "artículos 99, inciso 11, Constitución Nacional",
+   "artículos 75, inciso 24, Constitución Nacional"
+  ],
+  "etiquetas": [
+   "parlasur",
+   "derecho internacional",
+   "tratados internacionales",
+   "poder ejecutivo",
+   "elecciones"
+  ],
+  "cita_sugerida": "CSJN, CNE 003059/2019/CS001, \"PARTIDO JUSTICIALISTA ORDEN NACIONAL Y OTROS c/ PODER EJECUTIVO NACIONAL -ESTADO NACIONAL s/AMPARO - SOLICITA ACCIÓN DE INCONSTITUCIONALIDAD\"",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la Declaración Conjunta resulta válida y vinculante por haber sido suscripta por los representantes legítimos del Estado",
+   "la decisión de no convocar a la población para elegir parlamentarios del Mercosur no solo encontraba sustento en la suspensión",
+   "una interpretación integrada del sistema jurídico impide atribuir a la Declaración Conjunta el carácter de consentimiento suficiente"
+  ],
+  "extracto_oficial": "El Partido Justicialista -Orden Nacional- interpuso una acción de amparo con el objeto de que se declarara la inconstitucionalidad de la Declaración Conjunta Relativa al Funcionamiento del Parlamento del Mercosur -suscripta por los Ministros de Relaciones Exteriores de Argentina, Brasil, Paraguay y Uruguay en abril del año 2019-; así como también del decreto del Poder Ejecutivo Nacional 343/2019, dictado en su consecuencia. Refirió que dicha declaración suspendía la vigencia de dos Disposiciones Transitorias del Protocolo Constitutivo del Parlamento del Mercosur que regulaban el modo de elecci",
+  "oficial": {
+   "materia_oficial": "ADMINISTRATIVO",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8386451"
+  },
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-23T07:11:47+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-avalo-la-suspension-de-las-elecciones-directas-para-el-parlasur/",
+    "titulo": "La Corte Suprema avaló la suspensión de las elecciones directas para el Parlasur",
+    "fecha": "2026-12-22T22:49:26+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-23T07:26:28+00:00"
+ },
+ {
   "id": "86ce23ecfe66",
   "url_hash": "86ce23ecfe661a9934590da5633a83fb09fed864647939b61a94813579c985af",
   "fuente": "palabras_derecho",
@@ -418,47 +1706,53 @@
  {
   "id": "47375b8451c1",
   "url_hash": "47375b8451c184b8fd276655811a1b04037279f928845ab1901d3903b54880c4",
-  "fuente": "palabras_derecho",
-  "fuente_nombre": "Palabras del Derecho",
-  "url": "https://www.palabrasdelderecho.com.ar/articulo/7187/La-Corte-Suprema-declaro-inconstitucional-la-clausula-que-permitia-a-Insfran-volver-a-presentarse-como-candidato-a-gobernador",
-  "prioridad": 72,
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=838635",
+  "prioridad": 100,
   "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Insfrán presentarse como gobernador",
-  "titulo_original": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Insfrán volver a presentarse como candidato a gobernador",
-  "bajada": "La Corte Suprema declaró por unanimidad la inconstitucionalidad de la cláusula transitoria cuarta de la Constitución de Formosa que habilitaba a Gildo Insfrán a competir por un noveno mandato consecutivo.",
+  "dominio_publico": true,
+  "titulo": "Inconstitucionalidad de cláusula transitoria de Formosa sobre reelección",
+  "titulo_original": "Principio republicano de gobierno y alternancia en los cargos",
+  "bajada": "La CSJN declaró la inconstitucionalidad de la cláusula transitoria cuarta de la Constitución de Formosa que habilitaba nuevas candidaturas para el gobernador y vicegobernador.",
   "tipo": "Fallo",
   "materia": "Constitucional",
   "instancia": "CSJN",
   "jurisdiccion": "Nacional/Federal",
   "tribunal": "Corte Suprema de Justicia de la Nación",
-  "caratula": "Confederación Frente Amplio Formoseño c/ Formosa, Provincia de s/ acción declarativa de inconstitucionalidad",
+  "caratula": "CONFEDERACION FRENTE AMPLIO FORMOSEÑO c/ FORMOSA, PROVINCIA DE s/ACCION DECLARATIVA DE INCONSTITUCIONALIDAD",
   "identificador_legal": "CSJ 2218/2025",
   "id_legal_norm": "CSJ 2218/2025",
-  "holding": "El máximo tribunal determinó que la cláusula transitoria constituyó un artilugio para eludir la sentencia previa de 2024 que invalidaba la reelección indefinida en la provincia, vulnerando el principio republicano de gobierno, la periodicidad de los mandatos y la alternancia en el poder.",
+  "holding": "El Tribunal declaró la inconstitucionalidad de la norma provincial al considerar que vulnera el principio republicano de gobierno, la periodicidad y renovación de autoridades, la separación de poderes y la alternancia, evidenciando una intención de perpetuación en el poder y un proyecto político personal.",
   "puntos_clave": [
-   "La Corte Suprema declaró inconstitucional la cláusula transitoria cuarta de la Constitución de la Provincia de Formosa.",
-   "Se consideró que la norma local procuró eludir el fallo de diciembre de 2024 que prohibía la reelección indefinida.",
-   "La decisión reafirmó que el poder constituyente provincial debe respetar los principios republicanos y de alternancia."
+   "La alternancia en el ejercicio del poder y la periodicidad de los cargos son exigencias inherentes al sistema republicano.",
+   "Las reformas constitucionales sucesivas destinadas a permitir reelecciones indefinidas afectan el sistema de frenos y contrapesos.",
+   "La Corte Suprema ratificó que sus decisiones en materia constitucional no pueden ser soslayadas ni sustituidas por ningún poder constituido."
   ],
-  "impacto_practico": "Invalida la habilitación electoral del actual gobernador y vicegobernador de Formosa para el período 2027-2031, fijando un límite estricto al fraude a la Constitución mediante cláusulas transitorias locales.",
+  "impacto_practico": "Establece un precedente fundamental de la CSJN sobre los límites constitucionales a las reelecciones indefinidas y la vigencia del principio republicano de gobierno en las provincias.",
   "normas_citadas": [
-   "art. 31 CN",
-   "art. 132 de la Constitución provincial",
-   "art. 156 de la Constitución provincial"
+   "Fallos: 347:2044"
   ],
   "etiquetas": [
-   "corte suprema",
-   "reelección indefinida",
-   "derecho electoral",
-   "sistema republicano",
+   "republicanismo",
+   "reelección",
+   "alternancia",
    "formosa"
   ],
-  "cita_sugerida": "CSJN, CSJ 2218/2025, Confederación Frente Amplio Formoseño c/ Formosa, Provincia de s/ acción declarativa de inconstitucionalidad, 22 de diciembre de 2026",
+  "cita_sugerida": "CSJN, CSJ 2218/2025, CONFEDERACION FRENTE AMPLIO FORMOSEÑO c/ FORMOSA, PROVINCIA DE s/ACCION DECLARATIVA DE INCONSTITUCIONALIDAD",
   "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
+  "citas_textuales": [
+   "la vigencia del sistema republicano presupone de manera primordial la periodicidad y renovación de las autoridades",
+   "la falta de alternancia afecta significativamente la separación de poderes",
+   "el modelo constitucional argentino optó por un sistema que desalienta la subjetividad personalista"
+  ],
+  "extracto_oficial": "La actora promovió una acción a fin de obtener que se declare la inconstitucionalidad de la cláusula transitoria cuarta de la Constitución de la Provincia de Formosa, que habilita una novena candidatura del actual gobernador y una tercera candidatura del actual vicegobernador para el período que comienza el 10 de diciembre de 2027. La Corte declaró la inconstitucionalidad de la cláusula cuestionada al considerar que demuestra una clara intención por parte del constituyente provincial de desconocer flagrantemente los principios constitucionales. Recordó que la vigencia del sistema republicano p",
+  "oficial": {
+   "materia_oficial": "CONSTITUCIONAL - ELECTORAL",
+   "relevancia": 3,
+   "inconstitucional": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8386351"
+  },
   "fecha": "2026-12-22T15:00:00+00:00",
   "ingresado": "2026-12-22T19:01:30+00:00",
   "fuentes_adicionales": [
@@ -468,6 +1762,27 @@
     "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-freno-la-intencion-de-gildo-insfran-de-competir-por-novena-vez-consecutiva-por-la-gobernacion-en-formosa/",
     "titulo": "La Corte Suprema frenó la intención de Gildo Insfrán de competir por novena vez consecutiva por la Gobernación en Formosa",
     "fecha": "2026-12-22T17:01:20+00:00"
+   },
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7187/La-Corte-Suprema-declaro-inconstitucional-la-clausula-que-permitia-a-Insfran-volver-a-presentarse-como-candidato-a-gobernador",
+    "titulo": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Insfrán volver a presentarse como candidato a gobernador",
+    "fecha": "2026-12-22T15:00:00+00:00"
+   },
+   {
+    "fuente": "mpf",
+    "fuente_nombre": "Ministerio Público Fiscal",
+    "url": "https://www.fiscales.gob.ar/procuracion-general/en-linea-con-el-dictamen-del-procurador-casal-la-corte-declaro-inconstitucional-la-clausula-que-habilitaba-la-candidatura-de-insfran-a-una-nueva-reeleccion/",
+    "titulo": "En línea con el dictamen del procurador, la Corte declaró inconstitucional la cláusula que habilitaba la candidatura de Insfrán a una nueva reelección",
+    "fecha": "2026-12-22T19:20:03+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105166-la-novena-no-es-la-vencida",
+    "titulo": "La novena no es la vencida",
+    "fecha": "2026-12-22T15:14:29+00:00"
    }
   ],
   "verificacion": {
@@ -477,7 +1792,67 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-22T19:06:09+00:00"
+  "actualizado": "2026-12-23T07:21:15+00:00"
+ },
+ {
+  "id": "3343426526b5",
+  "url_hash": "3343426526b5bbeed5def3b82c26340e2bd17a5b84ff591268c2703258592a4f",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=838308",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Restricción de legitimación activa de particulares en juicio político",
+  "titulo_original": "Procedimientos de remoción de magistrados y legitimación procesal",
+  "bajada": "La Corte Suprema ratificó su doctrina restrictiva sobre la legitimación para impugnar judicialmente la absolución en un juicio político, reservándola exclusivamente al magistrado enjuiciado.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "DUPUY, CHRISTIAN SEBASTIAN Y OTROS c/ PEREZ BALLESTER, ANA CLARA Y OTRO s/PEDIDO DE ENJUICIAMIENTO LEY N° 313",
+  "identificador_legal": "CSJ 000319/2024/RH001",
+  "id_legal_norm": "CSJ 319/2024",
+  "holding": "La Corte desestimó el recurso intentado contra la decisión que rechazó la impugnación de particulares contra la absolución de magistradas en un juicio político. Sostuvo que la revisión judicial de estos procesos es excepcional y que solo el funcionario destituido o afectado en sus derechos por la sanción cuenta con legitimación para instar el control judicial, a fin de preservar la división de poderes y la autonomía provincial, aclarando que los particulares conservan expedita la vía para reclamar responsabilidades ante los tribunales competentes.",
+  "puntos_clave": [
+   "La Corte reafirmó que el control judicial de los procedimientos de remoción de magistrados solo asiste al funcionario enjuiciado.",
+   "El estándar restrictivo protege la división de poderes, la autonomía provincial y la naturaleza política del jury de enjuiciamiento.",
+   "La absolución en sede política no vulnera por sí misma los derechos subjetivos de los particulares a los fines de habilitar su legitimación en esta materia."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos al delimitar estrictamente el alcance de la legitimación activa para cuestionar judicialmente las decisiones absolutorias dictadas por jurados de enjuiciamiento provinciales.",
+  "normas_citadas": [
+   "Ley N° 313"
+  ],
+  "etiquetas": [
+   "juicio político",
+   "legitimación procesal",
+   "división de poderes",
+   "remoción de magistrados"
+  ],
+  "cita_sugerida": "CSJN, DUPUY, CHRISTIAN SEBASTIAN Y OTROS c/ PEREZ BALLESTER, ANA CLARA Y OTRO s/PEDIDO DE ENJUICIAMIENTO LEY N° 313, CSJ 000319/2024/RH001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Recordó su doctrina en el sentido de solo reconocer legitimación para instar el control judicial de procedimientos de remoción de magistrados al funcionario enjuiciado",
+   "la revisión judicial en esta clase de asuntos —atribuciones políticas y privativas de otros poderes del Estado— es excepcional",
+   "nada de lo que se discutió y resolvió en el juicio político incidió sobre sus derechos o modificó su situación jurídica subjetiva"
+  ],
+  "extracto_oficial": "El Jurado de Enjuiciamiento provincial resolvió absolver a una jueza y a una asesora de menores de la acusación por mal desempeño de sus funciones en el marco del juicio político formado en su contra y ordenó reintegrarlas al ejercicio de sus cargos. El proceso de remoción tuvo íntima vinculación con el homicidio de un niño y las denuncias se relacionaban con la intervención de las funcionarias en las causas judiciales relacionadas con la tutela y el cuidado personal del menor de edad. Contra dicho pronunciamiento absolutorio, el padre y los abuelos paternos del menor de edad dedujeron un recu",
+  "oficial": {
+   "materia_oficial": "CONSTITUCIONAL",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8383081"
+  },
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-23T07:12:53+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
  },
  {
   "id": "1e4d1f3a93ac",
@@ -532,6 +1907,187 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "1c9e16088a11",
+  "url_hash": "1c9e16088a112381b4ecac80dff0d6fe933f8b5ce1c9e2a8de0c24a8a1de0244",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=833605",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Nulidad de sentencia por omisión de planteos sobre invalidez de multa a aerolínea",
+  "titulo_original": "Obligación de transportar a migrante expulsado - Omisión de aspectos conducentes",
+  "bajada": "La Corte Suprema dejó sin efecto un fallo que rechazó la multa a una compañía aérea sin tratar los agravios constitucionales planteados.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "EMIRATES c/ EN-M INTERIOR OP Y V-DNM s/RECURSO DIRECTO DNM",
+  "identificador_legal": "CAF 057953/2019/CS001",
+  "id_legal_norm": "CAF 57953/2019",
+  "holding": "La Corte Suprema revocó la sentencia de primera instancia debido a que el magistrado omitió resolver los planteos de inconstitucionalidad y nulidad formulados por la aerolínea respecto de la multa impuesta por no transportar a una persona expulsada, basando su decisión en afirmaciones dogmáticas.",
+  "puntos_clave": [
+   "Se cuestionó la multa impuesta a una aerolínea por no cumplir con el traslado de una migrante expulsada.",
+   "La primera instancia omitió tratar los planteos de invalidez constitucional del acto administrativo.",
+   "La Corte Suprema consideró que la sentencia carecía de fundamentación jurídica suficiente y la dejó sin efecto."
+  ],
+  "impacto_practico": "Obliga a los tribunales inferiores a tratar de manera exhaustiva los planteos de inconstitucionalidad y nulidad formulados contra actos administrativos sancionatorios, evitando resoluciones sustentadas únicamente en afirmaciones dogmáticas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "multa",
+   "aerolinea",
+   "expulsion",
+   "derecho administrativo",
+   "arbitrariedad"
+  ],
+  "cita_sugerida": "CSJN, EMIRATES c/ EN-M INTERIOR OP Y V-DNM s/RECURSO DIRECTO DNM, CAF 057953/2019/CS001",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "La Corte dejó sin efecto esta sentencia por haber omitido el tratamiento de los planteos relativos a la invalidez del acto impugnado",
+   "La desestimación de tales agravios mediante afirmaciones dogmáticas que no dieron respuesta jurídica a la compleja cuestión formulada vició la sentencia como acto jurisdiccional"
+  ],
+  "extracto_oficial": "El juez de primera instancia rechazó el recurso deducido por una compañía aérea a raíz de la imposición de una multa por haber incumplido con la obligación de transportar a una migrante sobre la que había recaído una orden de expulsión. La Corte dejó sin efecto esta sentencia por haber omitido el tratamiento de los planteos relativos a la invalidez del acto impugnado a la luz de las normas federales invocadas. En efecto, el magistrado fundó su decisión en la falta de respuesta por parte de la aerolínea al requerimiento de la Administración y en la ausencia de pruebas que permitieran advertir l",
+  "oficial": {
+   "materia_oficial": "ADMINISTRATIVO",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8336051"
+  },
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-23T07:12:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1b4ecf13042e",
+  "url_hash": "1b4ecf13042e3f2c97163f99f4a3a8a2c368125ed2544bc9c16230ac0e13f82c",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=838371",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Inconstitucionalidad de topes arancelarios provinciales en obras sociales sindicales",
+  "titulo_original": "Topes arancelarios y poderes de las provincias",
+  "bajada": "La Corte Suprema dejó sin efecto la sentencia provincial que convalidaba topes arancelarios locales para prestadores de salud, por invadir facultades federales en materia de seguro de salud.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "COLEGIO MEDICO DE LA PAMPA Y OTROS c/ ESTADO PROVINCIAL s/amparo",
+  "identificador_legal": "CSJ 000283/2023/RH001",
+  "id_legal_norm": "CSJ 283/2023",
+  "holding": "La Corte Suprema estableció que las provincias carecen de competencia para fijar límites o topes a los aranceles que perciben los profesionales de la salud que contratan con obras sociales sindicales, toda vez que dicha materia se encuentra regulada en forma expresa por las leyes nacionales 23.660 y 23.661, cuyas atribuciones corresponden a los organismos federales competentes.",
+  "puntos_clave": [
+   "Se dejó sin efecto el fallo del superior tribunal provincial que convalidaba normas locales sobre topes arancelarios.",
+   "Se determinó que la regulación provincial altera el esquema nacional establecido para los prestadores de servicios de salud.",
+   "Se reafirmó la supremacía de las competencias federales delegadas a la Nación en el marco del sistema nacional del seguro de salud."
+  ],
+  "impacto_practico": "Permite a los profesionales médicos y prestadores de salud objetar normativas provinciales que pretendan regular aranceles vinculados a obras sociales sindicales, reafirmando el marco regulatorio federal.",
+  "normas_citadas": [
+   "ley 23.660",
+   "ley 23.661",
+   "artículo 121 de la Constitución Nacional"
+  ],
+  "etiquetas": [
+   "topes arancelarios",
+   "competencia federal",
+   "obras sociales",
+   "seguro de salud"
+  ],
+  "cita_sugerida": "CSJN, CSJ 000283/2023/RH001, COLEGIO MEDICO DE LA PAMPA Y OTROS c/ ESTADO PROVINCIAL s/amparo",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la provincia excedió su órbita de competencias al fijar un límite",
+   "los poderes de las provincias son originarios e indefinidos",
+   "una materia que ha sido regulada en forma expresa y específica por las normas nacionales"
+  ],
+  "extracto_oficial": "El superior tribunal provincial revocó la sentencia que había declarado la inconstitucionalidad de las normas provinciales que establecen topes arancelarios entre los prestadores de servicios de salud que actúan en la provincia cuando contratan con obras sociales sindicales, al entender que dicha facultad no se revelaba como desproporcionada con la finalidad perseguida de bien público. La Corte dejó sin efecto este pronunciamiento. Sostuvo que la regulación sancionada por el legislador local altera el esquema establecido a nivel nacional para todos los prestadores de servicios de salud que que",
+  "oficial": {
+   "materia_oficial": "SALUD",
+   "relevancia": 3,
+   "inconstitucional": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8383711"
+  },
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-23T07:13:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0b7673629145",
+  "url_hash": "0b76736291455848cf304917c99b49156e5f55cd88bce4d20e7951cb0696586c",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=835683",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Plazo razonable y deber de tratar agravios fundados",
+  "titulo_original": "Derecho a ser juzgado en un plazo razonable - Rechazo del agravio a través de afirmaciones dogmáticas",
+  "bajada": "La Corte dejó sin efecto un fallo de Cámara que declaró inadmisible la casación sobre plazo razonable mediante afirmaciones dogmáticas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Incidente Nº 10 - QUERELLANTE: UNIDAD DE INFORMACIÓN FINANCIERA Y OTRO IMPUTADO: SCARPELLO , WILFREDO GERMAN s/INCIDENTE DE RECURSO EXTRAORDINARIO",
+  "identificador_legal": "FSM 002549/2011/TO01/10/CS001",
+  "id_legal_norm": "FSM 2549/2011",
+  "holding": "La Corte Suprema revocó la sentencia de la cámara que había declarado inadmisible el recurso de casación contra el rechazo del planteo por violación al plazo razonable. El Tribunal consideró que la cámara omitió tratar debidamente los agravios conducentes y los hitos procesales expuestos por la defensa, resolviendo mediante afirmaciones dogmáticas en detrimento de la defensa en juicio y el debido proceso.",
+  "puntos_clave": [
+   "La CSJN dejó sin efecto la resolución de inadmisibilidad dictada por la cámara.",
+   "Se cuestionó que la cámara desestimara el planteo de plazo razonable mediante afirmaciones dogmáticas.",
+   "Los recurrentes habían acreditado hitos procesales relevantes y circunstancias que ameritaban el tratamiento de la cuestión federal."
+  ],
+  "impacto_practico": "Obliga a los tribunales de alzada a tratar de manera fundada los agravios sobre afectación del plazo razonable, evitando rechazos dogmáticos cuando se invocan circunstancias procesales concretas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "plazo razonable",
+   "debido proceso",
+   "recurso de casación",
+   "defensa en juicio"
+  ],
+  "cita_sugerida": "CSJN, FSM 002549/2011/TO01/10/CS001, Incidente Nº 10 - QUERELLANTE: UNIDAD DE INFORMACIÓN FINANCIERA Y OTRO IMPUTADO: SCARPELLO , WILFREDO GERMAN s/INCIDENTE DE RECURSO EXTRAORDINARIO",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la cámara omitió habilitar su instancia para el tratamiento de aquella cuestión federal",
+   "a través de afirmaciones dogmáticas, la cámara omitió habilitar su instancia",
+   "los recurrentes pusieron de manifiesto la existencia de circunstancias que prima facie permitían asegurar seriamente"
+  ],
+  "extracto_oficial": "La cámara declaró inadmisibles los recursos de casación que planteaban agravios dirigidos contra el rechazo por parte del tribunal oral del planteo relacionado con la vulneración del derecho a ser juzgado dentro de un plazo razonable. Sostuvo para ello que las defensas no habían demostrado la irrazonabilidad de la prolongación del proceso. La Corte dejó sin efecto esta sentencia al entender que resolvió la inadmisibilidad de las impugnaciones sin hacerse cargo, debidamente, de los planteos oportunamente formulados y conducentes para la solución del caso. En efecto, los apelantes llevaron ante ",
+  "oficial": {
+   "materia_oficial": "PENAL",
+   "relevancia": 3,
+   "sentencia_arbitraria": true,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8356831"
+  },
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-23T07:10:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "ad41e5d27da4",
   "url_hash": "ad41e5d27da432506a30a6d3926f69faf59b9163546b581b7a69b6caa75501c0",
   "fuente": "infobae",
@@ -572,6 +2128,65 @@
   "oficial": {},
   "fecha": "2026-12-22T14:44:29+00:00",
   "ingresado": "2026-12-22T19:06:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "255e05adfdda",
+  "url_hash": "255e05adfdda28ac3b896f231b6413092f826f36bb18e114d61db6ecabd15fa0",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105148-a-cara-descubierta",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan medida cautelar contra el uso de reconocimiento facial y descuentos salariales en Emova",
+  "titulo_original": "A cara descubierta",
+  "bajada": "La Cámara del Trabajo confirmó por mayoría el rechazo de una cautelar solicitada para frenar el control de asistencia biométrico y los descuentos salariales.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo - Sala de Acuerdos",
+  "caratula": "CALABRESE LEONARDO DANEIL Y OTROS c/ EMOVA MOVILIDAD SA s/ ACCION DECLARATIVA",
+  "identificador_legal": "CNT 38.887/2026/CA1",
+  "id_legal_norm": "CNT 38887/2026",
+  "holding": "La Cámara confirmó el rechazo de la medida cautelar innovativa al considerar que no se acreditó prima facie la verosimilitud del derecho ni el peligro en la demora, y que profundizar en la validez del sistema de reconocimiento facial implicaría adelantar opinión sobre el fondo del asunto.",
+  "puntos_clave": [
+   "Los trabajadores solicitaron suspender el reconocimiento facial y los descuentos salariales por falta de registro.",
+   "El voto mayoritario sostuvo que el análisis de la normativa sobre datos personales excede el marco limitado de la medida cautelar.",
+   "La disidencia advirtió sobre la quita salarial del 20% y la afectación al tratamiento de datos biométricos sensibles."
+  ],
+  "impacto_practico": "Útil para litigantes en derecho laboral y protección de datos, delimitando los recaudos probatorios exigidos para obtener medidas cautelares ante sistemas de control biométrico empresariales.",
+  "normas_citadas": [
+   "Ley de Contrato de Trabajo",
+   "Ley 25326",
+   "Convenio 108",
+   "art. 232 del CPCCN",
+   "art. 68 del CPCCN"
+  ],
+  "etiquetas": [
+   "reconocimiento facial",
+   "medida cautelar",
+   "datos biométricos",
+   "descuentos salariales",
+   "poder de direccion"
+  ],
+  "cita_sugerida": "CNTrab., Sala de Acuerdos, “Calabrese Leonardo Daneil y otros c/ Emova Movilidad SA s/ Acción Declarativa”, 14/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063516-original.pdf"
+  },
+  "fecha": "2026-12-22T09:36:12+00:00",
+  "ingresado": "2026-12-23T07:21:51+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -932,6 +2547,61 @@
   "oficial": {},
   "fecha": "2026-12-22T06:58:39+00:00",
   "ingresado": "2026-12-22T07:42:33+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1efdeb3bf34f",
+  "url_hash": "1efdeb3bf34f5e4776bea55a5b9b0f0e74ee2a1d5ffd65382b08b1e76d48d540",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105099-la-paternidad-no-tiene-boton-de-deshacer",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan nulidad de reconocimiento de paternidad realizado a sabiendas de la falta de vínculo biológico",
+  "titulo_original": "La paternidad no tiene botón de deshacer",
+  "bajada": "La Cámara confirmó el rechazo de la acción de nulidad deducida por un hombre que reconoció a un niño hace treinta años a pesar de saber que no era su hijo biológico, al no acreditarse vicios en la voluntad ni la existencia de un error.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa, Sala IV",
+  "caratula": "F. R. F. c/ F. E. A. s/ Acción de nulidad",
+  "identificador_legal": "Expte. Nº 187315 - 25269 r.C.A.",
+  "id_legal_norm": "EXPTE. No 187315 - 25269 R.C.A",
+  "holding": "La acción de nulidad del reconocimiento filiatorio es de carácter excepcional y requiere la prueba fehaciente de un vicio en la voluntad del otorgante. Quien reconoció legalmente a un hijo a sabiendas de la inexistencia de vínculo biológico no puede pretender revocar el acto tres décadas después invocando un supuesto error reciente cuando carece de respaldo probatorio idóneo, debiendo prevalecer la estabilidad del estado de familia y la protección de la identidad.",
+  "puntos_clave": [
+   "La carga probatoria de demostrar el error o vicio en la voluntad recae sobre el reconociente que acciona por nulidad.",
+   "El reconocimiento de paternidad realizado a sabiendas de la falta de vínculo biológico constituye un acto no susceptible de retracción unilateral.",
+   "La anulación del reconocimiento genera efectos retroactivos que impactan severamente sobre el derecho fundamental a la identidad del hijo."
+  ],
+  "impacto_practico": "Establece un límite riguroso para las pretensiones de anulación de vínculos filiatorios basadas en el arrepentimiento o en alegaciones de conocimiento tardío sin sustento probatorio, reafirmando la irrevocabilidad del reconocimiento cuando se efectuó con pleno conocimiento de la realidad biológica.",
+  "normas_citadas": [
+   "art. 593 del Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "filiación",
+   "reconocimiento de paternidad",
+   "nulidad de acto jurídico",
+   "derecho a la identidad",
+   "superior interés del niño"
+  ],
+  "cita_sugerida": "Cám. Apel. Civ. Com. Lab. y de Minería de Santa Rosa, Sala IV, La Pampa, \"F. R. F. c/ F. E. A. s/ Acción de nulidad\", 03/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063450-original.pdf"
+  },
+  "fecha": "2026-12-22T06:29:00+00:00",
+  "ingresado": "2026-12-23T07:22:19+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -1685,14 +3355,23 @@
   "oficial": {},
   "fecha": "2026-12-21T15:00:00+00:00",
   "ingresado": "2026-12-22T07:34:17+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105164-la-scba-armo-su-mapa",
+    "titulo": "La SCBA armó su mapa",
+    "fecha": "2026-12-22T14:15:25+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-23T07:21:38+00:00"
  },
  {
   "id": "39ff27bb3a9d",
@@ -3747,7 +5426,15 @@
   "oficial": {},
   "fecha": "2026-12-18T21:08:24+00:00",
   "ingresado": "2026-12-19T06:07:27+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105168-martir-en-telegram-condena-con-google-translate",
+    "titulo": "Mártir en Telegram, condena con Google Translate",
+    "fecha": "2026-12-22T16:40:32+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
@@ -3756,7 +5443,8 @@
     "caratula descartado: no figura en la fuente"
    ]
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-23T07:21:05+00:00"
  },
  {
   "id": "e460caee3e0c",
