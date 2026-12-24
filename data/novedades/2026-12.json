@@ -1,5 +1,831 @@
 [
  {
+  "id": "6e2ccc77954f",
+  "url_hash": "6e2ccc77954fbf2368362dd3ece1fa5e7f86479b261758b816f4ac21fd98f58c",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/24/la-camara-civil-ordeno-indemnizar-a-una-madre-que-afronto-sola-el-embarazo-adolescente-y-la-crianza-de-su-hija/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Civil ordena indemnizar a madre por embarazo adolescente y crianza solitaria",
+  "titulo_original": "La Cámara Civil ordenó indemnizar a una madre que afrontó sola el embarazo adolescente y la crianza de su hija",
+  "bajada": "La Cámara Civil elevó a $8 millones la indemnización para una joven por falta de reconocimiento paterno y fijó $4 millones para su madre por los perjuicios de afrontar sola el embarazo adolescente y la crianza.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil (Sala B)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La falta injustificada de reconocimiento filial voluntario por parte del progenitor causa un daño moral autónomo tanto a la adolescente —afectando su derecho a la identidad— como a la madre, quien afrontó en solitario y durante su adolescencia las cargas materiales y afectivas del embarazo, el nacimiento y la crianza, correspondiendo además el reintegro de los gastos erogados.",
+  "puntos_clave": [
+   "Se elevó a $8 millones la indemnización por daño moral a favor de la hija por la prolongada falta de reconocimiento paterno.",
+   "Se reconoció un daño moral de $3 millones a la madre por haber afrontado sola el embarazo adolescente y la crianza.",
+   "Se ordenó el pago de $1 millón en concepto de reintegro de gastos de embarazo y nacimiento con intereses desde 2009."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos reclamar de manera autónoma indemnizaciones por daño moral y gastos materiales para las madres que afrontaron la crianza en solitario debido a la reticencia al reconocimiento filial, ponderando la conducta procesal reticente del demandado.",
+  "normas_citadas": [
+   "Convención sobre los Derechos del Niño"
+  ],
+  "etiquetas": [
+   "filiación",
+   "daño moral",
+   "reconocimiento filial",
+   "responsabilidad parental"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala B, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-24T04:49:41+00:00",
+  "ingresado": "2026-12-24T07:34:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b669afc960cb",
+  "url_hash": "b669afc960cb2fdaef907e46e0e1dcad4348cd0242f53dd07646affa15a677b4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/24/salia-del-banco-y-cayo-en-una-rampa-peatonal-la-justicia-confirmo-la-responsabilidad-de-la-municipalidad/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman condena a municipio por caída de una mujer en rampa peatonal defectuosa",
+  "titulo_original": "Salía del banco y cayó en una rampa peatonal: la Justicia confirmó la responsabilidad de la municipalidad",
+  "bajada": "La Cámara de Apelación en lo Contencioso Administrativo de San Nicolás ratificó la responsabilidad municipal y mantuvo la indemnización fijada en primera instancia por los daños sufridos en una rampa peatonal.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de San Nicolás",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara confirmó la sentencia de condena al municipio al considerar acreditada la responsabilidad objetiva y el defectuoso estado de conservación de un vado peatonal que presentaba desniveles, pendientes antirreglamentarias y carecía de superficie antideslizante, descartando asimismo que hubiera existido culpa de la víctima.",
+  "puntos_clave": [
+   "Se confirmó la responsabilidad de la municipalidad por los daños derivados de deficiencias constructivas y de conservación en una rampa peatonal.",
+   "El tribunal determinó que la normativa local impone deberes específicos de accesibilidad y seguridad sobre los espacios públicos y vías de circulación.",
+   "Se ratificó el rechazo de la demanda contra la entidad bancaria frentista por tratarse de un elemento estructural de uso público ajeno a su control."
+  ],
+  "impacto_practico": "Útil para litigantes y asesores jurídicos municipales en demandas por daños y perjuicios derivados de deficiencias en la infraestructura urbana, delimitando la responsabilidad estatal frente al deber de mantenimiento de la vía pública.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad estatal",
+   "daños y perjuicios",
+   "vía pública",
+   "municipio"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de San Nicolás, 24/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-24T04:49:22+00:00",
+  "ingresado": "2026-12-24T07:34:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ddcacd203bfd",
+  "url_hash": "ddcacd203bfdb2acedf85f5a36adf1b6d48b598296ba5564e8b6f8359448a2e6",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/24/la-barrera-de-telepeaje-golpeo-su-auto-demandaron-a-la-concesionaria-y-la-justicia-ordeno-indemnizarlos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad de concesionaria vial por caída de barrera de telepeaje",
+  "titulo_original": "La barrera de telepeaje golpeó su auto, demandaron a la concesionaria y la Justicia ordenó indemnizarlos",
+  "bajada": "La Cámara Comercial revocó el fallo de primera instancia y condenó a una concesionaria vial a indemnizar a dos usuarios tras el impacto de una barrera de telepeaje contra su vehículo.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial, Sala F",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Comercial determinó que, en el marco de una relación de consumo, pesa sobre la concesionaria vial la carga de aportar los registros técnicos de sus sensores y sistemas cuando se cuestiona el funcionamiento de una barrera de telepeaje. Ante la falta de prueba liberatoria por parte de la empresa y la acreditación de indicios concordantes por los usuarios, se presume su responsabilidad objetiva por el daño ocasionado.",
+  "puntos_clave": [
+   "Se aplica el deber de colaboración probatoria de la proveedora en las relaciones de consumo.",
+   "La omisión de la empresa en aportar registros técnicos válidos impide trasladar el perjuicio probatorio al consumidor.",
+   "Se admitieron indemnizaciones por incapacidad física, gastos, daño moral y daños materiales a determinar en ejecución."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de consumo y daños contra concesionarios viales, ya que refuerza la obligación de las empresas de aportar registros técnicos y distribuye las cargas probatorias ante fallas en sistemas de telepeaje.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "telepeaje",
+   "relación de consumo",
+   "concesionaria vial",
+   "daño material",
+   "carga probatoria"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Comercial, Sala F, 24/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-24T04:49:01+00:00",
+  "ingresado": "2026-12-24T07:35:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f3f4ede84477",
+  "url_hash": "f3f4ede84477424407a70c797ea0a7d944f8f021b3d41752e70321cb5862abc5",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352343/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Resolución General 1184/2026 - CNV: Simplificación de regímenes automáticos de oferta pública",
+  "titulo_original": "Resolución General 1184/2026 — Comisión Nacional de Valores: Normas (N.T. 2013 y mod.). Modificación.",
+  "bajada": "La Comisión Nacional de Valores simplificó y sistematizó los regímenes de oferta pública con autorización automática para reducir costos y plazos en el mercado de capitales.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Comisión Nacional de Valores",
+  "caratula": "PROYECTO DE RESOLUCIÓN GENERAL S/ SIMPLIFICACIÓN REGÍMENES AUTOMÁTICOS (MOD. CAPÍTULO V DEL TÍTULO II DE LAS NORMAS (N.T. 2013 Y MOD.))",
+  "identificador_legal": "Resolución General 1184/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 1184/2026",
+  "holding": "La Comisión Nacional de Valores reordenó y sistematizó el Capítulo V del Título II de sus Normas (N.T. 2013 y mod.) con el fin de unificar disposiciones comunes de los regímenes de autorización automática de valores negociables, agilizar trámites, exigir mayor transparencia sobre factores de riesgo e historial de pagos de las emisoras, y eliminar la exclusión de las entidades financieras para la emisión de acciones bajo determinados regímenes.",
+  "puntos_clave": [
+   "Se sistematizan y reorganizan los regímenes de oferta pública con autorización automática de valores negociables (bajo impacto, mediano impacto, ampliada y financiamiento colectivo).",
+   "Se exige la inclusión de información sobre factores de riesgo, capitalización, endeudamiento e historial de incumplimientos de pagos en el Documento de Oferta y Prospectos.",
+   "Se elimina la exclusión de las Entidades Financieras para la emisión de acciones bajo los regímenes de bajo impacto, mediano impacto y ampliado, equiparándolas al tratamiento de las obligaciones negociables."
+  ],
+  "impacto_practico": "Permite a los emisores agilizar sus procesos de financiamiento y aprovechar ventanas de oportunidad mediante la reducción de cargas regulatorias, al tiempo que refuerza los estándares de información para la protección de los inversores.",
+  "normas_citadas": [
+   "Ley de Mercado de Capitales",
+   "Ley de Financiamiento Productivo",
+   "art. 19 inciso g) de la Ley de Mercado de Capitales",
+   "art. 19 inciso h) de la Ley de Mercado de Capitales",
+   "artículo 81 de la Ley de Mercado de Capitales"
+  ],
+  "etiquetas": [
+   "comisión nacional de valores",
+   "oferta pública",
+   "autorización automática",
+   "mercado de capitales",
+   "normas cnv"
+  ],
+  "cita_sugerida": "Comisión Nacional de Valores, Resolución General 1184/2026, Boletín Oficial 24/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Que, en línea con ello, se requiere adecuar continuamente la normativa vigente a las circunstancias actuales del mercado",
+   "Que la experiencia recogida desde la implementación de los Regímenes de Oferta Pública con Autorización Automática",
+   "Que, en consecuencia, resulta procedente agrupar las disposiciones comunes a las emisiones de ON y de acciones"
+  ],
+  "extracto_oficial": "Normas (N.T. 2013 y mod.). Modificación. ARTÍCULO 1°.- Sustituir en el artículo 2° de la Sección II del Capítulo II del Título I de las NORMAS (N.T. 2013 y mod.), los siguientes términos definidos: “(…) “Documento de Oferta” significa un Documento de Oferta Preliminar y/o un Documento de Oferta Definitivo. “Oferta Pública de Acciones con Autorización Automática por su Bajo Impacto” significa el régimen de autorización automática previsto en las Secciones IX, XI y XII del Capítulo V del Título II de estas Normas. “Oferta Pública de ON",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:24:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "da00b4524619",
+  "url_hash": "da00b4524619c685c8efd3e0a4f8dc09d73b6df5cd5225ac03487cef334a8ede",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352344/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CNV: Modificación del cronograma de adecuación contable para ALyC",
+  "titulo_original": "Resolución General 1185/2026 — Comisión Nacional de Valores: Normas (N.T. 2013 y mod.). Modificación.",
+  "bajada": "La Comisión Nacional de Valores prorrogó el plazo para que los Agentes de Liquidación y Compensación adecuen sus sistemas contables al régimen informativo de indicadores financieros.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Comisión Nacional de Valores",
+  "caratula": "",
+  "identificador_legal": "Resolución General 1185/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 1185/2026",
+  "holding": "Se sustituye el artículo 27 del Capítulo V del Título XVIII de las Normas (N.T. 2013 y mod.), estableciendo que los ALyC deberán adecuar sus sistemas contables para dar cumplimiento a las disposiciones sobre indicadores financieros para los ejercicios que comiencen a partir del 30 de junio de 2027.",
+  "puntos_clave": [
+   "Prórroga del cronograma de adecuación de sistemas contables para ALyC.",
+   "Nueva fecha de exigibilidad fijada para ejercicios que comiencen a partir del 30 de junio de 2027.",
+   "Obligación de mantener mecanismos y controles internos hasta la implementación definitiva."
+  ],
+  "impacto_practico": "Otorgar un plazo adicional a los Agentes de Liquidación y Compensación para realizar los ajustes operativos y contables necesarios para cumplir con los requerimientos de la RG 1130.",
+  "normas_citadas": [
+   "RG N° 1130",
+   "Ley de Mercado de Capitales"
+  ],
+  "etiquetas": [
+   "cnv",
+   "alyc",
+   "mercado de capitales",
+   "régimen informativo"
+  ],
+  "cita_sugerida": "Comisión Nacional de Valores, Resolución General 1185/2026, 23/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "CRONOGRAMA DE ADECUACIÓN DE LOS SISTEMAS DE REGISTRACIÓN CONTABLE",
+   "para los ejercicios que comiencen a partir del 30 de junio de 2027"
+  ],
+  "extracto_oficial": "Normas (N.T. 2013 y mod.). Modificación. ARTÍCULO 1°.- Sustituir el artículo 27 del Capítulo V del Título XVIII de las NORMAS (N.T. 2013 y mod.), por el siguiente texto: “CRONOGRAMA DE ADECUACIÓN DE LOS SISTEMAS DE REGISTRACIÓN CONTABLE. RG N° 1130. ARTÍCULO 27.- Los ALyC indicados en el artículo 37 del Capítulo II del Título VII de estas Normas, deberán adecuar sus sistemas contables a los fines de dar cumplimiento con las disposiciones del artículo 41 del Capítulo II del Título VII de estas Normas, para los ejercicios que comiencen",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:24:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bcc01fc5c9ac",
+  "url_hash": "bcc01fc5c9ac276f48ca8b3147a89f750bf486ca40eda239af47331052ffd928",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352347/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del Código Alimentario Argentino: nuevos hongos y vegetales en suplementos",
+  "titulo_original": "Resolución Conjunta 11/2026 — Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "bajada": "Se actualiza el artículo 1381 del Código Alimentario Argentino para incorporar nuevas especies de hongos y vegetales destinados a la formulación de suplementos dietarios.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 11/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 11/2026",
+  "holding": "Se sustituye el artículo 1381 del Código Alimentario Argentino para incorporar formalmente diversas especies de hongos (como Inonotus obliquus, Cordyceps militaris y Trametes versicolor) y vegetales (como Withania somnifera, Bacopa monnieri, Emblica officinalis y Silybum marianum) como ingredientes autorizados en suplementos dietarios, armonizando la normativa nacional con estándares internacionales y otorgando marco regulatorio a las economías regionales.",
+  "puntos_clave": [
+   "Sustitución integral del artículo 1381 del Código Alimentario Argentino en materia de hierbas y vegetales.",
+   "Incorporación de especies fúngicas como Chaga, Cordyceps militaris y Cola de pavo para suplementos dietarios.",
+   "Inclusión de nuevos vegetales y extractos estandarizados tales como Ashwagandha, Brahmi, Amla y Cardo mariano."
+  ],
+  "impacto_practico": "Permite a los elaboradores y comercializadores de suplementos dietarios utilizar legalmente nuevas especies de hongos y vegetales, estableciendo los recaudos de partes usadas y un marco normativo claro frente a las exigencias bromatológicas.",
+  "normas_citadas": [
+   "Decreto N° 815/1999",
+   "Decreto N° 50/2019",
+   "Decreto N° 35/2025"
+  ],
+  "etiquetas": [
+   "código alimentario argentino",
+   "suplementos dietarios",
+   "hongos comestibles",
+   "vegetales",
+   "anmat"
+  ],
+  "cita_sugerida": "Resolución Conjunta 11/2026, Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Sustitúyese el Artículo 1381, en el título Hierbas/vegetales del Código Alimentario Argentino",
+   "Incorpórase al listado del artículo 1381, en el Título “Vegetales, hongos y otros”"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Sustitúyese el Artículo 1381, en el título Hierbas/vegetales del Código Alimentario Argentino, el que quedará redactado de la siguiente manera: “Vegetales, hongos y otros. Podrán adicionarse los vegetales, hongos y/u otras especies previstas en el presente Código. Su inclusión queda sujeta al cumplimiento de las especificaciones y limitaciones vigentes sobre partes utilizadas, variedades y sustancias restringidas. Solo se permitirá su uso cuando: a) exista evidencia documentada de",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:25:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b20d11ae7ebb",
+  "url_hash": "b20d11ae7ebb1f6953463ee29cc663236244843b69dac0b4b456635727c08a15",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352345/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Resolución Conjunta 5/2026: Captura total permisible de corvina para el año 2027",
+  "titulo_original": "Resolución Conjunta 5/2026 — Comisión Administradora del Río de la Plata y Comisión Técnica Mixta del Frente Marítimo",
+  "bajada": "Se fija la captura total permisible de corvina en 46.000 toneladas para el año 2027 en el área del Tratado del Río de la Plata y su Frente Marítimo, distribuyendo cuotas iguales entre Argentina y Uruguay.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Otro",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Comisión Administradora del Río de la Plata y Comisión Técnica Mixta del Frente Marítimo",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 5/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 5/2026",
+  "holding": "Ambas Comisiones adoptaron medidas de conservación y manejo sustentable del recurso corvina estableciendo una captura total permisible de 46.000 toneladas para el año 2027, de las cuales 42.000 se habilitan para la pesca y 4.000 se destinan a reserva administrativa, dividiendo los cupos pesqueros en partes iguales entre la República Argentina y la República Oriental del Uruguay.",
+  "puntos_clave": [
+   "Fijación de una captura total permisible de 46.000 toneladas para la especie corvina para el año 2027.",
+   "Establecimiento de una reserva administrativa de hasta 4.000 toneladas sujeta a resolución fundada.",
+   "Distribución paritaria del cupo de pesca habilitado, asignando 21.000 toneladas a Argentina y 21.000 toneladas a Uruguay."
+  ],
+  "impacto_practico": "Permite a los operadores pesqueros y autoridades regulatorias de Argentina y Uruguay conocer los límites de captura, cupos y reservas administrativas aplicables a la pesca de corvina en el área del Tratado durante el año 2027.",
+  "normas_citadas": [
+   "Resolución Conjunta Nº 2/2006",
+   "Artículos 54, 55, 66 incisos a) y b), 80 y 82 incisos a), b), c) y d) del Tratado del Río de la Plata y su Frente Marítimo"
+  ],
+  "etiquetas": [
+   "pesca",
+   "corvina",
+   "recurso natural",
+   "tratado bilateral"
+  ],
+  "cita_sugerida": "Comisión Administradora del Río de la Plata y Comisión Técnica Mixta del Frente Marítimo, Resolución Conjunta 5/2026, 16 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Fíjese una captura total permisible de 46.000 toneladas",
+   "República Argentina: 21.000 toneladas República Oriental del Uruguay: 21.000 toneladas"
+  ],
+  "extracto_oficial": "Artículo 1º) Fíjese una captura total permisible de 46.000 toneladas para la especie corvina (Micropogonias furnieri) en el área geográfica del Tratado del Río de la Plata y su Frente Marítimo para el año 2027. Artículo 2º) De la captura total permisible establecida en el Artículo 1°, habilítense para la pesca 42.000 toneladas y fíjese una reserva administrativa de hasta 4.000 toneladas, de la que podrá disponerse mediante Resolución fundada. Artículo 3º) Fíjense los siguientes cupos de distrib",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:25:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "90d5f393a6ff",
+  "url_hash": "90d5f393a6ffc374ff1a0b6be25220cbc0681379745a944e5ea250bb5e3a429c",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352348/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del Código Alimentario Argentino: Aceite de coco virgen y neutro",
+  "titulo_original": "Resolución Conjunta 12/2026 — Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "bajada": "Se actualiza el Código Alimentario Argentino para diferenciar el aceite de coco virgen del aceite de coco neutro, estableciendo los parámetros técnicos y fisicoquímicos para cada producto.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 12/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 12/2026",
+  "holding": "La norma modifica el Artículo 538 e incorpora el Artículo 538 bis al Capítulo VII del Código Alimentario Argentino, distinguiendo formalmente el procedimiento de obtención, las características organolépticas y los parámetros fisicoquímicos entre la grasa o aceite de coco virgen (por prensado) y la grasa o aceite de coco neutro (por extracción química y refinación).",
+  "puntos_clave": [
+   "Sustitución del artículo 538 del CAA para definir las especificaciones técnicas del aceite de coco virgen.",
+   "Incorporación del artículo 538 bis del CAA para regular el aceite de coco neutro obtenido por vía química.",
+   "Establecimiento de los parámetros fisicoquímicos, índices de refracción, saponificación y puntos de humeo para ambos tipos de aceite."
+  ],
+  "impacto_practico": "Permite a los operadores económicos y bromatológicos encuadrar adecuadamente los productos derivados del coco según su método de producción y exigencias reglamentarias.",
+  "normas_citadas": [
+   "Decreto N° 815/1999",
+   "Decreto N° 50/2019",
+   "Codex Stan 210-1999"
+  ],
+  "etiquetas": [
+   "código alimentario argentino",
+   "alimentos grasos",
+   "aceite de coco",
+   "anmat"
+  ],
+  "cita_sugerida": "Resolución Conjunta 12/2026, Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca, 18/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Sustitúyese el Artículo 538 del Capítulo VII, “ALIMENTOS GRASOS” del Código Alimentario Argentino",
+   "Incorpórase el Artículo 538 bis en el Capítulo VII, “ALIMENTOS GRASOS” del Código Alimentario Argentino",
+   "La presente resolución entrará en vigencia al día siguiente de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA."
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Sustitúyese el Artículo 538 del Capítulo VII, “ALIMENTOS GRASOS” del Código Alimentario Argentino, el que quedará redactado de la siguiente manera: “Artículo 538: Se denomina Grasa o Aceite de coco virgen a la materia grasa extraída del endospermo de la semilla del fruto del cocotero (Cocos nucifera y Cocos butyracea). La forma de extracción (método de obtención) deberá ser por procedimientos mecánicos y por aplicación únicamente de calor. Podrá ser purificado por lavado, sediment",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:26:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5255d7f584c2",
+  "url_hash": "5255d7f584c2bc22bb9d3f20a015a91f91f5f64427f8f592f531c4b1e2bb716a",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352342/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ARCA: Régimen de información para el Registro Público de Beneficiarios Finales",
+  "titulo_original": "Resolución General 5941/2026 — Agencia de Recaudación y Control Aduanero: Procedimiento. Ley N° 27.739. Registro Público de Beneficiarios Finales. Régimen de información. Organismos Públicos. Su...",
+  "bajada": "Se establece un régimen de información trimestral a cargo de determinados organismos públicos para mantener actualizado el Registro Público de Beneficiarios Finales.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5941/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5941/2026",
+  "holding": "La Agencia de Recaudación y Control Aduanero dispuso la implementación de un régimen de información periódico y obligatorio destinado a organismos públicos y sujetos obligados, con el fin de aportar los datos recabados en sus ámbitos de competencia sobre beneficiarios finales, estructurando formalidades de presentación y plazos de cumplimiento.",
+  "puntos_clave": [
+   "Obliga a determinados organismos públicos y sujetos comprendidos a informar trimestralmente sobre beneficiarios finales.",
+   "Detalla los datos específicos a suministrar tanto para residentes como para no residentes, incluyendo cadenas de titularidad.",
+   "Establece la vigencia desde su publicación y su aplicación para el primer trimestre calendario del año 2027."
+  ],
+  "impacto_practico": "Permite a los organismos públicos y sujetos obligados conocer el procedimiento y los datos requeridos para cumplir en tiempo y forma con la carga trimestral ante el Registro Público de Beneficiarios Finales de la ARCA.",
+  "normas_citadas": [
+   "Ley N° 27.739",
+   "Resolución General N° 5.529",
+   "Ley N° 25.246",
+   "Decreto N° 618/1997"
+  ],
+  "etiquetas": [
+   "beneficiarios finales",
+   "arca",
+   "régimen de información",
+   "registro público"
+  ],
+  "cita_sugerida": "Agencia de Recaudación y Control Aduanero, Resolución General 5941/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Establecer un régimen de información a cumplir por los sujetos enumerados",
+   "Los sujetos obligados por el artículo 1° de la presente deberán informar trimestralmente",
+   "Las disposiciones de esta resolución general entrarán en vigencia el día de su publicación"
+  ],
+  "extracto_oficial": "Procedimiento. Ley N° 27.739. Registro Público de Beneficiarios Finales. Régimen de información. Organismos Públicos. Su... ALCANCE ARTÍCULO 1°.- Establecer un régimen de información a cumplir por los sujetos enumerados en los incisos 19 y 20 del artículo 20 de la Ley Nº 25.246 y sus modificaciones y demás organismos públicos, alcanzados en los términos del artículo 28 de la Ley N° 27.739, a fin de brindar la información referida a las personas humanas que revistan la condición de beneficiarios finales, obrante en sus respectivos ámbitos de actuación. DATOS A SUMINISTRAR ARTÍCULO 2°.- Los suje",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:23:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4fae5af9eb6c",
+  "url_hash": "4fae5af9eb6c9bb0febce71902e08d1a3b8ef6d669bdcab01a11f85476480d23",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352349/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del Código Alimentario Argentino sobre margarinas",
+  "titulo_original": "Resolución Conjunta 13/2026 — Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "bajada": "Se actualiza el artículo 551 del Código Alimentario Argentino respecto a la denominación, composición y requisitos de envasado de las margarinas.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca",
+  "caratula": "",
+  "identificador_legal": "Resolución Conjunta 13/2026",
+  "id_legal_norm": "RESOLUCION CONJUNTA 13/2026",
+  "holding": "Se modifica el Artículo 551 del Código Alimentario Argentino en lo relativo a la exigencia de emplear exclusivamente color rojo en los envases de margarinas, adaptándose a nuevas tecnologías de impresión y materiales de envasado, y actualizando la definición, ingredientes, aditivos y características físico-químicas exigidas.",
+  "puntos_clave": [
+   "Sustitución integral del Artículo 551 del Código Alimentario Argentino referido a las margarinas.",
+   "Actualización de los requisitos de envasado para admitir nuevas tecnologías sin la exigencia exclusiva de tinta roja.",
+   "Establecimiento de las especificaciones de composición, aditivos permitidos, características físicas y criterios microbiológicos."
+  ],
+  "impacto_practico": "Permite a los fabricantes de margarinas utilizar nuevos materiales de envasado y tecnologías de impresión sin la limitación anterior del uso exclusivo de tinta roja, adecuando los estándares normativos a la industria actual.",
+  "normas_citadas": [
+   "Decreto 815/1999",
+   "Decreto 50/2019",
+   "Artículo 551 del Código Alimentario Argentino",
+   "Artículo 1324 del Código Alimentario Argentino",
+   "Artículo 523 bis del Código Alimentario Argentino",
+   "Artículo 548 del Código Alimentario Argentino"
+  ],
+  "etiquetas": [
+   "código alimentario argentino",
+   "margarinas",
+   "envasado",
+   "normativa sanitaria"
+  ],
+  "cita_sugerida": "Resolución Conjunta 13/2026, Secretaría de Gestión Sanitaria y Secretaría de Agricultura, Ganadería y Pesca, 24 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "ha solicitado la modificación del Artículo 551 del Capítulo VII",
+   "La presente Resolución entrará en vigencia al día siguiente de su publicación"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Sustitúyese el Artículo 551 del Código Alimentario Argentino (CAA), el que quedará redactado de la siguiente manera: “Artículo 551: Con la denominación de margarina, se entiende el alimento constituido por una fase acuosa íntimamente mezclada con una fase grasa alimenticia formando una emulsión plástica. La fase grasa podrá estar constituida por: a) Grasas animales comestibles (enteras o fraccionadas) b) Aceites vegetales comestibles (enteros o fraccionados) c) Aceites y/o grasas",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:26:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2dc26c00a710",
+  "url_hash": "2dc26c00a7108780e2008905723e51bb1be86a90b7cf87df83cef399be28b825",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352329/20261224",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1527/2026 - Homologación de Acta Acuerdo Convenio Colectivo APN",
+  "titulo_original": "Decreto 1527/2026 — Acuerdos: Homologación.",
+  "bajada": "Se homologa el acta acuerdo que incorpora a la Obra Social de las Fuerzas Federales de Seguridad y a su personal al Convenio Colectivo de Trabajo General para la Administración Pública Nacional y al régimen del SINEP.",
+  "tipo": "Norma",
+  "materia": "Laboral",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1527/2026",
+  "id_legal_norm": "DECRETO 1527/2026",
+  "holding": "Se dispuso la homologación del Acta Acuerdo del 17 de noviembre de 2026 de la Comisión Negociadora del Convenio Colectivo de Trabajo General para la Administración Pública Nacional, incorporando a la Obra Social de las Fuerzas Federales de Seguridad (OSFFESEG) y a su personal al Anexo I del Convenio Colectivo General y bajo el régimen del Sistema Nacional de Empleo Público (SINEP).",
+  "puntos_clave": [
+   "Homologación del Acta Acuerdo de la Comisión Negociadora del Convenio Colectivo General de la APN.",
+   "Inclusión de la Obra Social de las Fuerzas Federales de Seguridad en el Anexo I del Convenio Colectivo General.",
+   "Sometimiento del personal de la mencionada obra social al régimen del Sistema Nacional de Empleo Público (SINEP)."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y agentes de la administración pública verificar la integración formal del personal de la OSFFESEG al régimen del SINEP y al Convenio Colectivo de Trabajo General de la APN.",
+  "normas_citadas": [
+   "Ley N° 24.185",
+   "Decreto N° 214/2006",
+   "Decreto N° 88/2026",
+   "Decreto N° 2098/2008",
+   "Constitución Nacional"
+  ],
+  "etiquetas": [
+   "empleo público",
+   "convenio colectivo",
+   "homologación",
+   "fuerzas federales de seguridad",
+   "sinep"
+  ],
+  "cita_sugerida": "Decreto 1527/2026, Poder Ejecutivo Nacional, 23 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Homológase el Acta Acuerdo del 17 de noviembre de 2026",
+   "Incorpórase a la OBRA SOCIAL DE LAS FUERZAS FEDERALES DE SEGURIDAD"
+  ],
+  "extracto_oficial": "Homologación. ARTÍCULO 1°.- Homológase el Acta Acuerdo del 17 de noviembre de 2026 de la Comisión Negociadora del Convenio Colectivo de Trabajo General para la Administración Pública Nacional, que como IF-2026-111784408-APN-DARLSP#MCH forma parte integrante de la presente medida. ARTÍCULO 2°.- Incorpórase a la OBRA SOCIAL DE LAS FUERZAS FEDERALES DE SEGURIDAD (OSFFESEG) y su Personal en el Anexo I del Convenio Colectivo de Trabajo General para la Administración Pública Nacional, homologado por el Decreto N°",
+  "oficial": {},
+  "fecha": "2026-12-24T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:23:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "84d23869178c",
+  "url_hash": "84d23869178c742703aa84036e403a719143a00e42d774f033b301d5f4a522b5",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/argentinos-reclutados-para-la-guerra-entre-rusia-y-ucrania-arrepentidos-de-tiktok-desaparecidos-y-nuevas-victimas/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Investigan causas penales por la captación y trata de argentinos reclutados para la guerra",
+  "titulo_original": "Argentinos reclutados para la guerra entre Rusia y Ucrania: “arrepentidos de TikTok”, desaparecidos y nuevas víctimas",
+  "bajada": "La Justicia Federal investiga al menos cinco causas por la trata de personas y reclutamiento de ciudadanos argentinos para combatir en los ejércitos de Rusia y Ucrania.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Justicia Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Existen al menos cinco causas penales en la Justicia Federal argentina que investigan a organizaciones y personas dedicadas a la captación de civiles, incluyendo personas en situación de vulnerabilidad, bajo la figura de trata de personas con fines de explotación laboral, para ser enviados como combatientes a los conflictos armados en Rusia y Ucrania.",
+  "puntos_clave": [
+   "Tramitan al menos cinco causas penales en fueros federales de Lomas de Zamora y Comodoro Py.",
+   "Hay seis personas detenidas con prisión preventiva imputadas por trata de personas con fines de explotación.",
+   "Se investiga la captación tanto para el bando ruso como para la Legión Internacional de Ucrania."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y fiscales encuadrar el reclutamiento internacional de civiles bajo la figura de trata de personas con fines de explotación y servicios forzados.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "trata de personas",
+   "justicia federal",
+   "reclutamiento",
+   "rusia y ucrania"
+  ],
+  "cita_sugerida": "Justicia Federal, causas penales por reclutamiento para el conflicto Rusia-Ucrania, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T23:00:50+00:00",
+  "ingresado": "2026-12-24T07:35:51+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8bfd6ffe5772",
+  "url_hash": "8bfd6ffe5772d0980562fca7f496b352eb1cfec31b2e786ea2d620748a0f2a80",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/23/el-maximo-tribunal-porteno-revoco-la-absolucion-de-alejandro-bodart-en-una-causa-por-incitacion-al-odio-contra-la-comunidad-judia/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "TSJ porteño revocó la absolución de Alejandro Bodart por publicaciones en redes",
+  "titulo_original": "El máximo tribunal porteño revocó la absolución de Alejandro Bodart en una causa por incitación al odio contra la comunidad judía",
+  "bajada": "El máximo tribunal de la Ciudad hizo lugar a los recursos de la fiscalía y la DAIA, ordenando que se revise la condena previa del dirigente político.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "CABA",
+  "tribunal": "Tribunal Superior de Justicia de la Ciudad de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Superior de Justicia resolvió revocar la absolución del dirigente al considerar que los magistrados anteriores omitieron valorar adecuadamente elementos probatorios fundamentales, como el contexto de las publicaciones y otros dichos del imputado, para determinar si sus expresiones configuraban el delito de incitación al odio.",
+  "puntos_clave": [
+   "Se hizo lugar a los recursos de inconstitucionalidad del Ministerio Público Fiscal y de la DAIA.",
+   "El TSJ cuestionó la falta de fundamentación y valoración integral de la prueba en la sentencia absolutoria.",
+   "El expediente fue remitido para que se dicte un nuevo pronunciamiento sobre la impugnación de la condena."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites entre la libertad de expresión, la crítica política y los discursos de incitación al odio, ponderando el uso de elementos probatorios de contexto.",
+  "normas_citadas": [
+   "art. 3 Ley 23.592",
+   "art. 303 Código Procesal Penal porteño",
+   "Ley 6.309"
+  ],
+  "etiquetas": [
+   "incitación al odio",
+   "libertad de expresión",
+   "discurso de odio",
+   "tribunal superior de justicia"
+  ],
+  "cita_sugerida": "Tribunal Superior de Justicia de la Ciudad de Buenos Aires, 23/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T22:47:59+00:00",
+  "ingresado": "2026-12-24T07:36:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bfdb28839367",
+  "url_hash": "bfdb2883936783411a9c165a349363bab67def3959e63de7d52f4c24830eb296",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/narcocriminalidad/condenaron-a-18-anos-de-prision-a-brian-bilbao-como-jefe-de-una-organizacion-narcocriminal-que-ingreso-al-pais-cargamentos-de-cocaina-en-vuelos-clandestinos/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan a 18 años de prisión a Brian Bilbao como jefe de organización narcocriminal",
+  "titulo_original": "Condenaron a 18 años de prisión a Brian Bilbao como jefe de una organización narcocriminal que ingresó cargamentos de cocaína en vuelos clandestinos",
+  "bajada": "Brian Walter Bilbao recibió una pena única de 18 años de prisión tras ser encontrado culpable de liderar una asociación ilícita dedicada al contrabando de cocaína mediante vuelos clandestinos y lavado de activos.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Garantías de Rosario y Tribunal Oral en lo Criminal Federal N°2 de Rosario",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Un juez federal de garantías de Rosario y el Tribunal Oral en lo Criminal Federal N°2 condenaron en procesos abreviados a Brian Walter Bilbao a una pena única de 18 años de prisión como jefe de una asociación ilícita, responsable de contrabando agravado de estupefacientes por el uso de medios de transporte aéreos y rutas clandestinas, tráfico ilícito y lavado de activos agravado.",
+  "puntos_clave": [
+   "Brian Walter Bilbao fue condenado a una pena única de 18 años de prisión mediante procedimientos abreviados.",
+   "Se le encontró responsable de liderar una asociación ilícita dedicada al contrabando de cocaína mediante vuelos clandestinos desde países limítrofes.",
+   "La investigación abarcó maniobras de narcotráfico con cargamentos millonarios y operaciones de lavado de activos vinculadas a la firma VTX (Vorterix) Rosario SA."
+  ],
+  "impacto_practico": "El fallo consolida criterios de persecución penal estratégica en causas complejos de narcotráfico transnacional y lavado de activos bajo el sistema acusatorio y abreviado.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "narcotráfico",
+   "contrabando",
+   "lavado de activos",
+   "vuelos clandestinos",
+   "sistema acusatorio"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Condenaron a 18 años de prisión a Brian Bilbao como jefe de una organización narcocriminal, 23 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T20:42:35+00:00",
+  "ingresado": "2026-12-24T07:27:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ebd32adcb499",
+  "url_hash": "ebd32adcb499d7ac9b053d7f9a93f28fa4b8c9f2fc30f710a86dac1879bfbbee",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/condenaron-a-16-anos-de-prision-a-dos-internos-de-la-carcel-federal-de-ezeiza-por-el-homicidio-dentro-del-penal-de-otro-detenido/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Condenan a 16 años de prisión por homicidio en cárcel de Ezeiza",
+  "titulo_original": "Condenaron a 16 años de prisión a dos internos de la cárcel federal de Ezeiza por el homicidio dentro del penal de otro detenido",
+  "bajada": "El Tribunal Oral en lo Criminal Federal N°2 de La Plata condenó a dos internos a 16 años de prisión por el homicidio de otro detenido cometido en 2019 mediante 39 puñaladas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal Federal N°2 de La Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se consideró acreditada la autoría penalmente responsable de dos internos en el delito de homicidio simple sobre la base de registros fílmicos, testimonios del Servicio Penitenciario Federal y el informe de autopsia, que demostraron que permanecieron en la celda el tiempo necesario para consumar el ataque sin que la víctima opusiera resistencia.",
+  "puntos_clave": [
+   "Dos internos fueron condenados a 16 años de prisión por homicidio simple tras un ataque con 39 puñaladas dentro de la cárcel de Ezeiza.",
+   "A uno de los condenados se le unificó la pena en 28 años debido a condenas previas por delitos graves.",
+   "La prueba clave consistió en las cámaras de seguridad que registraron el ingreso y permanencia de los imputados en la celda de la víctima por el tiempo preciso del ataque."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos ponderar el valor convictivo de las filmaciones carcelarias y la prueba indiciaria ante la ausencia de testigos presenciales directos o pericias genéticas en homicidios cometidos en contextos de encierro.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "homicidio",
+   "contexto de encierro",
+   "prueba filmica",
+   "condena"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal Federal N°2 de La Plata, 23 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T19:44:00+00:00",
+  "ingresado": "2026-12-24T07:28:04+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "92cc2c3c756e",
   "url_hash": "92cc2c3c756ea4052f7e1430f1ce2edba05bb471fad6e2e726514868159decbe",
   "fuente": "eldial",
@@ -259,6 +1085,69 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "066f903fc239",
+  "url_hash": "066f903fc239d8d460d848031e500b7a2ea1787f68d64902983a5e317caa59ce",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105180-chocobar-un-280-y-el-regreso-al-banquillo",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema rechazó la queja de la defensa de Luis Chocobar aplicando el artículo 280 del CPCCN",
+  "titulo_original": "Chocobar: un 280 y el regreso al banquillo",
+  "bajada": "El Máximo Tribunal desestimó el recurso de la defensa del ex policía mediante la aplicación del art. 280, dejando firme la decisión que ordena la realización de un nuevo juicio.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "CHOCOBAR, LUIS OSCAR s/QUEJA POR RECURSO INCONSTITUCIONALIDAD DENEGADO (CRIMINAL Y CORRECCIONAL) EN CHOCOBAR, LUIS OSCAR s/ HOMICIDIO CALIFICADO",
+  "identificador_legal": "CSJ 86/2026/CS1",
+  "id_legal_norm": "CSJ 86/2026",
+  "holding": "La Corte Suprema desestimó por inadmisible (art. 280 CPCCN) el recurso extraordinario interpuesto por la defensa de Luis Oscar Chocobar, manteniendo vigente la resolución que dispuso la realización de un nuevo juicio sin emitir pronunciamiento sobre el fondo ni convalidar la justicia de la decisión recurrida.",
+  "puntos_clave": [
+   "La CSJN rechazó la queja de la defensa aplicando el artículo 280 del Código Procesal Civil y Comercial de la Nación.",
+   "El voto concurrente de Lorenzetti recordó que la aplicación del art. 280 no importa confirmar el acierto de la decisión recurrida, conforme al precedente Vidal.",
+   "El efecto procesal es que se mantiene firme el reenvío para la realización de un nuevo debate oral sobre la responsabilidad penal del imputado."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos advertir que el rechazo de una queja por vía del artículo 280 deja subsistente el reenvío a nuevo juicio sin constituir una doctrina sobre los límites constitucionales de dicha medida.",
+  "normas_citadas": [
+   "art. 280 del Código Procesal Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "chocobar",
+   "recurso de queja",
+   "articulo 280",
+   "nuevo juicio"
+  ],
+  "cita_sugerida": "CSJN, CSJ 86/2026/CS1, \"Chocobar, Luis Oscar s/ queja por recurso inconstitucionalidad denegado\", 22/12/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063555-original.pdf"
+  },
+  "fecha": "2026-12-23T17:46:19+00:00",
+  "ingresado": "2026-12-23T07:26:36+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-desestimo-los-recursos-de-luis-chocobar-y-debera-enfrentar-un-nuevo-juicio-oral/",
+    "titulo": "La Corte Suprema desestimó los recursos de Luis Chocobar y deberá enfrentar un nuevo juicio oral",
+    "fecha": "2026-12-22T21:44:49+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-24T07:31:14+00:00"
  },
  {
   "id": "632d00c3c70f",
@@ -581,6 +1470,63 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "79a9a60f2e59",
+  "url_hash": "79a9a60f2e59b877c29d195b307c7285ff6dd300a535386f115966c72ad53d49",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105125-el-audio-de-whatsapp-que-no-llego-a-juicio",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Exclusión probatoria de audio de WhatsApp por falta de trazabilidad y cadena de custodia",
+  "titulo_original": "El audio de WhatsApp que no llegó a juicio",
+  "bajada": "Una jueza de garantías excluyó un DVD con un audio de WhatsApp y una nota policial por falta de garantías en la obtención de la prueba digital, al no haberse secuestrado el aparato ni aplicado un código hash.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Juzgado de Garantías de Federal",
+  "caratula": "B. L. T. S/ ABUSO SEXUAL GRAVEMENTE ULTRAJANTE",
+  "identificador_legal": "Legajo N°…-OGA",
+  "id_legal_norm": null,
+  "holding": "La falta de secuestro del dispositivo original y la ausencia de documentación sobre el procedimiento de descarga (como el IMEI o un código hash) impiden garantizar la autenticidad e intangibilidad del archivo digital, por lo que corresponde su exclusión en la etapa intermedia y no diferir su valoración al tribunal de juicio.",
+  "puntos_clave": [
+   "La incorporación de evidencia digital requiere acreditar fehacientemente su origen, autenticidad y trazabilidad mediante el resguardo adecuado.",
+   "La simple custodia o volcado de un archivo por personal policial sin pericia informática ni código hash no convalida su incorporación si no se secuestró el dispositivo de origen.",
+   "La valoración posterior por el tribunal de juicio no subsana la falta de garantías en la obtención de la prueba durante la investigación."
+  ],
+  "impacto_practico": "Obliga a las fiscalías a extremar los recaudos técnicos y de cadena de custodia en la recolección de evidencia digital (como audios de mensajería instantánea), documentando IMEI y códigos hash bajo pena de exclusión probatoria.",
+  "normas_citadas": [
+   "art. 10 ley 9498",
+   "art. 256 CPPER",
+   "art. 257 CPPER"
+  ],
+  "etiquetas": [
+   "prueba digital",
+   "exclusión probatoria",
+   "whatsapp",
+   "cadena de custodia",
+   "abuso sexual"
+  ],
+  "cita_sugerida": "Juzgado de Garantías de Federal, \"B. L. T. S/ ABUSO SEXUAL GRAVEMENTE ULTRAJANTE\", 29/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063490-original.pdf"
+  },
+  "fecha": "2026-12-23T14:47:56+00:00",
+  "ingresado": "2026-12-24T07:31:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "3a10b8260f74",
   "url_hash": "3a10b8260f740b88b28fa926ff98c955b164c794ddd4b9d34fc7452d1e9ba816",
   "fuente": "mpf",
@@ -622,6 +1568,124 @@
   "oficial": {},
   "fecha": "2026-12-23T14:23:00+00:00",
   "ingresado": "2026-12-23T18:53:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "92096c914aa8",
+  "url_hash": "92096c914aa8c96abb84ad130cc0d50fd706fd00c7e470e041a2544a8512797f",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105178-no-se-vino-la-estafa",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Incumplimiento contractual en venta online: la Cámara ratificó que no constituye estafa",
+  "titulo_original": "No se vino la estafa",
+  "bajada": "La Cámara Nacional de Apelaciones en lo Criminal y Correccional homologó el sobreseimiento en una causa por defraudación, al concluir que la entrega de un producto distinto al publicitado en Mercado Libre configura un conflicto extrapenal.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional - Sala 7",
+  "caratula": "VACCANEO, . Sobreseimiento. Defraudación",
+  "identificador_legal": "CCC 64904/25",
+  "id_legal_norm": "CCC 64904/25",
+  "holding": "El tribunal resolvió que la entrega de una mercadería distinta a la abonada a través de una plataforma digital constituye un mero incumplimiento contractual y no una maniobra ardidosa penalmente relevante, máxime cuando la vendedora reconoció inmediatamente el error de publicación.",
+  "puntos_clave": [
+   "La entrega errónea de mercadería comprada online no configura por sí misma el delito de estafa.",
+   "El conflicto derivado de un error de publicación y falta de stock debe encauzarse en la vía extrapenal.",
+   "La conducta dolosa requiere elementos que excedan el plano meramente conjetural y el error material reconocido."
+  ],
+  "impacto_practico": "Sirve para delimitar el ámbito de aplicación del derecho penal frente a incumplimientos contractuales y errores en transacciones de comercio electrónico.",
+  "normas_citadas": [
+   "arts. 172 y 173 del Código Penal",
+   "art. 336 inc. 3 del Código Procesal Penal de la Nación",
+   "art. 531 del Código Procesal Penal de la Nación"
+  ],
+  "etiquetas": [
+   "estafa",
+   "defraudación",
+   "comercio electrónico",
+   "sobreseimiento",
+   "incumplimiento contractual"
+  ],
+  "cita_sugerida": "CNCrim y Corr, Sala 7, \"VACCANEO, . Sobreseimiento. Defraudación\", CCC 64904/25, 2/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063552-original.pdf"
+  },
+  "fecha": "2026-12-23T14:13:28+00:00",
+  "ingresado": "2026-12-23T07:23:50+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67326",
+    "titulo": "Estafa (Nacional / Penal)",
+    "fecha": "2026-12-23T07:09:21+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-24T07:32:02+00:00"
+ },
+ {
+  "id": "ce20b4dda0c0",
+  "url_hash": "ce20b4dda0c061866a28550048563e90492c3ed3004648ca24d5dba10e8963ea",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105176-a-usar-bien-los-datos-personales",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Nuevo régimen de sanciones y multas en protección de datos personales",
+  "titulo_original": "A usar bien los datos personales",
+  "bajada": "El Congreso aprobó un nuevo régimen de multas para la Ley de Protección de Datos Personales que eleva el tope máximo a 20.000 millones de pesos.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Congreso de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley de Protección de Datos Personales",
+  "id_legal_norm": null,
+  "holding": "Se estableció un nuevo esquema de sanciones basado en unidades móviles para las infracciones a la protección de datos personales, elevando drásticamente los topes máximos y actualizándolos por inflación para evitar que el incumplimiento sea un costo menor para las organizaciones.",
+  "puntos_clave": [
+   "Las multas se calculan en unidades móviles con un valor inicial de $20.000 cada una.",
+   "La escala de sanciones va desde un mínimo de 5 unidades hasta un máximo de un millón de unidades.",
+   "Se mantienen otras sanciones administrativas como apercibimiento, suspensión, clausura y cancelación."
+  ],
+  "impacto_practico": "Obliga a las organizaciones a jerarquizar la gestión de datos personales en el nivel de dirección debido al riesgo financiero significativo que representan las nuevas multas.",
+  "normas_citadas": [
+   "Ley de Protección de Datos Personales"
+  ],
+  "etiquetas": [
+   "datos personales",
+   "multas",
+   "proteccion de datos",
+   "congreso"
+  ],
+  "cita_sugerida": "Congreso de la Nación, Ley de Protección de Datos Personales, nuevo régimen de sanciones",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T14:04:25+00:00",
+  "ingresado": "2026-12-24T07:32:15+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -682,6 +1746,62 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "1c1b6c467cd0",
+  "url_hash": "1c1b6c467cd05a855a0d9c824ce0cc239532974d5bc53866f78098dcbc1459b9",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105175-las-capturas-de-instagram-le-salieron-caras-a-la-abogada",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sancionan a abogada por publicar capturas de un expediente de familia en Instagram",
+  "titulo_original": "Las capturas de Instagram le salieron caras a la abogada",
+  "bajada": "La Cámara Civil y Comercial de Salta confirmó una multa disciplinaria a una letrada por difundir en redes sociales capturas del sistema judicial e ironías sobre la feria y los operadores de justicia.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "Salta",
+  "tribunal": "Cámara de Apelaciones en lo Civil y Comercial de Salta, Sala Segunda",
+  "caratula": "Alimentos",
+  "identificador_legal": "Expte. N.º 56941/24",
+  "id_legal_norm": "EXPTE. o 56941/24",
+  "holding": "La potestad disciplinaria de los magistrados constituye una facultad inherente a la función jurisdiccional destinada a resguardar el principio de autoridad y el orden en los procesos, por lo que resulta válida la sanción impuesta a la abogada que vulneró el deber de reserva en un litigio de familia mediante publicaciones en redes sociales.",
+  "puntos_clave": [
+   "Los jueces poseen potestad disciplinaria para reprimir infracciones de los letrados y asegurar el buen orden procesal.",
+   "La publicación de capturas de expedientes y escritos en redes sociales vulnera el deber especial de reserva en los procesos de familia.",
+   "El ejercicio de las facultades disciplinarias por parte del órgano jurisdiccional no excluye ni invade la competencia de los tribunales de ética profesionales."
+  ],
+  "impacto_practico": "Advierte a los profesionales del derecho sobre los límites en el uso de redes sociales respecto de trámites en curso, especialmente en fueros sensibles como el de familia, y ratifica la validez de las sanciones pecuniarias y denuncias éticas impuestas por los jueces.",
+  "normas_citadas": [
+   "art. 35 inc. 2 CPCC",
+   "Ley 5642",
+   "arts. 13, 14 y 15"
+  ],
+  "etiquetas": [
+   "facultades disciplinarias",
+   "derecho de familia",
+   "deber de reserva",
+   "redes sociales"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil y Comercial de Salta, Sala Segunda",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063550-original.pdf"
+  },
+  "fecha": "2026-12-23T12:13:54+00:00",
+  "ingresado": "2026-12-24T07:32:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "5fd268a58fc4",
   "url_hash": "5fd268a58fc42f65555dd585e37b3072d4ea2f9ee285bb4bdc19cb78447104ca",
   "fuente": "mpf",
@@ -736,6 +1856,60 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "a093bab28e50",
+  "url_hash": "a093bab28e5084130358141df276ac0a9f873b8f1d02917110daa85e7ccd072b",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105171-hipotecados-con-alivio",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Créditos UVA: la Corte convalidó la readecuación de cuotas por inflación",
+  "titulo_original": "Hipotecados con alivio",
+  "bajada": "La Corte Suprema desestimó recursos extraordinarios de entidades bancarias y dejó firmes fallos que ordenaron la readecuación de cuotas de créditos hipotecarios UVA afectados por desfasaje inflacionario.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Heshiki, Sebastián Ariel c/ Banco de la Nación Argentina S.A. s/ ley de defensa del consumidor",
+  "identificador_legal": "FMZ 11301/2021/1/RH1",
+  "id_legal_norm": "FMZ 11301/2021",
+  "holding": "El Máximo Tribunal desestimó las quejas de la entidad bancaria por falta de fundamentación autónoma del recurso extraordinario, dejando firmes las sentencias de la Cámara Federal de Mendoza que ordenaron la readecuación de cuotas de créditos hipotecarios UVA mediante la aplicación de pautas de reajuste ante la alteración de las condiciones económicas.",
+  "puntos_clave": [
+   "La Corte Suprema desestimó los recursos de los bancos por carecer de fundamentación autónoma suficiente.",
+   "Quedaron firmes las decisiones que ordenaron la readecuación de cuotas de créditos hipotecarios UVA.",
+   "Se convalidó judicialmente la intervención ante desfasajes graves entre inflación y evolución salarial en contratos de consumo."
+  ],
+  "impacto_practico": "Permite a los litigantes y defensores de consumidores sostener la procedencia de la readecuación judicial de créditos UVA cuando la indexación supera desproporcionadamente la capacidad de pago y los salarios.",
+  "normas_citadas": [
+   "Ley de Defensa del Consumidor"
+  ],
+  "etiquetas": [
+   "créditos uva",
+   "readecuación de cuotas",
+   "defensa del consumidor",
+   "esfuerzo compartido"
+  ],
+  "cita_sugerida": "CSJN, FMZ 11301/2021/1/RH1, Heshiki, Sebastián Ariel c/ Banco de la Nación Argentina S.A. s/ ley de defensa del consumidor, 22/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063544-original.pdf"
+  },
+  "fecha": "2026-12-23T09:42:42+00:00",
+  "ingresado": "2026-12-24T07:33:41+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "e2483f1d923e",
   "url_hash": "e2483f1d923e5ee4feb304d5c8ce0caa4a0268380936b47b149f0fa0f7276abd",
   "fuente": "eldial",
@@ -780,107 +1954,6 @@
   "verificacion": {
    "citas_verificadas": 1,
    "citas_total": 1,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "92096c914aa8",
-  "url_hash": "92096c914aa8c96abb84ad130cc0d50fd706fd00c7e470e041a2544a8512797f",
-  "fuente": "eldial",
-  "fuente_nombre": "elDial.com",
-  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67326",
-  "prioridad": 58,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Sobreseimiento en causa por estafa ante error comercial en publicación",
-  "titulo_original": "Estafa (Nacional / Penal)",
-  "bajada": "Se confirma el rechazo del recurso de apelación y el sobreseimiento al tratarse de un conflicto de índole comercial por error en la publicación.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "Se confirma el sobreseimiento del imputado al determinarse que la entrega de una mercadería diferente a la publicada obedeció a un error en la publicación y constituyó un conflicto de índole comercial sin relevancia penal.",
-  "puntos_clave": [
-   "Sobreseimiento del imputado por estafa",
-   "Ausencia de dolo penal ante error en la publicación",
-   "Atipicidad de la conducta por tratarse de un conflicto comercial"
-  ],
-  "impacto_practico": "Permite a la defensa sostener la atipicidad penal y la vía comercial ante discrepancias en contrataciones electrónicas por errores en publicaciones.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "estafa",
-   "sobreseimiento",
-   "derecho penal",
-   "conflicto comercial"
-  ],
-  "cita_sugerida": "Jurisprudencia / Nacional / Penal. Estafa. Sobreseimiento.",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-23T07:09:21+00:00",
-  "ingresado": "2026-12-23T07:23:50+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "6511e6fe13e8",
-  "url_hash": "6511e6fe13e83abc7e2f10937f21eaf351ebb2eff5e41fe7b1e501f0fa610e5e",
-  "fuente": "eldial",
-  "fuente_nombre": "elDial.com",
-  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67324",
-  "prioridad": 58,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Homicidio simple por dolo eventual bajo comisión por omisión",
-  "titulo_original": "Homicidio simple cometido mediante dolo eventual, bajo la modalidad de comisión por omisión (Santa Fe / Civil)",
-  "bajada": "Imputación a profesionales de la salud por la muerte de un paciente en internación domiciliaria.",
-  "tipo": "Noticia",
-  "materia": "Penal",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "Santa Fe",
-  "tribunal": "",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "Se investiga la responsabilidad penal de médicos, psiquiatras, psicólogos y personal de enfermería por homicidio simple mediante dolo eventual en modalidad de comisión por omisión respecto a un paciente bajo internación domiciliaria.",
-  "puntos_clave": [
-   "Imputación a equipo médico y de enfermería por homicidio simple",
-   "Calificación legal bajo dolo eventual y comisión por omisión",
-   "Contexto de responsabilidad en internación domiciliaria"
-  ],
-  "impacto_practico": "Permite analizar los criterios de atribución de responsabilidad penal por omisión a profesionales de la salud en el ámbito de la internación domiciliaria.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "dolo eventual",
-   "comision por omision",
-   "internacion domiciliaria",
-   "homicidio simple",
-   "responsabilidad medica"
-  ],
-  "cita_sugerida": "Jurisprudencia de Santa Fe, Homicidio simple cometido mediante dolo eventual, bajo la modalidad de comisión por omisión.",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-23T07:09:21+00:00",
-  "ingresado": "2026-12-23T07:24:18+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -987,6 +2060,69 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "6511e6fe13e8",
+  "url_hash": "6511e6fe13e83abc7e2f10937f21eaf351ebb2eff5e41fe7b1e501f0fa610e5e",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92254-muerte-diego-armando-maradona-responsabilidad-penal-del-equipo-medico-omisiones",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad penal del equipo médico por omisiones en la internación domiciliaria de Maradona",
+  "titulo_original": "La muerte de Diego Armando Maradona: responsabilidad penal del equipo médico por las omisiones durante su internación domiciliaria",
+  "bajada": "Sentencia que analiza la responsabilidad penal de los profesionales de la salud en la internación domiciliaria por conductas omisivas y posición de garante.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Tribunal en lo Criminal Nº 7 del Departamento Judicial San Isidro",
+  "caratula": "Almirón, Ricardo Omar y otros s/ Homicidio\" - Nº 5597-00 y acumulada Nº 5597-01.",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal analiza la responsabilidad penal en el ámbito médico-asistencial por conductas omisivas durante la internación domiciliaria, examinando los deberes de actuación, la posición de garante, el conocimiento de los riesgos y la posibilidad de evitación del resultado respecto a los profesionales intervinientes.",
+  "puntos_clave": [
+   "Examen de la responsabilidad penal derivada de conductas omisivas en el ámbito médico.",
+   "Determinación del alcance de los deberes jurídicos de actuación y la posición de garante.",
+   "Análisis de los riesgos clínicos y la posibilidad concreta de evitación del resultado letal."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores analizar los presupuestos de imputación por omisión y la configuración de la posición de garante en el marco de internaciones domiciliarias.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad penal",
+   "omisión",
+   "posición de garante",
+   "mala praxis"
+  ],
+  "cita_sugerida": "Tribunal en lo Criminal Nº 7 de San Isidro, causa Nº 5597-00 y acumulada Nº 5597-01",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/fallo Maradona.pdf"
+  },
+  "fecha": "2026-12-23T03:35:03+00:00",
+  "ingresado": "2026-12-23T07:24:18+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67324",
+    "titulo": "Homicidio simple cometido mediante dolo eventual, bajo la modalidad de comisión por omisión (Santa Fe / Civil)",
+    "fecha": "2026-12-23T07:09:21+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-24T07:29:27+00:00"
+ },
+ {
   "id": "eeaff41865d3",
   "url_hash": "eeaff41865d36841dd23a5865d748d0a4273a032a479a00534cab7f25a0ae8af",
   "fuente": "bora",
@@ -1047,6 +2183,68 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ed9e1071b3ca",
+  "url_hash": "ed9e1071b3cad926d8a26288aff04644153146769b1ca2adadf04e32f35669ff",
+  "fuente": "justicia_ar",
+  "fuente_nombre": "Justicia.ar",
+  "url": "https://www.justicia.ar/novedades/6930/2026/12/el-stj-dispuso-la-implementacion-de-la-mesa-receptora-informatizada-de-expedientes-para-santo-tome",
+  "prioridad": 84,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Implementación de la Mesa Receptora Informatizada de Expedientes en Santo Tomé",
+  "titulo_original": "El STJ dispuso la implementación de la Mesa Receptora Informatizada de Expedientes para Santo Tomé",
+  "bajada": "El STJ de Corrientes dispuso la implementación de la Mesa Receptora Informatizada de Expedientes para la ciudad de Santo Tomé a partir del 1° de abril de 2027.",
+  "tipo": "Acordada",
+  "materia": "Institucional",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Corrientes",
+  "tribunal": "Superior Tribunal de Justicia de Corrientes",
+  "caratula": "",
+  "identificador_legal": "Acuerdo N° 40/26",
+  "id_legal_norm": "ACUERDO 40/26",
+  "holding": "El Superior Tribunal de Justicia de Corrientes resolvió extender la actuación de la Mesa Receptora Informatizada de Expedientes a las nuevas causas de Santo Tomé, bajo una modalidad digital centralizada, con el fin de garantizar una distribución equitativa y transparente de los expedientes en los fueros civil, comercial, familia, laboral y contencioso administrativo.",
+  "puntos_clave": [
+   "Se establece la Mesa Receptora Informatizada de Expedientes para Santo Tomé a partir del 1° de abril de 2027.",
+   "La recepción, asignación y compensación de causas se realizará de forma digital y centralizada desde la ciudad de Corrientes.",
+   "Comprende los fueros civil, comercial, familia, niñez y adolescencia, laboral y contencioso administrativo."
+  ],
+  "impacto_practico": "Permite a los profesionales del derecho y operadores jurídicos de Santo Tomé contar con un sistema digital y automatizado de sorteo y distribución de causas, asegurando objetividad y transparencia en el ingreso de expedientes.",
+  "normas_citadas": [
+   "Acuerdo N° 40/26",
+   "Acuerdo N° 10/2019"
+  ],
+  "etiquetas": [
+   "mesa receptora",
+   "expedientes digitales",
+   "santo tomé",
+   "corrientes"
+  ],
+  "cita_sugerida": "Superior Tribunal de Justicia de Corrientes, Acuerdo N° 40/26, 23 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T03:00:00+00:00",
+  "ingresado": "2026-12-24T07:28:34+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105177-comenzara-a-funcionar-la-mesa-receptora-informatizada-de-expedientes-para-santo-tome",
+    "titulo": "Comenzará a funcionar la Mesa Receptora Informatizada de Expedientes para Santo Tomé",
+    "fecha": "2026-12-23T14:09:53+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 1,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-24T07:32:10+00:00"
  },
  {
   "id": "dab4f068fad6",
@@ -1514,58 +2712,6 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "066f903fc239",
-  "url_hash": "066f903fc239d8d460d848031e500b7a2ea1787f68d64902983a5e317caa59ce",
-  "fuente": "infobae",
-  "fuente_nombre": "Infobae Judiciales",
-  "url": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-desestimo-los-recursos-de-luis-chocobar-y-debera-enfrentar-un-nuevo-juicio-oral/",
-  "prioridad": 40,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "La Corte Suprema desestimó los recursos de Luis Chocobar y deberá enfrentar un nuevo juicio oral",
-  "titulo_original": "La Corte Suprema desestimó los recursos de Luis Chocobar y deberá enfrentar un nuevo juicio oral",
-  "bajada": "La Corte Suprema desestimó los recursos extraordinarios presentados por la defensa de Luis Chocobar, por lo que el exagente deberá enfrentar un nuevo juicio oral por la muerte de Juan Pablo Kukoc.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "CSJN",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Corte Suprema de Justicia de la Nación",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "La Corte Suprema desestimó los recursos extraordinarios presentados por la defensa al aplicar el artículo 280 del Código Procesal Civil y Comercial de la Nación y al considerar, adhiriendo al dictamen del procurador general de la Nación interino, que no se trataba de una sentencia definitiva.",
-  "puntos_clave": [
-   "La Corte Suprema desestimó los recursos de la defensa de Luis Chocobar mediante la aplicación del artículo 280 del CPCCN y el rechazo por falta de sentencia definitiva.",
-   "El tribunal no se pronunció sobre el fondo ni descartó la posible afectación al principio de non bis in idem alegada por la defensa.",
-   "El caso vuelve a la órbita de origen para la realización de un nuevo debate oral y público tras la anulación de la condena previa de 2021."
-  ],
-  "impacto_practico": "Permite que continúe el trámite hacia un nuevo debate oral y público contra el exagente tras la anulación de su condena anterior por parte de la Cámara de Casación.",
-  "normas_citadas": [
-   "artículo 280 del Código Procesal Civil y Comercial de la Nación"
-  ],
-  "etiquetas": [
-   "homicidio",
-   "exceso en el cumplimiento del deber",
-   "recurso extraordinario",
-   "juicio oral"
-  ],
-  "cita_sugerida": "CSJN, Chocobar, Luis s/ recurso extraordinario, 2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-22T21:44:49+00:00",
-  "ingresado": "2026-12-23T07:26:36+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -2447,6 +3593,65 @@
   "actualizado": "2026-12-23T18:57:06+00:00"
  },
  {
+  "id": "c0da288e501d",
+  "url_hash": "c0da288e501d502eee228a3428542dbb9c05f5e4a18c9d13856bad0c881dc40f",
+  "fuente": "csjn",
+  "fuente_nombre": "CSJN — Secretaría de Jurisprudencia",
+  "url": "https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html?id=838501",
+  "prioridad": 100,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "CSJN: Desestimación de recurso fiscal por falta de fundamentación autónoma sobre plazo razonable",
+  "titulo_original": "Requisito de fundamentación autónoma - Exigencia de relato prolijo de los hechos de la causa",
+  "bajada": "La Corte Suprema desestimó el recurso interpuesto por el fiscal contra el sobreseimiento por plazo razonable, al considerar que omitió refutar adecuadamente los fundamentos del fallo de casación.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Recurso Queja Nº 1 - Incidente Nº 13 - IMPUTADO: MENEM, CARLOS SAUL Y OTROS s/INCIDENTE DE RECURSO EXTRAORDINARIO",
+  "identificador_legal": "CFP 006219/2001/TO01/13/1/RH007",
+  "id_legal_norm": "CFP 6219/2001",
+  "holding": "La Corte Suprema desestimó el recurso por incumplimiento del requisito de fundamentación autónoma, ya que las alegaciones genéricas sobre la complejidad del caso o la gravedad institucional no bastan para desvirtuar las conclusiones del tribunal inferior sobre la vulneración del plazo razonable y la escasa complejidad probatoria basada en registros documentales.",
+  "puntos_clave": [
+   "Se desestimó el recurso fiscal por incumplir la carga de fundamentación autónoma.",
+   "Las referencias genéricas a la complejidad del caso no refutan el análisis sobre el plazo razonable.",
+   "La invocación de gravedad institucional requiere un desarrollo suficiente que demuestre afectación al interés comunitario."
+  ],
+  "impacto_practico": "Obliga a los recurrentes, en especial a los fiscales, a estructurar agravios concretos y específicos que refuten las pautas de plazo razonable aplicadas por los tribunales de mérito, evitando consideraciones genéricas sobre la complejidad o gravedad institucional.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "plazo razonable",
+   "fundamentación autónoma",
+   "recurso extraordinario",
+   "sobreseimiento",
+   "gravedad institucional"
+  ],
+  "cita_sugerida": "CSJN, Recurso Queja Nº 1 - Incidente Nº 13 - IMPUTADO: MENEM, CARLOS SAUL Y OTROS s/INCIDENTE DE RECURSO EXTRAORDINARIO, CFP 006219/2001/TO01/13/1/RH007",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "la Corte lo desestimó por no cumplir con el requisito de fundamentación autónoma.",
+   "el recurso no desvirtuaba las conclusiones de la sentencia de casación relativas a la escasa complejidad investigativa de la causa",
+   "los planteos del recurrente no contaban con un desarrollo suficiente con relación a la existencia de un interés que excediera el individual"
+  ],
+  "extracto_oficial": "La cámara rechazó el recurso fiscal e hizo lugar a los recursos de las defensas relacionados con el derecho a ser juzgados en un plazo razonable, declaró la extinción de la acción penal, casó la sentencia dictada y sobreseyó a los condenados por el delito de peculado. El fiscal interpuso un recurso contra esta decisión y la Corte lo desestimó por no cumplir con el requisito de fundamentación autónoma. Señaló que las genéricas referencias del impugnante a la complejidad del caso que aluden a su particular gravedad, a las decenas de cuerpos, incidentes y expedientes, la cantidad de personas inve",
+  "oficial": {
+   "materia_oficial": "RECURSO EXTRAORDINARIO - PENAL",
+   "relevancia": 3,
+   "url_fallo": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8385011"
+  },
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "ingresado": "2026-12-24T07:22:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "86ce23ecfe66",
   "url_hash": "86ce23ecfe661a9934590da5633a83fb09fed864647939b61a94813579c985af",
   "fuente": "palabras_derecho",
@@ -2641,14 +3846,23 @@
   },
   "fecha": "2026-12-22T15:00:00+00:00",
   "ingresado": "2026-12-23T07:12:53+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105173-cuando-el-jury-cierra-y-la-corte-no-abre",
+    "titulo": "Cuando el jury cierra y la Corte no abre",
+    "fecha": "2026-12-23T10:49:46+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-24T07:33:33+00:00"
  },
  {
   "id": "1e4d1f3a93ac",
@@ -16325,6 +17539,60 @@
   "actualizado": "2026-12-17T18:02:21+00:00"
  },
  {
+  "id": "fd8472ac0537",
+  "url_hash": "fd8472ac0537a9208ffdea953f0c14dab1d9ff9776373ad0f4104ab15006b2e7",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92250-hacinamiento-y-pena-ilicita-casacion-federal-ordena-revisar-pedido-condenado-dormia",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Hacinamiento carcelario: ordenan revisar pedido de condenado que duerme en el suelo",
+  "titulo_original": "Hacinamiento y pena ilícita: la Casación Federal ordena revisar el pedido de un condenado que dormía en el suelo",
+  "bajada": "La Casación Federal ordenó revisar la situación de un condenado alojado en condiciones de hacinamiento severo y sin acceso a tratamiento penitenciario.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal. Sala II",
+  "caratula": "Ramos Luna Limbert, Franco s/ recurso de casación\" (FCB 29015/2023/TO1/6/1/CFC2), Registro N° 1257/26",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal interviene ante las condiciones indignas de detención y sobrepoblación carcelaria, ordenando una nueva revisión sobre los planteos defensivos frente al reconocimiento fiscal de la afectación de derechos.",
+  "puntos_clave": [
+   "El condenado cumple pena en un módulo con sobrepoblación y durmiendo en el suelo.",
+   "El fiscal reconoció que las condiciones de detención son indignas y carecen de tratamiento.",
+   "El tribunal oral había rechazado los planteos por considerar vedados los egresos y improcedente el cómputo diferenciado."
+  ],
+  "impacto_practico": "Permite a los defensores utilizar las condiciones inhumanas de detención como fundamento para solicitar revisiones de pena o medidas morigeradas, exigiendo respuestas judiciales más allá de las restricciones legales formales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "hacinamiento",
+   "condiciones de detención",
+   "casación federal",
+   "transporte de estupefacientes"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala II, \"Ramos Luna Limbert, Franco s/ recurso de casación\", FCB 29015/2023/TO1/6/1/CFC2",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4196.pdf"
+  },
+  "fecha": "2026-12-13T01:02:20+00:00",
+  "ingresado": "2026-12-24T07:29:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "07e0f6eb6a99",
   "url_hash": "07e0f6eb6a991651859c3dd3c725bf721b3b1188acf9998823a2131d1d26fb5b",
   "fuente": "pensamiento_penal",
@@ -16372,6 +17640,62 @@
   },
   "fecha": "2026-12-13T00:36:24+00:00",
   "ingresado": "2026-12-15T10:01:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5c7743026e1e",
+  "url_hash": "5c7743026e1e5cb0f84648c5654c0cfaab62faf18cae0972d66573e736185ccc",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92242-tenencia-estupefacientes-agravada-utilizacion-menores-edad-declaraciones-informales",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación penal: tenencia agravada de estupefacientes y revisión de absolución",
+  "titulo_original": "Tenencia de estupefacientes agravada por la utilización de menores de edad: declaraciones informales ante la policía, valoración de la prueba indiciaria y revisión de la sentencia absolutoria",
+  "bajada": "La Cámara Federal de Casación Penal analizó un recurso fiscal contra la absolución en una causa por tenencia de estupefacientes agravada por el uso de menores.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal (Sala I)",
+  "caratula": "CHAVARRÍA HUANCA, KEVIN LUIS s/Legajo de casación” Registro N° 1542/26",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala I de la Cámara Federal de Casación Penal examinó el recurso del Ministerio Público Fiscal contra la absolución dictada por un tribunal oral en una causa sobre tenencia de estupefacientes con fines de comercialización agravada por el uso de menores de edad, en el marco de un procedimiento policial.",
+  "puntos_clave": [
+   "Intervención de la Sala I de la Cámara Federal de Casación Penal.",
+   "Recurso interpuesto por el Ministerio Público Fiscal contra sentencia absolutoria.",
+   "Investigación por tenencia de estupefacientes agravada por utilización de menores."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los estándares de revisión de sentencias absolutorias y la valoración de prueba en delitos de estupefacientes agravados.",
+  "normas_citadas": [
+   "Ley 23.737"
+  ],
+  "etiquetas": [
+   "estupefacientes",
+   "casación penal",
+   "absolución",
+   "menores"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala I, \"CHAVARRÍA HUANCA, KEVIN LUIS s/Legajo de casación\", 17/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4185.pdf"
+  },
+  "fecha": "2026-12-13T00:06:24+00:00",
+  "ingresado": "2026-12-24T07:30:07+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
