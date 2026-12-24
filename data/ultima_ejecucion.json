@@ -1,25 +1,26 @@
 {
- "inicio": "2026-12-24T07:20:37+00:00",
- "fin": "2026-12-24T07:37:04+00:00",
- "duracion_s": 987.4,
+ "inicio": "2026-12-24T18:30:18+00:00",
+ "fin": "2026-12-24T18:31:56+00:00",
+ "duracion_s": 98.0,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 206,
- "ya_vistos": 126,
- "prefiltrados": 41,
+ "candidatos": 186,
+ "ya_vistos": 184,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 9,
- "curados": 30,
- "descartados_ia": 2,
+ "descartados_triage": 0,
+ "curados": 2,
+ "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 23,
- "fusionados": 5,
+ "publicados": 1,
+ "fusionados": 1,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
-   "candidatos": 20,
-   "nuevos": 1,
-   "ok": true
+   "candidatos": 0,
+   "nuevos": 0,
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
   },
   "csjn_noticias": {
    "candidatos": 20,
@@ -28,7 +29,7 @@
   },
   "bora": {
    "candidatos": 53,
-   "nuevos": 12,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -51,12 +52,12 @@
   },
   "mpf": {
    "candidatos": 18,
-   "nuevos": 2,
+   "nuevos": 0,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 4,
+   "nuevos": 0,
    "ok": true
   },
   "ijudicial": {
@@ -71,7 +72,7 @@
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 3,
+   "nuevos": 0,
    "ok": true
   },
   "aldia": {
@@ -82,7 +83,7 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
@@ -92,39 +93,18 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 6,
+   "nuevos": 2,
    "ok": true
   }
  },
  "errores": [
+  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html",
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "c0da288e501d",
-  "2dc26c00a710",
-  "5255d7f584c2",
-  "f3f4ede84477",
-  "da00b4524619",
-  "b20d11ae7ebb",
-  "bcc01fc5c9ac",
-  "90d5f393a6ff",
-  "4fae5af9eb6c",
-  "bfdb28839367",
-  "ebd32adcb499",
-  "ed9e1071b3ca",
-  "fd8472ac0537",
-  "5c7743026e1e",
-  "79a9a60f2e59",
-  "ce20b4dda0c0",
-  "1c1b6c467cd0",
-  "a093bab28e50",
-  "6e2ccc77954f",
-  "b669afc960cb",
-  "ddcacd203bfd",
-  "84d23869178c",
-  "8bfd6ffe5772"
+  "ff95676e1e4e"
  ]
 }

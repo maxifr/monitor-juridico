@@ -1,5 +1,55 @@
 [
  {
+  "id": "ff95676e1e4e",
+  "url_hash": "ff95676e1e4e7dbb757ead648b3d2ec5e052c38c48a5b2f228c1483631ce70a5",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/24/causa-libra-que-impacto-judicial-pueden-tener-las-declaraciones-de-milei-sobre-su-acuerdo-con-novelli-y-davis/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa LIBRA: impacto judicial de las declaraciones de Milei sobre su acuerdo con Novelli y Davis",
+  "titulo_original": "Causa $LIBRA: qué impacto judicial pueden tener las declaraciones de Milei sobre su acuerdo con Novelli y Davis",
+  "bajada": "Las declaraciones periodísticas del presidente Javier Milei sobre su compromiso previo para difundir la criptomoneda $LIBRA fueron presentadas como hechos nuevos por la PIA y denunciantes para intentar reabrir la causa cerrada.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El reconocimiento público de un acuerdo entre el Presidente y los empresarios Mauricio Novelli y Hayden Davis para promocionar la criptomoneda $LIBRA genera interrogantes procesales sobre el origen del posteo presidencial, aunque su impacto judicial dependerá de la suerte de los recursos pendientes contra los sobreseimientos firmes.",
+  "puntos_clave": [
+   "La Procuraduría de Investigaciones Administrativas (PIA) insiste en la reapertura de la causa para esclarecer el origen de la publicación presidencial.",
+   "El abogado Gregorio Dalbón presentó las declaraciones de Milei ante la PIA como un hecho nuevo para que se analice el compromiso asumido.",
+   "Los sobreseimientos dictados por el juez Marcelo Martínez de Giorgi se mantienen vigentes tras los rechazos de la Cámara Federal y Casación, operando como posible valladar de cosa juzgada."
+  ],
+  "impacto_practico": "Permite a los fiscales y querellantes evaluar la introducción de elementos públicos sobrevinientes para intentar reabrir investigaciones cerradas, ponderando los límites de la cosa juzgada ante sobreseimientos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "criptomonedas",
+   "sobreseimiento",
+   "cosa juzgada",
+   "investigación penal"
+  ],
+  "cita_sugerida": "Infobae Judiciales, Causa LIBRA: qué impacto judicial pueden tener las declaraciones de Milei sobre su acuerdo con Novelli y Davis, 24 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-24T15:47:43+00:00",
+  "ingresado": "2026-12-24T18:31:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "6e2ccc77954f",
   "url_hash": "6e2ccc77954fbf2368362dd3ece1fa5e7f86479b261758b816f4ac21fd98f58c",
   "fuente": "infobae",
@@ -1568,14 +1618,23 @@
   "oficial": {},
   "fecha": "2026-12-23T14:23:00+00:00",
   "ingresado": "2026-12-23T18:53:59+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/24/dictaron-condenas-de-hasta-9-anos-de-prision-por-el-trafico-de-1548-kilos-de-cocaina-con-destino-a-europa/",
+    "titulo": "Dictaron condenas de hasta 9 años de prisión por el tráfico de 1.548 kilos de cocaína con destino a Europa",
+    "fecha": "2026-12-24T14:51:14+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-24T18:31:56+00:00"
  },
  {
   "id": "92096c914aa8",

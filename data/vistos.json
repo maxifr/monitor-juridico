@@ -16381,5 +16381,17 @@
   "fecha": "2026-12-24T07:37:04+00:00",
   "novedad": "8bfd6ffe5772",
   "fuente": "infobae"
+ },
+ "ff95676e1e4e7dbb757ead648b3d2ec5e052c38c48a5b2f228c1483631ce70a5": {
+  "estado": "publicado",
+  "fecha": "2026-12-24T18:31:45+00:00",
+  "novedad": "ff95676e1e4e",
+  "fuente": "infobae"
+ },
+ "2f33becc82d09f9d1b5e6bbece7281fe8ed13a4f2f01dc9e68f2c2e8302cb024": {
+  "estado": "fusionado",
+  "fecha": "2026-12-24T18:31:56+00:00",
+  "novedad": "3a10b8260f74",
+  "fuente": "infobae"
  }
 }
