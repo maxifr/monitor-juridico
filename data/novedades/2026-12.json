@@ -1,5 +1,61 @@
 [
  {
+  "id": "910a1d714890",
+  "url_hash": "910a1d71489095bfd2c5505afc8befd06d7b97a4c0a5f40d294a4e9583c2c383",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/24/caso-bnp-paribas-casacion-rechazo-un-planteo-para-apartar-al-fiscal-raul-plee-de-una-causa-por-lavado-de-dinero/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación rechazó apartar al fiscal Raúl Pleé en causa BNP Paribas",
+  "titulo_original": "Caso BNP Paribas: Casación rechazó un planteo para apartar al fiscal Raúl Pleé de una causa por lavado de dinero",
+  "bajada": "La Sala IV de la Cámara Federal de Casación Penal desestimó por unanimidad la recusación contra el fiscal general subrogante Raúl Omar Pleé, al considerar que no se aportaron elementos objetivos que pongan en duda su imparcialidad.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal determinó que las causales de recusación invocadas contra un fiscal deben sustentarse en elementos objetivos y concretos dentro del legajo, resultando improcedentes aquellas referencias genéricas vinculadas a procesos ajenos o publicaciones periodísticas.",
+  "puntos_clave": [
+   "La Sala IV rechazó el pedido de apartamiento del fiscal general subrogante Raúl Omar Pleé.",
+   "Los magistrados señalaron que el recusante no aportó elementos objetivos que funden un temor razonable de parcialidad.",
+   "Se recordó que las referencias genéricas a procesos o denuncias ajenas al legajo no configuran las causales de recusación del artículo 55 del CPPN."
+  ],
+  "impacto_practico": "Reafirma los recaudos exigidos para la procedencia de recusaciones contra representantes del Ministerio Público Fiscal, exigiendo fundamentos objetivos y específicos vinculados estrictamente al expediente.",
+  "normas_citadas": [
+   "artículo 257 del Código Procesal Civil y Comercial de la Nación",
+   "artículo 55 del Código Procesal Penal de la Nación"
+  ],
+  "etiquetas": [
+   "recusación",
+   "ministerio público fiscal",
+   "lavado de activos",
+   "cámara federal de casación penal"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, resolución 1786/26.4, Caso BNP Paribas",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-24T21:52:10+00:00",
+  "ingresado": "2026-12-25T07:41:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente",
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "ff95676e1e4e",
   "url_hash": "ff95676e1e4e7dbb757ead648b3d2ec5e052c38c48a5b2f228c1483631ce70a5",
   "fuente": "infobae",
@@ -44,6 +100,171 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6a3db983964d",
+  "url_hash": "6a3db983964deb732d6fdbc50a43108dc322e72be30d884056df58aa686c2e71",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105153-mas-reclamos-menos-honorarios",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirmación de regulación de honorarios y rechazo de medidas cautelares en proceso de familia",
+  "titulo_original": "Más reclamos, menos honorarios",
+  "bajada": "La Cámara confirmó la sentencia de grado que desestimó medidas cautelares sobre el centro de vida de niñas y reguló los honorarios del letrado patrocinante considerando el resultado desfavorable de las reiteradas gestiones.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Cámara de Apelaciones en lo Civil, Comercial, Família, Minería y Contencioso Administrativa de la Segunda Circunscripción Judicial (Sala I, General Roca)",
+  "caratula": "[ACTOR_1] C/ [DEMANDADO_1] S/ MEDIDA CAUTELAR",
+  "identificador_legal": "RO-02779-F-2026",
+  "id_legal_norm": "RO-02779-F-2026",
+  "holding": "El tribunal de alzada ratificó el criterio de ponderar el éxito de la gestión y la utilidad de la labor desplegada al regular los honorarios profesionales, validando una fijación acotada ante la reiteración de planteos desestimados.",
+  "puntos_clave": [
+   "La regulación de honorarios profesionales no aplica porcentajes de forma automática, debiendo guardar relación con el resultado y la utilidad de la labor.",
+   "La reiterada desestimación de planteos procesales justifica una fijación más acotada de los estipendios dentro de los límites legales.",
+   "Se confirmó el rechazo de pretensiones orientadas a modificar el centro de vida de las niñas mediante vías procesales urgentes y limitadas."
+  ],
+  "impacto_practico": "Permite a los jueces ponderar el éxito procesal y la eficacia de la labor profesional al momento de fijar honorarios, limitando pretensiones arancelarias cuando los planteos resultan reiteradamente desestimados.",
+  "normas_citadas": [
+   "Ley 2212"
+  ],
+  "etiquetas": [
+   "honorarios profesionales",
+   "derecho de familia",
+   "medida cautelar",
+   "ley arancelaria"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil, Comercial, Familia, Minería y Contencioso Administrativa de General Roca, Sala I, [ACTOR_1] c/ [DEMANDADO_1] s/ medida cautelar, 18/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063523-original.pdf"
+  },
+  "fecha": "2026-12-24T13:03:25+00:00",
+  "ingresado": "2026-12-25T07:38:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "60417d8e8010",
+  "url_hash": "60417d8e8010ebffad4fbec91919627e7ba3a8e49a72f53e3d2486b27c374c5e",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105186-rechazo-supremo",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman la prisión preventiva para acusados de intentar forzar vehículo oficial de la Corte Suprema",
+  "titulo_original": "Rechazo supremo",
+  "bajada": "La Cámara Nacional en lo Criminal y Correccional rechazó la excarcelación de los imputados por tentativa de robo agravado sobre una camioneta asignada al presidente del Máximo Tribunal.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional, Sala 6",
+  "caratula": "ORDOÑEZ, Víctor Benjamín Excarcelación",
+  "identificador_legal": "CCC 66363/2026/1/CA1",
+  "id_legal_norm": "CCC 66363/2026",
+  "holding": "Corresponde confirmar la prisión preventiva de los imputados al acreditarse riesgos procesales de fuga que no pueden neutralizarse con medidas alternativas, ponderando la gravedad de intentar forzar un vehículo oficial de la Corte Suprema en zona reservada, la actitud inicial de fuga y las contradicciones evidenciadas respecto de su arraigo y fechas de ingreso a la CABA.",
+  "puntos_clave": [
+   "Se ratificó el encierro cautelar ante la existencia de riesgos procesales vinculados al peligro de fuga.",
+   "La Cámara valoró las contradicciones sobre el arraigo y el uso previo no declarado de un vehículo vinculado a antecedentes de narcotráfico.",
+   "Se ponderó especialmente la naturaleza del hecho, dirigido contra la camioneta oficial del titular de la Corte Suprema de Justicia."
+  ],
+  "impacto_practico": "Útil para la litigación en materia de medidas cautelares y valoración de riesgos procesales, especialmente frente a contradicciones sobre el arraigo y circunstancias objetivas de gravedad en la tentativa de robo.",
+  "normas_citadas": [
+   "arts. 42, 45 y 167 inc. 4 C.P.",
+   "arts. 316, 317 y 319 CPPN",
+   "arts. 221 y 222 CPPF"
+  ],
+  "etiquetas": [
+   "prisión preventiva",
+   "riesgos procesales",
+   "robo agravado",
+   "corte suprema"
+  ],
+  "cita_sugerida": "CNCrim y Corr, Sala 6, \"Ordoñez, Víctor Benjamín s/ Excarcelación\", 23/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063563-original.pdf"
+  },
+  "fecha": "2026-12-24T12:51:21+00:00",
+  "ingresado": "2026-12-25T07:38:55+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "83b1dc8cd66c",
+  "url_hash": "83b1dc8cd66c39de8012c48ac47855b6ef797473879e60029dc14e13e635de79",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105183-violencia-al-volante",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Violencia vial: confirman condena por daños materiales y daño moral, pero revocan rubros por agresión física",
+  "titulo_original": "Violencia al volante",
+  "bajada": "La Cámara Civil y Comercial de Córdoba confirmó parcialmente una condena por daños en un episodio de violencia vial, aunque revocó los rubros odontológicos al no acreditarse fehacientemente la agresión física denunciada.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Cámara 5° de Apelaciones en lo Civil y Comercial de Córdoba",
+  "caratula": "R. H. V., M. N. C/ N., A. F. - ABREVIADO - DAÑOS Y PERJUICIOS - ACCIDENTES DE TRANSITO - TRAM.ORAL",
+  "identificador_legal": "Expte. Nº XXXXXX",
+  "id_legal_norm": null,
+  "holding": "El tribunal confirmó parcialmente la condena por daños materiales al vehículo y daño moral al acreditarse la colisión intencional mediante pericia y testigos, pero revocó la indemnización por lesiones físicas y gastos odontológicos al constatar insuficiencia probatoria y falta de nexo causal, imponiendo además medidas preventivas como capacitación en género bajo Ley Micaela.",
+  "puntos_clave": [
+   "La infracción o encierro previo no justifica ni exime de responsabilidad el posterior ejercicio de violencia en la vía vial.",
+   "La perspectiva de género no suple la carga probatoria de los extremos invocados si la prueba objetiva es insuficiente.",
+   "Se impuso como medida preventiva complementaria la realización de una capacitación en género según la Ley Micaela y la revisión de idoneidad psicofísica para conducir."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de daños y perjuicios derivados de accidentes de tránsito y violencia vial, delimitando la necesidad de prueba directa y nexo causal idóneo frente a alegaciones de lesiones físicas.",
+  "normas_citadas": [
+   "Ley Micaela"
+  ],
+  "etiquetas": [
+   "violencia vial",
+   "daños y perjuicios",
+   "perspectiva de género",
+   "responsabilidad civil",
+   "accidentes de tránsito"
+  ],
+  "cita_sugerida": "Cámara 5° de Apelaciones en lo Civil y Comercial de Córdoba, R. H. V., M. N. C/ N., A. F., 12/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063558-original.pdf"
+  },
+  "fecha": "2026-12-24T10:38:25+00:00",
+  "ingresado": "2026-12-25T07:39:39+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -2528,14 +2749,23 @@
   "oficial": {},
   "fecha": "2026-12-23T03:00:00+00:00",
   "ingresado": "2026-12-23T18:51:34+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105182-navidad-con-nueva-uma",
+    "titulo": "Navidad con nueva UMA",
+    "fecha": "2026-12-24T10:28:03+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-25T07:40:08+00:00"
  },
  {
   "id": "8bf263e6ee97",
@@ -4025,14 +4255,23 @@
   },
   "fecha": "2026-12-22T15:00:00+00:00",
   "ingresado": "2026-12-23T07:12:17+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105185-la-corte-le-dio-pista-a-emirates",
+    "titulo": "La Corte le dio pista a Emirates",
+    "fecha": "2026-12-24T11:03:41+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-25T07:39:30+00:00"
  },
  {
   "id": "1b4ecf13042e",
@@ -4214,6 +4453,66 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-12-23T18:59:54+00:00"
+ },
+ {
+  "id": "02ae9cce5a32",
+  "url_hash": "02ae9cce5a3263e0c6abafabccc15b9e1d1e88894a02b8b25fb027193ff60782",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105162-intrusa-no-es",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara pampeana confirma rechazo de desalojo contra ex-cónyuge que comparte hogar con su hijo",
+  "titulo_original": "La Cámara de Apelaciones pampeana confirmó el rechazo de un desalojo contra una ex-cónyuge que comparte el inmueble con su hijo y recordó que el debate corresponde a otro proceso.",
+  "bajada": "La Cámara de Apelaciones ratificó el rechazo de una acción de desalojo promovida por un hombre contra su ex-cónyuge respecto del inmueble que funcionó como hogar conyugal, al considerar que la vía sumarísima no es idónea para dirimir el conflicto.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Sala I de la Cámara de Apelaciones de Santa Rosa",
+  "caratula": "H., C. I. c/ F., R. A. s/ RECURSO DE APELACIÓN",
+  "identificador_legal": "Expte. Nº 195168",
+  "id_legal_norm": "EXPTE. No 195168",
+  "holding": "El Tribunal pampeano sostuvo que la vía sumarísima del desalojo no resulta idónea para dirimir el conflicto derivado de la ocupación de un inmueble que fue sede del hogar conyugal, máxime cuando el ingreso se produjo en el marco del matrimonio y se comparte la vivienda con el hijo en común, debiendo debatirse la cuestión en el marco de un proceso de familia o de liquidación de bienes.",
+  "puntos_clave": [
+   "Se confirmó el rechazo de la acción de desalojo interpuesta por un ex-cónyuge respecto del inmueble que fuera hogar conyugal.",
+   "El tribunal destacó que el boleto de compraventa aportado no acredita por sí solo el derecho real de dominio ante la falta de escritura pública.",
+   "Se determinó que la vía sumarísima del desalojo no es la idónea para resolver la restitución cuando existió una convivencia familiar y hay hijos en común."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores jurídicos en materia de familia y civil, al delimitar la improcedencia de la vía sumarísima del desalojo entre ex-cónyuges cuando media un origen de convivencia familiar y cuestiones patrimoniales pendientes de liquidación.",
+  "normas_citadas": [
+   "art. 1892 del CCyC",
+   "art. 443 del CCyC",
+   "art. 444 del CCyC",
+   "art. 445 del CCyC",
+   "art. 654 del CPCC",
+   "art. 660 del CPCC"
+  ],
+  "etiquetas": [
+   "desalojo",
+   "hogar conyugal",
+   "ex cónyuge",
+   "vivienda familiar",
+   "derecho real de dominio"
+  ],
+  "cita_sugerida": "Sala I de la Cámara de Apelaciones de Santa Rosa, \"H., C. I. c/ F., R. A. s/ RECURSO DE APELACIÓN\", 24/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063532-original.pdf"
+  },
+  "fecha": "2026-12-22T10:56:29+00:00",
+  "ingresado": "2026-12-25T07:40:32+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
  },
  {
   "id": "255e05adfdda",
@@ -8558,6 +8857,60 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "152746aaa8a3",
+  "url_hash": "152746aaa8a3d9d2513cb549dda4b84a44cb82ce47566e057863a13d414e014b",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105138-alquiler-en-llamas",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirmaron condena a inquilina y garantes por incendio en inmueble alquilado",
+  "titulo_original": "Alquiler en llamas",
+  "bajada": "La Cámara Civil confirmó la responsabilidad de la locataria y sus garantes por los daños de un incendio, al no lograr probar caso fortuito ni fallas eléctricas.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Sala II de la Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara confirmó la sentencia de condena al establecer que el locatario debe responder por la destrucción de la cosa por incendio conforme al artículo 1206 del Código Civil y Comercial, recayendo sobre este la carga de probar el caso fortuito o la falla ajena. La incertidumbre sobre el origen del fuego, ante la falta de una pericia técnica y prueba suficiente, no alcanza para desvirtuar la presunción de responsabilidad.",
+  "puntos_clave": [
+   "El locatario responde por la destrucción del inmueble por incendio salvo que pruebe caso fortuito.",
+   "La carga probatoria de la eximente de responsabilidad recae sobre la inquilina y los garantes.",
+   "La incertidumbre sobre el origen del fuego en el acta de bomberos no desvirtúa la presunción de responsabilidad."
+  ],
+  "impacto_practico": "Permite a los locadores exigir responsabilidad patrimonial a inquilinos y garantes ante daños por incendios si estos no logran probar fehacientemente la eximente mediante pericias técnicas idóneas.",
+  "normas_citadas": [
+   "artículo 1206 del Código Civil y Comercial"
+  ],
+  "etiquetas": [
+   "alquiler",
+   "incendio",
+   "responsabilidad civil",
+   "locación"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil, Comercial, Laboral y de Minería de Santa Rosa, Sala II",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063503-original.pdf"
+  },
+  "fecha": "2026-12-18T07:55:28+00:00",
+  "ingresado": "2026-12-25T07:41:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "94e41608a498",
   "url_hash": "94e41608a498e553b61a6baacb7592805282ec34c0b0649911f716387b954ef8",
   "fuente": "diario_judicial",
@@ -9972,14 +10325,23 @@
   },
   "fecha": "2026-12-17T15:00:00+00:00",
   "ingresado": "2026-12-18T17:33:30+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105149-los-planes-de-ahorro-no-cambian-de-carril",
+    "titulo": "Los planes de ahorro no cambian de carril",
+    "fecha": "2026-12-24T10:03:32+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-25T07:40:23+00:00"
  },
  {
   "id": "b2b6918695b6",

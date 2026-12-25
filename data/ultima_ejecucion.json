@@ -1,26 +1,25 @@
 {
- "inicio": "2026-12-24T18:30:18+00:00",
- "fin": "2026-12-24T18:31:56+00:00",
- "duracion_s": 98.0,
+ "inicio": "2026-12-25T07:37:16+00:00",
+ "fin": "2026-12-25T07:41:52+00:00",
+ "duracion_s": 276.9,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 186,
- "ya_vistos": 184,
+ "candidatos": 206,
+ "ya_vistos": 194,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 0,
- "curados": 2,
- "descartados_ia": 0,
+ "descartados_triage": 2,
+ "curados": 10,
+ "descartados_ia": 1,
  "cuarentena": 0,
- "publicados": 1,
- "fusionados": 1,
+ "publicados": 6,
+ "fusionados": 3,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
-   "candidatos": 0,
+   "candidatos": 20,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
+   "ok": true
   },
   "csjn_noticias": {
    "candidatos": 20,
@@ -83,7 +82,7 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 11,
    "ok": true
   },
   "eldial": {
@@ -93,18 +92,22 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 2,
+   "nuevos": 1,
    "ok": true
   }
  },
  "errores": [
-  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html",
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "ff95676e1e4e"
+  "6a3db983964d",
+  "60417d8e8010",
+  "83b1dc8cd66c",
+  "02ae9cce5a32",
+  "152746aaa8a3",
+  "910a1d714890"
  ]
 }
