@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-25T18:31:59+00:00",
- "fin": "2026-12-25T18:39:54+00:00",
- "duracion_s": 474.9,
+ "inicio": "2026-12-26T07:12:04+00:00",
+ "fin": "2026-12-26T07:15:35+00:00",
+ "duracion_s": 210.7,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 134,
- "ya_vistos": 130,
+ "candidatos": 206,
+ "ya_vistos": 200,
  "prefiltrados": 0,
  "antiguos": 0,
  "descartados_triage": 0,
- "curados": 4,
+ "curados": 6,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 3,
- "fusionados": 1,
+ "publicados": 6,
+ "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -27,10 +27,9 @@
    "ok": true
   },
   "bora": {
-   "candidatos": 0,
+   "candidatos": 53,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: No se pudo obtener https://www.boletinoficial.gob.ar/seccion/primera: timed out"
+   "ok": true
   },
   "saij": {
    "candidatos": 0,
@@ -66,10 +65,9 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 0,
+   "candidatos": 19,
    "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
+   "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
@@ -94,21 +92,22 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 4,
+   "nuevos": 6,
    "ok": true
   }
  },
  "errores": [
-  "bora: ErrorHTTP: No se pudo obtener https://www.boletinoficial.gob.ar/seccion/primera: timed out",
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
-  "palabras_derecho: ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "5fd5d1373f39",
-  "a31c530ad419",
-  "5488193ef244"
+  "21cc27b1b11b",
+  "b79feb5c1174",
+  "cca931df6ebf",
+  "b453ad500866",
+  "8f6c3237acd6",
+  "9601c0f57cf3"
  ]
 }
