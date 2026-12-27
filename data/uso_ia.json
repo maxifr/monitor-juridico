@@ -1,16 +1,4 @@
 {
- "2026-12-13": {
-  "tarea:RespuestaTriage": 2,
-  "error:503": 6,
-  "texto": 55,
-  "gemini-3.5-flash-lite": 55,
-  "reintento:RespuestaTriage": 2,
-  "tarea:FichaCurada": 13,
-  "reintento:FichaCurada": 2,
-  "embedding": 12,
-  "tarea:VeredictoDuplicado": 34,
-  "reintento:VeredictoDuplicado": 2
- },
  "2026-12-14": {
   "tarea:RespuestaTriage": 1,
   "texto": 84,
@@ -155,5 +143,13 @@
   "tarea:FichaCurada": 4,
   "embedding": 4,
   "tarea:VeredictoDuplicado": 12
+ },
+ "2026-12-27": {
+  "tarea:RespuestaTriage": 1,
+  "texto": 5,
+  "gemini-3.5-flash-lite": 5,
+  "tarea:FichaCurada": 1,
+  "embedding": 1,
+  "tarea:VeredictoDuplicado": 3
  }
 }

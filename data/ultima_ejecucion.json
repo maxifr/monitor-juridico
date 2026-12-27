@@ -1,17 +1,17 @@
 {
- "inicio": "2026-12-27T07:04:36+00:00",
- "fin": "2026-12-27T07:07:26+00:00",
- "duracion_s": 170.4,
+ "inicio": "2026-12-27T17:54:10+00:00",
+ "fin": "2026-12-27T17:55:32+00:00",
+ "duracion_s": 81.5,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 186,
- "ya_vistos": 181,
+ "ya_vistos": 185,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 1,
- "curados": 4,
+ "descartados_triage": 0,
+ "curados": 1,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 4,
+ "publicados": 1,
  "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
@@ -93,7 +93,7 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 1,
    "ok": true
   }
  },
@@ -105,9 +105,6 @@
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "787a36b0c130",
-  "da754c8cedb0",
-  "10bdc19e5675",
-  "cc35a6f2d3f3"
+  "902266902c16"
  ]
 }

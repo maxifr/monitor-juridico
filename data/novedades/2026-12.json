@@ -1,5 +1,58 @@
 [
  {
+  "id": "902266902c16",
+  "url_hash": "902266902c1618750b6e3c6018a7a39e497dfc83b5f28701afcb550517bfeb8f",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/27/antes-de-las-fiestas-una-jueza-sobreseyo-a-dos-hombres-que-habian-intentado-robar-comida-en-supermercados/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Sobreseen a dos hombres por tentativa de hurto aplicando el principio de insignificancia",
+  "titulo_original": "Antes de las fiestas, una jueza sobreseyó a dos hombres que habían intentado robar comida en supermercados",
+  "bajada": "La jueza Albertina Antonia Caron sobreseyó a dos imputados por intentar robar alimentos en supermercados, al considerar que la afectación patrimonial fue insignificante y careció de lesividad.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "CABA",
+  "tribunal": "Tribunal Oral en lo Criminal y Correccional N° 19",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal decretó el sobreseimiento definitivo al aplicar el principio de insignificancia y el principio acusatorio, destacando la escasa entidad económica de los productos sustraídos, la restitución inmediata de la mercadería, la ausencia de violencia y la coincidencia del Ministerio Público Fiscal en no mantener la acusación.",
+  "puntos_clave": [
+   "Aplicación del principio de insignificancia ante la escasa entidad económica de los alimentos sustraídos.",
+   "Relevancia del principio acusatorio y la postura de la fiscalía que desistió de mantener la pretensión punitiva.",
+   "Ausencia de lesividad y de perjuicio económico real para la cadena comercial damnificada."
+  ],
+  "impacto_practico": "Permite a los defensores oficiales solicitar el sobreseimiento por atipicidad material en casos de tentativa de hurto famélico o de alimentos con nulo impacto patrimonial, respaldados por la falta de impulso fiscal.",
+  "normas_citadas": [
+   "Constitución Nacional"
+  ],
+  "etiquetas": [
+   "principio de insignificancia",
+   "tentativa de hurto",
+   "sobreseimiento",
+   "lesividad",
+   "principio acusatorio"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal y Correccional N° 19, diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-27T17:37:55+00:00",
+  "ingresado": "2026-12-27T17:55:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "787a36b0c130",
   "url_hash": "787a36b0c13046e97b6873b9289f16288a77a83fe425163284d12431cc095d24",
   "fuente": "infobae",
