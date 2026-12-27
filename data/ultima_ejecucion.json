@@ -1,17 +1,17 @@
 {
- "inicio": "2026-12-26T17:30:31+00:00",
- "fin": "2026-12-26T17:31:23+00:00",
- "duracion_s": 52.2,
- "modelo": "",
+ "inicio": "2026-12-27T07:04:36+00:00",
+ "fin": "2026-12-27T07:07:26+00:00",
+ "duracion_s": 170.4,
+ "modelo": "gemini-3.5-flash-lite",
  "candidatos": 186,
- "ya_vistos": 186,
+ "ya_vistos": 181,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 0,
- "curados": 0,
+ "descartados_triage": 1,
+ "curados": 4,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 0,
+ "publicados": 4,
  "fusionados": 0,
  "pendientes": 0,
  "sin_cuota": false,
@@ -93,7 +93,7 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 5,
    "ok": true
   }
  },
@@ -104,5 +104,10 @@
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
- "nuevas": []
+ "nuevas": [
+  "787a36b0c130",
+  "da754c8cedb0",
+  "10bdc19e5675",
+  "cc35a6f2d3f3"
+ ]
 }
