@@ -1,35 +1,34 @@
 {
- "inicio": "2026-12-28T07:58:42+00:00",
- "fin": "2026-12-28T08:04:33+00:00",
- "duracion_s": 350.1,
+ "inicio": "2026-12-28T22:10:20+00:00",
+ "fin": "2026-12-28T22:23:56+00:00",
+ "duracion_s": 816.2,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 171,
- "ya_vistos": 128,
- "prefiltrados": 34,
+ "candidatos": 191,
+ "ya_vistos": 157,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 1,
- "curados": 8,
+ "descartados_triage": 9,
+ "curados": 25,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 7,
- "fusionados": 1,
+ "publicados": 21,
+ "fusionados": 4,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
   "csjn": {
-   "candidatos": 0,
-   "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html"
-  },
-  "csjn_noticias": {
    "candidatos": 20,
    "nuevos": 0,
    "ok": true
   },
+  "csjn_noticias": {
+   "candidatos": 20,
+   "nuevos": 1,
+   "ok": true
+  },
   "bora": {
    "candidatos": 38,
-   "nuevos": 4,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -51,23 +50,23 @@
    "error": "ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
   },
   "mpf": {
-   "candidatos": 18,
-   "nuevos": 0,
+   "candidatos": 17,
+   "nuevos": 5,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 0,
+   "nuevos": 8,
    "ok": true
   },
   "ijudicial": {
    "candidatos": 10,
-   "nuevos": 0,
+   "nuevos": 2,
    "ok": true
   },
   "palabras_derecho": {
    "candidatos": 19,
-   "nuevos": 0,
+   "nuevos": 2,
    "ok": true
   },
   "pensamiento_penal": {
@@ -87,30 +86,43 @@
    "ok": true
   },
   "eldial": {
-   "candidatos": 8,
-   "nuevos": 0,
+   "candidatos": 9,
+   "nuevos": 8,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 5,
+   "nuevos": 8,
    "ok": true
   }
  },
  "errores": [
-  "csjn: ErrorHTTP: HTTP 503 en https://sjconsulta.csjn.gov.ar/sjconsulta/novedades/consulta.html",
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "db1114c756dc",
-  "afd6186922c4",
-  "91a7dc9a54cf",
-  "7879297d3c08",
-  "770212a8d3fb",
-  "bae231effdea",
-  "b37677061206"
+  "75b5aff5c9b3",
+  "8ced7cbd6790",
+  "1fdd4532e09c",
+  "ad29f22372a9",
+  "b885519a7255",
+  "fa12a8de3f4b",
+  "52d865400166",
+  "18ab3d13b18c",
+  "9c90b5097a7d",
+  "77979a40af1e",
+  "43343269520b",
+  "5f59dfc711c6",
+  "e71c0f4407de",
+  "016fb9f3f1dc",
+  "f0349b4cb6ca",
+  "f72eb97c9699",
+  "efbaaaa5dcef",
+  "568c68bbdd25",
+  "d3f13b7f5c68",
+  "e077b1d15d35",
+  "b26947b40459"
  ]
 }

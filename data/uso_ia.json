@@ -141,13 +141,14 @@
   "tarea:VeredictoDuplicado": 4
  },
  "2026-12-28": {
-  "tarea:VeredictoDuplicado": 21,
-  "texto": 34,
-  "gemini-3.5-flash-lite": 34,
-  "tarea:FichaCurada": 7,
-  "error:503": 6,
-  "reintento:FichaCurada": 4,
-  "embedding": 7,
-  "reintento:VeredictoDuplicado": 2
+  "tarea:VeredictoDuplicado": 87,
+  "texto": 136,
+  "gemini-3.5-flash-lite": 136,
+  "tarea:FichaCurada": 32,
+  "error:503": 15,
+  "reintento:FichaCurada": 6,
+  "embedding": 32,
+  "reintento:VeredictoDuplicado": 9,
+  "tarea:RespuestaTriage": 2
  }
 }
