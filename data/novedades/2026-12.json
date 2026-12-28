@@ -1,5 +1,398 @@
 [
  {
+  "id": "770212a8d3fb",
+  "url_hash": "770212a8d3fbe09ffc9435f34f72dcd4432389a776810a737d274b663a5031c9",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/28/demandaron-al-constructor-por-fallas-en-la-ampliacion-de-su-casa-la-justicia-fijo-una-indemnizacion-millonaria/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a constructor a pagar indemnización millonaria por fallas en ampliación",
+  "titulo_original": "Demandaron al constructor por fallas en la ampliación de su casa: la Justicia fijó una indemnización millonaria",
+  "bajada": "La Justicia bonaerense condenó a un constructor a abonar USD 30.000 y más de $33 millones por graves defectos estructurales y constructivos en la ampliación de una vivienda familiar.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.º 2 de Tandil",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se atribuyó responsabilidad contractual al constructor por incumplimiento de una obligación de resultado ante las evidentes fallas de montaje, filtraciones y desniveles en una ampliación mediante sistema Ballon Frame, configurándose además una relación de consumo que justificó la aplicación de daños punitivos y extrapatrimoniales, mientras que se eximió al arquitecto por no haberse acreditado que asumiera la dirección técnica de la obra.",
+  "puntos_clave": [
+   "Se impuso una condena al constructor por fallas constructivas irreparables en módulos prefabricados.",
+   "Se aplicaron daños punitivos y se reconoció el daño extrapatrimonial derivado de los trastornos habitacionales.",
+   "Se rechazó la demanda contra el arquitecto al probarse que su intervención se limitó al anteproyecto sin dirección de obra."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de contratos de construcción y defensa del consumidor, al precisar el alcance de la obligación de resultado del constructor, la procedencia de daños punitivos ante incumplimientos graves y la delimitación de responsabilidades frente a profesionales que solo realizan anteproyectos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "contrato de construcción",
+   "relación de consumo",
+   "daño punitivo",
+   "vicios ocultos",
+   "responsabilidad civil"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.º 2 de Tandil, 28/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-28T07:04:28+00:00",
+  "ingresado": "2026-12-28T08:02:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bae231effdea",
+  "url_hash": "bae231effdea6b7f6b625e7261260ddf1fdb17db7a6deb05f0929960663b8179",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/28/una-embarazada-cayo-al-anden-tras-el-cierre-de-las-puertas-del-subte-la-camara-civil-confirmo-la-condena/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad del transportista: confirman condena por caída de embarazada al cerrar puertas del subte",
+  "titulo_original": "Una embarazada cayó al andén tras el cierre de las puertas del subte: la Cámara Civil confirmó la condena",
+  "bajada": "La Cámara Civil confirmó la sentencia que responsabiliza a la empresa explotadora de la línea E por lesiones sufridas por una pasajera embarazada al descender de la formación.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara confirmó la condena al considerar acreditado mediante testigos, sumario y pericia que la pasajera sufrió lesiones al cerrarse las puertas del vagón durante el descenso, configurando el incumplimiento de la obligación de seguridad propia del contrato de transporte, sin que la prestataria acreditara culpa de la víctima ni caso fortuito.",
+  "puntos_clave": [
+   "La empresa de transporte tiene una obligación de resultado de trasladar san y salvo al pasajero, extendiéndose al ascenso y descenso.",
+   "La prueba testimonial, las constancias médicas y la pericia mecánica resultaron suficientes para acreditar la mecánica del hecho.",
+   "Se mantuvo la indemnización por incapacidad física, tratamiento psicológico y daño moral, reduciendo levemente los gastos médicos y ajustando la tasa de interés aplicable."
+  ],
+  "impacto_practico": "Útil para litigantes en materia de daños y contratos de transporte, reafirma los estrictos parámetros de responsabilidad objetiva de las prestatarias de servicios públicos ante accidentes en andenes y formaciones.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "contrato de transporte",
+   "responsabilidad objetiva",
+   "daños y perjuicios",
+   "accidente en subte"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, 28/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-28T07:02:18+00:00",
+  "ingresado": "2026-12-28T08:03:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b37677061206",
+  "url_hash": "b37677061206e2b6dc8bbbf9b7636d9cacea3a2ad574796dc0bffebf4d5951ec",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/28/alquileres-temporarios-un-consorcio-gano-el-juicio-y-logro-que-un-propietario-deje-de-ofrecer-su-departamento/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Alquileres temporarios: Cámara confirma cese por contravenir el reglamento",
+  "titulo_original": "Alquileres temporarios: un consorcio ganó el juicio y logró que un propietario deje de ofrecer su departamento",
+  "bajada": "La Cámara Civil confirmó la orden para que un propietario cese en los alquileres temporarios por violar el destino de vivienda familiar, pero revocó la multa por temeridad y malicia.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala E",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara ratificó que la sucesión de ocupantes transitorios en alquileres temporarios resulta incompatible con el destino de vivienda familiar fijado en el reglamento de copropiedad, independientemente de los plazos de contratación, por lo que corresponde ordenar su cese. Asimismo, revocó la multa por temeridad y malicia al considerar que el ejercicio de una defensa errónea o rechazada no configura mala fe procesal por sí sola.",
+  "puntos_clave": [
+   "La libertad contractual en materia de locaciones no autoriza a vulnerar las restricciones impuestas por el reglamento de copropiedad de un edificio.",
+   "Una sucesión constante de ocupantes transitorios desnaturaliza el concepto de vivienda familiar, sin que baste invocar un plazo determinado de contrato.",
+   "Las sanciones por temeridad y malicia exigen una interpretación restrictiva y no se configuran meramente por sostener una postura jurídica equivocada o rechazada."
+  ],
+  "impacto_practico": "Útil para administradores de consorcios y litigantes que buscan hacer cumplir el destino residencial exclusivo frente a plataformas de alquiler temporario, ponderando asimismo los límites para la imposición de sanciones procesales.",
+  "normas_citadas": [
+   "DNU 70/2023"
+  ],
+  "etiquetas": [
+   "alquileres temporarios",
+   "propiedad horizontal",
+   "reglamento de copropiedad",
+   "vivienda familiar",
+   "temeridad y malicia"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala E, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-28T06:57:43+00:00",
+  "ingresado": "2026-12-28T08:03:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "db1114c756dc",
+  "url_hash": "db1114c756dc3f5968702287dde279183885324b09924d534cd5bc1401586181",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352396/20261228",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Resolución 577/2026: Sumario y destitución en Registro del Automotor",
+  "titulo_original": "Resolución 577/2026 — Ministerio de Justicia",
+  "bajada": "El Ministerio de Justicia resolvió un sumario administrativo contra un Encargado Titular de un Registro Seccional por incumplimiento en el depósito de remanentes.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Justicia",
+  "caratula": "",
+  "identificador_legal": "Resolución 577/2026",
+  "id_legal_norm": "RESOLUCION 577/2026",
+  "holding": "Se determinó la responsabilidad disciplinaria del Encargado Titular por no depositar íntegra y oportunamente los remanentes de recaudación correspondientes a diversos períodos, desestimando los argumentos de imposibilidad económica e interpretación normativa esgrimidos por el sumariado.",
+  "puntos_clave": [
+   "Se investigó la falta de depósito de remanentes de recaudación correspondientes a varios meses de 2024 y 2025.",
+   "El sumariado alegó imposibilidad económica y desfinanciamiento del Registro, argumentos rechazados por la Instrucción.",
+   "Se ratificó la obligación de los Encargados de liquidar y depositar los remanentes según la normativa vigente."
+  ],
+  "impacto_practico": "Establece criterios sobre la responsabilidad disciplinaria de los Encargados de Registros Seccionales de la Propiedad del Automotor ante la falta de depósito de recaudaciones.",
+  "normas_citadas": [
+   "Decreto-Ley N° 6582/1958",
+   "Decreto Nº 1114/1997",
+   "Decreto N° 644/1989",
+   "Decreto N° 2265/1994",
+   "Disposición N° 54/1998"
+  ],
+  "etiquetas": [
+   "registro del automotor",
+   "sumario administrativo",
+   "remanente de recaudación",
+   "ministerio de justicia"
+  ],
+  "cita_sugerida": "Ministerio de Justicia, Resolución 577/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "se ordenó instruir un sumario administrativo al Encargado Titular",
+   "el incumplimiento de la obligación de depositar íntegra y oportunamente en favor de la Administración Central",
+   "la deuda acumulada no ha sido realmente controvertida por parte del sumariado"
+  ],
+  "extracto_oficial": "BOLETIN OFICIAL REPUBLICA ARGENTINA - MINISTERIO DE JUSTICIA - Resolución 577/2026 - RESOL-2026-577-APN-MJ",
+  "oficial": {},
+  "fecha": "2026-12-28T03:00:00+00:00",
+  "ingresado": "2026-12-28T07:59:51+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "afd6186922c4",
+  "url_hash": "afd6186922c448a60532b6d0997f3bbd15b2b16045b30bb7943c1fe6e74e713e",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352401/20261228",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ARCA: Actualización de montos del Régimen Penal Tributario y multas para 2027",
+  "titulo_original": "Resolución General 5942/2026 — Agencia de Recaudación y Control Aduanero: Publicación anual de los montos correspondientes al Título I y al Capítulo I del Título II de la Ley N° 27.799, ajustado...",
+  "bajada": "Se actualizan mediante la variación de la UVA los montos de punibilidad penal tributaria y las sanciones formales de la Ley N° 11.683 aplicables en 2027.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5942/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5942/2026",
+  "holding": "Se aprueban los anexos con los valores actualizados de las condiciones objetivas de punibilidad del Régimen Penal Tributario y de las multas formales de la Ley N° 11.683 para el año calendario 2027, utilizando el mecanismo de variación de la Unidad de Valor Adquisitivo (UVA).",
+  "puntos_clave": [
+   "Actualización anual de las condiciones objetivas de punibilidad del Régimen Penal Tributario para el período 2027.",
+   "Modificación de los importes de multas e infracciones formales previstas en la Ley N° 11.683.",
+   "Inclusión de los valores con la reducción del 25% en multas para pymes, personas humanas y entidades sin fines de lucro."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y contribuyentes conocer los montos actualizados que delimitan la punibilidad penal tributaria y el umbral de sanciones para el año fiscal 2027.",
+  "normas_citadas": [
+   "Ley N° 27.799",
+   "Ley N° 27.430",
+   "Ley N° 11.683",
+   "Ley N° 24.467",
+   "Decreto N° 618/1997"
+  ],
+  "etiquetas": [
+   "régimen penal tributario",
+   "arca",
+   "actualización uva",
+   "multas fiscales"
+  ],
+  "cita_sugerida": "Resolución General 5942/2026, Agencia de Recaudación y Control Aduanero, 28 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "los montos actualizados de las multas por incumplimientos formales previstas en la Ley N° 11.683",
+   "la presente resolución general entrará en vigencia el día de su publicación en el Boletín Oficial y surtirá efectos a partir del 1° de enero de 2027"
+  ],
+  "extracto_oficial": "Publicación anual de los montos correspondientes al Título I y al Capítulo I del Título II de la Ley N° 27.799, ajustado... ARTÍCULO 1°.- Aprobar el Anexo I (IF-2026-04051413-ARCA-SGDADVCOAD#SDGINS) que forma parte de la presente resolución general, en el que se detallan los montos actualizados correspondientes a las condiciones objetivas de punibilidad previstas en el Régimen Penal Tributario, aprobado por el Título IX de la Ley N° 27.430 y sus modificaciones, conforme al mecanismo establecido en el artículo 43 de la Ley N° 27.799 y su modificación, aplicables entre el 1° de enero de 2027 y e",
+  "oficial": {},
+  "fecha": "2026-12-28T03:00:00+00:00",
+  "ingresado": "2026-12-28T08:00:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "91a7dc9a54cf",
+  "url_hash": "91a7dc9a54cf2d444a822782dfcd42c15023d5ca4b8ede32310efeab33ac402b",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352402/20261228",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Prórroga de regímenes de percepción de Ganancias e IVA en importaciones hasta junio de 2027",
+  "titulo_original": "Resolución General 5943/2026 — Agencia de Recaudación y Control Aduanero: Impuestos a las Ganancias y al Valor Agregado. Importación. Regímenes de percepción. Resoluciones Generales Nros. 2.281 ...",
+  "bajada": "La ARCA extendió hasta el 30 de junio de 2027 la vigencia de las excepciones a los regímenes de percepción de los impuestos a las Ganancias y al Valor Agregado para importaciones de bienes de primera necesidad e insumos MiPyME.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5943/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5943/2026",
+  "holding": "Se prorroga hasta el 30 de junio de 2027 la vigencia de los beneficios de excepción a los regímenes de percepción de Ganancias e IVA aplicables a la importación de determinados bienes de primera necesidad e insumos para el sector productivo MiPyME, sustituyendo los plazos previstos en la normativa anterior.",
+  "puntos_clave": [
+   "Extensión del plazo de excepción hasta el 30 de junio de 2027 para regímenes de percepción en importaciones.",
+   "Abarca operaciones de importación de bienes de primera necesidad e insumos requeridos por empresas con Certificado MiPyME.",
+   "Modifica la vigencia establecida originalmente en la Resolución General N° 5.490 y normas complementarias."
+  ],
+  "impacto_practico": "Permite a los importadores de bienes esenciales y empresas MiPyME continuar operando sin sufrir las percepciones de Ganancias e IVA en aduana hasta mediados de 2027.",
+  "normas_citadas": [
+   "Resolución General N° 2.281",
+   "Resolución General N° 2.937",
+   "Resolución General N° 5.490",
+   "Resolución General N° 5.501",
+   "Ley de Impuesto a las Ganancias",
+   "Ley de Impuesto al Valor Agregado"
+  ],
+  "etiquetas": [
+   "importaciones",
+   "ganancias",
+   "iva",
+   "arca",
+   "mipyme"
+  ],
+  "cita_sugerida": "Agencia de Recaudación y Control Aduanero, Resolución General 5943/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "hasta el día 30 de junio de 2027",
+   "se estima conveniente extender nuevamente el plazo de vigencia",
+   "esta resolución general entrará en vigencia el día de su publicación"
+  ],
+  "extracto_oficial": "Impuestos a las Ganancias y al Valor Agregado. Importación. Regímenes de percepción. Resoluciones Generales Nros. 2.281 ... ARTÍCULO 1°.- Sustituir en los artículos 1°, 2°, 3° y 4° de la Resolución General N° 5.490 y sus modificatorias, la expresión “…hasta el día 31 de diciembre de 2026…”, por la expresión “…hasta el día 30 de junio de 2027…”. ARTÍCULO 2°.- Esta resolución general entrará en vigencia el día de su publicación en el Boletín Oficial. ARTÍCULO 3°.- Comuníquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL para su publicación en el Boletín Oficial, difúndase en el Boletín de ",
+  "oficial": {},
+  "fecha": "2026-12-28T03:00:00+00:00",
+  "ingresado": "2026-12-28T08:01:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7879297d3c08",
+  "url_hash": "7879297d3c08a6e194edaa7b019b71a9340862773f9cc5e5b5e477fffd6bd2d2",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352405/20261228",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Actualización de la suma fija de la SRT para el devengado de diciembre de 2026",
+  "titulo_original": "Disposición 12/2026 — Superintendencia de Riesgos del Trabajo - Gerencia de Control Prestacional",
+  "bajada": "La Superintendencia de Riesgos del Trabajo fijó en $ 2.063 el valor de la suma fija destinada al Fondo Fiduciario de Enfermedades Profesionales para el Régimen General, aplicable al devengado de diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Laboral",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Superintendencia de Riesgos del Trabajo - Gerencia de Control Prestacional",
+  "caratula": "",
+  "identificador_legal": "Disposición 12/2026",
+  "id_legal_norm": "DISPOSICION 12/2026",
+  "holding": "Se actualiza el valor de la suma fija prevista en el artículo 5° del Decreto N° 590/97 conforme a la variación de la Remuneración Imponible Promedio de los Trabajadores Estables (RIPTE), estableciéndola en la suma de PESOS DOS MIL SESENTA Y TRES ($ 2.063) para el Régimen General respecto del devengado de diciembre de 2026, payable a partir de enero de 2027.",
+  "puntos_clave": [
+   "Se fijó la suma fija del Decreto N° 590/97 en $ 2.063 para el Régimen General.",
+   "El valor corresponde al devengado del mes de diciembre de 2026.",
+   "Comienza a abonarse a partir del mes de enero de 2027."
+  ],
+  "impacto_practico": "Permite a empleadores y asesores laborales conocer el monto exacto de la suma fija destinada al Fondo Fiduciario de Enfermedades Profesionales (FFEP) correspondiente al período indicado.",
+  "normas_citadas": [
+   "Ley N° 24.557",
+   "Decreto N° 590/97",
+   "Resolución M.T.E. y S.S. N° 649/2022"
+  ],
+  "etiquetas": [
+   "riesgos del trabajo",
+   "suma fija",
+   "srt",
+   "ripte",
+   "régimen general"
+  ],
+  "cita_sugerida": "Superintendencia de Riesgos del Trabajo, Disposición 12/2026, 22 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "será de PESOS DOS MIL SESENTA Y TRES ($ 2.063) para el devengado del mes de diciembre de 2026",
+   "La nueva suma determinada en el artículo precedente se abonará a partir del mes de enero de 2027"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Establécese que el valor de la suma fija prevista en el artículo 5° del Decreto N° 590 de fecha 30 de junio de 1997 y sus normas modificatorias y complementarias, calculada conforme lo dispuesto en el artículo 2° de la Resolución del entonces MINISTERIO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL (M.T.E. Y S.S.) N° 649 de fecha 13 de junio de 2022, será de PESOS DOS MIL SESENTA Y TRES ($ 2.063) para el devengado del mes de diciembre de 2026 respecto del Régimen General. ARTÍCULO 2°.- La",
+  "oficial": {},
+  "fecha": "2026-12-28T03:00:00+00:00",
+  "ingresado": "2026-12-28T08:02:14+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "902266902c16",
   "url_hash": "902266902c1618750b6e3c6018a7a39e497dfc83b5f28701afcb550517bfeb8f",
   "fuente": "infobae",
@@ -811,14 +1204,23 @@
   "oficial": {},
   "fecha": "2026-12-24T15:47:43+00:00",
   "ingresado": "2026-12-24T18:31:20+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/27/los-inversores-de-libra-denunciaron-ante-la-corte-suprema-como-hecho-nuevo-la-declaracion-de-milei-sobre-la-criptomoneda/",
+    "titulo": "Los inversores de $LIBRA denunciaron ante la Corte Suprema como “hecho nuevo” la declaración de Milei sobre la criptomoneda",
+    "fecha": "2026-12-27T19:52:32+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-28T08:04:33+00:00"
  },
  {
   "id": "6a3db983964d",
