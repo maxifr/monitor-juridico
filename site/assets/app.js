@@ -25,6 +25,7 @@
     "pensamientopenal.org", "aldiaargentina.microjuris.com", "diariojudicial.com", "eldial.com", "infobae.com"];
   const ZONA = "America/Argentina/Buenos_Aires";
   const PASO = 60;
+  const DIAS_ADELANTO = 7; // fichas completas que se bajan solas después de mostrar la portada
   const EN_MARCO = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
 
   // ------------------------------------------------------------------ utilidades
@@ -150,6 +151,9 @@
     biblioteca: leer("biblioteca", {}),
     ultimaVisita: leer("ultima_visita", null),
     mesesCargados: new Set(),
+    dias: new Map(),   // día -> promesa del archivo de detalle ya pedido
+    extras: null,      // id -> palabras del criterio y los puntos clave, para el buscador
+    pidiendoExtras: null,
     limite: PASO,
     lista: [],
     abierta: null,
@@ -170,7 +174,8 @@
       _fid: plegar(autos),
       _ftag: plegar(temas),
       _busq: plegar([it.titulo, it.bajada, it.holding, autos, temas, it.tribunal, corto, it.fuente_nombre,
-        (it.puntos_clave || []).join(" "), it.materia, it.tipo, it.jurisdiccion].join(" ")),
+        (it.puntos_clave || []).join(" "), it.materia, it.tipo, it.jurisdiccion].join(" "))
+        + (it.parcial && estado.extras ? " " + (estado.extras[it.id] || "") : ""),
       _nuevo: !!(estado.ultimaVisita && it.ingresado && it.ingresado > estado.ultimaVisita),
     });
   }
@@ -178,7 +183,13 @@
   const ordenar = (a, b) => b._t - a._t || (b.ingresado || "").localeCompare(a.ingresado || "");
 
   function incorporar(items) {
-    for (const it of items || []) if (valido(it)) estado.porId.set(it.id, preparar(it));
+    for (const it of items || []) {
+      if (!valido(it)) continue;
+      const previa = estado.porId.get(it.id);
+      // El índice trae la versión liviana: no pisa una ficha completa que no cambió.
+      if (it.parcial && previa && !previa.parcial && (previa.actualizado || "") === (it.actualizado || "")) continue;
+      estado.porId.set(it.id, preparar(it));
+    }
     estado.items = Array.from(estado.porId.values()).sort(ordenar);
   }
 
@@ -189,12 +200,68 @@
   }
 
   async function cargar() {
-    const [meta, ultimas] = await Promise.all([cargarJSON("data/meta.json"), cargarJSON("data/ultimas.json")]);
+    const [meta, indice] = await Promise.all([
+      cargarJSON("data/meta.json"),
+      cargarJSON("data/indice.json").catch(() => cargarJSON("data/ultimas.json")),
+    ]);
+    if (estado.meta && estado.meta.generado !== meta.generado) { // hubo una corrida nueva: el detalle se vuelve a pedir
+      estado.dias.clear();
+      estado.extras = null;
+      estado.pidiendoExtras = null;
+    }
     estado.meta = meta;
     if (Array.isArray(meta.dominios) && meta.dominios.length) DOMINIOS = meta.dominios.filter((d) => typeof d === "string" && /^[a-z0-9.-]+$/.test(d));
-    incorporar(ultimas.items);
+    incorporar(indice.items);
     estado.cargado = true;
     estado.error = null;
+  }
+
+  // ------------------------------------------------------------------ detalle a demanda
+  // La portada baja sólo lo que muestran las tarjetas; las fichas completas están por día.
+  const diaDe = (it) => (it.fecha || it.ingresado || "").slice(0, 10); // igual que dia_de() en exportar.py
+  function cargarDia(dia) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dia)) return Promise.reject(new Error("Ficha sin fecha"));
+    if (!estado.dias.has(dia)) {
+      estado.dias.set(dia, cargarJSON(`data/detalle/${dia}.json`).then((d) => incorporar(d.items))
+        .catch((e) => { estado.dias.delete(dia); throw e; }));
+    }
+    return estado.dias.get(dia);
+  }
+  async function completar(id) {
+    const it = estado.porId.get(id) || estado.biblioteca[id];
+    if (it && it.parcial) await cargarDia(diaDe(it));
+    const completa = estado.porId.get(id);
+    if (!completa || completa.parcial) throw new Error("La ficha no figura en el detalle de su día");
+    const copia = estado.biblioteca[id];
+    if (copia && copia.parcial) { // se guardó antes de que llegara el detalle
+      estado.biblioteca[id] = { ...copiaParaGuardar(completa), _guardado: copia._guardado };
+      guardar("biblioteca", estado.biblioteca);
+    }
+    return completa;
+  }
+  // Lo más reciente se baja en segundo plano: abre al instante y queda disponible sin conexión.
+  async function adelantar() {
+    const red = navigator.connection || {};
+    if (red.saveData || /2g/.test(red.effectiveType || "")) return;
+    const desde = Date.now() - DIAS_ADELANTO * 864e5;
+    const dias = new Set(estado.items.filter((i) => i.parcial && i._t >= desde).map(diaDe));
+    for (const dia of dias) {
+      try { await cargarDia(dia); } catch (e) { return; }
+    }
+  }
+  const enReposo = (f) => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 4000 }) : setTimeout(f, 1200));
+
+  // El buscador también mira el criterio y los puntos clave, que no están en el índice.
+  function completarBusqueda() {
+    if (estado.extras || estado.pidiendoExtras || !estado.items.some((i) => i.parcial)) return;
+    const pedido = cargarJSON("data/busqueda.json").then((extras) => {
+      if (estado.pidiendoExtras !== pedido) return; // llegó una corrida nueva mientras tanto
+      estado.extras = extras;
+      for (const it of estado.porId.values()) if (it.parcial && typeof extras[it.id] === "string") it._busq += " " + extras[it.id];
+      if (!paleta.hidden) pintarPaleta();
+      if (estado.filtros.q) pintar();
+    }).catch(() => { if (estado.pidiendoExtras === pedido) estado.pidiendoExtras = null; });
+    estado.pidiendoExtras = pedido;
   }
 
   // ------------------------------------------------------------------ filtrado
@@ -225,6 +292,15 @@
 
   // ------------------------------------------------------------------ piezas comunes
   const organo = (it) => it.instancia === "CSJN" ? "Corte Suprema" : (it.tribunal || "").slice(0, 60);
+  // "Expte." sólo delante de números de expediente: las normas y lo que ya trae su rótulo van como están.
+  const ES_EXPEDIENTE = /^(?!(?:LEY|DNU|RES|RESOL|DISP|DISPO|DEC|DECTO|RG)(?![A-Z]))[A-Z]{2,5}[\s-]*\d|^(?:N[°ºo.]+\s*)?\d/;
+  const ES_NORMA = /^(ley|decreto|dnu|res\b|resol|disp|acordada|acuerdo|decisi|ordenanza|constituci|c[oó]digo|tratado)/i;
+  const esNorma = (it) => ES_NORMA.test(it.identificador_legal) || ((it.tipo === "Norma" || it.tipo === "Acordada") && !/^(exp|causa|legajo|mov)/i.test(it.identificador_legal));
+  const identificador = (it) => (!esNorma(it) && ES_EXPEDIENTE.test(it.identificador_legal) ? "Expte. " : "") + it.identificador_legal;
+  function rotuloIdentificador(it) {
+    if (esNorma(it)) return "Norma";
+    return ES_EXPEDIENTE.test(it.identificador_legal) || /^(exp|causa|legajo|cuij|mov)/i.test(it.identificador_legal) ? "Expediente" : "Referencia";
+  }
   const enBiblioteca = (id) => Object.prototype.hasOwnProperty.call(estado.biblioteca, id);
 
   function textoFuentes(it) {
@@ -328,7 +404,7 @@
         el("h2", { id: "t-destacado" }, el("a", { href: "#n-" + hero.id }, hero.titulo)),
         (autos || expte) && el("div", { class: "caratula-autos" },
           autos && el("span", { class: "autos" }, autos),
-          expte && el("span", { class: "expte" }, "Expte. " + expte)),
+          expte && el("span", { class: "expte" }, identificador(hero))),
         hero.bajada && el("p", { class: "bajada" }, hero.bajada),
         el("div", { class: "botones" }, el("a", { class: "boton primario", href: "#n-" + hero.id }, "Leer la ficha"), fuente)));
 
@@ -373,7 +449,7 @@
       it.bajada && el("p", { class: "bajada" }, resaltar(it.bajada, tokens)),
       (it.caratula || it.identificador_legal) && el("p", { class: "autos" },
         it.caratula && el("span", null, resaltar(it.caratula, tokens)),
-        it.identificador_legal && el("span", { class: "expte" }, resaltar("Expte. " + it.identificador_legal, tokens))),
+        it.identificador_legal && el("span", { class: "expte" }, resaltar(identificador(it), tokens))),
       el("div", { class: "nota-pie" },
         el("span", { class: "fuentes" }, textoFuentes(it)),
         botonGuardar(it)));
@@ -525,8 +601,11 @@
     return partes.length ? el("section", null, el("h3", null, titulo), partes) : null;
   }
 
-  function abrir(id) {
-    const crudo = estado.porId.get(id) || (estado.biblioteca[id] && preparar(estado.biblioteca[id]));
+  /** aviso: "" la primera vez, "listo" al llegar el detalle, "error" si no se pudo traer. */
+  function abrir(id, aviso = "") {
+    const guardada = estado.biblioteca[id];
+    let crudo = estado.porId.get(id) || (guardada && preparar(guardada));
+    if (crudo && crudo.parcial && aviso === "error" && guardada && !guardada.parcial) crudo = preparar(guardada); // sin conexión: sirve la copia guardada
     if (!crudo) {
       if (!estado.cargado) { estado.pendiente = id; return; }
       toast("Esa novedad ya no está en la portada: buscala en el archivo.");
@@ -534,6 +613,10 @@
     }
     const it = crudo;
     estado.abierta = it.id;
+    if (it.parcial && !aviso) {
+      const terminar = (resultado) => () => { if (estado.abierta === id && !lector.hidden) abrir(id, resultado); };
+      completar(id).then(terminar("listo"), terminar("error"));
+    }
     const v = it.verificacion || {};
     const adicionales = (it.fuentes_adicionales || []).map((a) => {
       const enlace = enlaceExterno(a.url, CORTO_FUENTE[a.fuente] || a.fuente_nombre || "Fuente", "");
@@ -545,6 +628,7 @@
     const anterior = pos > 0 ? estado.lista[pos - 1] : null;
     const siguiente = pos >= 0 && pos < estado.lista.length - 1 ? estado.lista[pos + 1] : null;
     const ingreso = aFecha(it.ingresado);
+    const teniaFoco = cuerpo.contains(document.activeElement);
 
     cuerpo.replaceChildren(...[
       el("p", { class: "tipo" },
@@ -557,7 +641,7 @@
           it.tribunal && [el("dt", null, "Órgano"), el("dd", null, it.tribunal)],
           el("dt", null, "Fecha"), el("dd", null, el("time", { datetime: it.fecha }, fechaLarga(it.fecha))),
           it.caratula && [el("dt", null, "Carátula"), el("dd", { class: "autos" }, it.caratula)],
-          it.identificador_legal && [el("dt", null, it.tipo === "Norma" ? "Norma" : "Expediente"), el("dd", null, it.identificador_legal)],
+          it.identificador_legal && [el("dt", null, rotuloIdentificador(it)), el("dd", null, it.identificador_legal)],
           it.instancia && it.instancia !== "Otro" && [el("dt", null, "Instancia"), el("dd", null, it.instancia)],
           el("dt", null, "Publicado por"), el("dd", null, it.fuente_nombre))),
       seccion("Qué se resolvió", it.holding && el("p", { class: "lectura" }, it.holding)),
@@ -565,6 +649,9 @@
       seccion("Impacto práctico", it.impacto_practico && el("p", { class: "lectura" }, it.impacto_practico)),
       seccion("Del texto oficial", (it.citas_textuales || []).map((c) => el("blockquote", null, `«${c}»`)),
         !(it.citas_textuales || []).length && it.extracto_oficial && el("p", { class: "extracto" }, it.extracto_oficial)),
+      it.parcial && el("p", { class: "nota-panel", role: "status" },
+        aviso === "error" ? "No se pudo traer el resto de la ficha. Revisá la conexión. " : "Trayendo la ficha completa…",
+        aviso === "error" && el("button", { class: "boton", type: "button", dataset: { accion: "reintentar-ficha" } }, "Reintentar")),
       seccion("Normas y temas", temas.length && el("div", { class: "fichas-normas" },
         temas.map((t) => el("button", { type: "button", dataset: { buscar: t }, title: `Buscar «${t}» en el portal` }, t)))),
       seccion("Fuentes",
@@ -591,6 +678,10 @@
     guardarBtn.querySelector("span").textContent = enBiblioteca(it.id) ? "Guardada" : "Guardar";
     $("#lec-imprimir").hidden = EN_MARCO;
     cuerpo.style.setProperty("--escala", String(estado.escala));
+    if (aviso) { // la ficha ya estaba en pantalla: no se mueve la lectura
+      if (teniaFoco) $("#lector-titulo").focus({ preventScroll: true });
+      return;
+    }
     cuerpo.scrollTop = 0;
     $("#progreso").style.width = "0";
 
@@ -631,6 +722,11 @@
   }
 
   // ------------------------------------------------------------------ biblioteca
+  function copiaParaGuardar(it) {
+    const copia = {};
+    for (const [k, v] of Object.entries(it)) if (!k.startsWith("_")) copia[k] = v;
+    return copia;
+  }
   function alternarGuardado(id) {
     if (enBiblioteca(id)) {
       delete estado.biblioteca[id];
@@ -638,10 +734,8 @@
     } else {
       const it = estado.porId.get(id);
       if (!it) return;
-      const copia = {};
-      for (const [k, v] of Object.entries(it)) if (!k.startsWith("_")) copia[k] = v;
-      copia._guardado = new Date().toISOString();
-      estado.biblioteca[id] = copia;
+      estado.biblioteca[id] = { ...copiaParaGuardar(it), _guardado: new Date().toISOString() };
+      if (it.parcial) completar(id).catch(() => { /* queda la versión breve; al abrirla se vuelve a intentar */ });
       toast("Guardada en tu biblioteca (sólo en este navegador).");
     }
     guardar("biblioteca", estado.biblioteca);
@@ -760,6 +854,7 @@
     entrada.value = q;
     seleccion = 0;
     pintarPaleta();
+    completarBusqueda();
     entrada.focus();
   }
   function cerrarPaleta() {
@@ -771,6 +866,7 @@
   // ------------------------------------------------------------------ acciones generales
   function aplicar() {
     estado.limite = PASO;
+    if (estado.filtros.q) completarBusqueda();
     pintar();
     if (!sinFiltros()) $("#contenido").scrollIntoView({ block: "start" });
   }
@@ -789,7 +885,9 @@
     try {
       await cargar();
       const nuevas = Array.from(estado.porId.keys()).filter((id) => !antes.has(id)).length;
+      if (estado.filtros.q) completarBusqueda();
       pintar();
+      enReposo(adelantar);
       toast(nuevas ? `${nuevas === 1 ? "Llegó 1 novedad" : `Llegaron ${nuevas} novedades`}.` : "No hay novedades nuevas desde la última actualización.");
     } catch (e) {
       estado.error = e;
@@ -848,6 +946,7 @@
       case "mostrar-mas": estado.limite += PASO; pintarListado(sinFiltros() ? (elegirDestacado(estado.items) || {}).id : null); break;
       case "archivo": cargarMes(d.mes); break;
       case "reintentar": iniciar(); break;
+      case "reintentar-ficha": if (estado.abierta) abrir(estado.abierta); break;
       case "ver-nuevas": estado.filtros.nuevas = true; aplicar(); break;
       case "marcar-vistas": marcarVistas(); break;
       case "copiar-cita": { const it = estado.porId.get(estado.abierta) || estado.biblioteca[estado.abierta]; if (it) copiar(citaCompleta(it), "Cita copiada."); break; }
@@ -930,6 +1029,7 @@
     pintar();
     if (estado.pendiente) { const id = estado.pendiente; estado.pendiente = null; abrir(id); }
     else rutear();
+    if (estado.cargado) enReposo(adelantar);
   }
 
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol) && !EN_MARCO) {

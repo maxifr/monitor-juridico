@@ -6,7 +6,8 @@ distintas por narcotráfico del mismo mes se parecen muchísimo. Por eso se deci
 1. Atajo determinista: mismo expediente o norma (normalizado) en la ventana → mismo hecho
    si además coincide la fecha o lo confirma el juez.
 2. Similitud de embeddings (vectores guardados en el repo, sólo de la ventana):
-   ≥ umbral_auto y mismo tribunal → mismo hecho; zona gris → decide un juez LLM.
+   ≥ umbral_auto y mismo tribunal → mismo hecho; zona gris → decide un juez LLM, que mira
+   todas las candidatas en una sola consulta y confirma de a dos la que elige.
 3. Si no hay embeddings (cuota agotada) → similitud léxica de títulos + juez.
 
 Al fusionar, gana la fuente de mayor jerarquía (CSJN > Boletín/SAIJ > ministerios
@@ -19,11 +20,13 @@ import logging
 import re
 
 from .almacen import Almacen
-from .curaduria import mismo_hecho
+from .curaduria import cual_es_el_mismo, mismo_hecho
 from .ia import ClienteIA, ErrorIA, SinCuota
 from .textos import jaccard, normalizar, sin_tildes
 
 log = logging.getLogger(__name__)
+
+MAX_MISMO_IDENTIFICADOR = 5
 
 
 def normalizar_identificador(valor: str | None) -> str | None:
@@ -95,14 +98,40 @@ class Deduplicador:
             log.warning("Juez de duplicados no disponible (%s): se publica por separado.", exc)
             return False
 
+    def _elegir(self, candidatas: list[dict], nueva: dict) -> dict | None:
+        """Cuál de las candidatas es el mismo hecho, en una sola consulta.
+
+        Con varias candidatas, una llamada las compara juntas y sólo si señala alguna se confirma
+        de a dos. Antes se hacía una llamada por candidata (hasta 3 por ficha) y casi todas daban "no".
+        """
+        if self.ia is None or not candidatas:
+            return None
+        if len(candidatas) == 1:
+            return candidatas[0] if self._juez(candidatas[0], nueva) else None
+        try:
+            self.consultas_juez += 1
+            veredicto = cual_es_el_mismo(self.ia, candidatas, nueva)
+            log.info("Juez de duplicados: %d de %d (%s)", veredicto.numero, len(candidatas), veredicto.razon[:90])
+        except (ErrorIA, SinCuota) as exc:
+            log.warning("Juez de duplicados no disponible (%s): se publica por separado.", exc)
+            return None
+        if not 1 <= veredicto.numero <= len(candidatas):
+            return None
+        elegida = candidatas[veredicto.numero - 1]
+        return elegida if self._juez(elegida, nueva) else None
+
     def buscar(self, ficha: dict, embedding: list[float] | None) -> dict | None:
         """Devuelve la novedad existente que trata el mismo hecho, o None."""
+        dudosas: dict[str, dict] = {}  # las que tiene que mirar el juez, en orden de cercanía
         ident = ficha.get("id_legal_norm")
         if ident:
             for existente in self.almacen.por_identificador(ident, max(self.ventana, 60)):
-                misma_fecha = (existente.get("fecha") or "")[:10] == (ficha.get("fecha") or "")[:10]
-                if misma_fecha or self._juez(existente, ficha):
+                if (existente.get("fecha") or "")[:10] == (ficha.get("fecha") or "")[:10]:
                     return existente
+                dudosas[existente["id"]] = existente
+            # Una norma muy comentada puede tener varias fichas: alcanzan las más recientes.
+            recientes = sorted(dudosas.values(), key=lambda e: e.get("fecha") or "", reverse=True)[:MAX_MISMO_IDENTIFICADOR]
+            dudosas = {e["id"]: e for e in recientes}
 
         if embedding:
             for existente, sim in self.almacen.similares(embedding, self.ventana, self.umbral_gris):
@@ -113,12 +142,11 @@ class Deduplicador:
                         and (_mismo_tribunal(existente, ficha) or not ficha.get("tribunal"))):
                     log.info("Duplicado por similitud %.3f con %s", sim, existente["id"])
                     return existente
-                if self._juez(existente, ficha):
-                    return existente
-            return None
+                dudosas.setdefault(existente["id"], existente)
+            return self._elegir(list(dudosas.values()), ficha)
 
         # Sin embeddings: aproximación léxica conservadora.
-        candidatos = sorted(
+        parecidas = sorted(
             (
                 (jaccard(f"{e.get('titulo')} {e.get('holding')}", f"{ficha.get('titulo')} {ficha.get('holding')}"), e)
                 for e in self.almacen.recientes(self.ventana)
@@ -126,10 +154,10 @@ class Deduplicador:
             key=lambda par: par[0],
             reverse=True,
         )
-        for puntaje, existente in candidatos[:2]:
-            if puntaje >= 0.35 and self._juez(existente, ficha):
-                return existente
-        return None
+        for puntaje, existente in parecidas[:2]:
+            if puntaje >= 0.35:
+                dudosas.setdefault(existente["id"], existente)
+        return self._elegir(list(dudosas.values()), ficha)
 
 
 CAMPOS_FICHA = (

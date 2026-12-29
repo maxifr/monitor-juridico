@@ -1,6 +1,9 @@
 """Exporta los datos que lee el sitio estático y el feed RSS del portal.
 
-    site/data/ultimas.json        portada: últimas N semanas
+    site/data/indice.json          portada: últimas N semanas, sólo lo que muestran las tarjetas
+    site/data/detalle/AAAA-MM-DD.json fichas completas de un día (se cargan al abrir una)
+    site/data/busqueda.json        palabras del criterio y los puntos clave (se carga al buscar)
+    site/data/ultimas.json         portada con fichas completas: respaldo del índice y formato anterior
     site/data/archivo/AAAA-MM.json archivo histórico por mes (se carga a demanda)
     site/data/meta.json           portal, salud de fuentes, meses disponibles, última corrida
     site/feed.xml                 RSS 2.0 con las últimas 50 novedades
@@ -9,6 +12,8 @@
 from __future__ import annotations
 
 import json
+import re
+import unicodedata
 from datetime import timedelta
 from email.utils import format_datetime
 from pathlib import Path
@@ -26,6 +31,12 @@ CAMPOS_PUBLICOS = (
     "citas_textuales", "extracto_oficial", "oficial", "fecha", "ingresado", "actualizado",
     "fuentes_adicionales", "verificacion",
 )
+# Lo que necesitan las tarjetas, los filtros y el buscador; el resto se lee al abrir la ficha.
+CAMPOS_INDICE = (
+    "id", "fuente", "fuente_nombre", "url", "titulo", "bajada", "tipo", "materia", "instancia", "jurisdiccion",
+    "tribunal", "caratula", "identificador_legal", "normas_citadas", "etiquetas", "alto_impacto", "fecha",
+    "ingresado", "actualizado",
+)
 MINIMO_PORTADA = 60
 
 
@@ -33,6 +44,37 @@ def publico(rec: dict) -> dict:
     salida = {k: rec[k] for k in CAMPOS_PUBLICOS if k in rec and rec[k] not in (None, "", [], {})}
     salida.setdefault("alto_impacto", False)
     return salida
+
+
+def indice(ficha: dict) -> dict:
+    """Versión liviana de una ficha pública. `parcial` le avisa al portal que falta el detalle."""
+    salida = {k: ficha[k] for k in CAMPOS_INDICE if k in ficha}
+    if ficha.get("fuentes_adicionales"):
+        salida["fuentes_adicionales"] = [{"fuente": a.get("fuente")} for a in ficha["fuentes_adicionales"]]
+    salida["parcial"] = True
+    return salida
+
+
+def dia_de(ficha: dict) -> str:
+    """Nombre del archivo de detalle. El portal lo calcula igual (diaDe, en app.js)."""
+    return str(ficha.get("fecha") or ficha.get("ingresado") or "")[:10]
+
+
+def _plegar(texto: str) -> str:
+    """Igual que plegar() en app.js: sin tildes, en minúsculas y sin puntos de miles."""
+    base = re.sub("[\u0300-\u036f]", "", unicodedata.normalize("NFD", texto or "")).lower()
+    return re.sub(r"(\d)\.(?=\d{3}\b)", r"\1", base)
+
+
+def palabras_extra(ficha: dict) -> str:
+    """Palabras del criterio y los puntos clave que no están ya en el índice, sin repetir."""
+    en_indice = _plegar(" ".join([
+        *(str(ficha.get(k) or "") for k in ("titulo", "bajada", "caratula", "identificador_legal", "tribunal")),
+        *ficha.get("etiquetas", []), *ficha.get("normas_citadas", []),
+    ]))
+    texto = _plegar(" ".join([ficha.get("holding") or "", *ficha.get("puntos_clave", [])]))
+    palabras = dict.fromkeys(p.strip(".,;:()[]\"'“”«»¿?¡!") for p in texto.split())
+    return " ".join(p for p in palabras if len(p) >= 2 and p not in en_indice)
 
 
 def _clave_orden(rec: dict) -> tuple:
@@ -54,7 +96,15 @@ def exportar(almacen: Almacen, ajustes: Ajustes, demo: str | None = None) -> dic
     portada = [r for r in registros if (desde_iso(r.get("ingresado")) or momento) >= limite or (desde_iso(r.get("fecha")) or momento) >= limite]
     if len(portada) < MINIMO_PORTADA:
         portada = registros[:MINIMO_PORTADA]
-    _escribir_atomico(datos / "ultimas.json", _json({"generado": generado, "items": [publico(r) for r in portada]}))
+    fichas = [publico(r) for r in portada]
+    _escribir_atomico(datos / "indice.json", _json({"generado": generado, "items": [indice(f) for f in fichas]}))
+    _escribir_atomico(datos / "busqueda.json", _json({f["id"]: palabras_extra(f) for f in fichas}))
+    por_dia: dict[str, list[dict]] = {}
+    for ficha in fichas:
+        por_dia.setdefault(dia_de(ficha), []).append(ficha)
+    for dia, items in por_dia.items():
+        _escribir_atomico(datos / "detalle" / f"{dia}.json", _json({"dia": dia, "items": items}))
+    _escribir_atomico(datos / "ultimas.json", _json({"generado": generado, "items": fichas}))
 
     por_mes: dict[str, list[dict]] = {}
     for rec in registros:
@@ -109,7 +159,7 @@ def _rss(registros: list[dict], ajustes: Ajustes) -> str:
     base = ajustes.portal_url or ""
     items = []
     for rec in registros:
-        enlace = f"{base}/#/n/{rec['id']}" if base else rec["url"]
+        enlace = f"{base}/#n-{rec['id']}" if base else rec["url"]
         fecha = desde_iso(rec.get("fecha")) or ahora()
         descripcion = rec.get("bajada", "")
         if rec.get("holding"):

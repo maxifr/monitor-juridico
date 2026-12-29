@@ -1,9 +1,9 @@
-"""Cliente HTTP cortés: cabeceras de navegador, pausas por host, reintentos y robots.txt.
+"""Cliente HTTP cortés: se identifica con nombre propio, pausas por host, reintentos y robots.txt.
 
 - Pausa aleatoria entre pedidos al mismo host (evita bloqueos anti-bot y no sobrecarga
   portales públicos).
 - Reintentos con espera creciente ante 429/5xx/timeouts.
-- Respeta robots.txt (reglas para "*") y lee las señales `Content-Signal`
+- Respeta robots.txt (las reglas para MonitorJuridicoAR o, si no hay, las de "*") y lee las señales `Content-Signal`
   (p. ej. `ai-train=no`) para que el pipeline sepa qué fuentes pidieron no usar su
   contenido para entrenar IA.
 """
@@ -21,10 +21,10 @@ import httpx
 
 log = logging.getLogger(__name__)
 
-AGENTE = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-)
+# Se presenta como lo que es y dice dónde encontrar al responsable: un sitio que quiera
+# habilitar, limitar o consultar por el monitor puede reconocerlo.
+NOMBRE_AGENTE = "MonitorJuridicoAR"
+AGENTE = f"{NOMBRE_AGENTE}/1.0 (+https://github.com/maxifr/monitor-juridico)"
 CABECERAS = {
     "User-Agent": AGENTE,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7",
@@ -83,7 +83,7 @@ class ClienteHTTP:
             return True
         partes = urlsplit(url)
         parser, _ = self._cargar_robots(partes.netloc, partes.scheme or "https")
-        return True if parser is None else parser.can_fetch("*", url)
+        return True if parser is None else parser.can_fetch(NOMBRE_AGENTE, url)
 
     def senales_contenido(self, url: str) -> dict[str, str]:
         partes = urlsplit(url)

@@ -37,8 +37,8 @@ Lo único que no es gratis es un dominio propio (`.com.ar`), y no hace falta.
 2. **Sacar la clave de Gemini.** Entrá a <https://aistudio.google.com/apikey> con una cuenta de Google y creá una clave (*Create API key*). No pide tarjeta.
 3. **Guardar la clave en GitHub.** En el repositorio: *Settings → Secrets and variables → Actions → New repository secret*. Nombre: `GEMINI_API_KEY`; valor: la clave.
 4. **Activar el sitio.** *Settings → Pages → Build and deployment → Source:* elegí **GitHub Actions**.
-5. **Definir la dirección del portal** (para el RSS y los enlaces). *Settings → Secrets and variables → Actions → pestaña Variables → New repository variable*: `PORTAL_URL` = `https://TU-USUARIO.github.io/monitor-juridico`.
-6. **Primera corrida.** Pestaña *Actions → Sincronizar y publicar → Run workflow*. Tarda entre 5 y 15 minutos (va despacio a propósito para no exceder el límite por minuto de Gemini). Al terminar, el portal queda en la dirección del paso 5.
+5. **Dirección del portal** (para el RSS y los enlaces): se deduce sola del repositorio. Sólo si usás un dominio propio, definila en *Settings → Secrets and variables → Actions → pestaña Variables → New repository variable*: `PORTAL_URL` = `https://tu-dominio`.
+6. **Primera corrida.** Pestaña *Actions → Sincronizar y publicar → Run workflow*. Tarda entre 5 y 15 minutos (va despacio a propósito para no exceder el límite por minuto de Gemini). Al terminar, el portal queda en `https://TU-USUARIO.github.io/monitor-juridico`.
 
 Desde ahí corre solo a las 9:05 y a las 22:05 (hora de Ushuaia). Si algún día querés forzar una actualización, repetí el paso 6.
 
@@ -116,7 +116,7 @@ Todo lo bloqueado queda en `data/cuarentena.jsonl` con la capa que lo frenó y e
 ## Detección de duplicados
 
 1. Mismo expediente o norma (normalizado: `FLP 001221/2024/CS001` = `FLP 1221/2024`; `DNU 70/2023` = `Decreto 70/2023`; `Res. Gral. 5928/26` = `Resolución General 5928/2026`).
-2. Similitud de *embeddings* de `gemini-embedding-001` dentro de una ventana de 21 días. Muy alta y mismo tribunal: se fusiona; zona gris: decide un "juez" de IA con la consigna de que compartir el tema no alcanza. Dos expedientes distintos nunca se fusionan solos.
+2. Similitud de *embeddings* de `gemini-embedding-001` dentro de una ventana de 21 días. Muy alta y mismo tribunal: se fusiona; zona gris: decide un "juez" de IA con la consigna de que compartir el tema no alcanza. Mira todas las candidatas en una sola llamada y, si señala una, la confirma de a dos. Dos expedientes distintos nunca se fusionan solos.
 3. Si se agotó la cuota de embeddings, una comparación léxica conservadora más el juez.
 
 Los vectores viven en `data/embeddings.json` y sólo se guardan los de la ventana, para que el repositorio no crezca.
@@ -139,8 +139,9 @@ Los vectores viven en `data/embeddings.json` y sólo se guardan los de la ventan
 - Buscador con `Ctrl K` o `/` sobre títulos, carátulas, expedientes, normas y etiquetas (sin importar tildes; `27.802` = `27802`).
 - Ficha de lectura con tamaño de letra ajustable, cita sugerida para copiar, fragmentos textuales de las fuentes oficiales, coberturas de otros medios y navegación con `j` / `k`.
 - Mi biblioteca: fichas guardadas en el navegador, con opción de copiar todas las citas.
-- Aviso de novedades desde la última visita, enlaces directos a cada ficha (`#n-…`), modo oscuro, se puede instalar en el teléfono y funciona sin conexión con lo último cargado.
+- Aviso de novedades desde la última visita, enlaces directos a cada ficha (`#n-…`), modo oscuro, se puede instalar en el teléfono y funciona sin conexión con las fichas de los últimos 7 días y las que hayas abierto.
 - Radar de fuentes: estado de cada extractor en las últimas corridas.
+- Carga liviana: la portada baja un índice con lo que muestran las tarjetas; la ficha completa se trae al abrirla y las palabras del criterio y los puntos clave, al buscar.
 - RSS en `feed.xml`.
 
 ## Mantenimiento

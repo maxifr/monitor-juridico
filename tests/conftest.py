@@ -16,7 +16,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
 from monitor.config import cargar_ajustes  # noqa: E402
-from monitor.curaduria import FichaCurada, ItemTriage, RespuestaTriage, VeredictoDuplicado  # noqa: E402
+from monitor.curaduria import FichaCurada, ItemTriage, RespuestaTriage, VeredictoDuplicado, VeredictoGrupo  # noqa: E402
 from monitor.dedup import normalizar_identificador  # noqa: E402
 from monitor.ia import SinCuota  # noqa: E402
 
@@ -100,6 +100,12 @@ class IAFalsa:
             exp = [normalizar_identificador(e) for e in re.findall(r"identificador_legal: (.+)", contenido)]
             igual = len(exp) == 2 and exp[0] is not None and exp[0] == exp[1]
             return VeredictoDuplicado(es_mismo_hecho=igual, razon="mismo expediente" if igual else "distintos")
+        if esquema is VeredictoGrupo:
+            self._consumir("juez_grupo")
+            exp = [normalizar_identificador(e) for e in re.findall(r"identificador_legal:(.*)", contenido)]
+            nueva = exp.pop()
+            numero = next((i for i, e in enumerate(exp, 1) if nueva and e == nueva), 0)
+            return VeredictoGrupo(numero=numero, razon="mismo expediente" if numero else "ninguna")
         if esquema is FichaCurada:
             self._consumir("curar")
             titulo = re.search(r"TITULO: (.*)", contenido).group(1)

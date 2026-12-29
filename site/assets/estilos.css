@@ -105,6 +105,7 @@ button { cursor: pointer; }
 .chip[aria-pressed="true"] .n { color: inherit; opacity: .8; }
 .chip .punto { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--tenue)); }
 .controles { display: flex; gap: 8px 12px; flex-wrap: wrap; align-items: center; }
+.selector { position: relative; } /* contiene el rótulo oculto: sin esto la página se corría de costado en el celular */
 .segmentado { display: inline-flex; border: 1px solid var(--filete-fuerte); border-radius: 8px; overflow: hidden; }
 .segmentado button { min-height: 36px; padding: 0 12px; border: 0; background: transparent; font-size: 15px; }
 .segmentado button + button { border-left: 1px solid var(--filete-fuerte); }

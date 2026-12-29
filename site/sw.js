@@ -1,7 +1,7 @@
 // Service worker: el portal se puede instalar en el teléfono y abrir sin conexión.
 // Datos: primero la red (siempre lo último) y, si no hay conexión, la última copia.
 // Interfaz: copia local inmediata y actualización en segundo plano.
-const VERSION = "mj-v1";
+const VERSION = "mj-v2";
 const INTERFAZ = [
   "./",
   "index.html",
@@ -16,7 +16,9 @@ const INTERFAZ = [
 ];
 
 self.addEventListener("install", (evento) => {
-  evento.waitUntil(caches.open(VERSION).then((c) => c.addAll(INTERFAZ)).then(() => self.skipWaiting()));
+  // "reload": la versión nueva se baja del sitio, no de la copia de 10 minutos del navegador.
+  const pedidos = INTERFAZ.map((ruta) => new Request(ruta, { cache: "reload" }));
+  evento.waitUntil(caches.open(VERSION).then((c) => c.addAll(pedidos)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (evento) => {

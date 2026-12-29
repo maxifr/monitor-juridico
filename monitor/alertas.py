@@ -38,7 +38,7 @@ def notificar(ajustes: Ajustes, almacen: Almacen, nuevas_ids: list[str]) -> int:
     enviadas = 0
     destacadas = [almacen.novedades[i] for i in nuevas_ids if i in almacen.novedades and almacen.novedades[i].get("alto_impacto")]
     for rec in destacadas[:MAX_ALERTAS]:
-        enlace = f"{ajustes.portal_url}/#/n/{rec['id']}" if ajustes.portal_url else rec["url"]
+        enlace = f"{ajustes.portal_url}/#n-{rec['id']}" if ajustes.portal_url else rec["url"]
         texto = (
             f"⚖️ <b>{escape(rec.get('titulo', ''))}</b>\n"
             f"<i>{escape(rec.get('tribunal') or rec.get('fuente_nombre', ''))} · {escape(rec.get('materia', ''))}</i>\n\n"

@@ -56,6 +56,15 @@ def _lista(nombre: str) -> tuple[str, ...] | None:
     return tuple(p.strip() for p in valor.split(",") if p.strip())
 
 
+def _url_de_pages() -> str:
+    """Dirección del portal en GitHub Pages, deducida del repositorio cuando corre en Actions."""
+    dueno, _, repo = (_env("GITHUB_REPOSITORY", "") or "").partition("/")
+    if not dueno or not repo:
+        return ""
+    raiz = f"https://{dueno.lower()}.github.io"
+    return raiz if repo.lower() == f"{dueno.lower()}.github.io" else f"{raiz}/{repo}"
+
+
 @dataclass(frozen=True)
 class Ajustes:
     dir_datos: Path
@@ -139,7 +148,7 @@ def cargar_ajustes() -> Ajustes:
             "Novedades jurídicas y judiciales de la Argentina, curadas con IA y verificadas contra la fuente.",
         )
         or "",
-        portal_url=(_env("PORTAL_URL", "") or "").rstrip("/"),
+        portal_url=(_env("PORTAL_URL") or _url_de_pages()).rstrip("/"),
         telegram_token=_env("TELEGRAM_BOT_TOKEN"),
         telegram_chat_id=_env("TELEGRAM_CHAT_ID"),
     )
