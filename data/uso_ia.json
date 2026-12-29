@@ -1,17 +1,4 @@
 {
- "2026-12-15": {
-  "tarea:RespuestaTriage": 7,
-  "error:503": 133,
-  "texto": 392,
-  "gemini-3.5-flash-lite": 373,
-  "reintento:RespuestaTriage": 5,
-  "gemini-3.1-flash-lite": 19,
-  "tarea:FichaCurada": 84,
-  "reintento:FichaCurada": 62,
-  "embedding": 69,
-  "tarea:VeredictoDuplicado": 187,
-  "reintento:VeredictoDuplicado": 47
- },
  "2026-12-16": {
   "tarea:RespuestaTriage": 3,
   "texto": 183,
@@ -150,5 +137,16 @@
   "embedding": 32,
   "reintento:VeredictoDuplicado": 9,
   "tarea:RespuestaTriage": 2
+ },
+ "2026-12-29": {
+  "tarea:RespuestaTriage": 2,
+  "texto": 128,
+  "gemini-3.5-flash-lite": 128,
+  "tarea:FichaCurada": 32,
+  "embedding": 32,
+  "tarea:VeredictoDuplicado": 88,
+  "error:503": 6,
+  "reintento:FichaCurada": 4,
+  "reintento:VeredictoDuplicado": 2
  }
 }

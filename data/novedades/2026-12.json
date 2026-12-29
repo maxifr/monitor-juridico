@@ -1,5 +1,1217 @@
 [
  {
+  "id": "b0fe17f1a8a7",
+  "url_hash": "b0fe17f1a8a7330087d88950ddfb387d3a4543e42b26ce3922b24142b4c3787b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/se-fracturo-en-un-torneo-de-futbol-amateur-cuestiono-que-no-se-exigieran-canilleras-y-le-hizo-juicio-al-organizador-rechazaron-la-demanda/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan demanda por lesión en fútbol amateur y limitan deber de seguridad",
+  "titulo_original": "Se fracturó en un torneo de fútbol amateur, cuestionó que no se exigieran canilleras y le hizo juicio al organizador: rechazaron la demanda",
+  "bajada": "Un juzgado civil y comercial desestimó un reclamo millonario por una fractura sufrida en un partido amateur, al concluir que se trató de una jugada propia del deporte y que no mediaron fallas de seguridad de los organizadores.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Civil y Comercial n.° 9 de Lomas de Zamora",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Las lesiones sufridas en la práctica voluntaria de un deporte de contacto no generan derecho a indemnización si ocurren dentro de la dinámica normal del juego y no se acreditan infracciones graves, conductas dolosas o fallas en la seguridad o instalaciones atribuibles al organizador o al predio.",
+  "puntos_clave": [
+   "La participación voluntaria en deportes de contacto implica la asunción de los riesgos inherentes a la disciplina.",
+   "El deber de seguridad de los organizadores de torneos amateur no constituye una garantía absoluta frente a los riesgos inevitables del juego.",
+   "La ausencia de exigencia de elementos de protección específicos no genera responsabilidad civil si no se demuestra una relación causal directa con el daño."
+  ],
+  "impacto_practico": "Útil para abogados litigantes y organizadores de eventos deportivos amateur, ya que fija límites claros a la responsabilidad civil por lesiones producidas durante la práctica de deportes de contacto.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "deporte amateur",
+   "responsabilidad civil",
+   "daños y perjuicios",
+   "asunción de riesgo"
+  ],
+  "cita_sugerida": "Juzgado en lo Civil y Comercial n.° 9 de Lomas de Zamora, 29 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T07:01:47+00:00",
+  "ingresado": "2026-12-29T08:28:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e48b41f1e144",
+  "url_hash": "e48b41f1e1449f2d24d9f0a950d570983c3a8c889e111cbe4aac4ce36c2b4505",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352439/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1549/2026: Aprobación de modelos de Contrato de Garantía y Contragarantía con la OFID y la Provincia de Santa Fe",
+  "titulo_original": "Decreto 1549/2026 — Contratos: Aprobación.",
+  "bajada": "El Poder Ejecutivo Nacional aprobó los modelos de contrato de garantía y contragarantía destinados a financiar el proyecto de mitigación de inundaciones en San Javier, Provincia de Santa Fe.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1549/2026",
+  "id_legal_norm": "DECRETO 1549/2026",
+  "holding": "Se aprueban los modelos de Contrato de Garantía entre la Nación y la OFID por hasta USD 25.000.000 y el Contrato de Contragarantía con la Provincia de Santa Fe, autorizando el débito automático de coparticipación en caso de incumplimiento.",
+  "puntos_clave": [
+   "Aprobación del modelo de Contrato de Garantía con la OFID por hasta USD 25.000.000 para la Provincia de Santa Fe.",
+   "Aprobación del modelo de Contragarantía con la Provincia de Santa Fe, incluyendo la autorización de débito automático de la Coparticipación Federal.",
+   "Facultades conferidas al Ministerio de Economía y a la Secretaría de Finanzas para la suscripción y ejecución de los instrumentos."
+  ],
+  "impacto_practico": "Permite instrumentar el financiamiento internacional para obras públicas provinciales estableciendo los mecanismos de garantía soberana y contragarantía fiscal.",
+  "normas_citadas": [
+   "art. 99, inciso 1 de la CONSTITUCIÓN NACIONAL",
+   "Ley N° 11.672",
+   "Ley N° 24.156"
+  ],
+  "etiquetas": [
+   "garantía",
+   "endeudamiento",
+   "santa fe",
+   "coparticipación"
+  ],
+  "cita_sugerida": "Decreto 1549/2026, Boletín Oficial de la República Argentina, 29 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA y el FONDO DE LA ORGANIZACIÓN DE LOS PAÍSES EXPORTADORES DE PETRÓLEO",
+   "Apruébase el Modelo de Contrato de Contragarantía a suscribirse entre la REPÚBLICA ARGENTINA y el Gobierno de la Provincia de SANTA FE"
+  ],
+  "extracto_oficial": "Aprobación. ARTÍCULO 1°.- Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA y el FONDO DE LA ORGANIZACIÓN DE LOS PAÍSES EXPORTADORES DE PETRÓLEO (OPEP) PARA EL DESARROLLO INTERNACIONAL (OFID), en idioma inglés y su traducción oficial legalizada al idioma español, que consta de DIEZ (10) artículos, que como ANEXO I (IF-2026-119858476-APN-SSRFI#MEC) forma parte integrante del presente decreto. ARTÍCULO 2°.- Apruébase el Modelo de Contrato de Contragarantía a suscribirse e",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:22:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e0aa67c99436",
+  "url_hash": "e0aa67c99436a5ce90c17f8414533b92b7d540f77e7a0e1a79120cf1115eee4d",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352430/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1541/2026: Subsidios Energéticos Focalizados y bonificaciones",
+  "titulo_original": "Decreto 1541/2026 — Subsidios Energéticos Focalizados: Disposiciones.",
+  "bajada": "El Poder Ejecutivo Nacional dispuso modificaciones vinculadas a la aplicación de bonificaciones adicionales extraordinarias en el marco del régimen de Subsidios Energéticos Focalizados (SEF).",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1541/2026",
+  "id_legal_norm": "DECRETO 1541/2026",
+  "holding": "Se establece un marco flexible para que la Secretaría de Energía determine la aplicación excepcional de bonificaciones adicionales extraordinarias sobre los consumos base de los usuarios beneficiarios del régimen de Subsidios Energéticos Focalizados (SEF), ponderando las condiciones económicas, energéticas y sociales.",
+  "puntos_clave": [
+   "Mantenimiento de facultades para fijar bonificaciones extraordinarias a favor de usuarios residenciales vulnerables.",
+   "Articulación con el régimen de Subsidios Energéticos Focalizados (SEF) y el Registro ReSEF.",
+   "Atención a criterios de gradualidad, accesibilidad y previsibilidad tarifaria."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y usuarios conocer las facultades vigentes de la Secretaría de Energía en materia de reestructuración y aplicación de subsidios y bonificaciones extraordinarias sobre tarifas de servicios públicos.",
+  "normas_citadas": [
+   "Ley 15.336",
+   "Ley 17.319",
+   "Ley 24.065",
+   "Ley 24.076",
+   "Decreto 943/2025"
+  ],
+  "etiquetas": [
+   "subsidios energéticos",
+   "tarifas",
+   "gas",
+   "electricidad",
+   "régimen tarifario"
+  ],
+  "cita_sugerida": "Decreto 1541/2026, Boletín Oficial de la República Argentina, 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "se unificaron los subsidios energéticos de jurisdicción nacional, creándose el régimen de SUBSIDIOS ENERGÉTICOS FOCALIZADOS",
+   "durante el año 2026 se aplicaría, para los usuarios de electricidad, gas natural y gas propano indiluido por redes",
+   "contar con un mecanismo flexible que permita a la SECRETARÍA DE ENERGÍA"
+  ],
+  "extracto_oficial": "Disposiciones.",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:19:18+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "dd725d8e2def",
+  "url_hash": "dd725d8e2def8b18e92953273ca209b407863cf4887ea7a1934388c523d33554",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352423/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del Decreto N° 524/25 sobre Ciudadanía por Inversión",
+  "titulo_original": "Decreto 1531/2026 — Poder Ejecutivo: Decreto Nº 524/2025. Modificación.",
+  "bajada": "Se modifica la reglamentación del procedimiento de acceso a la ciudadanía argentina por inversión relevante, permitiendo el compromiso previo de inversión y exigiendo un informe de verificación de antecedentes y origen de fondos.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo",
+  "caratula": "",
+  "identificador_legal": "Decreto 1531/2026",
+  "id_legal_norm": "DECRETO 1531/2026",
+  "holding": "El Poder Ejecutivo modifícó el régimen de ciudadanía por naturalización por inversión relevante para permitir que la inversión se efectúe de manera previa o mediante un compromiso formal al momento de la solicitud, debiendo concretarse antes del otorgamiento de la ciudadanía. Asimismo, se incorporó la obligación de presentar un informe integral de verificación de antecedentes y licitud de fondos emitido bajo pautas de la Agencia de Programas de Ciudadanía por Inversión y la UIF, y se fijaron pautas sobre residencia y representación legal.",
+  "puntos_clave": [
+   "Permite iniciar el trámite acreditando la inversión o mediante compromiso con prueba de solvencia, debiendo concretarse antes de otorgarse la ciudadanía.",
+   "Exige un informe de verificación integral de antecedentes, PEP, sanciones internacionales y licitud de fondos con intervención de la UIF.",
+   "Establece la obligación de acreditar residencia conforme la Ley de Migraciones N° 25.871 para los solicitantes y representantes de incapaces."
+  ],
+  "impacto_practico": "Permite a los inversores extranjeros iniciar el trámite de ciudadanía mediante un compromiso de inversión respaldado, debiendo cumplir con estrictos estándares de prevención de lavado de dinero y acreditación de residencia.",
+  "normas_citadas": [
+   "Ley N° 346",
+   "Ley N° 25.871",
+   "Decreto N° 524/25",
+   "Constitución Nacional",
+   "Código Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "ciudadanía",
+   "inversión",
+   "migraciones",
+   "prevención de lavado",
+   "decreto"
+  ],
+  "cita_sugerida": "Decreto 1531/2026, Poder Ejecutivo Nacional, 28 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "adecuar el procedimiento de modo tal que el extranjero pueda efectuarla previo a presentar la solicitud o que se comprometa al momento de presentar la solicitud",
+   "acompañarse un informe de verificación que consistirá en una evaluación integral de los antecedentes del solicitante y la acreditación del origen lícito de los fondos",
+   "El presente decreto entrará en vigencia el día de su publicación en el BOLETÍN OFICIAL"
+  ],
+  "extracto_oficial": "Decreto Nº 524/2025. Modificación. ARTÍCULO 1°.- Sustitúyese el artículo 1° del Decreto N° 524/25 por el siguiente: “ARTÍCULO 1°.- Las personas extranjeras podrán iniciar el procedimiento de solicitud de la ciudadanía argentina, bajo el supuesto previsto por el artículo 2°, inciso 2 de la Ley de Ciudadanía N° 346, ante la AGENCIA DE PROGRAMAS DE CIUDADANÍA POR INVERSIÓN, organismo descentralizado actuante en el ámbito del MINISTERIO DE ECONOMÍA. Al momento del inicio del trámite, el solicitante deberá identificar la inversión el",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:15:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d8a0a42ed62d",
+  "url_hash": "d8a0a42ed62dcb438dc9969d27d0e8c149f01f61cf5a14a505d1f13e0f9ccd1c",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352427/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1547/2026: Modificación del régimen de tasas retributivas de servicios migratorios",
+  "titulo_original": "Decreto 1547/2026 — Dirección Nacional de Migraciones: Decreto Nº 584/2024. Modificación.",
+  "bajada": "El Poder Ejecutivo Nacional actualizó el régimen de tasas retributivas de servicios de la Dirección Nacional de Migraciones, adecuando el cuadro tarifario y unificando criterios para el transporte internacional.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Dirección Nacional de Migraciones",
+  "caratula": "",
+  "identificador_legal": "Decreto 1547/2026",
+  "id_legal_norm": "DECRETO 1547/2026",
+  "holding": "Se sustituye el cuadro tarifario de tasas retributivas de servicios de la Dirección Nacional de Migraciones en el marco del proceso de desregulación y simplificación, actualizando valores en UMSM, UC y dólares, reordenando las exenciones y adecuando las referencias orgánicas a favor del Ministerio de Seguridad Nacional.",
+  "puntos_clave": [
+   "Sustitución integral del cuadro tarifario de tasas retributivas de servicios migratorios previsto en el Decreto N° 584/2024.",
+   "Actualización de montos expresados en Unidades de Movilidad y Servicios Migratorios (UMSM), Unidades Consulares (UC) y moneda extranjera según el tipo de trámite o actividad.",
+   "Adecuación de las competencias orgánicas vinculadas a la órbita del Ministerio de Seguridad Nacional y unificación de esquemas tarifarios."
+  ],
+  "impacto_practico": "Permite a operadores jurídicos, empresas de transporte internacional y extranjeros conocer el nuevo cuadro tarifario y las reglas aplicables a trámites migratorios, residencias y tasas de control.",
+  "normas_citadas": [
+   "Ley N° 25.871",
+   "Decreto N° 584/2024",
+   "Decreto N° 892/2016",
+   "Ley de Ministerios"
+  ],
+  "etiquetas": [
+   "migraciones",
+   "tasas",
+   "transporte internacional",
+   "decreto"
+  ],
+  "cita_sugerida": "Decreto 1547/2026, Boletín Oficial de la República Argentina, 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Sustitúyese el artículo 1° del Decreto N° 584 del 4 de julio de 2024",
+   "Las actividades que se citan a continuación, efectuadas por la DIRECCIÓN NACIONAL DE MIGRACIONES",
+   "estarán sujetas al pago de las tasas retributivas de servicios que se establecen en el siguiente cuadro"
+  ],
+  "extracto_oficial": "Decreto Nº 584/2024. Modificación. ARTÍCULO 1°.- Sustitúyese el artículo 1° del Decreto N° 584 del 4 de julio de 2024, el que quedará redactado del siguiente modo: “ARTÍCULO 1°.- Las actividades que se citan a continuación, efectuadas por la DIRECCIÓN NACIONAL DE MIGRACIONES, estarán sujetas al pago de las tasas retributivas de servicios que se establecen en el siguiente cuadro: ACTIVIDADES VALOR a) I Certificaciones de Residencias. 50 UMSM II Certificaciones de Movimientos Migratorios (por año calendario). 20 UMSM III Oficios J",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:17:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b7ca33d0f38f",
+  "url_hash": "b7ca33d0f38fd57e1d6f8ae1b12599b3f7b0a60b8ef64620afc0cf3fd6a5ac6c",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352428/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1545/2026: Extensión del Programa “Puente al Empleo” durante el año 2027",
+  "titulo_original": "Decreto 1545/2026 — Programa “puente al Empleo”: Decreto Nº 551/2022. Extiéndese aplicación.",
+  "bajada": "Se prorroga hasta el 31 de diciembre de 2027 la vigencia del Decreto Nº 551/2022, manteniendo los beneficios de imputación de asignaciones y reducción de contribuciones patronales para nuevas contrataciones.",
+  "tipo": "Norma",
+  "materia": "Laboral",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1545/2026",
+  "id_legal_norm": "DECRETO 1545/2026",
+  "holding": "El Poder Ejecutivo Nacional dispuso prorrogar la aplicación del Decreto N° 551/2022 y su modificatorio Decreto N° 1085/2024, extendiendo los beneficios del Programa “Puente al Empleo” a las relaciones laborales que se inicien en el período comprendido entre el 1° de enero de 2027 y el 31 de diciembre de 2027, inclusive, con el fin de incentivar la contratación de trabajadores provenientes de programas sociales y de empleo en el sector privado.",
+  "puntos_clave": [
+   "Prórroga de la vigencia del Programa Puente al Empleo para nuevas relaciones laborales iniciadas durante el año 2027.",
+   "Mantenimiento de la reducción de contribuciones patronales compensada mediante aportes del Tesoro Nacional.",
+   "Continuidad del mecanismo que permite imputar la asignación de programas sociales a cuenta de la remuneración."
+  ],
+  "impacto_practico": "Permite a los empleadores del sector privado continuar utilizando los incentivos fiscales y laborales al incorporar trabajadores formalizados provenientes de programas sociales durante todo el ejercicio 2027.",
+  "normas_citadas": [
+   "Ley N° 20.744",
+   "Ley N° 24.013",
+   "Ley N° 24.241",
+   "Decreto N° 551/2022",
+   "Decreto N° 1085/2024",
+   "Ley N° 26.122"
+  ],
+  "etiquetas": [
+   "puente al empleo",
+   "contribuciones patronales",
+   "trabajo registrado",
+   "empleo privado",
+   "decreto"
+  ],
+  "cita_sugerida": "Poder Ejecutivo Nacional, Decreto 1545/2026, Boletín Oficial, 29 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Extiéndese la aplicación del Decreto N° 551 del 29 de agosto de 2022",
+   "en el período comprendido entre el 1° de enero de 2027 y el 31 de diciembre de 2027"
+  ],
+  "extracto_oficial": "Decreto Nº 551/2022. Extiéndese aplicación. ARTÍCULO 1°.- Extiéndese la aplicación del Decreto N° 551 del 29 de agosto de 2022, prorrogado por el Decreto N° 1085 del 9 de diciembre de 2024, a las relaciones laborales que inicien en el período comprendido entre el 1° de enero de 2027 y el 31 de diciembre de 2027, ambas fechas inclusive. ARTÍCULO 2°.- La presente medida entrará en vigencia a partir de su publicación en el BOLETÍN OFICIAL. ARTÍCULO 3°.- Dese cuenta a la COMISIÓN BICAMERAL PERMANENTE del H. CONGRESO DE LA NACIÓN. ARTÍCULO 4°",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:18:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a61f69fa3a48",
+  "url_hash": "a61f69fa3a484456d35d126427491478cf7b7982bd92bfef380e1ae06e55eae1",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352440/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1537/2026: Aprobación de Contrato de Garantía y Contragarantía con la CAF",
+  "titulo_original": "Decreto 1537/2026 — Contratos: Aprobación.",
+  "bajada": "Se aprueban los modelos de contrato de garantía y contragarantía vinculados al préstamo de la CAF destinado a la ejecución del Programa de Equilibrio y Desarrollo Territorial de la Provincia del Neuquén - Segunda Etapa.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1537/2026",
+  "id_legal_norm": "DECRETO 1537/2026",
+  "holding": "El Poder Ejecutivo Nacional aprueba el Modelo de Contrato de Garantía con la Corporación Andina de Fomento (CAF) y el Modelo de Contrato de Contragarantía con la Provincia del Neuquén, autorizando el débito automático de la Coparticipación Federal de Impuestos en caso de incumplimiento, en el marco de una operación de endeudamiento externo destinada al desarrollo territorial provincial.",
+  "puntos_clave": [
+   "Aprobación del modelo de contrato de garantía entre la República Argentina y la CAF por hasta USD 137.845.000.",
+   "Aprobación del modelo de contrato de contragarantía con la Provincia del Neuquén que autoriza el débito automático de fondos coparticipables ante incumplimientos.",
+   "Otorgamiento de facultades al Ministerio de Economía y a la Secretaría de Finanzas para la suscripción y ejecución de los contratos."
+  ],
+  "impacto_practico": "Permite instrumentar las garantías soberanas para el financiamiento internacional de obras provinciales y establece el mecanismo de ejecución forzosa mediante fondos de coparticipación federal.",
+  "normas_citadas": [
+   "art. 99, inciso 1 de la CONSTITUCIÓN NACIONAL",
+   "art. 53 de la Ley N° 11.672",
+   "art. 60 de la Ley N° 24.156"
+  ],
+  "etiquetas": [
+   "garantía",
+   "caf",
+   "endeudamiento público",
+   "coparticipación federal",
+   "neuquén"
+  ],
+  "cita_sugerida": "Decreto 1537/2026, Poder Ejecutivo Nacional, 28 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Modelo de Contrato de Garantía a suscribirse",
+   "Apruébase el Modelo de Contrato de Contragarantía a suscribirse",
+   "impacto limitado en términos macroeconómicos sobre los flujos"
+  ],
+  "extracto_oficial": "Aprobación. ARTÍCULO 1°.- Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA y la CORPORACIÓN ANDINA DE FOMENTO (CAF) que consta de ONCE (11) cláusulas, que como ANEXO I (IF-2026-120323287-APN-SSRFI#MEC) forma parte integrante del presente decreto. ARTÍCULO 2°.- Apruébase el Modelo de Contrato de Contragarantía a suscribirse entre la REPÚBLICA ARGENTINA y el Gobierno de la Provincia del NEUQUÉN que consta de OCHO (8) artículos, que como ANEXO II (IF-2026-120323169-APN-SS",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:22:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a2da8cd3105b",
+  "url_hash": "a2da8cd3105bd8f8de69abc1ca765dabcf8730bf9b4223233a6b0cba7c60cfcf",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352426/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Apruébase la estructura organizativa de la Agencia de Programas de Ciudadanía por Inversión",
+  "titulo_original": "Decreto 1532/2026 — Agencia de Programas de Ciudadanía por Inversión: Apruébase estructura organizativa.",
+  "bajada": "El Poder Ejecutivo aprobó la estructura organizativa de primer y segundo nivel operativo de la Agencia de Programas de Ciudadanía por Inversión, organismo descentralizado del Ministerio de Economía.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Programas de Ciudadanía por Inversión",
+  "caratula": "",
+  "identificador_legal": "Decreto 1532/2026",
+  "id_legal_norm": "DECRETO 1532/2026",
+  "holding": "Se establece la estructura organizativa de primer y segundo nivel operativo de la Agencia de Programas de Ciudadanía por Inversión y se incorporan cargos al Nomenclador de Funciones Ejecutivas del SINEP, garantizando el funcionamiento administrativo y presupuestario inicial del organismo.",
+  "puntos_clave": [
+   "Aprobación de la estructura organizativa de primer y segundo nivel de la Agencia de Programas de Ciudadanía por Inversión.",
+   "Incorporación de cargos al Nomenclador de Funciones Ejecutivas del SINEP (Decreto N° 2098/08).",
+   "Establecimiento de medidas de apoyo administrativo y presupuestario transitorio a cargo del Ministerio de Economía."
+  ],
+  "impacto_practico": "Permite la operatividad institucional de la Agencia de Programas de Ciudadanía por Inversión mediante la formalización de su estructura y la asignación de funciones ejecutivas para su personal.",
+  "normas_citadas": [
+   "Ley N° 346",
+   "Ley de Ministerios N° 22.520",
+   "Decreto N° 2098/08",
+   "Decreto N° 50/19",
+   "Decreto N° 366/25",
+   "Decreto 1532/2026"
+  ],
+  "etiquetas": [
+   "estructura organizativa",
+   "administración pública",
+   "sinep",
+   "ministerio de economía"
+  ],
+  "cita_sugerida": "Decreto 1532/2026, Poder Ejecutivo Nacional, 28 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase la estructura organizativa de primer nivel operativo de la AGENCIA DE PROGRAMAS DE CIUDADANÍA POR INVERSIÓN",
+   "Apruébase la estructura organizativa de segundo nivel operativo de la AGENCIA DE PROGRAMAS DE CIUDADANÍA POR INVERSIÓN",
+   "El presente decreto entrará en vigencia el día de su dictado"
+  ],
+  "extracto_oficial": "Apruébase estructura organizativa. ARTÍCULO 1º.- Apruébase la estructura organizativa de primer nivel operativo de la AGENCIA DE PROGRAMAS DE CIUDADANÍA POR INVERSIÓN, organismo descentralizado actuante en el ámbito del MINISTERIO DE ECONOMÍA, de conformidad con el Organigrama y las Responsabilidades Primarias y Acciones que, como ANEXOS I (IF-2026-122437497-APN-APCI#MEC) y II (IF-2026-122438146-APN-APCI#MEC), respectivamente, forman parte integrante del presente decreto. ARTÍCULO 2º.- Apruébase la estructura organizativa de seg",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:17:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "9765997c92bd",
+  "url_hash": "9765997c92bd847aa93e08265bf5101de94486eff08dcbb8c0b3e324ccf90b98",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352424/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Prorrogan exenciones de contribuciones patronales para educación privada hasta 2027",
+  "titulo_original": "Decreto 1533/2026 — Poder Ejecutivo: Disposiciones.",
+  "bajada": "Se extiende hasta el 31 de diciembre de 2027 la aplicación de alícuotas diferenciales de contribuciones patronales para establecimientos educativos de gestión privada.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo",
+  "caratula": "",
+  "identificador_legal": "Decreto 1533/2026",
+  "id_legal_norm": "DECRETO 1533/2026",
+  "holding": "Se prorroga desde su vencimiento y hasta el 31 de diciembre de 2027, inclusive, el plazo previsto en el artículo 24 de la Ley N° 27.541, con el fin de evitar un incremento desmesurado en las contribuciones patronales de las instituciones educativas de gestión privada incorporadas a la enseñanza oficial.",
+  "puntos_clave": [
+   "Prórroga de la suspensión del régimen general de contribuciones patronales de la Ley N° 27.541 para colegios privados.",
+   "El plazo se extiende desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027, inclusive.",
+   "Busca evitar un fuerte impacto presupuestario en las provincias y aumentos desmedidos en los aranceles familiares."
+  ],
+  "impacto_practico": "Permite a los titulares de establecimientos educativos de gestión privada continuar aplicando las alícuotas reducidas de contribuciones patronales vigentes, evitando un encarecimiento de la masa salarial durante el ejercicio 2027.",
+  "normas_citadas": [
+   "Ley N° 27.541",
+   "Ley N° 13.047",
+   "Ley N° 24.049",
+   "Decreto N° 814/2001",
+   "Decreto N° 939/2025",
+   "Ley N° 26.122"
+  ],
+  "etiquetas": [
+   "contribuciones patronales",
+   "educacion privada",
+   "decreto",
+   "exenciones impositivas"
+  ],
+  "cita_sugerida": "Decreto 1533/2026, Poder Ejecutivo Nacional, 28 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Prorrógase lo establecido en el primer párrafo del artículo 24 de la Ley N° 27.541",
+   "desde el vencimiento fijado en el artículo 1° del Decreto N° 939 del 31 de diciembre de 2025 y hasta el 31 de diciembre de 2027"
+  ],
+  "extracto_oficial": "Disposiciones. ARTÍCULO 1º.- Prorrógase lo establecido en el primer párrafo del artículo 24 de la Ley N° 27.541 y sus modificatorias, desde el vencimiento fijado en el artículo 1° del Decreto N° 939 del 31 de diciembre de 2025 y hasta el 31 de diciembre de 2027, inclusive. ARTÍCULO 2º.- El presente decreto entrará en vigencia a partir del 1° de enero de 2027. ARTÍCULO 3º.- Dese cuenta a la COMISIÓN BICAMERAL PERMANENTE del H. CONGRESO DE LA NACIÓN. ARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NA",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:16:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "855d4c185b27",
+  "url_hash": "855d4c185b27e6356bd3f40ff15608cd3db77b63eb37abbdaefd40288f3eb7cd",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352435/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Aprobación de Línea de Crédito CCLIP y Contrato de Garantía con el BID",
+  "titulo_original": "Decreto 1550/2026 — Acuerdos: Aprobación.",
+  "bajada": "Se aprueba el Modelo de Acuerdo CCLIP con el BID por hasta USD 1.000.000.000 y el Contrato de Garantía para el Programa de Mejora de la Seguridad Hídrica en la Provincia de Mendoza.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1550/2026",
+  "id_legal_norm": "DECRETO 1550/2026",
+  "holding": "El Poder Ejecutivo Nacional aprobó el Modelo de Acuerdo para el Establecimiento de una Línea de Crédito Condicional para Proyectos de Inversión (CCLIP) N° AR-O0034 y el Contrato de Garantía con el BID, así como el respectivo Contrato de Contragarantía con la Provincia de Mendoza, autorizando el débito automático de la Coparticipación Federal en caso de incumplimiento.",
+  "puntos_clave": [
+   "Aprobación del Modelo de Acuerdo CCLIP con el BID por hasta USD 1.000.000.000 destinado a la seguridad hídrica.",
+   "Aprobación del Contrato de Garantía nacional para respaldar el préstamo a la Provincia de Mendoza por USD 150.000.000.",
+   "Establecimiento de un régimen de contragarantía que autoriza el débito automático de fondos de la Coparticipación Federal de Impuestos."
+  ],
+  "impacto_practico": "Permite instrumentar el financiamiento internacional para obras hídricas provinciales estableciendo mecanismos de afectación de fondos coparticipables ante incumplimientos.",
+  "normas_citadas": [
+   "art. 99, inciso 1 de la CONSTITUCIÓN NACIONAL",
+   "Ley N° 11.672",
+   "Ley N° 24.156"
+  ],
+  "etiquetas": [
+   "crédito internacional",
+   "bid",
+   "mendoza",
+   "garantía",
+   "coparticipación federal"
+  ],
+  "cita_sugerida": "Decreto 1550/2026, Poder Ejecutivo Nacional, Boletín Oficial de la República Argentina, 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Modelo de Acuerdo para el Establecimiento de una Línea de Crédito Condicional",
+   "Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA y el BANCO INTERAMERICANO DE DESARROLLO",
+   "Apruébase el Modelo de Contrato de Contragarantía a suscribirse entre la REPÚBLICA ARGENTINA y el Gobierno de la Provincia de MENDOZA"
+  ],
+  "extracto_oficial": "Aprobación. ARTÍCULO 1º.- Apruébase el Modelo de Acuerdo para el Establecimiento de una Línea de Crédito Condicional para Proyectos de Inversión (CCLIP) N° AR-O0034 a celebrarse entre la REPÚBLICA ARGENTINA y el BANCO INTERAMERICANO DE DESARROLLO (BID) por un monto de hasta DÓLARES ESTADOUNIDENSES MIL MILLONES (USD 1.000.000.000) para el “Programa para Contribuir a la Mejora de la Seguridad Hídrica en las Provincias de Argentina”, que como ANEXO I (IF-2026-102634715-APN-SSRFI#MEC) forma parte integrante de",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:20:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6f064add3aad",
+  "url_hash": "6f064add3aad6a5e8d4522d9ab43f8b4d205be3dcb751fa52c79ffd612ae3a20",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352429/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Modificación del Decreto N° 934/2025: restricciones a contrataciones y reingresos en el SPN",
+  "titulo_original": "Decreto 1540/2026 — Sector Público Nacional: Decreto N° 934/2025. Modificación.",
+  "bajada": "Se modifican las reglas sobre cupos de altas y bajas en el Sector Público Nacional y se prohíbe por cinco años la reincorporación de quienes se desvinculen mediante mutuo acuerdo con compensación económica.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1540/2026",
+  "id_legal_norm": "DECRETO 1540/2026",
+  "holding": "El Poder Ejecutivo Nacional modificó el régimen de restricciones a las designaciones y contrataciones en el Sector Público Nacional establecido por el Decreto N° 934/2025. Se excluyeron del cómputo de bajas a los retiros voluntarios y distractos por acuerdo de partes, se fijó un plazo de doce meses para requerir conformidad especial ante nuevas incorporaciones de personas que hayan percibido indemnizaciones por cese, y se estableció la obligación de incluir en los convenios de extinción por mutuo acuerdo un compromiso de no reingreso al Estado por un plazo no inferior a cinco años como condición para percibir la compensación extraordinaria.",
+  "puntos_clave": [
+   "Las bajas originadas en planes de retiro voluntario o acuerdos de partes no computan para el régimen de 2 bajas por 1 alta.",
+   "Se exige conformidad previa de la Secretaría de Transformación del Estado y Función Pública para incorporar, antes de los 12 meses, a personas que hayan cobrado indemnización por cese.",
+   "Los convenios de extinción laboral por mutuo acuerdo deben incluir un compromiso de no reincorporación al Estado por al menos cinco años."
+  ],
+  "impacto_practico": "Obliga a los servicios jurídicos y de recursos humanos de la administración pública a revisar los convenios de desvinculación voluntaria e implementar cláusulas de inhabilitación por cinco años para el reingreso, además de extremar recaudos en las nuevas altas dentro del año posterior a un cese indemnizado.",
+  "normas_citadas": [
+   "Ley N° 20.744",
+   "Ley N° 24.156",
+   "Ley N° 25.164",
+   "Decreto N° 934/2025",
+   "Artículo 241 de la Ley de Contrato de Trabajo",
+   "Artículo 99, inciso 1 de la Constitución Nacional"
+  ],
+  "etiquetas": [
+   "empleo público",
+   "sector público nacional",
+   "retiro voluntario",
+   "contrataciones",
+   "decreto 1540/2026"
+  ],
+  "cita_sugerida": "Decreto 1540/2026, Boletín Oficial de la República Argentina, 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Las Jurisdicciones y Entidades del Sector Público Nacional comprendidas en el artículo 1° del presente decreto podrán disponer únicamente",
+   "Los convenios de extinción del vínculo laboral por voluntad concurrente de las partes que celebren los sujetos integrantes del Sector Público Nacional",
+   "La presente medida entrará en vigencia a partir del día de su publicación en el BOLETÍN OFICIAL"
+  ],
+  "extracto_oficial": "Decreto N° 934/2025. Modificación. ARTÍCULO 1°.- Sustitúyese el artículo 3° del Decreto N° 934 del 31 de diciembre de 2025, conforme el siguiente texto: “ARTÍCULO 3°.- Las Jurisdicciones y Entidades del Sector Público Nacional comprendidas en el artículo 1° del presente decreto podrán disponer únicamente, para las designaciones o contrataciones no comprendidas en el artículo 2°, de UN (1) alta en el supuesto de que informen DOS (2) bajas de personal, cualquiera fuera la causal, producidas a partir de una renuncia, jubilación, de",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:18:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4987866981cf",
+  "url_hash": "4987866981cffb5043f7da3641ff916d4bb8952083e9e8e9236a97d511e2b962",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352420/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Ley 27830: Aprobación del Tratado de Cooperación en Materia de Patentes",
+  "titulo_original": "Ley 27830 — Tratados: Aprobación.",
+  "bajada": "El Congreso de la Nación aprobó el Tratado de Cooperación en Materia de Patentes (PCT) con reserva del Capítulo II.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tratados",
+  "caratula": "",
+  "identificador_legal": "Ley 27830",
+  "id_legal_norm": "LEY 27830",
+  "holding": "Se aprueba formalmente el Tratado de Cooperación en Materia de Patentes (PCT) adoptado en Washington, formulando la reserva correspondiente al Capítulo II en los términos previstos por su artículo 64.",
+  "puntos_clave": [
+   "Aprobación parlamentaria del Tratado de Cooperación en Materia de Patentes (PCT).",
+   "Inclusión expresa de reserva sobre el Capítulo II conforme al artículo 64 del tratado.",
+   "Promulgación y registro bajo la Ley N° 27830."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y especialistas en propiedad industrial contar con el marco del tratado internacional PCT ratificado internamente.",
+  "normas_citadas": [
+   "Ley 27830"
+  ],
+  "etiquetas": [
+   "patentes",
+   "tratados internacionales",
+   "propiedad industrial",
+   "ley"
+  ],
+  "cita_sugerida": "Ley 27830, Congreso de la Nación, 29 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Tratado de Cooperación en Materia de Patentes (PCT)",
+   "con reserva del Capítulo II conforme se encuentra previsto en el artículo 64 1. a) del Tratado"
+  ],
+  "extracto_oficial": "Aprobación.",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:13:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4165ff0570ef",
+  "url_hash": "4165ff0570efd680f891a18444c4a95442111c3e5ef580a73643bd2bbe45cdb9",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352434/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1548/2026: Aprobación de acuerdo modificatorio y contragarantía con el BID",
+  "titulo_original": "Decreto 1548/2026 — Acuerdos: Aprobación.",
+  "bajada": "Se aprueba el Acuerdo Modificatorio N° 1 de la línea de crédito CCLIP N° AR-O0020 y el Contrato de Contragarantía BID N° 6214/OC-AR por hasta USD 200.000.000 para el Programa de transmisión eléctrica.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1548/2026",
+  "id_legal_norm": "DECRETO 1548/2026",
+  "holding": "El Poder Ejecutivo Nacional aprobó el Modelo de Acuerdo Modificatorio N° 1 al Acuerdo CCLIP N° AR-O0020 y el Modelo de Contrato de Contragarantía BID N° 6214/OC-AR por un monto de hasta USD 200.000.000, destinados a redireccionar recursos al otorgamiento de garantías para la financiación e implementación del Programa 'Garantía para la Promoción de inversiones en transmisión eléctrica estratégica', sin implicar un incremento del financiamiento externo.",
+  "puntos_clave": [
+   "Aprobación del Modelo de Acuerdo Modificatorio N° 1 de la línea de crédito CCLIP N° AR-O0020.",
+   "Aprobación del Contrato de Contragarantía BID N° 6214/OC-AR por hasta USD 200.000.000.",
+   "Designación del Ministerio de Economía a través de la Secretaría de Energía como Organismo Ejecutor."
+  ],
+  "impacto_practico": "Permite instrumentar jurídicamente el redestino de fondos internacionales hacia operaciones de garantía para proyectos de transmisión eléctrica estratégica bajo la órbita del Ministerio de Economía.",
+  "normas_citadas": [
+   "artículos 99, inciso 1 de la CONSTITUCIÓN NACIONAL",
+   "artículo 53 de la Ley N° 11.672",
+   "artículo 60 de la Ley N° 24.156",
+   "Decreto N° 852/2022"
+  ],
+  "etiquetas": [
+   "transmisión eléctrica",
+   "bid",
+   "endeudamiento público",
+   "contragarantía"
+  ],
+  "cita_sugerida": "Decreto 1548/2026, Poder Ejecutivo Nacional, 28 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Apruébase el Modelo de Acuerdo Modificatorio N° 1 al Acuerdo para el Establecimiento de una Línea de Crédito Condicional",
+   "Apruébase el Modelo de Contrato de Contragarantía BID N° 6214/OC-AR a celebrarse entre la REPÚBLICA ARGENTINA y el BANCO INTERAMERICANO DE DESARROLLO",
+   "Desígnase como “Organismo Ejecutor” del Programa “Garantía para la Promoción de inversiones en transmisión eléctrica estratégica” al MINISTERIO DE ECONOMÍA"
+  ],
+  "extracto_oficial": "Aprobación. ARTÍCULO 1°.- Apruébase el Modelo de Acuerdo Modificatorio N° 1 al Acuerdo para el Establecimiento de una Línea de Crédito Condicional para Proyectos de Inversión (CCLIP) N° AR-O0020 a suscribirse entre la REPÚBLICA ARGENTINA y el BANCO INTERAMERICANO DE DESARROLLO (BID), en el marco del “Programa de Inversiones para Promover la Descarbonización del Sector Energético en Argentina” que consta de SEIS (6) artículos, que como ANEXO I (IF-2026-112983820-APN-SSRFI#MEC) forma parte integrante del pre",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:19:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3ba51b95b2c7",
+  "url_hash": "3ba51b95b2c76395b3bb442dfc488649daf0be51ac3441d45571d00600af292f",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352438/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1536/2026: Aprobación de garantía para préstamo CAF destinado a Mendoza",
+  "titulo_original": "Decreto 1536/2026 — Contratos: Aprobación.",
+  "bajada": "Se aprueban los modelos de contrato de garantía y contragarantía vinculados al préstamo de la Corporación Andina de Fomento (CAF) para la Provincia de Mendoza.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1536/2026",
+  "id_legal_norm": "DECRETO 1536/2026",
+  "holding": "El Poder Ejecutivo Nacional aprobó el modelo de contrato de garantía con la Corporación Andina de Fomento (CAF) y el modelo de contragarantía con la Provincia de Mendoza, respaldando un préstamo de hasta setenta y cinco millones de dólares estadounidenses destinado al proyecto EDUTEC, estableciendo además mecanismos de débito automático de la coparticipación federal en caso de incumplimiento.",
+  "puntos_clave": [
+   "Aprobación del Contrato de Garantía entre la Nación y la CAF por un monto de hasta USD 75.000.000.",
+   "Aprobación del Contrato de Contragarantía entre la Nación y la Provincia de Mendoza.",
+   "Autorización para el débito automático de la Coparticipación Federal de Impuestos en caso de incumplimiento provincial."
+  ],
+  "impacto_practico": "Permite instrumentar el financiamiento internacional para infraestructura escolar y transformación digital educativa en Mendoza, estableciendo las obligaciones de contragarantía y el respaldo del Estado Nacional.",
+  "normas_citadas": [
+   "artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL",
+   "artículo 53 de la Ley N° 11.672",
+   "artículo 60 de la Ley N° 24.156"
+  ],
+  "etiquetas": [
+   "préstamo internacional",
+   "garantía",
+   "coparticipación federal",
+   "mendoza"
+  ],
+  "cita_sugerida": "Decreto 1536/2026, Poder Ejecutivo Nacional, 28 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA y la CORPORACIÓN ANDINA DE FOMENTO",
+   "Apruébase el Modelo de Contrato de Contragarantía a suscribirse entre la REPÚBLICA ARGENTINA y el Gobierno de la Provincia de MENDOZA",
+   "el Gobierno de la Provincia de MENDOZA autorizará al Gobierno Nacional a efectuar las gestiones correspondientes para el débito automático"
+  ],
+  "extracto_oficial": "Aprobación. ARTÍCULO 1°.- Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA y la CORPORACIÓN ANDINA DE FOMENTO (CAF) que consta de ONCE (11) cláusulas, que como ANEXO I (IF-2026-120323766-APN-SSRFI#MEC) forma parte integrante del presente decreto. ARTÍCULO 2°.- Apruébase el Modelo de Contrato de Contragarantía a suscribirse entre la REPÚBLICA ARGENTINA y el Gobierno de la Provincia de MENDOZA que consta de OCHO (8) artículos, que como ANEXO II (IF-2026-120323661-APN-SSR",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:22:00+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3b4b5cb1ca02",
+  "url_hash": "3b4b5cb1ca024d96687f65fa2256f69bc87a8eb161247c346caafa4811747831",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352425/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Prórroga y reasignación organizativa de la Unidad Ejecutora del régimen VUCEA",
+  "titulo_original": "Decreto 1546/2026 — Poder Ejecutivo: Disposiciones.",
+  "bajada": "Se prorroga por dos años la vigencia de la Unidad Ejecutora del Régimen Nacional de Ventanilla Única de Comercio Exterior Argentino y se reasigna su dependencia a la Secretaría de Coordinación de Producción del Ministerio de Economía.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1546/2026",
+  "id_legal_norm": "DECRETO 1546/2026",
+  "holding": "El Poder Ejecutivo Nacional dispuso prorrogar por el plazo de dos años la vigencia de la Unidad Ejecutora Especial Temporaria del Régimen Nacional de Ventanilla Única de Comercio Exterior Argentino (VUCEA) a partir del 1° de enero de 2027 y modificar su órbita de actuación, trasladándola formalmente a la órbita de la Secretaría de Coordinación de Producción del Ministerio de Economía, adecuando asimismo los objetivos de las áreas competentes.",
+  "puntos_clave": [
+   "Prorroga por dos años la vigencia de la Unidad Ejecutora Especial Temporaria de la VUCEA a partir del 1° de enero de 2027.",
+   "Transfiere el control y los objetivos del régimen VUCEA desde la Secretaría de Industria, Comercio y de la Pequeña y Mediana Empresa hacia la Secretaría de Coordinación de Producción.",
+   "Faculta al Secretario de Coordinación de Producción a dictar las normas necesarias para la implementación y funcionamiento de la unidad."
+  ],
+  "impacto_practico": "Permite a los operadores de comercio exterior y agentes de la administración pública identificar la nueva dependencia jerárquica encargada de la gestión, trámites y modernización de los procesos aduaneros a través de la Ventanilla Única.",
+  "normas_citadas": [
+   "Ley N° 11.672",
+   "Ley N° 22.415",
+   "Ley N° 22.520",
+   "Ley N° 24.156",
+   "Ley N° 27.431",
+   "Decreto N° 416/2017"
+  ],
+  "etiquetas": [
+   "vucea",
+   "comercio exterior",
+   "ministerio de economía",
+   "poder ejecutivo",
+   "decreto"
+  ],
+  "cita_sugerida": "Poder Ejecutivo Nacional, Decreto 1546/2026, Boletín Oficial 29/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Créase la UNIDAD EJECUTORA ESPECIAL TEMPORARIA",
+   "La presente medida entrará en vigencia el día de su publicación"
+  ],
+  "extracto_oficial": "Disposiciones. ARTÍCULO 1°.- Suprímese del Anexo II -Objetivos-, aprobado por el artículo 2° del Decreto N° 50 del 19 de diciembre de 2019 y sus modificatorios, en el Apartado IX, MINISTERIO DE ECONOMÍA, el Objetivo 19 de la SECRETARÍA DE INDUSTRIA, COMERCIO Y DE LA PEQUEÑA Y MEDIANA EMPRESA. ARTÍCULO 2°.- Incorpórase al Anexo II -Objetivos-, aprobado por el artículo 2° del Decreto N° 50 del 19 de diciembre de 2019 y sus modificatorios, en el Apartado IX, MINISTERIO DE ECONOMÍA, como Objetivo 12 de la SECRETA",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:16:37+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "2061ae19f4e1",
+  "url_hash": "2061ae19f4e12c41949c62377af585903adf59593decad5c7cdd668f0ddd2373",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352436/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1535/2026: Aprobación del Contrato de Préstamo FONPLATA para el RIGI",
+  "titulo_original": "Decreto 1535/2026 — Contratos: Aprobación.",
+  "bajada": "Se aprueba el Modelo de Contrato de Préstamo con FONPLATA por hasta USD 250.000.000 destinado al Programa de Apoyo al RIGI.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1535/2026",
+  "id_legal_norm": "DECRETO 1535/2026",
+  "holding": "El Poder Ejecutivo Nacional aprobó el Modelo de Contrato de Préstamo celebrado con FONPLATA por hasta USD 250.000.000 para financiar el Programa de Apoyo al Régimen de Incentivo para Grandes Inversiones (RIGI), designando al Ministerio de Economía a través de la Secretaría de Finanzas como organismo ejecutor.",
+  "puntos_clave": [
+   "Aprobación del contrato de préstamo con FONPLATA por un monto de hasta USD 250.000.000.",
+   "Destino de los fondos: financiamiento del Programa de Apoyo al Régimen de Incentivo para Grandes Inversiones (RIGI).",
+   "Designación del Ministerio de Economía (Secretaría de Finanzas) como organismo ejecutor de la operación."
+  ],
+  "impacto_practico": "Permite al Estado nacional acceder a financiamiento internacional de organismos regionales con un costo financiero inferior al del mercado para impulsar inversiones estratégicas bajo el RIGI.",
+  "normas_citadas": [
+   "Constitución Nacional (art. 99, inc. 1)",
+   "Ley N° 11.672 (art. 53)",
+   "Ley N° 24.156 (art. 60)"
+  ],
+  "etiquetas": [
+   "rigi",
+   "fonplata",
+   "prestamo internacional",
+   "ministerio de economia"
+  ],
+  "cita_sugerida": "Decreto 1535/2026, Poder Ejecutivo Nacional, 28 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Modelo de Contrato de Préstamo FONPLATA a celebrarse",
+   "destinado a financiar el “Programa de Apoyo al Régimen de Incentivo para Grandes Inversiones (RIGI) en Argentina”"
+  ],
+  "extracto_oficial": "Aprobación. ARTÍCULO 1°.- Apruébase el Modelo de Contrato de Préstamo FONPLATA a celebrarse entre la REPÚBLICA ARGENTINA y el FONDO FINANCIERO PARA EL DESARROLLO DE LA CUENCA DEL PLATA (FONPLATA), por un monto de hasta DÓLARES ESTADOUNIDENSES DOSCIENTOS CINCUENTA MILLONES (USD 250.000.000), destinado a financiar el “Programa de Apoyo al Régimen de Incentivo para Grandes Inversiones (RIGI) en Argentina” que como ANEXO (IF-2026-122898267-APN-SSRFI#MEC) forma parte integrante del presente decreto. ARTÍCULO 2°",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:20:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1c68bdd55b31",
+  "url_hash": "1c68bdd55b317db020027591dc1d8ac5f2d1532252d2ecc9fa84e3101f5d04ae",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352421/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Promulgación de la Ley Nº 27.830",
+  "titulo_original": "Decreto 1539/2026 — : Promúlgase la Ley Nº 27.830.",
+  "bajada": "El Poder Ejecutivo Nacional promulgó la Ley Nº 27.830, sancionada por el Honorable Congreso de la Nación el 19 de noviembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Institucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1539/2026",
+  "id_legal_norm": "DECRETO 1539/2026",
+  "holding": "Se dispuso la promulgación formal de la Ley Nº 27.830 junto con sus anexos correspondientes, en ejercicio de las atribuciones conferidas por el artículo 78 de la Constitución Nacional.",
+  "puntos_clave": [
+   "Promulgación formal de la Ley Nº 27.830.",
+   "Ejercicio de facultades presidenciales según el artículo 78 de la Constitución Nacional.",
+   "Inclusión de anexos aprobados en la sanción legislativa del 19 de noviembre de 2026."
+  ],
+  "impacto_practico": "Permite la entrada en vigencia de la norma sancionada por el Congreso al cumplirse el requisito constitucional de promulgación por el Poder Ejecutivo.",
+  "normas_citadas": [
+   "art. 78 CN",
+   "Ley 27.830"
+  ],
+  "etiquetas": [
+   "promulgación",
+   "ley",
+   "poder ejecutivo"
+  ],
+  "cita_sugerida": "Decreto 1539/2026, Boletín Oficial de la República Argentina, 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "promúlgase la Ley Nº 27.830",
+   "sancionada por el H. CONGRESO DE LA NACIÓN"
+  ],
+  "extracto_oficial": "Promúlgase la Ley Nº 27.830.",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:14:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0dc75c67d25a",
+  "url_hash": "0dc75c67d25a5f9301fe0e8e05491d241c2467299f818d44d1da602352b8ed7d",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352422/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1544/2026: Adopción de Resoluciones del Grupo Mercado Común y adecuaciones arancelarias",
+  "titulo_original": "Decreto 1544/2026 — Poder Ejecutivo: Adóptanse las disposiciones de las Resoluciones del Grupo Mercado Común.",
+  "bajada": "El Poder Ejecutivo adoptó diversas resoluciones del Grupo Mercado Común del MERCOSUR e introdujo modificaciones a la Nomenclatura Común del MERCOSUR y al Arancel Externo Común.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo",
+  "caratula": "",
+  "identificador_legal": "Decreto 1544/2026",
+  "id_legal_norm": "DECRETO 1544/2026",
+  "holding": "Se incorporan al ordenamiento jurídico nacional las disposiciones de las Resoluciones del Grupo Mercado Común Nros. 15/24, 17/25, 18/25 y 4/26, y se modifican los Decretos Nros. 557/23 y 236/25, estableciendo un Derecho de Importación Extrazona del cero por ciento para los sistemas de almacenamiento de energía en baterías con convertidores estáticos incluidos dentro de los Bienes de Informática y Telecomunicaciones.",
+  "puntos_clave": [
+   "Adopción formal de las Resoluciones del GMC Nros. 15/24, 17/25, 18/25 y 4/26.",
+   "Modificación de los anexos del Decreto N° 557/23 sobre la Nomenclatura Común del MERCOSUR y reintegros a la exportación.",
+   "Fijación de alícuota del cero por ciento de Derecho de Importación Extrazona para sistemas de almacenamiento de energía con convertidores estáticos."
+  ],
+  "impacto_practico": "Permite a importadores y operadores de comercio exterior aplicar las adecuaciones arancelarias regionales y beneficiarse con la alícuota diferencial del cero por ciento para insumos energéticos específicos alineados con las normativas del MERCOSUR.",
+  "normas_citadas": [
+   "Ley N° 23.981",
+   "Ley N° 22.415",
+   "Decreto N° 557/2023",
+   "Decreto N° 236/2025",
+   "Constitución Nacional"
+  ],
+  "etiquetas": [
+   "mercosur",
+   "arancel externo común",
+   "aduanas",
+   "comercio exterior"
+  ],
+  "cita_sugerida": "Decreto 1544/2026, Poder Ejecutivo Nacional, Boletín Oficial de la República Argentina, 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Adóptanse las disposiciones de las Resoluciones del GRUPO MERCADO COMÚN Nros",
+   "La presente medida entrará en vigencia a partir del día de su publicación en el BOLETÍN OFICIAL"
+  ],
+  "extracto_oficial": "Adóptanse las disposiciones de las Resoluciones del Grupo Mercado Común. ARTÍCULO 1°.- Adóptanse las disposiciones de las Resoluciones del GRUPO MERCADO COMÚN Nros. 15 del 6 de julio de 2024, 17 y 18, ambas del 9 de octubre de 2025, y 4 del 20 de mayo de 2026, que como ANEXO I (IF-2026-96370624-APN-SSCE#MEC) forman parte integrante de la presente medida. ARTÍCULO 2°.- Modifícase el Anexo I del Decreto Nº 557 del 25 de octubre de 2023 y sus modificatorios con relación a las posiciones arancelarias comprendidas en el ANEXO II (IF-2026-96371198-APN-SSCE#MEC), que forma",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:14:57+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "020790f5a41f",
+  "url_hash": "020790f5a41f0cdc74460ee6f99ca3a6cebd6df2d78ab13b7b79254d107a1190",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352437/20261229",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Decreto 1538/2026: Aprobación de modelos de Contrato de Garantía y Contragarantía con la CAF",
+  "titulo_original": "Decreto 1538/2026 — Contratos: Aprobación.",
+  "bajada": "Se aprueba el modelo de Contrato de Garantía entre la Nación y la CAF para un préstamo destinado a la Provincia del Neuquén, junto con su respectiva contragarantía.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Poder Ejecutivo Nacional",
+  "caratula": "",
+  "identificador_legal": "Decreto 1538/2026",
+  "id_legal_norm": "DECRETO 1538/2026",
+  "holding": "El Poder Ejecutivo aprobó los modelos de Contrato de Garantía con la CORPORACIÓN ANDINA DE FOMENTO (CAF) y de Contragarantía con la Provincia del Neuquén, autorizando además el débito automático de la Coparticipación Federal de Impuestos en caso de incumplimiento de pago del préstamo destinado al programa de conectividad vial.",
+  "puntos_clave": [
+   "Aprobación del Contrato de Garantía entre la República Argentina y la CAF por un monto de hasta USD 250.000.000.",
+   "Aprobación del Contrato de Contragarantía entre la Nación y la Provincia del Neuquén, facultando el débito automático de la Coparticipación Federal ante impagos.",
+   "Facultades otorgadas al Ministerio de Economía y a la Secretaría de Finanzas para la suscripción e implementación de los contratos."
+  ],
+  "impacto_practico": "Permite instrumentar formalmente el financiamiento internacional para infraestructura vial provincial bajo garantía soberana y establece el mecanismo de repago mediante retención coparticipable.",
+  "normas_citadas": [
+   "artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL",
+   "artículo 53 de la Ley N° 11.672",
+   "artículo 60 de la Ley N° 24.156"
+  ],
+  "etiquetas": [
+   "crédito público",
+   "garantía",
+   "coparticipación federal",
+   "neuquén"
+  ],
+  "cita_sugerida": "Decreto 1538/2026, Boletín Oficial de la República Argentina, 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA",
+   "Apruébase el Modelo de Contrato de Contragarantía a suscribirse entre la REPÚBLICA ARGENTINA y el Gobierno de la Provincia del NEUQUÉN"
+  ],
+  "extracto_oficial": "Aprobación. ARTÍCULO 1°.- Apruébase el Modelo de Contrato de Garantía a suscribirse entre la REPÚBLICA ARGENTINA y la CORPORACIÓN ANDINA DE FOMENTO (CAF) que consta de ONCE (11) cláusulas, que como ANEXO I (IF-2026-120858672-APN-SSRFI#MEC) forma parte integrante del presente decreto. ARTÍCULO 2°.- Apruébase el Modelo de Contrato de Contragarantía a suscribirse entre la REPÚBLICA ARGENTINA y el Gobierno de la Provincia del NEUQUÉN que consta de OCHO (8) artículos, que como ANEXO II (IF-2026-120858615-APN-SS",
+  "oficial": {},
+  "fecha": "2026-12-29T03:00:00+00:00",
+  "ingresado": "2026-12-29T08:21:30+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "11338fccc5c4",
+  "url_hash": "11338fccc5c40309439e5dac0942aefb00e2fa07f4a6120987cfe5a683fe1df2",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/el-juez-rafecas-indagara-a-13-represores-por-el-secuestro-y-cautiverio-de-menores-en-atletico-banco-y-olimpo/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rafecas citó a indagatoria a 13 represores por el cautiverio de menores en el circuito Atlético, Banco y Olimpo",
+  "titulo_original": "El juez Rafecas indagará a 13 represores por el secuestro y cautiverio de menores en Atlético, Banco y Olimpo",
+  "bajada": "El juez federal Daniel Rafecas citó a declaración indagatoria a 13 represores en el marco de una causa por delitos de lesa humanidad que investiga el cautiverio de 26 menores de edad en los centros clandestinos Atlético, Banco y Olimpo.",
+  "tipo": "Noticia",
+  "materia": "Derechos Humanos",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal a cargo de Daniel Rafecas",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juzgado federal consideró que existen elementos suficientes para avanzar con el llamado a indagatoria de trece acusados por el secuestro y mantenimiento en cautiverio de niñas, niños y adolescentes en los centros clandestinos de detención Club Atlético, Banco y Olimpo entre 1977 y 1979.",
+  "puntos_clave": [
+   "Se ordenaron indagatorias para trece represores vinculados al Primer Cuerpo de Ejército.",
+   "La investigación acredita el paso de 26 menores de edad por los centros clandestinos Atlético, Banco y Olimpo.",
+   "Las audiencias fueron fijadas entre el 16 de febrero y el 5 de marzo de 2027, de manera presencial o remota."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y querellantes avanzar en el esclarecimiento de delitos de lesa humanidad específicos contra menores de edad en el circuito represivo ABO.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "delitos de lesa humanidad",
+   "menores de edad",
+   "centros clandestinos",
+   "indagatoria",
+   "primer cuerpo de ejército"
+  ],
+  "cita_sugerida": "Juzgado Federal a cargo de Daniel Rafecas, investigación por delitos de lesa humanidad en circuito Atlético, Banco y Olimpo, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T00:31:28+00:00",
+  "ingresado": "2026-12-29T08:28:49+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4700fdd3b252",
+  "url_hash": "4700fdd3b252dcdc1817bec8bb24c626b5320bcd0d9c480dcf4cb290c39c0c39",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/28/causa-vtv-apelaron-el-fallo-que-freno-el-envio-a-juicio-del-exministro-de-transporte-bonaerense-jorge-donofrio/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Causa VTV: apelaron el fallo que frenó el envío a juicio del exministro Jorge D’Onofrio",
+  "titulo_original": "Causa VTV: apelaron el fallo que frenó el envío a juicio del exministro de Transporte bonaerense Jorge D’Onofrio",
+  "bajada": "El fiscal Álvaro Garganta apeló la nulidad del requerimiento de elevación a juicio contra el exministro de Transporte bonaerense y otras ocho personas en una causa por presuntos sobornos en las concesiones de la Verificación Técnica Vehicular.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación y Garantías en lo Penal de La Plata",
+  "caratula": "",
+  "identificador_legal": "UFIJ N.º 11 de La Plata",
+  "id_legal_norm": "UFIJ o 11 DE LA PLATA",
+  "holding": "El Ministerio Público Fiscal apeló la resolución del juez de garantías que declaró la nulidad de oficio del requerimiento de elevación a juicio por supuestas deficiencias en la descripción de los hechos, sosteniendo que el magistrado excedió el control de la etapa procesal y que la acusación individualizaba correctamente las conductas sin afectación al derecho de defensa.",
+  "puntos_clave": [
+   "El fiscal Álvaro Garganta apeló la nulidad del requerimiento de elevación a juicio dictada por el juez Juan Pablo Masi.",
+   "La investigación involucra al exministro Jorge D’Onofrio por presunto cohecho y negociaciones incompatibles en la concesión de la VTV.",
+   "La Cámara de Apelación y Garantías en lo Penal de La Plata deberá resolver la controversia procesal."
+  ],
+  "impacto_practico": "Permite a los litigantes y fiscales ponderar los límites del control judicial formal sobre los requerimientos de elevación a juicio y la exigencia de fundamentación de los hechos imputados.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "cohecho",
+   "elevación a juicio",
+   "vtv",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "Cámara de Apelación y Garantías en lo Penal de La Plata, Causa VTV: apelaron el fallo que frenó el envío a juicio del exministro Jorge D’Onofrio, 28 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-28T22:48:12+00:00",
+  "ingresado": "2026-12-29T08:29:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "e71c0f4407de",
   "url_hash": "e71c0f4407deb883ac247b8c1825a9e0f4bd97ae40d01cc7de01e2eb8f118e45",
   "fuente": "eldial",
@@ -981,6 +2193,180 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "a1938ce82137",
+  "url_hash": "a1938ce82137b38b1b4fe6e64b0a64a7f79262225475f534682cc89e48d60cdc",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105179-un-limite-al-ganado",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Amparo ambiental: limitan ingreso de ganado en feedlot tras constatar exceso de cabezas",
+  "titulo_original": "Un límite al ganado",
+  "bajada": "El juzgado hizo lugar parcialmente a una medida cautelar innovativa y ordenó restringir el ingreso de animales a un establecimiento de engorde a corral que superaba las cabezas autorizadas.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Corrientes",
+  "tribunal": "Juzgado Civil y Comercial con Competencia Administrativa Nº 1 de Curuzú Cuatiá",
+  "caratula": "",
+  "identificador_legal": "Expediente THI 335/1",
+  "id_legal_norm": "EXPEDIENTE THI 335/1",
+  "holding": "Corresponde dictar una medida cautelar innovativa para restringir el ingreso de animales en un establecimiento de engorde a corral cuando se constata una superación evidente entre las cabezas previstas en el estudio de impacto ambiental original y las efectivamente contabilizadas en el predio, afectando preventivamente el ambiente y la calidad de vida de los vecinos.",
+  "puntos_clave": [
+   "Se impuso la prohibición de ingreso y reposición de animales mientras el plantel supere las 500 cabezas autorizadas.",
+   "Se ordenó la presentación de una declaración jurada con stock actualizado y un plan de adecuación ambiental.",
+   "Se instruyó al ICAA realizar inspecciones y fiscalizar el manejo de efluentes y el escurrimiento de líquidos."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y fiscales ambientales contar con un precedente sobre la aplicación de medidas cautelares innovativas para frenar desvíos operativos en explotaciones agropecuarias que excedan las autorizaciones ambientales.",
+  "normas_citadas": [
+   "art. 43 de la Constitución Nacional",
+   "art. 67 y 52 de la Constitución de la Provincia de Corrientes",
+   "art. 32 de la Ley General del Ambiente"
+  ],
+  "etiquetas": [
+   "amparo ambiental",
+   "medida cautelar",
+   "feedlot",
+   "daño ambiental",
+   "curuzú cuatiá"
+  ],
+  "cita_sugerida": "Juzgado Civil y Comercial con Competencia Administrativa Nº 1 de Curuzú Cuatiá, \"Fiscalía de Investigación Rural y Ambiental c/ Estado de la Provincia de Corrientes y otros s/ amparo\", 22/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063553-original.pdf"
+  },
+  "fecha": "2026-12-28T14:24:54+00:00",
+  "ingresado": "2026-12-29T08:24:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bf6c456c7b6f",
+  "url_hash": "bf6c456c7b6f75bb3fefcb452620ad30599585a25fa6f82888206d26defed8bc",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105163-escrito-desprolijo-no-se-revisa",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan recurso de casación por defectos formales y revisión de hechos en usucapión",
+  "titulo_original": "Escrito desprolijo no se revisa",
+  "bajada": "La Cámara de Bariloche declaró inadmisible un recurso de casación contra una sentencia de usucapión por incumplir reglas de formato y pretender una revisión vedada de los hechos.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Río Negro",
+  "tribunal": "Cámara de Apelaciones en lo Civil, Comercial, Familia y Minería de San Carlos de Bariloche",
+  "caratula": "MENDEZ, NORMA C/ ROSA, ALEJANDRO CARLOS S/ USUCAPIÓN",
+  "identificador_legal": "BA-10180-C-0000",
+  "id_legal_norm": "BA-10180-C-0000",
+  "holding": "El recurso de casación resulta inadmisible cuando incumple los requisitos formales reglamentarios exigidos por Acordada y, bajo una supuesta cuestión normativa, procura en realidad una revalorización de los hechos y la prueba ajena a la instancia extraordinaria, sin demostrar arbitrariedad ni una errónea interpretación de la ley.",
+  "puntos_clave": [
+   "Incumplimiento de pautas formales de presentación fijadas por Acordada 09/23 del Superior Tribunal.",
+   "El recurso de casación no habilita la revisión de cuestiones fácticas ni la revalorización de la prueba.",
+   "Acreditada la posesión veinteañal por la actora, recae sobre los demandados la carga de probar hechos impeditivos."
+  ],
+  "impacto_practico": "Útil para litigantes al recordar la estricta exigencia de cumplimiento de los recaudos formales (Acordada 9/23) y la improcedencia de intentar rediscutir cuestiones fácticas en la casación.",
+  "normas_citadas": [
+   "art. 252 del CPCC",
+   "art. 1899 del CCCN",
+   "art. 348 del CPCC",
+   "Acordada 09/23"
+  ],
+  "etiquetas": [
+   "casación",
+   "usucapión",
+   "requisitos formales",
+   "cuestión fáctica",
+   "carga de la prueba"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil, Comercial, Familia y Minería de San Carlos de Bariloche, \"MENDEZ, NORMA C/ ROSA, ALEJANDRO CARLOS S/ USUCAPIÓN\", 21/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063534-original.pdf"
+  },
+  "fecha": "2026-12-28T14:00:09+00:00",
+  "ingresado": "2026-12-29T08:25:07+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8359e2a907ac",
+  "url_hash": "8359e2a907ac9c5115cbc22b11744645d08614d2fe1cfbdddd2eb8163b589d1a",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105140-fallaba-el-monitoreo-electronico-y-el-condenado-no-aviso-de-la-emergencia",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocan prisión domiciliaria por fallas en monitoreo electrónico y violar deber de avisar emergencias",
+  "titulo_original": "Fallaba el monitoreo electrónico y el condenado no avisó de la emergencia",
+  "bajada": "El Tribunal Federal de Juicio de Bahía Blanca revocó la prisión domiciliaria de un condenado tras constatarse una prolongada interrupción en la señal del dispositivo electrónico y la omisión de reportar un incidente alegado.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Federal de Juicio de Bahía Blanca",
+  "caratula": "C., J. A. s/ legajo de ejecución penal",
+  "identificador_legal": "C., J. A. s/ legajo de ejecución penal",
+  "id_legal_norm": null,
+  "holding": "Corresponde revocar la prisión domiciliaria y ordenar el reingreso a un establecimiento penitenciario cuando se acredita que el dispositivo de monitoreo electrónico dejó de detectar la tobillera durante horas, el condenado incumplió la obligación de reportar de manera inmediata cualquier situación de emergencia y su descargo sobre un presunto hecho de legítima defensa en la vía pública se contradice con los testimonios y las constancias de la causa.",
+  "puntos_clave": [
+   "La interrupción prolongada en la detección del transmisor por parte del dispositivo GPS constituye un incumplimiento de las condiciones de la prisión domiciliaria.",
+   "La obligación de permanecer en el domicilio incluye el deber de informar de inmediato cualquier salida justificada por extrema urgencia, extremo que fue omitido.",
+   "El descargo defensivo basado en una supuesta agresión externa quedó desvirtuado por testimonios presenciales y las contradicciones sobre la ubicación del condenado."
+  ],
+  "impacto_practico": "Útil para la actuación de magistrados, fiscales y defensores en la ponderación de los incumplimientos a las reglas de conducta fijadas en la ejecución de morigeraciones de encierro bajo vigilancia electrónica.",
+  "normas_citadas": [
+   "art. 34 de la Ley 24.660",
+   "art. 5 inc. c ley 23.737",
+   "arts. 5, 12, 29, 40, 41 y 45 del CP",
+   "arts. 530 y 531 CPPN"
+  ],
+  "etiquetas": [
+   "prisión domiciliaria",
+   "monitoreo electrónico",
+   "ejecución penal",
+   "violación de reglas"
+  ],
+  "cita_sugerida": "Tribunal Federal de Juicio de Bahía Blanca, C., J. A. s/ legajo de ejecución penal, 17/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063509-original.pdf"
+  },
+  "fecha": "2026-12-28T12:37:33+00:00",
+  "ingresado": "2026-12-29T08:25:54+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "ad29f22372a9",
   "url_hash": "ad29f22372a91d2ab19a5bc7124e29eb4ca5206ff0224d301d144d18b38e944e",
   "fuente": "mpf",
@@ -1024,6 +2410,253 @@
   "oficial": {},
   "fecha": "2026-12-28T11:57:42+00:00",
   "ingresado": "2026-12-28T22:12:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "b37677061206",
+  "url_hash": "b37677061206e2b6dc8bbbf9b7636d9cacea3a2ad574796dc0bffebf4d5951ec",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105193-booking-no-salva-al-propietario-del-reglamento",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Alquileres temporarios: la libertad contractual no exime de cumplir el reglamento de copropiedad",
+  "titulo_original": "Booking no salva al propietario del reglamento",
+  "bajada": "La Cámara Civil confirmó la condena a un propietario para que cese en los alquileres temporarios por vulnerar el destino de vivienda familiar, aclarando que el DNU 70/2023 no autoriza apartarse del reglamento consorcial.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala E",
+  "caratula": "Consorcio de propietarios de la calle Thames 1702 c/ Abella, Juan Carlos s/Cumplimiento de reglamento de copropiedad",
+  "identificador_legal": "Expte. n.° 85502/2023",
+  "id_legal_norm": "EXPTE. ° 85502/2023",
+  "holding": "La libertad para pactar el plazo de las locaciones consagrada en el Código Civil y Comercial y en el DNU 70/2023 no faculta al propietario a desvirtuar el destino exclusivo de vivienda familiar impuesto en el reglamento de copropiedad, siendo incompatible la sucesión de ocupaciones transitorias con dicha finalidad.",
+  "puntos_clave": [
+   "La libertad contractual en materia de locaciones no autoriza a vulnerar las restricciones y el destino de vivienda familiar fijados en el reglamento de copropiedad.",
+   "Las modificaciones introducidas por el DNU 70/2023 al régimen locativo no habilitan el incumplimiento de las normas propias de la propiedad horizontal.",
+   "La sola desestimación de las defensas de un litigante no acredita por sí misma temeridad y malicia para la aplicación del artículo 45 del Código Procesal."
+  ],
+  "impacto_practico": "Permite a los consorcios de propietarios fundar demandas de cese de alquileres temporarios (incluso mediante plataformas como Booking) cuando afecten el destino de vivienda familiar, neutralizando defensas basadas en la autonomía de la voluntad o en el DNU 70/2023.",
+  "normas_citadas": [
+   "art. 18 CN",
+   "art. 34 inc. 3 CPCCN",
+   "art. 45 CPCCN",
+   "art. 386 CPCCN",
+   "art. 1198 CCCN",
+   "DNU 70/2023"
+  ],
+  "etiquetas": [
+   "alquiler temporario",
+   "propiedad horizontal",
+   "reglamento de copropiedad",
+   "dnu 70/2023",
+   "vivienda familiar"
+  ],
+  "cita_sugerida": "CNCiv, Sala E, \"Consorcio de propietarios de la calle Thames 1702 c/ Abella, Juan Carlos s/Cumplimiento de reglamento de copropiedad\", 18/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063571-original.pdf"
+  },
+  "fecha": "2026-12-28T11:30:05+00:00",
+  "ingresado": "2026-12-28T08:03:44+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/28/alquileres-temporarios-un-consorcio-gano-el-juicio-y-logro-que-un-propietario-deje-de-ofrecer-su-departamento/",
+    "titulo": "Alquileres temporarios: un consorcio ganó el juicio y logró que un propietario deje de ofrecer su departamento",
+    "fecha": "2026-12-28T06:57:43+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T08:26:25+00:00"
+ },
+ {
+  "id": "5929a6b12c95",
+  "url_hash": "5929a6b12c9573890e86303f3978ed37757120b157afd83b8942bffb75cf8bc3",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105161-no-remunerativo-no-es-invisible",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Declaran inconstitucional la naturaleza no remunerativa de incrementos salariales estatales en Entre Ríos",
+  "titulo_original": "\"No remunerativo\" no es \"invisible\"",
+  "bajada": "La Cámara en lo Contencioso Administrativo de Paraná hizo lugar a una acción de inconstitucionalidad contra el Decreto 537/26 GOB, ordenando la transferencia de aportes y contribuciones a la Caja de Jubilaciones y Pensiones.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Cámara en lo Contencioso Administrativo N° 1 de Paraná",
+  "caratula": "AGUILAR JUAN DANIEL HUMBERTO C/ ESTADO PROVINCIAL Y OTRO S/ ACCION DE INCONSTITUCIONALIDAD",
+  "identificador_legal": "Expte. N° 3173",
+  "id_legal_norm": "EXPTE. 3173",
+  "holding": "El tribunal determinó que la calificación como no remunerativa de sumas fijas otorgadas mediante sucesivos decretos provinciales resulta inconstitucional por conculcar el derecho de propiedad, afectar la movilidad jubilatoria y desfinanciar el sistema de seguridad social, debiendo integrarse los aportes y contribuciones correspondientes.",
+  "puntos_clave": [
+   "Se declaró la inconstitucionalidad del artículo 1° del Decreto 537/26 GOB y normas conexas en cuanto calificaron de no remunerativos los incrementos.",
+   "Se ordenó a la Administración proyectar y transferir a la Caja de Jubilaciones y Pensiones los aportes y contribuciones generados.",
+   "El tribunal destacó que la denominación de no remunerativo no puede utilizarse para vulnerar la proporcionalidad jubilatoria y la sustentabilidad previsional."
+  ],
+  "impacto_practico": "Permite a los jubilados y empleados públicos cuestionar la asignación de sumas no remunerativas que afectan el cálculo de la movilidad y el haber previsional, obligando al Estado a realizar los aportes al régimen de seguridad social.",
+  "normas_citadas": [
+   "Artículo 14 bis de la Constitución Nacional",
+   "Ley N° 8369",
+   "Ley N° 8732"
+  ],
+  "etiquetas": [
+   "no remunerativo",
+   "movilidad jubilatoria",
+   "empleo público",
+   "seguridad social",
+   "entre ríos"
+  ],
+  "cita_sugerida": "Cámara en lo Contencioso Administrativo N° 1 de Paraná, \"Aguilar, Juan Daniel Humberto c/ Estado Provincial y otro s/ acción de inconstitucionalidad\", 15/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063530-original.pdf"
+  },
+  "fecha": "2026-12-28T09:16:19+00:00",
+  "ingresado": "2026-12-29T08:26:50+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: Constitución de la Provincia de Entre Ríos"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "266325e455bc",
+  "url_hash": "266325e455bc7fc58ad941b389e25ae9635e3607a21243d254dff8217cc3293c",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105190-sin-llamadas-ni-redes",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirman prohibición de acercamiento y contacto digital de una madre con su hija",
+  "titulo_original": "Sin llamadas ni redes",
+  "bajada": "La Cámara de Apelaciones de Santa Rosa rechazó el recurso de una madre contra una medida cautelar que le prohibía contactar a su hija por 20 días, al considerar que el plazo ya había vencido y la medida estaba justificada por el interés superior del niño.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Sala 1 de la Cámara de Apelaciones de Santa Rosa",
+  "caratula": "G., D. S. s/ RECURSO DE APELACIÓN (en causa E., M. A. c/ G. D. S. S/ Medidas Autosatisfactivas)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala 1 de la Cámara de Apelaciones de Santa Rosa determinó que los agravios contra una medida autosatisfactiva provisional de prohibición de contacto y acercamiento devienen abstractos una vez transcurrido el plazo de vigencia de la medida (20 días). Asimismo, avaló la decisión de grado por encontrarse debidamente respaldada en informes psicológicos, antecedentes de otra jurisdicción y la necesidad de resguardar la estabilidad psicoemocional y la intimidad de la niña conforme a la Convención sobre los Derechos del Niño.",
+  "puntos_clave": [
+   "La expiración del plazo de una medida cautelar o autosatisfactiva provisional torna abstractos los agravios deducidos en su contra si no se probó su prórroga.",
+   "Las medidas urgentes de restricción de contacto se legitiman ante situaciones de crisis familiar grave y exposición pública de datos de menores, priorizando el interés superior del niño.",
+   "La discusión sobre el régimen de comunicación de fondo o la titularidad de la responsabilidad parental excede el acotado marco cognoscitivo de una tutela autosatisfactiva urgente."
+  ],
+  "impacto_practico": "El fallo resulta de utilidad para litigantes en materia de familia al delimitar la naturaleza de las medidas autosatisfactivas urgentes frente a procesos de fondo sobre cuidado personal, y al precisar los efectos procesales del agotamiento temporal de una manda cautelar.",
+  "normas_citadas": [
+   "art. 3 de la Convención sobre los Derechos del Niño",
+   "art. 16 de la Convención sobre los Derechos del Niño",
+   "art. 19 de la Convención sobre los Derechos del Niño",
+   "art. 709 del Código Civil y Comercial de la Nación"
+  ],
+  "etiquetas": [
+   "medida autosatisfactiva",
+   "interes superior del niño",
+   "prohibicion de acercamiento",
+   "responsabilidad parental",
+   "derecho a la intimidad"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones de Santa Rosa, Sala 1, \"G., D. S. s/ RECURSO DE APELACIÓN\", 20/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063566-original.pdf"
+  },
+  "fecha": "2026-12-28T08:05:59+00:00",
+  "ingresado": "2026-12-29T08:27:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "65db52fc139b",
+  "url_hash": "65db52fc139b5e766b37f7a6795ed0e502ea863666fef98afa34a31fa500fc67",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105189-negocio-propio-despido-ajeno",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Despido indirecto y concurrencia desleal: improcedencia ante actividad autorizada",
+  "titulo_original": "Negocio propio, despido ajeno",
+  "bajada": "La Cámara del Trabajo revocó el rechazo de la demanda por despido al considerar improcedente alegar concurrencia desleal cuando la propia empleadora conocía el emprendimiento de la trabajadora y le subarrendaba maquinarias.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones del Trabajo - Sala V",
+  "caratula": "OJEDA, LUCIA AYELEN C/ MAYCOP S.R.L. s/ DESPIDO",
+  "identificador_legal": "Expte. Nº CNT 31879/2024/CA1",
+  "id_legal_norm": "CNT 31879/2024",
+  "holding": "No configura injuria laboral justificativa de despido la realización de un emprendimiento comercial propio de idénticas características cuando la empleadora conocía la actividad, le subarrendaba maquinarias a cambio de dinero y no había delimitado restricciones previas, obrando además en contradicción con sus propios actos.",
+  "puntos_clave": [
+   "La empresa conocía la actividad paralela de la vendedora y obtenía un beneficio económico subarrendándole maquinarias.",
+   "Resulta inaplicable invocar el deber de fidelidad y la teoría de la concurrencia desleal si la empleadora convalidó los medios de producción.",
+   "En virtud de la teoría de los actos propios, la patronal no puede habilitar un negocio y luego utilizarlo como causal injuriante de despido."
+  ],
+  "impacto_practico": "Permite a los litigantes cuestionar despidos justificados en supuesta concurrencia desleal cuando existía conocimiento, tolerancia o aprovechamiento económico previo por parte del empleador respecto de actividades paralelas del dependiente.",
+  "normas_citadas": [
+   "art. 88 LCT",
+   "art. 242 LCT",
+   "art. 10 LCT",
+   "arts. 63, 65 y 67 de la LCT",
+   "CCT 130/75"
+  ],
+  "etiquetas": [
+   "despido",
+   "concurrencia desleal",
+   "deber de fidelidad",
+   "teoría de los actos propios",
+   "contrato de trabajo"
+  ],
+  "cita_sugerida": "CNAT, Sala V, \"Ojeda, Lucia Ayelen c/ Maycop S.R.L. s/ despido\", 23/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063564-original.pdf"
+  },
+  "fecha": "2026-12-28T07:57:59+00:00",
+  "ingresado": "2026-12-29T08:27:50+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -1129,59 +2762,6 @@
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "b37677061206",
-  "url_hash": "b37677061206e2b6dc8bbbf9b7636d9cacea3a2ad574796dc0bffebf4d5951ec",
-  "fuente": "infobae",
-  "fuente_nombre": "Infobae Judiciales",
-  "url": "https://www.infobae.com/judiciales/2026/12/28/alquileres-temporarios-un-consorcio-gano-el-juicio-y-logro-que-un-propietario-deje-de-ofrecer-su-departamento/",
-  "prioridad": 40,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Alquileres temporarios: Cámara confirma cese por contravenir el reglamento",
-  "titulo_original": "Alquileres temporarios: un consorcio ganó el juicio y logró que un propietario deje de ofrecer su departamento",
-  "bajada": "La Cámara Civil confirmó la orden para que un propietario cese en los alquileres temporarios por violar el destino de vivienda familiar, pero revocó la multa por temeridad y malicia.",
-  "tipo": "Fallo",
-  "materia": "Civil y Comercial",
-  "instancia": "Cámara",
-  "jurisdiccion": "CABA",
-  "tribunal": "Cámara Nacional de Apelaciones en lo Civil, Sala E",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "La Cámara ratificó que la sucesión de ocupantes transitorios en alquileres temporarios resulta incompatible con el destino de vivienda familiar fijado en el reglamento de copropiedad, independientemente de los plazos de contratación, por lo que corresponde ordenar su cese. Asimismo, revocó la multa por temeridad y malicia al considerar que el ejercicio de una defensa errónea o rechazada no configura mala fe procesal por sí sola.",
-  "puntos_clave": [
-   "La libertad contractual en materia de locaciones no autoriza a vulnerar las restricciones impuestas por el reglamento de copropiedad de un edificio.",
-   "Una sucesión constante de ocupantes transitorios desnaturaliza el concepto de vivienda familiar, sin que baste invocar un plazo determinado de contrato.",
-   "Las sanciones por temeridad y malicia exigen una interpretación restrictiva y no se configuran meramente por sostener una postura jurídica equivocada o rechazada."
-  ],
-  "impacto_practico": "Útil para administradores de consorcios y litigantes que buscan hacer cumplir el destino residencial exclusivo frente a plataformas de alquiler temporario, ponderando asimismo los límites para la imposición de sanciones procesales.",
-  "normas_citadas": [
-   "DNU 70/2023"
-  ],
-  "etiquetas": [
-   "alquileres temporarios",
-   "propiedad horizontal",
-   "reglamento de copropiedad",
-   "vivienda familiar",
-   "temeridad y malicia"
-  ],
-  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil, Sala E, 2026",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-28T06:57:43+00:00",
-  "ingresado": "2026-12-28T08:03:44+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
@@ -1945,14 +3525,23 @@
   "oficial": {},
   "fecha": "2026-12-26T05:06:10+00:00",
   "ingresado": "2026-12-26T07:14:14+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/28/causa-vialidad-el-segundo-juicio-por-las-obras-publicas-vinculadas-a-lazaro-baez-entro-en-la-etapa-de-alegatos/",
+    "titulo": "Causa Vialidad: el segundo juicio por las obras públicas vinculadas a Lázaro Báez entró en la etapa de alegatos",
+    "fecha": "2026-12-28T23:45:50+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T08:29:25+00:00"
  },
  {
   "id": "8f6c3237acd6",
@@ -16564,6 +18153,13 @@
     "url": "https://www.infobae.com/judiciales/2026/12/18/la-justicia-suspendio-dos-articulos-de-la-reforma-laboral-que-regulan-los-honorarios-de-abogados-y-el-pago-de-indemnizaciones/",
     "titulo": "La Justicia suspendió dos artículos de la reforma laboral que regulan los honorarios de abogados y el pago de indemnizaciones",
     "fecha": "2026-12-18T22:34:59+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105191-abogados-vs-reforma-laboral",
+    "titulo": "Abogados Vs. Reforma laboral",
+    "fecha": "2026-12-28T11:08:00+00:00"
    }
   ],
   "verificacion": {
@@ -16573,7 +18169,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-19T06:16:00+00:00"
+  "actualizado": "2026-12-29T08:26:40+00:00"
  },
  {
   "id": "75b235ceda77",
@@ -20307,6 +21903,128 @@
    "modo": "referencia",
    "avisos": [
     "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d00aafa5177b",
+  "url_hash": "d00aafa5177b8f39ae4e27a027a0d472a09b9103b7a4b1d1cb0a3ac44f6fe75e",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92244-medida-cautelar-prohibicion-acercamiento-respecto-nino-inimputable-camara-revoca",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocan rechazo y disponen prohibición de acercamiento respecto de niño inimputable",
+  "titulo_original": "Medida cautelar de prohibición de acercamiento respecto de un niño inimputable: la Cámara revoca el rechazo y la dispone por 60 días",
+  "bajada": "La Cámara de Apelación y Garantías en lo Penal de Bahía Blanca revocó la decisión de grado y dictó una prohibición de acercamiento por 60 días respecto de un niño inimputable.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación y Garantías en lo Penal - Bahía Blanca",
+  "caratula": "A. S. s/ Incidente de apelación (prohibición de acercamiento)\", IPP M-28.299/I",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara resolvió que resulta arbitrario rechazar una medida cautelar de prohibición de acercamiento respecto de un niño inimputable denunciado por abuso sexual, sosteniendo que si la legislación provincial prevé medidas restrictivas de la libertad de mayor gravedad para casos extremos, con mayor razón habilita medidas menos intensas. Asimismo, aclaró que la intervención del Servicio Local no sustituye ni se contrapone con la cautelar jurisdiccional.",
+  "puntos_clave": [
+   "Se declaró admisible la apelación por gravamen irreparable a pesar de no estar prevista expresamente.",
+   "Se consideró procedente la medida cautelar menos gravosa basándose en la permisión legal de medidas más restrictivas para inimputables.",
+   "Se determinó que el sistema de protección de derechos no excluye la tutela cautelar penal."
+  ],
+  "impacto_practico": "Permite a los fiscales fundar la procedencia de medidas cautelares de protección respecto de niños inimputables en supuestos de extrema gravedad, armonizando la intervención penal con el fuero de responsabilidad juvenil.",
+  "normas_citadas": [
+   "art. 439 CPP",
+   "art. 59 de la ley 13.634",
+   "art. 64 ley 13.634"
+  ],
+  "etiquetas": [
+   "niño inimputable",
+   "prohibición de acercamiento",
+   "medida cautelar",
+   "fuero penal juvenil"
+  ],
+  "cita_sugerida": "Cámara de Apelación y Garantías en lo Penal de Bahía Blanca, A. S. s/ Incidente de apelación (prohibición de acercamiento)",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4189.pdf"
+  },
+  "fecha": "2026-12-13T00:20:13+00:00",
+  "ingresado": "2026-12-09T12:44:32+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/09/fallos-prohibicion-de-acercamiento-de-un-menor-inimputable-en-una-causa-por-abuso-sexual-de-un-nino-de-9-anos/",
+    "titulo": "Prohibición de acercamiento de un menor inimputable en una causa por abuso sexual de un niño de 9 años",
+    "fecha": "2026-12-09T09:00:12+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T08:23:35+00:00"
+ },
+ {
+  "id": "42c204b2bc41",
+  "url_hash": "42c204b2bc414b2cb61e30e8e74b4eea91f01c274c641c31df3cee11cb1d92b1",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92243-instigacion-al-suicidio-contexto-violencia-genero-condena-4-anos-y-6-meses-prision",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condena a 4 años y 6 meses por instigación al suicidio y amenazas",
+  "titulo_original": "Instigación al suicidio en contexto de violencia de género: condena a 4 años y 6 meses de prisión efectiva por instigación al suicidio en concurso real con amenazas simples",
+  "bajada": "Condenaron a un hombre a cuatro años y seis meses de prisión efectiva por instigación al suicidio en contexto de violencia de género y amenazas simples.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Tucumán",
+  "tribunal": "Tucumán",
+  "caratula": "D.Z. s/ Instigación al suicidio en concurso real con el delito de amenazas simples (arts. 83, 149 bis, 1° párr., 1° supuesto, 55 CP). Víct.: K.N.N.R. y L.N.R.\", Sentencia N° 575 (legajo \"K.N.N.R. s/ Muerte dudosa\")",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó al imputado por instigación al suicidio en concurso real con amenazas simples tras tener por acreditado que persuadió a su expareja de quitarse la vida tras años de violencia y amenazó al hermano de la víctima, exigiendo dolo directo y eficacia real en los actos de instigación.",
+  "puntos_clave": [
+   "Condena de 4 años y 6 meses de prisión efectiva.",
+   "Concurso real entre instigación al suicidio y amenazas simples.",
+   "Exigencia de dolo directo y eficacia real en la instigación."
+  ],
+  "impacto_practico": "Permite a los litigantes analizar los estándares probatorios exigidos para configurar la instigación al suicidio en contextos de violencia de género.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "instigacion al suicidio",
+   "violencia de genero",
+   "amenazas",
+   "concurso real"
+  ],
+  "cita_sugerida": "Tucumán, Sentencia N° 575, D.Z. s/ Instigación al suicidio en concurso real con el delito de amenazas simples",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4187.pdf"
+  },
+  "fecha": "2026-12-13T00:14:28+00:00",
+  "ingresado": "2026-12-29T08:23:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente",
+    "norma descartada: arts. 83, 149 bis, 1° párr., 1° supuesto, 55 CP"
    ]
   },
   "modelo": "gemini-3.5-flash-lite"
@@ -26510,64 +28228,6 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-12-11T06:02:20+00:00"
- },
- {
-  "id": "d00aafa5177b",
-  "url_hash": "d00aafa5177b8f39ae4e27a027a0d472a09b9103b7a4b1d1cb0a3ac44f6fe75e",
-  "fuente": "aldia",
-  "fuente_nombre": "Al Día Argentina (Microjuris)",
-  "url": "https://aldiaargentina.microjuris.com/2026/12/09/fallos-prohibicion-de-acercamiento-de-un-menor-inimputable-en-una-causa-por-abuso-sexual-de-un-nino-de-9-anos/",
-  "prioridad": 63,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Prohibición de acercamiento de menor inimputable en causa por abuso sexual",
-  "titulo_original": "Prohibición de acercamiento de un menor inimputable en una causa por abuso sexual de un niño de 9 años",
-  "bajada": "La Cámara de Apelación y Garantías en lo Penal de Bahía Blanca revocó un fallo de primera instancia y admitió una prohibición de acercamiento en favor de la víctima menor de edad, al señalar que la intervención del Servicio Local no excluye ni reemplaza las medidas cautelares en el fuero penal juvenil.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Cámara",
-  "jurisdiccion": "Provincia de Buenos Aires",
-  "tribunal": "Cámara de Apelación y Garantías en lo Penal de Bahía Blanca, Sala I",
-  "caratula": "A. S. s/ incidente de apelación (prohibición de acercamiento)",
-  "identificador_legal": "IPP n° M-28.299/I",
-  "id_legal_norm": "IPP M-28299/I",
-  "holding": "Corresponde admitir una medida cautelar de prohibición de acercamiento solicitada en el marco de una investigación penal juvenil respecto de un menor inimputable, dado que la intervención administrativa del Servicio Local de Promoción y Protección de Derechos no sustituye ni se contrapone con las medidas de resguardo urgentes requeridas en el ámbito jurisdiccional penal.",
-  "puntos_clave": [
-   "La intervención de los organismos administrativos de protección de derechos no excluye la procedencia de medidas cautelares penales.",
-   "El rechazo infundado de una medida de protección a la víctima causa gravamen irreparable que habilita la apelación.",
-   "Las medidas cautelares en el fuero de responsabilidad penal juvenil son idóneas para resguardar tanto a la víctima como el desarrollo de la investigación."
-  ],
-  "impacto_practico": "Permite a los fiscales y litigantes del fuero penal juvenil fundar la procedencia de medidas cautelares urgentes frente a menores inimputables, desestimando el argumento de la exclusividad de la vía administrativa de protección.",
-  "normas_citadas": [
-   "art. 168 de la Constitución de la Provincia",
-   "art. 41 de la ley 5.827",
-   "ley 12.060",
-   "art. 439 del CPP",
-   "Ley de Víctimas N° 15.232",
-   "art. 64 de la Ley 13.634"
-  ],
-  "etiquetas": [
-   "prohibición de acercamiento",
-   "penal juvenil",
-   "menores inimputables",
-   "abuso sexual",
-   "medidas cautelares"
-  ],
-  "cita_sugerida": "Cámara de Apelación y Garantías en lo Penal de Bahía Blanca, Sala I, \"A. S. s/ incidente de apelación (prohibición de acercamiento)\", 12 de noviembre de 2026",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-09T09:00:12+00:00",
-  "ingresado": "2026-12-09T12:44:32+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
  },
  {
   "id": "b3ddd42de208",
