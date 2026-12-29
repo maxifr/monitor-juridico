@@ -6,7 +6,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Monitor Jurídico AR</title>
 <meta name="description" content="Novedades jurídicas y judiciales de la Argentina: fallos de la Corte, normas del Boletín Oficial, ministerios públicos y medios jurídicos, en fichas verificadas contra la fuente.">
-<meta name="theme-color" content="#7b1e2b">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#13141b" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icono-192.png">
@@ -22,53 +23,50 @@
   <div class="cabecera-in">
     <div class="marca">
       <a class="nombre" id="nombre-portal" href="./">Monitor Jurídico AR</a>
-      <p class="edicion"><span id="fecha-edicion">Edición del día</span><span id="estado-sync"></span></p>
+      <p class="edicion"><span id="fecha-edicion"></span><span id="estado-sync"></span></p>
     </div>
+    <button class="buscador" id="btn-buscar" type="button" aria-keyshortcuts="Control+K /">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span class="etq">Buscar fallos, normas o carátulas</span><kbd>Ctrl K</kbd>
+    </button>
     <div class="acciones">
-      <button class="boton-claro buscador" id="btn-buscar" type="button" aria-keyshortcuts="Control+K /">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <span class="etq-larga">Buscar fallos, normas o carátulas</span><span class="etq-corta">Buscar</span><kbd>Ctrl K</kbd>
-      </button>
-      <button class="boton-claro" id="btn-actualizar" type="button">
+      <button class="boton-barra" id="btn-actualizar" type="button" aria-label="Actualizar las novedades" title="Actualizar">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
-        <span class="etq-larga">Actualizar</span>
       </button>
-      <button class="boton-claro" id="btn-biblioteca" type="button" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
-        <span class="etq-larga">Mi biblioteca</span><span class="cuenta" id="cuenta-biblioteca">0</span>
-      </button>
-      <button class="boton-claro" id="btn-tema" type="button" aria-label="Cambiar entre modo claro y oscuro">
+      <button class="boton-barra" id="btn-tema" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro u oscuro">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+      </button>
+      <button class="boton-barra" id="btn-biblioteca" type="button" aria-pressed="false" aria-label="Mi biblioteca">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+        <span class="etq">Mi biblioteca</span><span class="cuenta" id="cuenta-biblioteca" data-n="0">0</span>
       </button>
     </div>
   </div>
 </header>
 
-<nav class="filtros" aria-label="Filtros de novedades">
-  <div class="filtros-in">
-    <div class="materias" id="materias" role="group" aria-label="Materia"></div>
-    <div class="controles">
-      <div class="segmentado" id="rango" role="group" aria-label="Período">
-        <button type="button" data-rango="1">Hoy</button>
-        <button type="button" data-rango="7">7 días</button>
-        <button type="button" data-rango="30">30 días</button>
-        <button type="button" data-rango="0">Todo</button>
-      </div>
-      <label class="selector"><span class="vh">Fuente</span><select id="fuente"><option value="">Todas las fuentes</option></select></label>
-      <label class="selector"><span class="vh">Tipo</span><select id="tipo"><option value="">Todos los tipos</option></select></label>
-      <div class="segmentado" id="vista" role="group" aria-label="Vista">
-        <button type="button" data-vista="tarjetas">Tarjetas</button>
-        <button type="button" data-vista="lista">Lista</button>
-      </div>
-      <div class="activos" id="activos"></div>
-    </div>
-  </div>
+<nav class="filtros" aria-label="Materias">
+  <div class="materias" id="materias" role="group" aria-label="Materia"></div>
 </nav>
 
 <main id="contenido" tabindex="-1">
   <p class="aviso-demo" id="aviso-demo" hidden></p>
   <div class="aviso" id="aviso-nuevas" hidden></div>
   <section class="portada" id="portada" aria-label="Destacados del día" hidden></section>
+  <div class="controles" role="group" aria-label="Filtros del listado">
+    <div class="segmentado" id="rango" role="group" aria-label="Período">
+      <button type="button" data-rango="1">Hoy</button>
+      <button type="button" data-rango="7">7 días</button>
+      <button type="button" data-rango="30">30 días</button>
+      <button type="button" data-rango="0">Todo</button>
+    </div>
+    <label class="selector"><span class="vh">Fuente</span><select id="fuente"><option value="">Todas las fuentes</option></select></label>
+    <label class="selector"><span class="vh">Tipo</span><select id="tipo"><option value="">Todos los tipos</option></select></label>
+    <div class="activos" id="activos"></div>
+    <div class="segmentado" id="vista" role="group" aria-label="Vista">
+      <button type="button" data-vista="tarjetas" aria-label="Ver con resumen" title="Con resumen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="16" height="6.5" rx="1.5"/></svg></button>
+      <button type="button" data-vista="lista" aria-label="Ver sólo títulos" title="Sólo títulos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </div>
   <div id="listado" aria-live="polite"><p class="cargando">Cargando las novedades…</p></div>
   <div class="mas" id="mas"></div>
 </main>
@@ -81,7 +79,7 @@
     </section>
     <div class="pie-texto">
       <h2>Cómo se arma cada ficha</h2>
-      <p>Las fichas son síntesis redactadas con IA a partir de la publicación original. Antes de publicarse, un control automático comprueba que las citas textuales existan en la fuente y descarta carátulas o normas que no figuren en ella. El sello violeta indica que esa verificación pasó.</p>
+      <p>Las fichas son síntesis redactadas con IA a partir de la publicación original. Antes de publicarse, un control automático comprueba que las citas textuales existan en la fuente y descarta carátulas o normas que no figuren en ella. Al pie de cada ficha figura cuántas citas se comprobaron.</p>
       <p>No reemplazan la lectura del fallo o la norma: antes de citar, consultá siempre la fuente primaria.</p>
       <p><a href="feed.xml">Suscribirse por RSS</a></p>
     </div>

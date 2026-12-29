@@ -1,7 +1,7 @@
 // Service worker: el portal se puede instalar en el teléfono y abrir sin conexión.
 // Datos: primero la red (siempre lo último) y, si no hay conexión, la última copia.
 // Interfaz: copia local inmediata y actualización en segundo plano.
-const VERSION = "mj-v2";
+const VERSION = "mj-v3";
 const INTERFAZ = [
   "./",
   "index.html",

@@ -134,7 +134,7 @@ Los vectores viven en `data/embeddings.json` y sólo se guardan los de la ventan
 
 ## El portal
 
-- Portada con la novedad principal presentada como carátula, normativa reciente y la semana por materia.
+- Portada con la novedad principal en un bloque destacado, normativa reciente y la semana por materia.
 - Filtros por materia, período, fuente, tipo y alto impacto; vista de tarjetas o de lista compacta.
 - Buscador con `Ctrl K` o `/` sobre títulos, carátulas, expedientes, normas y etiquetas (sin importar tildes; `27.802` = `27802`).
 - Ficha de lectura con tamaño de letra ajustable, cita sugerida para copiar, fragmentos textuales de las fuentes oficiales, coberturas de otros medios y navegación con `j` / `k`.

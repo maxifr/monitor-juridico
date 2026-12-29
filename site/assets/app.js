@@ -108,7 +108,7 @@
   const F_DIA_ANIO = fFecha({ weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const F_CORTA = fFecha({ day: "numeric", month: "short" });
   const F_LARGA = fFecha({ day: "numeric", month: "long", year: "numeric" });
-  const F_HORA = fFecha({ hour: "2-digit", minute: "2-digit" });
+  const F_HORA = fFecha({ hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
   const F_CLAVE = fFecha({ year: "numeric", month: "2-digit", day: "2-digit" });
   const capital = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const aFecha = (iso) => { const d = new Date(iso); return isNaN(d) ? null : d; };
@@ -291,12 +291,19 @@
   }
 
   // ------------------------------------------------------------------ piezas comunes
-  const organo = (it) => it.instancia === "CSJN" ? "Corte Suprema" : (it.tribunal || "").slice(0, 60);
+  const organo = (it) => it.instancia === "CSJN" ? "Corte Suprema" : (it.tribunal || "");
   // "Expte." sólo delante de números de expediente: las normas y lo que ya trae su rótulo van como están.
   const ES_EXPEDIENTE = /^(?!(?:LEY|DNU|RES|RESOL|DISP|DISPO|DEC|DECTO|RG)(?![A-Z]))[A-Z]{2,5}[\s-]*\d|^(?:N[°ºo.]+\s*)?\d/;
   const ES_NORMA = /^(ley|decreto|dnu|res\b|resol|disp|acordada|acuerdo|decisi|ordenanza|constituci|c[oó]digo|tratado)/i;
   const esNorma = (it) => ES_NORMA.test(it.identificador_legal) || ((it.tipo === "Norma" || it.tipo === "Acordada") && !/^(exp|causa|legajo|mov)/i.test(it.identificador_legal));
   const identificador = (it) => (!esNorma(it) && ES_EXPEDIENTE.test(it.identificador_legal) ? "Expte. " : "") + it.identificador_legal;
+  // Para no repetir: la causa que ya es la carátula y el número con el que empieza el título.
+  const repiteCaratula = (it) => !!it.caratula && plegar(it.identificador_legal) === plegar(it.caratula);
+  function tituloSinNumero(it) {
+    const id = it.identificador_legal || "";
+    const resto = id && it.titulo.startsWith(id) ? it.titulo.slice(id.length).match(/^\s*[:.–—-]\s*(.{12,})$/) : null;
+    return resto ? capital(resto[1]) : it.titulo;
+  }
   function rotuloIdentificador(it) {
     if (esNorma(it)) return "Norma";
     return ES_EXPEDIENTE.test(it.identificador_legal) || /^(exp|causa|legajo|cuij|mov)/i.test(it.identificador_legal) ? "Expediente" : "Referencia";
@@ -326,24 +333,35 @@
   }
 
   // ------------------------------------------------------------------ cabecera
+  function pintarCuenta() {
+    const n = Object.keys(estado.biblioteca).length;
+    $("#cuenta-biblioteca").textContent = String(n);
+    $("#cuenta-biblioteca").dataset.n = String(n);
+    $("#btn-biblioteca").setAttribute("aria-label", `Mi biblioteca: ${n} ${n === 1 ? "ficha guardada" : "fichas guardadas"}`);
+  }
   function pintarCabecera() {
     const meta = estado.meta;
     if (meta && meta.portal && meta.portal.nombre) {
       $("#nombre-portal").textContent = meta.portal.nombre;
       document.title = meta.portal.nombre;
     }
-    $("#fecha-edicion").textContent = "Edición del " + F_DIA_ANIO.format(new Date());
+    $("#fecha-edicion").textContent = capital(F_DIA.format(new Date()));
     const sync = $("#estado-sync");
     if (meta && meta.generado) {
       sync.textContent = `Actualizado ${hace(meta.generado)}`;
       const d = aFecha(meta.generado);
       sync.title = d ? `Última sincronización: ${F_LARGA.format(d)}, ${F_HORA.format(d)} h` : "";
     }
-    $("#cuenta-biblioteca").textContent = String(Object.keys(estado.biblioteca).length);
+    pintarCuenta();
     $("#btn-biblioteca").setAttribute("aria-pressed", estado.filtros.biblioteca ? "true" : "false");
   }
 
   // ------------------------------------------------------------------ filtros
+  /** Desvanece el borde derecho de las materias sólo mientras quede algo por ver. */
+  function marcarSigue() {
+    const m = $("#materias");
+    m.classList.toggle("sigue", m.scrollWidth - m.clientWidth - m.scrollLeft > 8);
+  }
   function pintarFiltros() {
     const f = estado.filtros;
     const conteo = {};
@@ -359,6 +377,7 @@
       el("span", { class: "n" }, String(conteo[nombre] || 0))));
     }
     $("#materias").replaceChildren(...chips);
+    marcarSigue();
 
     for (const b of $$("#rango button")) b.setAttribute("aria-pressed", String(Number(b.dataset.rango) === f.rango));
     for (const b of $$("#vista button")) b.setAttribute("aria-pressed", String(b.dataset.vista === estado.vista));
@@ -368,9 +387,11 @@
       for (const fu of estado.meta.fuentes || []) selFuente.append(el("option", { value: fu.clave }, fu.nombre));
     }
     selFuente.value = f.fuente;
+    selFuente.classList.toggle("activo", !!f.fuente);
     const selTipo = $("#tipo");
     if (selTipo.options.length === 1) for (const t of TIPOS) selTipo.append(el("option", { value: t }, t === "Noticia" ? "Noticias" : t + "s"));
     selTipo.value = f.tipo;
+    selTipo.classList.toggle("activo", !!f.tipo);
 
     const activos = [];
     if (f.q) activos.push(el("button", { class: "etiqueta-filtro", type: "button", dataset: { quitar: "q" }, "aria-label": `Quitar la búsqueda ${f.q}` }, `Búsqueda: ${f.q}`, " ✕"));
@@ -396,71 +417,69 @@
     const items = estado.items;
     const hero = elegirDestacado(items);
     const autos = hero.caratula;
-    const expte = hero.identificador_legal;
+    const expte = hero.identificador_legal && !repiteCaratula(hero);
     const fuente = enlaceExterno(hero.url, `Ir a ${CORTO_FUENTE[hero.fuente] || "la fuente"}`, "boton");
-    const caratula = el("article", { class: "caratula", "aria-labelledby": "t-destacado" },
-      el("div", { class: "caratula-marco" },
-        el("p", { class: "caratula-org" }, el("span", null, hero.tribunal || hero.fuente_nombre), el("time", { datetime: hero.fecha }, fechaLarga(hero.fecha))),
-        el("h2", { id: "t-destacado" }, el("a", { href: "#n-" + hero.id }, hero.titulo)),
-        (autos || expte) && el("div", { class: "caratula-autos" },
-          autos && el("span", { class: "autos" }, autos),
-          expte && el("span", { class: "expte" }, identificador(hero))),
-        hero.bajada && el("p", { class: "bajada" }, hero.bajada),
-        el("div", { class: "botones" }, el("a", { class: "boton primario", href: "#n-" + hero.id }, "Leer la ficha"), fuente)));
+    const destacado = el("article", { class: hero.titulo.length > 70 ? "destacado largo" : "destacado", "aria-labelledby": "t-destacado" },
+      el("p", { class: "destacado-org" }, el("span", null, hero.tribunal || hero.fuente_nombre), el("time", { datetime: hero.fecha }, fechaLarga(hero.fecha))),
+      el("h2", { id: "t-destacado" }, el("a", { href: "#n-" + hero.id }, hero.titulo)),
+      hero.bajada && el("p", { class: "bajada" }, hero.bajada),
+      (autos || expte) && el("p", { class: "autos" }, autos && el("span", null, autos), expte && el("span", null, identificador(hero))),
+      el("div", { class: "botones" }, el("a", { class: "boton primario", href: "#n-" + hero.id }, "Leer la ficha"), fuente));
 
     const normas = items.filter((i) => i.tipo === "Norma" || i.fuente === "bora").slice(0, 5);
-    const panelNormas = el("section", { class: "panel", "aria-labelledby": "t-normas" },
+    const panelNormas = el("section", { class: "panel panel-normas", "aria-labelledby": "t-normas" },
       el("h2", { id: "t-normas" }, "Normativa reciente"),
       normas.length
         ? el("ul", { class: "normas" }, normas.map((n) => el("li", null, el("a", { href: "#n-" + n.id },
           el("span", { class: "id" }, n.identificador_legal || fechaCorta(n.fecha)),
-          el("span", { class: "t" }, n.titulo)))))
-        : el("p", { class: "nota-panel" }, "Sin normas nuevas en los últimos días."));
+          el("span", { class: "t" }, n.identificador_legal ? tituloSinNumero(n) : n.titulo)))))
+        : el("p", { class: "nota-panel" }, "Sin normas nuevas en los últimos días."),
+      normas.length && el("button", { class: "enlace", type: "button", dataset: { accion: "ver-normas" } }, "Ver todas las normas"));
 
     const semana = items.filter((i) => i._t >= Date.now() - 7 * 864e5);
     const porMateria = {};
     for (const i of semana) porMateria[i.materia] = (porMateria[i.materia] || 0) + 1;
-    const filas = Object.entries(porMateria).sort((a, b) => b[1] - a[1]).slice(0, 7);
+    const filas = Object.entries(porMateria).sort((a, b) => b[1] - a[1]).slice(0, 6);
     const maximo = Math.max(1, ...filas.map((f) => f[1]));
-    const panelPulso = el("section", { class: "panel", "aria-labelledby": "t-pulso" },
-      el("h2", { id: "t-pulso" }, "La semana por materia"),
-      el("p", { class: "nota-panel" }, `${semana.length} ${semana.length === 1 ? "novedad" : "novedades"} en los últimos 7 días`),
+    const panelSemana = el("section", { class: "panel panel-semana", "aria-labelledby": "t-semana" },
+      el("h2", { id: "t-semana" }, "La semana por materia", el("span", null, `${semana.length} ${semana.length === 1 ? "novedad" : "novedades"} en 7 días`)),
       filas.length
         ? el("ul", { class: "barras" }, filas.map(([m, n]) => el("li", null,
-          el("button", { type: "button", dataset: { materia: m }, title: `Ver ${m}` }, CORTO_MATERIA[m] || m),
-          el("span", { class: "riel", "aria-hidden": "true" }, el("span", { class: "relleno", style: { width: `${(n / maximo) * 100}%`, "--c": COLOR[m] || "var(--sello)" } })),
-          el("span", { class: "cant" }, String(n)))))
+          el("button", { type: "button", dataset: { materia: m }, title: `Ver ${m}` },
+            el("span", { class: "m" }, CORTO_MATERIA[m] || m),
+            el("span", { class: "riel", "aria-hidden": "true" }, el("span", { class: "relleno", style: { width: `${(n / maximo) * 100}%` } })),
+            el("span", { class: "cant" }, String(n))))))
         : el("p", { class: "nota-panel" }, "Todavía no hay datos de esta semana."));
 
-    portada.replaceChildren(caratula, el("div", { class: "costado" }, panelNormas, panelPulso));
+    portada.replaceChildren(destacado, panelNormas, panelSemana);
     portada.hidden = false;
     return hero.id;
   }
 
   // ------------------------------------------------------------------ listado
-  function tarjeta(it, tokens) {
+  // Dentro de un día la fecha ya está en el título; sólo hace falta en la biblioteca.
+  function tarjeta(it, tokens, conFecha) {
     return el("article", { class: "nota", dataset: { id: it.id } },
       el("div", { class: "nota-meta" },
         el("span", { class: "mat", style: { "--c": COLOR[it.materia] || "var(--tenue)" } }, CORTO_MATERIA[it.materia] || it.materia || "Sin materia"),
-        organo(it) && el("span", null, organo(it)),
-        el("time", { datetime: it.fecha }, fechaCorta(it.fecha)),
-        it._nuevo && el("span", { class: "nuevo" }, "Nuevo")),
+        el("span", { class: "org", title: organo(it) }, organo(it)),
+        conFecha && el("time", { datetime: it.fecha }, fechaCorta(it.fecha)),
+        it._nuevo && el("span", { class: "nuevo" }, "Nuevo"),
+        botonGuardar(it)),
       el("h3", null, el("a", { href: "#n-" + it.id }, resaltar(it.titulo, tokens))),
       it.bajada && el("p", { class: "bajada" }, resaltar(it.bajada, tokens)),
-      (it.caratula || it.identificador_legal) && el("p", { class: "autos" },
-        it.caratula && el("span", null, resaltar(it.caratula, tokens)),
-        it.identificador_legal && el("span", { class: "expte" }, resaltar(identificador(it), tokens))),
-      el("div", { class: "nota-pie" },
+      it.caratula && el("p", { class: "autos" }, resaltar(it.caratula, tokens)),
+      el("p", { class: "nota-pie" },
         el("span", { class: "fuentes" }, textoFuentes(it)),
-        botonGuardar(it)));
+        it.identificador_legal && !repiteCaratula(it) && el("span", { class: "expte" }, resaltar(identificador(it), tokens))));
   }
 
-  function fila(it, tokens) {
-    return el("div", { class: "fila", dataset: { id: it.id } },
-      el("time", { class: "f", datetime: it.fecha }, fechaCorta(it.fecha)),
+  function fila(it, tokens, conFecha) {
+    return el("div", { class: conFecha ? "fila con-fecha" : "fila", dataset: { id: it.id } },
+      conFecha && el("time", { class: "f", datetime: it.fecha }, fechaCorta(it.fecha)),
       el("span", { class: "mat", style: { "--c": COLOR[it.materia] || "var(--tenue)" } }, CORTO_MATERIA[it.materia] || it.materia),
       el("a", { href: "#n-" + it.id }, resaltar(it.titulo, tokens)),
-      el("span", { class: "org" }, organo(it)),
+      el("span", { class: "org", title: organo(it) }, organo(it)),
       botonGuardar(it));
   }
 
@@ -471,6 +490,7 @@
   function pintarListado(excluir) {
     const destino = $("#listado");
     const f = estado.filtros;
+    $("#mas").replaceChildren(); // sin resultados no hay nada más para mostrar
     const tokens = tokensDe(f.q);
     if (estado.error && !estado.items.length) {
       destino.replaceChildren(vacio("No se pudieron cargar las novedades",
@@ -511,8 +531,8 @@
       const n = clave === "biblioteca" ? lista.length : conteoDia[clave];
       const titulo = clave === "biblioteca" ? "Guardadas en este navegador" : rotuloDia(clave);
       const cuerpo = estado.vista === "lista"
-        ? el("div", { class: "lista" }, items.map((it) => fila(it, tokens)))
-        : el("div", { class: "grilla" }, items.map((it) => tarjeta(it, tokens)));
+        ? el("div", { class: "lista" }, items.map((it) => fila(it, tokens, f.biblioteca)))
+        : el("div", { class: "grilla" }, items.map((it) => tarjeta(it, tokens, f.biblioteca)));
       secciones.push(el("section", { class: "dia", "aria-label": titulo },
         el("h2", null, titulo, el("span", null, `${n} ${n === 1 ? "novedad" : "novedades"}`)), cuerpo));
     }
@@ -745,7 +765,7 @@
       g.setAttribute("aria-pressed", String(enBiblioteca(id)));
       g.querySelector("span").textContent = enBiblioteca(id) ? "Guardada" : "Guardar";
     }
-    $("#cuenta-biblioteca").textContent = String(Object.keys(estado.biblioteca).length);
+    pintarCuenta();
     if (estado.filtros.biblioteca) pintarListado(null);
   }
 
@@ -870,12 +890,19 @@
     pintar();
     if (!sinFiltros()) $("#contenido").scrollIntoView({ block: "start" });
   }
+  /** La barra del teléfono toma el color del papel, también si el tema se eligió a mano. */
+  function pintarBarraDelSistema() {
+    if (!document.documentElement.hasAttribute("data-theme")) return;
+    const papel = getComputedStyle(document.documentElement).getPropertyValue("--papel").trim();
+    for (const m of $$('meta[name="theme-color"]')) m.setAttribute("content", papel);
+  }
   function alternarTema() {
     const raiz = document.documentElement;
     const actual = raiz.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
     const nuevo = actual === "dark" ? "light" : "dark";
     raiz.setAttribute("data-theme", nuevo);
     guardar("tema", nuevo);
+    pintarBarraDelSistema();
     toast(nuevo === "dark" ? "Modo oscuro" : "Modo claro");
   }
   async function actualizar() {
@@ -947,6 +974,7 @@
       case "archivo": cargarMes(d.mes); break;
       case "reintentar": iniciar(); break;
       case "reintentar-ficha": if (estado.abierta) abrir(estado.abierta); break;
+      case "ver-normas": estado.filtros.tipo = "Norma"; aplicar(); break;
       case "ver-nuevas": estado.filtros.nuevas = true; aplicar(); break;
       case "marcar-vistas": marcarVistas(); break;
       case "copiar-cita": { const it = estado.porId.get(estado.abierta) || estado.biblioteca[estado.abierta]; if (it) copiar(citaCompleta(it), "Cita copiada."); break; }
@@ -955,6 +983,8 @@
     }
   });
 
+  $("#materias").addEventListener("scroll", marcarSigue, { passive: true });
+  window.addEventListener("resize", marcarSigue);
   $("#fuente").addEventListener("change", (e) => { estado.filtros.fuente = e.target.value; aplicar(); });
   $("#tipo").addEventListener("change", (e) => { estado.filtros.tipo = e.target.value; aplicar(); });
   $("#btn-biblioteca").addEventListener("click", () => { estado.filtros.biblioteca = !estado.filtros.biblioteca; aplicar(); });
@@ -1020,6 +1050,7 @@
 
   // ------------------------------------------------------------------ inicio
   async function iniciar() {
+    pintarBarraDelSistema();
     pintarCabecera();
     try {
       await cargar();
