@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-29T08:11:59+00:00",
- "fin": "2026-12-29T08:29:56+00:00",
- "duracion_s": 1076.5,
+ "inicio": "2026-12-29T19:46:20+00:00",
+ "fin": "2026-12-29T20:05:30+00:00",
+ "duracion_s": 1150.5,
  "modelo": "gemini-3.5-flash-lite",
  "candidatos": 229,
- "ya_vistos": 136,
- "prefiltrados": 54,
+ "ya_vistos": 196,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 7,
- "curados": 32,
+ "descartados_triage": 4,
+ "curados": 29,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 28,
- "fusionados": 4,
+ "publicados": 22,
+ "fusionados": 7,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -28,7 +28,7 @@
   },
   "bora": {
    "candidatos": 76,
-   "nuevos": 23,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -51,7 +51,7 @@
   },
   "mpf": {
    "candidatos": 17,
-   "nuevos": 0,
+   "nuevos": 7,
    "ok": true
   },
   "justicia_ar": {
@@ -66,12 +66,12 @@
   },
   "palabras_derecho": {
    "candidatos": 19,
-   "nuevos": 0,
+   "nuevos": 6,
    "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 2,
+   "nuevos": 3,
    "ok": true
   },
   "aldia": {
@@ -82,17 +82,17 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 0,
+   "nuevos": 6,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 4,
+   "nuevos": 11,
    "ok": true
   }
  },
@@ -103,33 +103,27 @@
   "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
  ],
  "nuevas": [
-  "4987866981cf",
-  "1c68bdd55b31",
-  "0dc75c67d25a",
-  "dd725d8e2def",
-  "9765997c92bd",
-  "3b4b5cb1ca02",
-  "a2da8cd3105b",
-  "d8a0a42ed62d",
-  "b7ca33d0f38f",
-  "6f064add3aad",
-  "e0aa67c99436",
-  "4165ff0570ef",
-  "855d4c185b27",
-  "2061ae19f4e1",
-  "020790f5a41f",
-  "3ba51b95b2c7",
-  "e48b41f1e144",
-  "a61f69fa3a48",
-  "42c204b2bc41",
-  "a1938ce82137",
-  "bf6c456c7b6f",
-  "8359e2a907ac",
-  "5929a6b12c95",
-  "266325e455bc",
-  "65db52fc139b",
-  "b0fe17f1a8a7",
-  "11338fccc5c4",
-  "4700fdd3b252"
+  "3d816db1d7a5",
+  "4011151e0a51",
+  "fb4071bb52e8",
+  "24e8ac9f65e4",
+  "f8f2771e0f21",
+  "7ccbad09469b",
+  "dd591b84ad87",
+  "7377b54ec4f5",
+  "8f6b01552bc8",
+  "c5470de920bf",
+  "585b910dae6b",
+  "5c67e65ebab4",
+  "79b56bdf1d82",
+  "7c587824bf78",
+  "81f98b920994",
+  "6cda831c8f8f",
+  "5f8e8f40bdf3",
+  "29db12df8a0f",
+  "6bbcfd2ff1d1",
+  "11594787e9d2",
+  "bbbc9170c490",
+  "3d41960c717c"
  ]
 }

@@ -1,5 +1,1122 @@
 [
  {
+  "id": "c5470de920bf",
+  "url_hash": "c5470de920bf94809a9b3649fd1a485e90f3e05dda3d4f077806a333c171c33d",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67352",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Inversión inmobiliaria hotelera en el extranjero y el concepto de consumidor",
+  "titulo_original": "Defensa del consumidor (Nacional / Comercial)",
+  "bajada": "Se analiza si la adquisición de una unidad hotelera con finalidad lucrativa en Estados Unidos encuadra en el régimen de defensa del consumidor y el beneficio de gratuidad.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Comercial",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se debate la aplicación del estatuto del consumidor respecto de la adquisición de una unidad hotelera en el extranjero con fines de inversión y lucro, evaluando el alcance del concepto de destinatario final y la procedencia de la tasa de justicia.",
+  "puntos_clave": [
+   "Análisis de la finalidad lucrativa en la adquisición de inmuebles.",
+   "Delimitación del concepto de consumidor y destinatario final.",
+   "Aplicación del beneficio de gratuidad y tasa de justicia."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos que discuten la competencia y los beneficios procesales en contratos de inversión inmobiliaria internacional con ribetes de consumo.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "defensa del consumidor",
+   "inversión inmobiliaria",
+   "destinatario final",
+   "tasa de justicia"
+  ],
+  "cita_sugerida": "Cámara Comercial, Jurisprudencia sobre defensa del consumidor e inversión inmobiliaria.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:46:42+00:00",
+  "ingresado": "2026-12-29T19:56:20+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7c587824bf78",
+  "url_hash": "7c587824bf787479c93bd64eacda23ee525a3ed6dead46629e5fb05b6a291209",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/doctrina2.asp?base=50&id=16874",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Actualización de créditos laborales: análisis de tasas e índices",
+  "titulo_original": "La actualización de los créditos indemnizatorios laborales: tasa de interés e índices según el tribunal superior de justicia de la ciudad autónoma de buenos aires.",
+  "bajada": "Estudio sobre la evolución de los criterios de actualización e intereses en créditos laborales conforme al TSJ de CABA y la Corte Suprema.",
+  "tipo": "Doctrina",
+  "materia": "Laboral",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "CABA",
+  "tribunal": "Tribunal Superior de Justicia de la Ciudad Autónoma de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Ley 27.802",
+  "id_legal_norm": "LEY 27802",
+  "holding": "El trabajo analiza la aplicación de tasas de interés e índices de actualización en materia laboral a partir de los pronunciamientos del Tribunal Superior de Justicia de CABA y de la CSJN, enfocándose en la búsqueda de pautas uniformes y el impacto de la ley 27.802.",
+  "puntos_clave": [
+   "Análisis de la evolución de criterios sobre actualización e intereses en el fuero laboral.",
+   "Examen de los precedentes sentados por la Corte Suprema y el Tribunal Superior de Justicia porteño.",
+   "Evaluación de los alcances de la ley 27.802 en la búsqueda de seguridad jurídica."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores jurídicos comprender el panorama actual de los criterios de actualización e intereses aplicables a los créditos indemnizatorios laborales en la jurisdicción de la Ciudad de Buenos Aires.",
+  "normas_citadas": [
+   "Ley 27.802"
+  ],
+  "etiquetas": [
+   "créditos laborales",
+   "actualización",
+   "tasa de interés",
+   "indemnización",
+   "tsj caba"
+  ],
+  "cita_sugerida": "Doctrina: La actualización de los créditos indemnizatorios laborales: tasa de interés e índices según el tribunal superior de justicia de la ciudad autónoma de buenos aires, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:46:42+00:00",
+  "ingresado": "2026-12-29T19:59:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "79b56bdf1d82",
+  "url_hash": "79b56bdf1d82269170d8de0fcb97a1cfa61e837f93288d652e6c2c606f45a2e8",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67349",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Revocación de sentencia en demanda por compensación económica",
+  "titulo_original": "Compensación económica (Buenos Aires / Civil)",
+  "bajada": "Se revoca la sentencia de grado en un reclamo de compensación económica atravesado por violencia familiar en sus diversas modalidades.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se revoca el pronunciamiento anterior respecto a una demanda por compensación económica vinculada a situaciones de violencia familiar psicológica, física, económica y patrimonial, estableciendo una prestación compensatoria de carácter mixto que incluye el pago de una suma única.",
+  "puntos_clave": [
+   "Tratamiento de la compensación económica en contextos de violencia familiar.",
+   "Revisión y revocación de la sentencia de primera instancia.",
+   "Establecimiento de una prestación compensatoria de carácter mixto con pago único."
+  ],
+  "impacto_practico": "Permite a los litigantes y operadores judiciales contar con un precedente sobre la procedencia y modalidad de la compensación económica en escenarios familiares atravesados por violencia.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "compensación económica",
+   "violencia familiar",
+   "derecho de familia"
+  ],
+  "cita_sugerida": "Jurisprudencia / Buenos Aires / Civil, Compensación económica",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:46:42+00:00",
+  "ingresado": "2026-12-29T19:58:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5c67e65ebab4",
+  "url_hash": "5c67e65ebab4cbad8abdfcb59ee112ee21130a4c372ddf42067f381dcc73093b",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67350",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad del Estado por exposición laboral a radiaciones ionizantes",
+  "titulo_original": "Responsabilidad del estado (Nacional / Laboral)",
+  "bajada": "Fallo sobre daños y perjuicios derivado de exposición laboral a radiaciones ionizantes que causaron el fallecimiento de un trabajador.",
+  "tipo": "Fallo",
+  "materia": "Laboral",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza la responsabilidad del Estado ante la exposición laboral a radiaciones ionizantes vinculada al fallecimiento de un trabajador por cáncer de colon, evaluando la relación de causalidad y el deber de seguridad.",
+  "puntos_clave": [
+   "Reclamo por daños y perjuicios derivado de exposición laboral a radiaciones ionizantes.",
+   "Análisis de la relación de causalidad con el cáncer de colon y fallecimiento del trabajador.",
+   "Evaluación del cumplimiento del deber de seguridad y vigilancia médica."
+  ],
+  "impacto_practico": "Útil para litigantes en materia laboral y administrativa que discuten la responsabilidad estatal por enfermedades profesionales y el alcance del deber de seguridad.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "responsabilidad del estado",
+   "radiaciones ionizantes",
+   "enfermedad profesional",
+   "deber de seguridad",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "Jurisprudencia Nacional Laboral, Responsabilidad del estado, elDial.com",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:46:42+00:00",
+  "ingresado": "2026-12-29T19:57:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "585b910dae6b",
+  "url_hash": "585b910dae6bc252c302b85f710c9efabb98bd3096e051fb545e248822604cb0",
+  "fuente": "eldial",
+  "fuente_nombre": "elDial.com",
+  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67351",
+  "prioridad": 58,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirmación de apercibimiento de astreintes a funcionario del GCBA por incumplimiento cautelar",
+  "titulo_original": "Confirmación de apercibimiento de astreintes a un funcionario del gcba por incumplimiento de medida cautelar en favor de un vendedor ambulante (Ciudad de Buenos Aires / Contencioso Administrativo)",
+  "bajada": "La cámara confirmó el apercibimiento de astreintes impuesto a un funcionario del Gobierno de la Ciudad por no acatar una medida cautelar favorable a un vendedor ambulante.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "CABA",
+  "tribunal": "Cámara de Apelaciones en lo Contencioso Administrativo y Tributario de la Ciudad de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se confirma el apercibimiento de astreintes al funcionario obligado ante la falta de acreditación del cumplimiento oportuno de la medida cautelar que ordenaba otorgar el permiso de venta.",
+  "puntos_clave": [
+   "Se apeló la resolución que intimaba al cumplimiento de una medida cautelar.",
+   "La medida cautelar ordenaba otorgar un permiso categoría II para venta de alimentos al actor.",
+   "Se confirmó el apercibimiento de astreintes ante el incumplimiento del funcionario del GCBA."
+  ],
+  "impacto_practico": "Permite a los litigantes exigir el cumplimiento efectivo de medidas cautelares contra la administración mediante el uso de astreintes a los funcionarios responsables.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "astreintes",
+   "medida cautelar",
+   "gcba",
+   "empleado público"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Contencioso Administrativo y Tributario de la CABA, confirmación de apercibimiento de astreintes al GCBA.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:46:42+00:00",
+  "ingresado": "2026-12-29T19:57:05+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "81f98b920994",
+  "url_hash": "81f98b920994a00ea88469781039d4527b53190fa461965d3d38099496623f07",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/pidieron-la-indagatoria-y-le-prohibieron-salir-del-pais-a-manuel-adorni-en-la-causa-por-evasion-tributaria/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prohibición de salida del país e inhibición de bienes para Manuel Adorni por evasión tributaria",
+  "titulo_original": "La Justicia le prohibió salir del país y le dictó la inhibición de bienes a Manuel Adorni en la causa por evasión tributaria",
+  "bajada": "El juez Javier López Biscayart dictó medidas cautelares patrimoniales y personales contra el ex funcionario y su esposa, tras inhibir la feria judicial para avanzar en la causa.",
+  "tipo": "Noticia",
+  "materia": "Tributario",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado en lo Penal Económico N° 7",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Juzgado en lo Penal Económico N° 7 dispuso la prohibición de salir del país y la inhibición general de bienes respecto de Manuel Adorni y su esposa, en el marco de una causa por presunta evasión tributaria derivada de un expediente previo por enriquecimiento ilícito, ordenando además a la ARCA determinar de oficio la materia imponible.",
+  "puntos_clave": [
+   "Se dictó la prohibición de salida del país y la inhibición general de bienes para Manuel Adorni y Bettina Angeletti.",
+   "El juez Javier López Biscayart habilitó la feria judicial de enero de 2027 para profundizar la investigación.",
+   "Se ordenó a la ARCA la determinación de oficio de la materia imponible para establecer el monto presuntamente ocultado al fisco."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer las medidas cautelares adoptadas en el fuero penal económico frente a investigaciones por presunta evasión fiscal vinculada a incrementos patrimoniales justificados mediante criptomonedas.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "evasión tributaria",
+   "inhibición de bienes",
+   "penal económico",
+   "medidas cautelares"
+  ],
+  "cita_sugerida": "Juzgado en lo Penal Económico N° 7, causa por evasión tributaria contra Manuel Adorni, diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:43:08+00:00",
+  "ingresado": "2026-12-29T20:00:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6cda831c8f8f",
+  "url_hash": "6cda831c8f8f4327eb0c49f74bd4e69cc3ab135706271eba40a197bdcee53f01",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/casacion-dejo-firmes-los-procesamientos-de-tapia-y-toviggino-en-la-causa-por-evasion-millonaria-de-impuestos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación confirmó procesamientos de Tapia y Toviggino por evasión",
+  "titulo_original": "Casación dejó firmes los procesamientos de Tapia y Toviggino en la causa por evasión millonaria de impuestos",
+  "bajada": "La Cámara Federal de Casación Penal rechazó los planteos de las defensas y dejó firmes los procesamientos de las autoridades de la AFA en una causa por presunta evasión millonaria.",
+  "tipo": "Noticia",
+  "materia": "Tributario",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal desestimó los planteos de las defensas y ratificó los procesamientos del presidente de la AFA, Claudio Tapia, y del tesorero, Pablo Toviggino, junto con la continuidad del juez en la investigación por presunta apropiación indebida de tributos y recursos de la seguridad social.",
+  "puntos_clave": [
+   "Casación confirmó los procesamientos de Claudio Tapia y Pablo Toviggino.",
+   "Se ratificó la continuidad del juez Diego Amarante al frente de la investigación.",
+   "El expediente investiga una presunta evasión y falta de ingreso de retenciones por montos multimillonarios."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos advertir el avance de las causas penales tributarias contra dirigentes deportivos y confirma el criterio estricto sobre los plazos procesales recursivos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "procesamiento",
+   "evasión fiscal",
+   "casación penal",
+   "afa"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, causa s/ procesamientos de Claudio Tapia y Pablo Toviggino, diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:12:13+00:00",
+  "ingresado": "2026-12-29T20:00:45+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "5f8e8f40bdf3",
+  "url_hash": "5f8e8f40bdf337ee5f0b23a57e5826b1e5d8ccd826f2387e86fa0b3962d0f2f9",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/ordenaron-revisar-la-prision-domiciliaria-de-un-ex-juez-y-tres-ex-policias-condenados-por-lesa-humanidad/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación anuló rechazo a revisar domiciliarias de condenados por lesa humanidad",
+  "titulo_original": "Ordenaron revisar la prisión domiciliaria de un ex juez y tres ex policías condenados por lesa humanidad",
+  "bajada": "La Sala IV de Casación ordenó revisar las prisiones domiciliarias de un exjuez y tres ex policías condenados por lesa humanidad, al advertir que no se garantizó la participación de las víctimas.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal anuló una resolución que había rechazado revisar las detenciones domiciliarias de condenados por delitos de lesa humanidad, por considerar que el tribunal oral omitió dar traslado a la querella para controlar los informes médicos y vulneró las garantías de participación de las víctimas previstas por la ley.",
+  "puntos_clave": [
+   "Se anuló la decisión del tribunal oral por no permitir a la querella controlar los informes médicos de las defensas.",
+   "Se destacó la obligatoriedad de garantizar la participación de las víctimas en planteos de arresto domiciliario conforme a la Ley 27.372.",
+   "Se ordenó dictar un nuevo pronunciamiento sin que esto implique la revocación inmediata de las prisiones domiciliarias."
+  ],
+  "impacto_practico": "Obliga a los tribunales orales a dar intervención previa a los querellantes y cumplir estrictamente con los derechos de participación de las víctimas en los incidentes sobre morigeración de condiciones de detención.",
+  "normas_citadas": [
+   "Ley 27.372"
+  ],
+  "etiquetas": [
+   "lesa humanidad",
+   "prisión domiciliaria",
+   "derechos de las víctimas",
+   "casación penal"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, ordenaron revisar la prisión domiciliaria de un ex juez y tres ex policías condenados por lesa humanidad, 29/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T18:05:34+00:00",
+  "ingresado": "2026-12-29T20:01:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3d816db1d7a5",
+  "url_hash": "3d816db1d7a5431794684446905ea89b0b2034a334bdb41a9fa7cadae4400b4f",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/violencia-institucional/la-procuvin-presento-un-informe-sobre-las-condiciones-de-vida-de-mujeres-embarazadas-y-madres-con-hijos-e-hijas-en-carceles-federales/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "PROCUVIN presentó informe sobre condiciones de vida de embarazadas y madres en cárceles federales",
+  "titulo_original": "La PROCUVIN presentó un informe sobre las condiciones de vida de mujeres embarazadas y madres con hijos e hijas en cárceles federales",
+  "bajada": "La fiscalía especializada difundió un relevamiento sobre la situación de mujeres gestantes y niños que conviven con sus madres en establecimientos del Servicio Penitenciario Federal.",
+  "tipo": "Noticia",
+  "materia": "Derechos Humanos",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuraduría de Violencia Institucional (PROCUVIN)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El informe de la PROCUVIN advierte sobre las deficiencias estructurales, sanitarias y de infraestructura en las cárceles federales que afectan a mujeres embarazadas y niños pequeños bajo custodia, señalando la necesidad de reformular la organización del encierro para garantizar derechos fundamentales conforme a los estándares vigentes.",
+  "puntos_clave": [
+   "Se relevó la situación en el Complejo Penitenciario Federal VII de Ezeiza, donde se detectaron falencias en controles médicos, ecografías y condiciones para el preparto.",
+   "El informe señala restricciones en la vida cotidiana de los niños que conviven en prisión, como espacios de juego insuficientes, alimentación inadecuada y problemas edilicios.",
+   "Se formularon recomendaciones al Servicio Penitenciario Federal y a las autoridades judiciales para mejorar las condiciones de detención y adecuar la atención a los estándares de derechos humanos."
+  ],
+  "impacto_practico": "Ofrece a operadores judiciales, defensores y fiscales elementos de diagnóstico sobre las condiciones de detención de mujeres embarazadas y madres con hijos en prisión, facilitando la interposición de habeas corpus correctivos o pedidos de mejora en las condiciones de alojamiento.",
+  "normas_citadas": [
+   "Ley de Parto Respetado"
+  ],
+  "etiquetas": [
+   "violencia institucional",
+   "mujeres embarazadas",
+   "cárceles federales",
+   "procuvin",
+   "derechos humanos"
+  ],
+  "cita_sugerida": "Procuraduría de Violencia Institucional (PROCUVIN), informe «La crianza bajo custodia», diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T17:07:32+00:00",
+  "ingresado": "2026-12-29T19:47:35+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "29db12df8a0f",
+  "url_hash": "29db12df8a0ffded868bf69333d0cf83f40de09a527499f9966e8a185647ca2d",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/financiamiento-universitario-la-justicia-declaro-abstracto-el-reclamo-tras-la-aprobacion-del-presupuesto-2027/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Financiamiento universitario: la Justicia declaró abstracto el reclamo",
+  "titulo_original": "Financiamiento universitario: la Justicia declaró abstracto el reclamo tras la aprobación del Presupuesto 2027",
+  "bajada": "La Cámara Contencioso Administrativo Federal declaró abstracto el amparo contra el decreto presidencial que condicionaba la Ley de Financiamiento Universitario, tras la sanción del Presupuesto 2027.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Contencioso Administrativo Federal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal de apelaciones declaró abstracto el amparo al advertir que la sanción de la ley 27.846 de Presupuesto General de la Administración Nacional para 2027 incorporó las partidas y garantizó los recursos cuestionados, dejando sin objeto la controversia sobre el decreto 759/2025 que condicionaba la aplicación de la ley universitaria.",
+  "puntos_clave": [
+   "La Cámara Contencioso Administrativo Federal declaró abstracto el amparo promovido por el CIN y la UBA.",
+   "La decisión se fundamentó en que el artículo 11 de la ley 27.846 de Presupuesto 2027 incorporó las partidas necesarias para las universidades.",
+   "El tribunal determinó que ya no subsiste una controversia actual sobre la falta de fuente de financiamiento tras la nueva ley de presupuesto."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y universitarios advertir que las disputas cautelares y de fondo en torno a la ejecución de la Ley de Financiamiento Universitario han quedado sin materia judicial ante la previsión expresa de partidas en la ley de presupuesto.",
+  "normas_citadas": [
+   "ley 27.846",
+   "decreto 759/2025",
+   "ley 27.795",
+   "artículo 83 de la Constitución Nacional",
+   "ley 24.629"
+  ],
+  "etiquetas": [
+   "financiamiento universitario",
+   "presupuesto",
+   "amparo",
+   "universidades públicas",
+   "poder ejecutivo"
+  ],
+  "cita_sugerida": "Cámara Contencioso Administrativo Federal, resol. del 29/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T17:05:36+00:00",
+  "ingresado": "2026-12-29T20:02:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8737bacc561a",
+  "url_hash": "8737bacc561a4e8df75f683eb126995322565ac74c5db50e392f43af3a0b77c4",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/corrupcion/la-procuraduria-de-investigaciones-administrativas-presento-un-recurso-de-casacion-contra-la-resolucion-que-rechazo-una-queja-en-la-causa-libra/",
+  "prioridad": 88,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación de la PIA contra el rechazo de queja por sobreseimiento",
+  "titulo_original": "La Procuraduría de Investigaciones Administrativas presentó un recurso de casación contra la resolución que rechazó una queja en la causa $LIBRA",
+  "bajada": "La Procuraduría de Investigaciones Administrativas interpuso un recurso de casación tras el rechazo de una queja contra el sobreseimiento de los imputados en la causa Libra.",
+  "tipo": "Dictamen",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Procuraduría de Investigaciones Administrativas",
+  "caratula": "Causa LIBRA",
+  "identificador_legal": "Causa LIBRA",
+  "id_legal_norm": null,
+  "holding": "La PIA interpuso recurso de casación argumentando que impedir la apelación del sobreseimiento cercena su rol de acusador público, lesiona la autonomía del Ministerio Público Fiscal y obstaculiza la investigación de hechos de corrupción.",
+  "puntos_clave": [
+   "La PIA interpuso recurso de casación ante la resolución de la Cámara de Apelaciones en lo Criminal y Correccional Federal.",
+   "El planteo cuestiona el rechazo de la queja por apelación denegada contra el sobreseimiento de los imputados.",
+   "Se argumenta afectación a la autonomía funcional del Ministerio Público Fiscal y a las competencias anticorrupción."
+  ],
+  "impacto_practico": "Permite a los litigantes y fiscales dimensionar la postura institucional de la PIA respecto a su legitimación activa para recurrir sobreseimientos en causas de corrupción.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "procuraduría de investigaciones administ",
+   "recurso de casación",
+   "sobreseimiento",
+   "corrupción",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "Procuraduría de Investigaciones Administrativas, causa LIBRA, recurso de casación, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T16:50:46+00:00",
+  "ingresado": "2026-12-18T17:45:19+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/18/la-camara-federal-rechazo-todos-los-recursos-para-revisar-la-reapertura-de-la-causa-libra/",
+    "titulo": "La Cámara Federal rechazó todos los recursos para revisar la reapertura de la causa $Libra",
+    "fecha": "2026-12-18T16:51:47+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/29/la-pia-apelo-ante-la-camara-de-casacion-los-sobreseimientos-en-la-causa-libra/",
+    "titulo": "La PIA apeló ante la Cámara de Casación los sobreseimientos en la causa $LIBRA",
+    "fecha": "2026-12-29T19:03:09+00:00"
+   },
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/29/causa-libra-la-camara-federal-confirmo-que-la-pia-no-puede-asumir-la-investigacion-ni-apelar-los-sobreseimientos/",
+    "titulo": "Causa $LIBRA: la Cámara Federal confirmó que la PIA no puede asumir la investigación ni apelar los sobreseimientos",
+    "fecha": "2026-12-29T15:37:40+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T20:03:09+00:00"
+ },
+ {
+  "id": "fb4071bb52e8",
+  "url_hash": "fb4071bb52e810d2737afaa164b70475118dacaec293a4503bd0ab716e9b62e9",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/procuracion-general/la-direccion-general-de-cooperacion-regional-e-internacional-presenta-un-nuevo-documento-sobre-el-proceso-de-extradicion-en-el-marco-del-sistema-acusatorio/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Nuevo documento sobre extradición en el sistema acusatorio",
+  "titulo_original": "La DIGCRI presenta un nuevo documento sobre el proceso de extradición en el marco del sistema acusatorio",
+  "bajada": "La DIGCRI presentó un documento de orientación para fiscales sobre el proceso de extradición bajo el Código Procesal Penal Federal.",
+  "tipo": "Doctrina",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Dirección General de Cooperación Regional e Internacional (DIGCRI)",
+  "caratula": "",
+  "identificador_legal": "Resolución PGN 98/2020",
+  "id_legal_norm": "PGN 98/2020",
+  "holding": "La Dirección General de Cooperación Regional e Internacional elaboró una guía práctica para profundizar el análisis de la extradición bajo el sistema acusatorio federal, integrando la Ley 24.767, tratados internacionales, el CPPF y la jurisprudencia de la CSJN.",
+  "puntos_clave": [
+   "Analiza el impacto del Código Procesal Penal Federal en las etapas de extradición.",
+   "Toma como referencia la interpretación de la Ley 24.767 y el precedente Aliaga Reyes de la CSJN.",
+   "Brinda herramientas de orientación y asistencia técnica a los fiscales del Ministerio Público."
+  ],
+  "impacto_practico": "Facilita la labor de fiscales y operadores jurídicos del fuero federal en la tramitación de extradiciones bajo el sistema acusatorio.",
+  "normas_citadas": [
+   "Ley 24.767",
+   "Código Procesal Penal Federal"
+  ],
+  "etiquetas": [
+   "extradición",
+   "sistema acusatorio",
+   "cooperación internacional",
+   "ministerio público fiscal"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Dirección General de Cooperación Regional e Internacional, El proceso de extradición en el marco del sistema acusatorio II, 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T15:11:15+00:00",
+  "ingresado": "2026-12-29T19:50:15+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "f8f2771e0f21",
+  "url_hash": "f8f2771e0f2118c88ccb1ce0e7296ef8f58a956380384db4180244781539c656",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7196/Confirmaron-la-condena-al-Estado-Nacional-por-el-despido-discriminatorio-de-una-trabajadora-que-cursaba-un-embarazo-de-alto-riesgo",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Confirmaron condena al Estado por despido discriminatorio de trabajadora embarazada",
+  "titulo_original": "Confirmaron la condena al Estado Nacional por el despido discriminatorio de una trabajadora que cursaba un embarazo de alto riesgo",
+  "bajada": "La Cámara en lo Contencioso Administrativo Federal confirmó la condena al Estado Nacional por el despido discriminatorio de una trabajadora contratada bajo el régimen de la Ley 25.164 que cursaba un embarazo de alto riesgo, elevando la indemnización por daño moral.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal – Sala I",
+  "caratula": "M., M. J. M. c/ EN-Presidencia de la Nación y otro s/ empleo público",
+  "identificador_legal": "54106/2017",
+  "id_legal_norm": "54106/2017",
+  "holding": "La extinción de la relación de empleo público de una trabajadora contratada que cursaba un embarazo de alto riesgo resulta arbitraria y discriminatoria cuando el organismo empleador conocía su estado y existía una tutela reforzada de permanencia aplicable incluso al personal no permanente, generando además una indemnización integral por daño moral.",
+  "puntos_clave": [
+   "La protección de la estabilidad laboral durante el embarazo alcanza también al personal contratado de la Administración Pública bajo la Ley 25.164.",
+   "El Convenio Colectivo de Trabajo General para la Administración Pública Nacional contempla expresamente para el personal no permanente la garantía de estabilidad en el empleo durante la gestación.",
+   "Se confirmó el carácter discriminatorio de la ruptura y se elevó la indemnización por daño moral a seis millones de pesos."
+  ],
+  "impacto_practico": "Útil para litigantes y asesores letrados en materia de empleo público para fundar reclamos por despido discriminatorio de personal contratado en estado de embarazo, utilizando la perspectiva de género y la tutela reforzada de permanencia.",
+  "normas_citadas": [
+   "Ley 25.164",
+   "Decreto 214/2006",
+   "Ley de Contrato de Trabajo"
+  ],
+  "etiquetas": [
+   "empleo público",
+   "despido discriminatorio",
+   "embarazo",
+   "tutela sindical",
+   "daño moral"
+  ],
+  "cita_sugerida": "CNACAF, Sala I, \"M., M. J. M. c/ EN-Presidencia de la Nación y otro s/ empleo público\", 28/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T15:00:00+00:00",
+  "ingresado": "2026-12-29T19:51:31+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7ccbad09469b",
+  "url_hash": "7ccbad09469b9441714770d3f76f9343afb6f4b6b0c0064a0c62c45fccdf7e94",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7199/Buenos-Aires-promulgo-la-Ley-contra-la-Discriminacion-claves-juridicas-y-herramientas-procesales",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Promulgación de la Ley N° 15.745 contra la discriminación en la Provincia de Buenos Aires",
+  "titulo_original": "Buenos Aires promulgó la Ley contra la Discriminación: claves jurídicas y herramientas procesales",
+  "bajada": "La nueva normativa establece un marco integral para prevenir, sancionar y reparar actos discriminatorios, incorporando herramientas procesales como la carga dinámica de la prueba y la vía del amparo.",
+  "tipo": "Norma",
+  "materia": "Derechos Humanos",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Legislatura de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Ley N° 15.745",
+  "id_legal_norm": "LEY 15745",
+  "holding": "La Ley N° 15.745 establece un régimen de orden público que prohíbe la discriminación en todas sus formas, incluyendo actos, omisiones y patrones estereotipados. Introduce la carga dinámica de la prueba en procesos judiciales, habilita la vía del amparo para el cese inmediato de conductas discriminatorias y prevé medidas de reparación integral no patrimonial y garantías de no repetición.",
+  "puntos_clave": [
+   "Adopción de la carga dinámica de la prueba, trasladando al demandado la justificación de su conducta ante indicios razonables.",
+   "Ampliación de la legitimación activa para organizaciones civiles y organismos públicos en la defensa contra actos discriminatorios.",
+   "Implementación de medidas de reparación integral no patrimonial, incluyendo capacitación obligatoria y garantías de no repetición."
+  ],
+  "impacto_practico": "Facilita el acceso a la justicia mediante la vía del amparo y la flexibilización probatoria, permitiendo a los operadores jurídicos solicitar el cese inmediato de actos discriminatorios y obtener reparaciones que trascienden la indemnización económica.",
+  "normas_citadas": [
+   "Ley N° 15.745"
+  ],
+  "etiquetas": [
+   "discriminación",
+   "bonaerense",
+   "derechos humanos",
+   "amparo",
+   "carga de la prueba"
+  ],
+  "cita_sugerida": "Ley N° 15.745 de la Provincia de Buenos Aires, promulgada el 29 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T15:00:00+00:00",
+  "ingresado": "2026-12-29T19:53:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6d46f3269bda",
+  "url_hash": "6d46f3269bda2b206e7abf6c7d0808008808bd747177ac433b87ea4158f72276",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7200/La-Suprema-Corte-bonaerense-reglamento-la-intervencion-de-las-victimas-en-el-proceso-penal",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La SCBA reglamentó la intervención de las víctimas en el proceso penal",
+  "titulo_original": "La Suprema Corte bonaerense reglamentó la intervención de las víctimas en el proceso penal",
+  "bajada": "La Suprema Corte bonaerense fijó pautas para jueces y fiscales con el fin de garantizar el derecho de las víctimas a ser informadas y oídas durante el proceso penal.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Suprema Corte de Justicia de la Provincia de Buenos Aires",
+  "caratula": "",
+  "identificador_legal": "Ley N° 15.232",
+  "id_legal_norm": "LEY 15232",
+  "holding": "La Suprema Corte de Justicia bonaerense dictó una reglamentación basada en el artículo 5 del Código Procesal Penal y la Ley N° 15.232 para regular la actuación de las víctimas, diferenciando las notificaciones a cargo de los órganos jurisdiccionales de aquellas del Ministerio Público Fiscal, y estableciendo mecanismos específicos para el derecho a ser oído y la protección de víctimas vulnerables.",
+  "puntos_clave": [
+   "La víctima debe manifestar su voluntad de participar y constituir un medio de contacto preferencial desde el inicio.",
+   "Se distinguen las notificaciones de los órganos jurisdiccionales respecto de aquellas exclusivas del Ministerio Público Fiscal.",
+   "El Ministerio Público Fiscal debe recabar la opinión de la víctima y consultar su asistencia a las audiencias."
+  ],
+  "impacto_practico": "Obliga a fiscales y jueces a articular sus intervenciones para garantizar de manera efectiva el derecho de información y participación de las víctimas, estableciendo plazos y recaudos formales claros.",
+  "normas_citadas": [
+   "artículo 5 del Código Procesal Penal",
+   "Ley N° 15.232"
+  ],
+  "etiquetas": [
+   "víctimas",
+   "proceso penal",
+   "scba",
+   "derecho a ser oida"
+  ],
+  "cita_sugerida": "Suprema Corte de Justicia de la Provincia de Buenos Aires, reglamentación de la intervención de las víctimas en el proceso penal, 29-12-2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T15:00:00+00:00",
+  "ingresado": "2026-12-17T07:15:15+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105116-las-victimas-participan-en-el-proceso",
+    "titulo": "Las víctimas participan en el proceso",
+    "fecha": "2026-12-16T16:56:34+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T19:52:21+00:00"
+ },
+ {
+  "id": "24e8ac9f65e4",
+  "url_hash": "24e8ac9f65e4ddff94962056568ca267c16bf85fdf0ee5241579ce8228a7be96",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7201/Casacion-bonaerense-considero-que-el-delito-de-maltrato-animal-admite-el-dolo-eventual-",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Maltrato animal: Casación bonaerense determinó que el tipo penal admite dolo eventual",
+  "titulo_original": "Casación bonaerense consideró que el delito de maltrato animal admite el dolo eventual",
+  "bajada": "El Tribunal de Casación Penal bonaerense estableció que quien asume el cuidado de un animal adquiere una posición de garante y que el delito de maltrato animal admite el dolo eventual.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Tribunal de Casación Penal de la Provincia de Buenos Aires, Sala V",
+  "caratula": "Bishop, Marcelo Edgardo s/ recurso de casación",
+  "identificador_legal": "149.700",
+  "id_legal_norm": "149700",
+  "holding": "La Sala V del Tribunal de Casación Penal de la Provincia de Buenos Aires resolvió que el delito de maltrato animal previsto en la Ley N° 14.346 admite la figura del dolo eventual, sin requerir dolo directo ni una finalidad específica de provocar sufrimiento. Se destacó que quien asume el cuidado de un animal doméstico se encuentra en posición de garante y que la representación del riesgo derivada de omitir los cuidados mínimos, sumada a la indiferencia o aceptación del resultado, configura el aspecto subjetivo necesario para elevar la causa a juicio.",
+  "puntos_clave": [
+   "El delito de maltrato animal admite el dolo eventual y no exige exclusivamente dolo directo.",
+   "Quien asume voluntariamente el cuidado de un animal adquiere una posición de garante respecto de su bienestar.",
+   "La oposición activa a que terceros auxilien o alimenten al animal evidencia aceptación del resultado lesivo."
+  ],
+  "impacto_practico": "Permite a fiscales y querellantes sostener la tipicidad del delito de maltrato animal por omisión en supuestos de abandono o falta grave de cuidados, aun cuando no se acredite una intención directa de dañar.",
+  "normas_citadas": [
+   "Ley N° 14.346"
+  ],
+  "etiquetas": [
+   "maltrato animal",
+   "dolo eventual",
+   "posición de garante",
+   "casación bonaerense"
+  ],
+  "cita_sugerida": "Tribunal de Casación Penal de la Provincia de Buenos Aires, Sala V, \"Bishop, Marcelo Edgardo s/ recurso de casación\", Causa N° 149.700, 22/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T15:00:00+00:00",
+  "ingresado": "2026-12-29T19:51:02+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6bbcfd2ff1d1",
+  "url_hash": "6bbcfd2ff1d1d0fa1b5e02df940c9ce63df438b2c463c4f72ed37e315b6c363a",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/espionaje-a-jueces-ordenan-seguir-investigando-al-creador-del-sitio-dark-pfa/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Espionaje a jueces: confirman procesamiento y siguen investigando al creador del sitio Dark PFA",
+  "titulo_original": "Espionaje a jueces: ordenan seguir investigando al creador del sitio Dark PFA",
+  "bajada": "La Cámara Federal rechazó el pedido de sobreseimiento del administrador de Dark PFA y confirmó que continúa la investigación por espionaje ilegal y hackeo a magistrados y funcionarios.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Apelaciones",
+  "caratula": "",
+  "identificador_legal": "987/2023",
+  "id_legal_norm": "987/2023",
+  "holding": "La Cámara Federal confirmó la continuidad de la investigación contra el creador del sitio Dark PFA, imputado por integrar una asociación ilícita dedicada al hackeo de líneas telefónicas y aplicaciones de magistrados, al considerar que la maniobra es compleja, no se encuentra prescrita y existen sospechas de la participación de funcionarios públicos.",
+  "puntos_clave": [
+   "Se confirmó el rechazo al sobreseimiento y planteo de prescripción interpuesto por la defensa del imputado Tomás Hvalica.",
+   "La investigación apunta a una presunta asociación ilícita vinculada al espionaje ilegal, sim swapping y hackeo a jueces y funcionarios.",
+   "El tribunal destacó que resta esclarecer la posible participación de funcionarios públicos que habrían facilitado información reservada."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales advertir el avance de las causas por hackeo masivo y espionaje a magistrados, manteniendo abiertas las líneas de investigación sobre los proveedores de bases de datos y la posible complicidad estatal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "espionaje ilegal",
+   "hackeo",
+   "camara federal",
+   "sim swapping",
+   "asociacion ilicita"
+  ],
+  "cita_sugerida": "Cámara Federal de Apelaciones, causa de espionaje a jueces y funcionarios, 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T14:58:35+00:00",
+  "ingresado": "2026-12-29T20:03:17+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "11594787e9d2",
+  "url_hash": "11594787e9d243840e2ca90995b0d78f27b8f9db5febd4987a776df90e65d929",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/cuadernos-el-juicio-contra-cfk-y-otros-84-acusados-tiene-su-ultima-audiencia-2026/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cuadernos: el juicio oral tuvo su última audiencia de 2026 y continuará en enero",
+  "titulo_original": "Cuadernos: con una testigo de la defensa del acusado Angel Calcaterra el juicio tuvo su última audiencia 2026",
+  "bajada": "El Tribunal Oral Federal 7 realizó la última audiencia del año en la causa por los cuadernos de la corrupción con la declaración de una contadora vinculada a la empresa IECSA y dispuso la habilitación de la feria judicial para reanudar el debate el próximo 25 de enero.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral Federal 7",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Oral Federal 7 llevó a cabo la última audiencia del año del juicio oral vinculado a la causa de los cuadernos, escuchando el testimonio de una contadora ofrecido por la defensa de Ángelo Calcaterra sobre auditorías en la firma IECSA, y resolvió habilitar la feria judicial de enero para continuar el debate a partir del día 25 de dicho mes.",
+  "puntos_clave": [
+   "Declaró una contadora propuesta por la defensa de Angel Calcaterra sobre balances y papeles de trabajo de IECSA.",
+   "El Tribunal Oral Federal 7 habilitó la feria judicial de enero para retomar el debate oral el 25 de dicho mes.",
+   "El tribunal dispuso incorporar para su evaluación listados sobre prioridades de pago provenientes de la Secretaría de Obras Públicas."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y defensores seguir el desarrollo de la etapa probatoria y el cronograma de testificales en el debate oral del TOF 7 durante el receso estival.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "juicio oral",
+   "cuadernos",
+   "prueba testifical",
+   "feria judicial"
+  ],
+  "cita_sugerida": "Tribunal Oral Federal 7, causa Cuadernos, diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T13:47:35+00:00",
+  "ingresado": "2026-12-29T20:03:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "4011151e0a51",
+  "url_hash": "4011151e0a51f81f1335f05b4e972fce48df1c7a838208efa074f1371d15db43",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/criminalidad-economica/tartagal-cinco-condenados-y-un-exdiputado-a-juicio-por-contrabando-de-granos-a-bolivia-y-un-intento-de-soborno-a-un-auxiliar-fiscal/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Tartagal: condenan a cinco personas y envían a juicio a un exdiputado por contrabando de granos",
+  "titulo_original": "Tartagal: cinco condenados y un exdiputado a juicio por contrabando de granos a Bolivia y un intento de soborno a un auxiliar fiscal",
+  "bajada": "Mediante acuerdos plenos, cinco integrantes de una red de contrabando de granos hacia Bolivia fueron condenados en Tartagal. La causa también involucra un intento de soborno a un auxiliar fiscal.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Sede Fiscal Descentralizada Tartagal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sede Fiscal Descentralizada de Tartagal logró condenas de hasta cuatro años y medio de prisión mediante acuerdos plenos para cinco imputados por asociación ilícita y contrabando de exportación agravado de granos hacia Bolivia mediante documentación apócrifa. Asimismo, se encaminó a juicio oral la situación de un exdiputado provincial acusado de liderar la maniobra y de intentar sobornar a un auxiliar fiscal.",
+  "puntos_clave": [
+   "Cinco personas fueron condenadas mediante acuerdos plenos por contrabandear toneladas de soja, maíz y trigo hacia Bolivia.",
+   "La maniobra utilizaba cartas de porte apócrifas y una estructura comercial para eludir controles aduaneros y fiscales.",
+   "Un exconcejal fue condenado por tráfico de influencias tras intentar sobornar con 10.000 dólares a un auxiliar fiscal."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos conocer los criterios de persecución penal en delitos económicos transfronterizos y la utilización de acuerdos plenos e imputados colaboradores.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "contrabando",
+   "asociación ilícita",
+   "granos",
+   "tráfico de influencias"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Tartagal: cinco condenados y un exdiputado a juicio por contrabando de granos a Bolivia y un intento de soborno a un auxiliar fiscal, 29 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T12:59:49+00:00",
+  "ingresado": "2026-12-29T19:48:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bbbc9170c490",
+  "url_hash": "bbbc9170c490ef0377366706a10ebc5922875d7fb134252fbfe7d3b155400e61",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/un-alumno-cayo-por-una-escalera-tras-un-incidente-con-otro-estudiante-la-justicia-ratifico-la-condena-al-colegio/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad escolar objetiva: confirman condena a colegio por caída de alumno",
+  "titulo_original": "Un alumno cayó por una escalera tras un incidente con otro estudiante: la Justicia ratificó la condena al colegio",
+  "bajada": "La Cámara confirmó una indemnización de $7,1 millones contra un establecimiento educativo privado por las lesiones sufridas por un alumno de 11 años tras un incidente con otro estudiante en una escalera.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación Civil y Comercial de Zárate-Campana",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se ratificó la condena al establecimiento educativo bajo el régimen de responsabilidad objetiva del anterior artículo 1117 del Código Civil, al concluir que los empujones o conductas imprudentes entre alumnos integran los riesgos propios de la actividad escolar y no configuran un caso fortuito que libere de responsabilidad a la institución.",
+  "puntos_clave": [
+   "La responsabilidad de los propietarios de instituciones educativas por daños a alumnos menores es objetiva, por lo que no basta probar la falta de culpa.",
+   "Un incidente entre estudiantes en una escalera escolar no constituye un caso fortuito o de fuerza mayor eximidente.",
+   "La falta de una crítica concreta y razonada en la expresión de agravios obstaculiza la revisión de los montos indemnizatorios."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores jurídicos que analizan la responsabilidad civil de establecimientos educativos por daños sufridos por alumnos, reafirmando el carácter objetivo del régimen y la necesidad de fundar adecuadamente las críticas en segunda instancia.",
+  "normas_citadas": [
+   "artículo 1117 del Código Civil"
+  ],
+  "etiquetas": [
+   "responsabilidad objetiva",
+   "daños y perjuicios",
+   "establecimiento educativo",
+   "caso fortuito"
+  ],
+  "cita_sugerida": "Cámara de Apelación Civil y Comercial de Zárate-Campana, 29/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T08:27:01+00:00",
+  "ingresado": "2026-12-29T20:04:28+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3d41960c717c",
+  "url_hash": "3d41960c717c0f93cda23752eb833253ac45f0c96626ce291a65c405350d481c",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/una-familia-sufrio-167-cortes-de-luz-contabilizo-245-reclamos-a-la-empresa-y-la-justicia-ordeno-indemnizarla/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condenan a distribuidora eléctrica a indemnizar a familia por cortes de luz",
+  "titulo_original": "Una familia sufrió 167 cortes de luz, contabilizó 245 reclamos a la empresa y la Justicia ordenó indemnizarla",
+  "bajada": "La Justicia ordenó a una empresa de energía pagar una indemnización a una familia tras comprobarse numerosas interrupciones y pérdidas de alimentos.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Juzgado en lo Contencioso Administrativo n.° 3 de La Plata",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se condenó a una empresa distribuidora de energía eléctrica a indemnizar a una familia por daños derivados de reiteradas interrupciones en el suministro, al concluirse que las obligaciones de la prestataria en el marco de una relación de consumo son de resultado y que no se acreditó una causa ajena que la eximiera de responsabilidad.",
+  "puntos_clave": [
+   "Se comprobó la existencia de al menos 167 interrupciones en el suministro eléctrico mediante informes del organismo de control.",
+   "El juzgado reconoció daño emergente por la pérdida de alimentos refrigerados y congelados, y daño moral por la afectación a la vida cotidiana.",
+   "Se rechazó la aplicación de daños punitivos por no haberse acreditado una conducta de gravedad extrema o dolo por parte de la prestadora."
+  ],
+  "impacto_practico": "Establece criterios cuantificables para la indemnización por pérdida de alimentos en función de la duración de los cortes y ratifica la responsabilidad objetiva de las distribuidoras en el marco de la relación de consumo.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "cortes de luz",
+   "defensa del consumidor",
+   "daño moral",
+   "responsabilidad contractual"
+  ],
+  "cita_sugerida": "Juzgado en lo Contencioso Administrativo n.° 3 de La Plata, 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T08:26:26+00:00",
+  "ingresado": "2026-12-29T20:05:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "b0fe17f1a8a7",
   "url_hash": "b0fe17f1a8a7330087d88950ddfb387d3a4543e42b26ce3922b24142b4c3787b",
   "fuente": "infobae",
@@ -219,14 +1336,23 @@
   "oficial": {},
   "fecha": "2026-12-29T03:00:00+00:00",
   "ingresado": "2026-12-29T08:15:27+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "palabras_derecho",
+    "fuente_nombre": "Palabras del Derecho",
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7198/El-Gobierno-modifico-los-requisitos-para-obtener-la-ciudadania-argentina-por-inversion-y-exigira-acreditar-residencia-en-el-pais",
+    "titulo": "El Gobierno modificó los requisitos para obtener la ciudadanía argentina por inversión y exigirá acreditar residencia en el país",
+    "fecha": "2026-12-29T15:00:00+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T19:52:08+00:00"
  },
  {
   "id": "d8a0a42ed62d",
@@ -695,14 +1821,23 @@
   "oficial": {},
   "fecha": "2026-12-29T03:00:00+00:00",
   "ingresado": "2026-12-29T08:13:56+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38095",
+    "titulo": "Argentina aprobó el tratado de cooperación en materia de patentes (pct) para agilizar el registro internacional de invenciones.",
+    "fecha": "2026-12-29T19:46:42+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T19:58:53+00:00"
  },
  {
   "id": "4165ff0570ef",
@@ -1607,14 +2742,23 @@
   "oficial": {},
   "fecha": "2026-12-28T21:41:51+00:00",
   "ingresado": "2026-12-28T22:20:10+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/29/el-juez-ariel-lijo-citara-a-indagatoria-a-79-personas-por-el-presunto-rulo-financiero/",
+    "titulo": "El juez Ariel Lijo citará a indagatoria a 79 personas por el presunto rulo financiero",
+    "fecha": "2026-12-29T18:04:16+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-29T20:02:12+00:00"
  },
  {
   "id": "f72eb97c9699",
@@ -11806,58 +12950,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "8737bacc561a",
-  "url_hash": "8737bacc561a4e8df75f683eb126995322565ac74c5db50e392f43af3a0b77c4",
-  "fuente": "infobae",
-  "fuente_nombre": "Infobae Judiciales",
-  "url": "https://www.infobae.com/judiciales/2026/12/18/la-camara-federal-rechazo-todos-los-recursos-para-revisar-la-reapertura-de-la-causa-libra/",
-  "prioridad": 40,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Cámara Federal rechazó recursos contra la confirmación de sobreseimientos en causa $Libra",
-  "titulo_original": "La Cámara Federal rechazó todos los recursos para revisar la reapertura de la causa $Libra",
-  "bajada": "La Sala I de la Cámara Federal rechazó los planteos de la PIA y de particulares para revisar el sobreseimiento de Javier Milei y otros imputados al carecer de legitimación.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Sala I de la Cámara Federal porteña",
-  "caratula": "Causa $Libra",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "La Cámara Federal determinó que tanto la Procuraduría de Investigaciones Administrativas como los particulares carecían de legitimación y calidad de parte para apelar el sobreseimiento de los imputados, al descartar además que se tratara de un caso de corrupción de funcionarios públicos y confirmar que los recurrentes habían perdido o no revestían el carácter de querellantes ni acreditado perjuicio directo como víctimas.",
-  "puntos_clave": [
-   "Se ratificó la vigencia de los sobreseimientos de Javier Milei, Karina Milei y otros diez imputados en la causa por el token $Libra.",
-   "La Cámara concluyó que la PIA no acreditó la existencia de elementos de corrupción o delitos cometidos por funcionarios en ejercicio de sus funciones.",
-   "Los pretensos querellantes y particulares fueron apartados formalmente de la causa y agotaron sus vías recursivas, careciendo de legitimación para apelar."
-  ],
-  "impacto_practico": "Establece un límite procesal estricto respecto de la legitimación activa de la Procuraduría de Investigaciones Administrativas y de particulares apartados como querellantes para cuestionar sobreseimientos en etapas preliminares.",
-  "normas_citadas": [
-   "Ley de Derechos y Garantías de las Personas Víctimas de Delitos"
-  ],
-  "etiquetas": [
-   "sobreseimiento",
-   "legitimación",
-   "criptomonedas",
-   "cámara federal"
-  ],
-  "cita_sugerida": "Cámara Federal porteña, Sala I, causa $Libra, 18/12/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-18T16:51:47+00:00",
-  "ingresado": "2026-12-18T17:45:19+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "89c22d8493e3",
   "url_hash": "89c22d8493e3815bbdca8d961ba8dddd70bbbae4d1e730e7294a82df332d5c36",
   "fuente": "diario_judicial",
@@ -16550,62 +17642,6 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "6d46f3269bda",
-  "url_hash": "6d46f3269bda2b206e7abf6c7d0808008808bd747177ac433b87ea4158f72276",
-  "fuente": "diario_judicial",
-  "fuente_nombre": "Diario Judicial",
-  "url": "https://www.diariojudicial.com/news-105116-las-victimas-participan-en-el-proceso",
-  "prioridad": 60,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Reglamentación de la intervención de víctimas en el proceso penal bonaerense",
-  "titulo_original": "Las víctimas participan en el proceso",
-  "bajada": "La Suprema Corte bonaerense delimitó las responsabilidades sobre la participación y comunicación con las víctimas en el proceso penal, ratificando el rol del Ministerio Público Fiscal para preservar la imparcialidad judicial.",
-  "tipo": "Fallo",
-  "materia": "Penal",
-  "instancia": "Tribunal Superior provincial",
-  "jurisdiccion": "Buenos Aires",
-  "tribunal": "Suprema Corte de Justicia de la provincia de Buenos Aires",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "La Suprema Corte de Justicia de la provincia de Buenos Aires estableció que corresponde al Ministerio Público Fiscal, y no a los órganos jurisdiccionales, actuar como el interlocutor institucional primario para gestionar la comunicación y recabar la opinión de las víctimas. Esta distribución preserva el modelo acusatorio y resguarda la imparcialidad del magistrado durante el proceso penal y la etapa de ejecución de la pena.",
-  "puntos_clave": [
-   "El Ministerio Público Fiscal es el principal interlocutor institucional encargado de mantener comunicación con la víctima y recabar su opinión.",
-   "Se busca preservar el modelo acusatorio y la imparcialidad del juez, evitando asignarle deberes de gestión en la comunicación procesal previa.",
-   "Se dispuso la creación de una mesa de trabajo interinstitucional para desarrollar sistemas digitales que aseguren la trazabilidad y registro de la voluntad de las víctimas."
-  ],
-  "impacto_practico": "Permite a los operadores judiciales y fiscales delimitar con precisión las cargas procesales en materia de participación de víctimas, eximiendo a los magistrados de la gestión directa de las notificaciones y reforzando el rol requirente del Ministerio Público.",
-  "normas_citadas": [
-   "Ley provincial 15.232",
-   "decreto reglamentario 599/21",
-   "Ley nacional 27.372",
-   "Ley 14.442"
-  ],
-  "etiquetas": [
-   "víctimas",
-   "proceso penal",
-   "ministerio público fiscal",
-   "imparcialidad judicial",
-   "buenos aires"
-  ],
-  "cita_sugerida": "Suprema Corte de Justicia de la provincia de Buenos Aires, reglamentación sobre intervención de víctimas en el proceso penal",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-16T16:56:34+00:00",
-  "ingresado": "2026-12-17T07:15:15+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -21849,6 +22885,116 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "dd591b84ad87",
+  "url_hash": "dd591b84ad87047cea11edde80aba37bd2a5d0f4343836515999112852460df4",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92248-hostigamiento-companera-trabajo-cargo-administrativo-uncuyo-abuso-autoridad-art-248-cp",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Condena por abuso de autoridad en contexto de violencia de género en el ámbito universitario",
+  "titulo_original": "Hostigamiento a una compañera de trabajo desde un cargo administrativo en la UNCuyo: ¿abuso de autoridad (art. 248 CP) en contexto de violencia de género? Del recurso de casación a la queja ante la Corte",
+  "bajada": "La Corte interviene por un recurso de hecho en una causa por hostigamiento y abuso de autoridad contra una empleada de la UNCuyo.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Pulenta, Osvaldo Nicolás s/ Abuso de autoridad y violación de los deberes de funcionario público (art. 248)\", Recurso de hecho (FMZ 15549/2020/1/RH1)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se analiza una condena por abuso de autoridad en concurso con violencia de género, derivada del hostigamiento reiterado y la falta de renovación contractual de una empleada en el ámbito de la Universidad Nacional de Cuyo.",
+  "puntos_clave": [
+   "Condena de 4 meses de prisión en suspenso e inhabilitación por abuso de autoridad.",
+   "El caso involucra hostigamiento laboral y violencia de género en la Universidad Nacional de Cuyo.",
+   "La defensa cuestionó en casación la valoración de testimonios y la existencia de relación desigual de poder."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los estándares probatorios en delitos de abuso de autoridad cometidos en contextos de violencia laboral y de género dentro de la administración pública.",
+  "normas_citadas": [
+   "art. 248 CP"
+  ],
+  "etiquetas": [
+   "abuso de autoridad",
+   "violencia de género",
+   "violencia laboral",
+   "uncuyo"
+  ],
+  "cita_sugerida": "CSJN, Pulenta, Osvaldo Nicolás s/ Abuso de autoridad y violación de los deberes de funcionario público (art. 248), FMZ 15549/2020/1/RH1",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/FALLO CSJN PULENTA.pdf"
+  },
+  "fecha": "2026-12-13T00:51:14+00:00",
+  "ingresado": "2026-12-29T19:53:55+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7377b54ec4f5",
+  "url_hash": "7377b54ec4f5d00ebde66106591edd8efab76bee69df2fe233c3f235307b6705",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92247-procedimiento-abreviado-y-derecho-recurrir-sin-interes-directo-ni-agravio-concreto-es",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Inadmisibilidad de recurso contra pena consentida en abreviado",
+  "titulo_original": "Procedimiento abreviado y derecho a recurrir: sin interés directo ni agravio concreto, es inadmisible la apelación contra una pena a la que el imputado prestó conformidad",
+  "bajada": "La Corte Suprema de Santa Fe estableció que es inadmisible la apelación contra una pena de procedimiento abreviado si falta interés directo y agravio concreto tras la conformidad prestada.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Santa Fe",
+  "tribunal": "Corte Suprema de Justicia de Santa Fe",
+  "caratula": "A., M. F. - Recurso de inconstitucionalidad en carpeta judicial: 'A., M. F. s/ Apelación defensa resolución 08.08.25 (procedimiento abreviado)'\" (CUIJ 21-09644193-9), Corte Suprema de Justicia de Santa Fe, A. y S. N° 1239, T. 2026",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Se declara la inadmisibilidad del recurso interpuesto contra una pena dictada en el marco de un procedimiento abreviado cuando el imputado prestó su conformidad previa, al carecer de un interés directo y un agravio concreto que justifiquen la revisión.",
+  "puntos_clave": [
+   "Se exige interés directo y agravio concreto para recurrir resoluciones judiciales.",
+   "La conformidad prestada en el procedimiento abreviado obsta posteriores impugnaciones de la pena.",
+   "El tribunal superior ratificó los límites subjetivos y objetivos para la procedencia de los recursos."
+  ],
+  "impacto_practico": "Los defensores particulares y públicos deben ponderar adecuadamente los alcances de la conformidad prestada en acuerdos abreviados, toda vez que la falta de agravio concreto impedirá habilitar la vía recursiva.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "procedimiento abreviado",
+   "derecho a recurrir",
+   "agravio concreto",
+   "recurso de inconstitucionalidad"
+  ],
+  "cita_sugerida": "Corte Suprema de Justicia de Santa Fe, A., M. F. s/ Apelación defensa resolución 08.08.25 (procedimiento abreviado), 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4195.pdf"
+  },
+  "fecha": "2026-12-13T00:45:52+00:00",
+  "ingresado": "2026-12-29T19:54:38+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "07e0f6eb6a99",
   "url_hash": "07e0f6eb6a991651859c3dd3c725bf721b3b1188acf9998823a2131d1d26fb5b",
   "fuente": "pensamiento_penal",
@@ -21903,6 +23049,67 @@
    "modo": "referencia",
    "avisos": [
     "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "8f6b01552bc8",
+  "url_hash": "8f6b01552bc856326b3b747418960993f46cca285560b8fa8631530eadaf9c38",
+  "fuente": "pensamiento_penal",
+  "fuente_nombre": "Pensamiento Penal",
+  "url": "https://www.pensamientopenal.com.ar/fallos/92245-amparo-contra-derogacion-ley-tierras-rurales-y-venta-tierras-peninsula-magallanes-se",
+  "prioridad": 70,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Amparo contra derogación de ley de tierras y venta en Península de Magallanes: incompetencia originaria de la CSJN",
+  "titulo_original": "Amparo contra la derogación de la ley de tierras rurales y la venta de tierras en la Península de Magallanes: se integra la litis, se declara la incompetencia (competencia originaria de la CSJN) y se dicta una medida conservatoria registral",
+  "bajada": "El Juzgado Federal de Río Gallegos se declaró incompetente por la intervención de la provincia de Santa Cruz y remitió el amparo a la competencia originaria de la CSJN, dictando una medida conservatoria sobre los inmuebles.",
+  "tipo": "Fallo",
+  "materia": "Constitucional",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Río Gallegos",
+  "caratula": "Mora Doldán, María Agostina y otros c/ Estado Nacional – Poder Ejecutivo s/ Amparo ley 16.986\" (Expte. 16306/2026)",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El magistrado determinó que la Provincia de Santa Cruz, junto con la empresa vendedora y la compradora, configuran un litisconsorcio pasivo necesario. Al ser parte una provincia, la causa corresponde a la competencia originaria de la Corte Suprema de Justicia de la Nación según el art. 117 de la Constitución Nacional, por lo que ordenó una medida conservatoria en el Registro de la Propiedad Inmueble provincial sin pronunciarse sobre el fondo ni la legitimación.",
+  "puntos_clave": [
+   "Se integró la litis con la Provincia de Santa Cruz y las empresas involucradas como litisconsortes pasivos necesarios.",
+   "El juzgado se declaró incompetente y estableció que el caso corresponde a la competencia originaria de la CSJN por la participación provincial.",
+   "Se dictó una medida conservatoria ordenando al Registro de la Propiedad Inmueble provincial abstenerse de inscribir las parcelas."
+  ],
+  "impacto_practico": "Útil para litigantes que tramitan causas con intervención de provincias y cuestiones federales, delimitando la procedencia de la competencia originaria ante la Corte.",
+  "normas_citadas": [
+   "art. 154 del DNU 70/2023",
+   "Ley 26.737",
+   "Decreto 915/2026",
+   "art. 117 CN"
+  ],
+  "etiquetas": [
+   "competencia originaria",
+   "dnu 70/2023",
+   "tierras rurales",
+   "peninsula de magallanes",
+   "amparo"
+  ],
+  "cita_sugerida": "Juzgado Federal de Río Gallegos, \"Mora Doldán, María Agostina y otros c/ Estado Nacional – Poder Ejecutivo s/ Amparo ley 16.986\", Expte. 16306/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado4192_0.pdf"
+  },
+  "fecha": "2026-12-13T00:26:46+00:00",
+  "ingresado": "2026-12-29T19:55:40+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "referencia",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente",
+    "norma descartada: Ley 16.986"
    ]
   },
   "modelo": "gemini-3.5-flash-lite"
