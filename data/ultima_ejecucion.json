@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-30T07:50:34+00:00",
- "fin": "2026-12-30T08:06:47+00:00",
- "duracion_s": 972.7,
+ "inicio": "2026-12-30T23:24:44+00:00",
+ "fin": "2026-12-30T23:39:59+00:00",
+ "duracion_s": 914.6,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 239,
- "ya_vistos": 132,
- "prefiltrados": 56,
+ "candidatos": 220,
+ "ya_vistos": 169,
+ "prefiltrados": 1,
  "antiguos": 0,
- "descartados_triage": 8,
+ "descartados_triage": 7,
  "curados": 43,
- "descartados_ia": 0,
+ "descartados_ia": 4,
  "cuarentena": 0,
- "publicados": 30,
- "fusionados": 13,
+ "publicados": 32,
+ "fusionados": 7,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -23,12 +23,12 @@
   },
   "csjn_noticias": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 1,
    "ok": true
   },
   "bora": {
    "candidatos": 66,
-   "nuevos": 11,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -51,12 +51,12 @@
   },
   "mpf": {
    "candidatos": 17,
-   "nuevos": 1,
+   "nuevos": 8,
    "ok": true
   },
   "justicia_ar": {
    "candidatos": 8,
-   "nuevos": 0,
+   "nuevos": 4,
    "ok": true
   },
   "ijudicial": {
@@ -65,9 +65,10 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 19,
-   "nuevos": 1,
-   "ok": true
+   "candidatos": 0,
+   "nuevos": 0,
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
   },
   "pensamiento_penal": {
    "candidatos": 10,
@@ -76,7 +77,7 @@
   },
   "aldia": {
    "candidatos": 20,
-   "nuevos": 20,
+   "nuevos": 6,
    "ok": true
   },
   "diario_judicial": {
@@ -86,50 +87,53 @@
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 0,
+   "nuevos": 7,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 8,
+   "nuevos": 13,
    "ok": true
   }
  },
  "errores": [
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
-  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
+  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
+  "palabras_derecho: ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
  ],
  "nuevas": [
-  "d8a1d52b349d",
-  "301bf1619098",
-  "01c467791aea",
-  "21a3d07e8b36",
-  "0c3eab4fa5f1",
-  "eda0f0714de3",
-  "c6b6c4100f9c",
-  "e595fca9167d",
-  "86db3c9f19ab",
-  "0ad9b98dc810",
-  "4e7c9dbb7e3e",
-  "7aa005650a9d",
-  "9dacf81bb6f3",
-  "769f7425c12c",
-  "0faa98114f5d",
-  "efd103e10694",
-  "1d176aa37b14",
-  "10b6e0296a00",
-  "a61ea2e6a27b",
-  "24d426973b9a",
-  "ef760815f6f2",
-  "77ba657dd8cd",
-  "e2388653f9af",
-  "d14ffba2b85d",
-  "bb0e2848cdc3",
-  "ba96ed483246",
-  "6f4ebde0e736",
-  "c86c296e0739",
-  "de0991c6b015",
-  "3c68772caa9b"
+  "d0632813763e",
+  "8586ec72d49c",
+  "6509bf1ae7dc",
+  "c24e580e1d16",
+  "2599015e2523",
+  "93df21f13728",
+  "94243e79d33e",
+  "ce110c2dd720",
+  "30fc604b8f0c",
+  "187eba573dc6",
+  "be043afcf7e1",
+  "3a9db84cb61b",
+  "71bf764b63f1",
+  "bd48e723c9fd",
+  "a8fe002f0f9d",
+  "649183b8f368",
+  "aaa58ab11503",
+  "a087d946da1e",
+  "78d1f576abb9",
+  "bd8fe80a3426",
+  "fbd02a4bbb49",
+  "86fcd5d2e336",
+  "b39a2e3801c8",
+  "f84ddcf1458c",
+  "67fae4d009f3",
+  "9b35c4a7ba5a",
+  "69658dd3fd24",
+  "22650cd44597",
+  "f59c677b6940",
+  "76417943751a",
+  "8ab383c610e2",
+  "971b99a10289"
  ]
 }

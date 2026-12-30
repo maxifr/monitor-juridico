@@ -142,13 +142,17 @@
   "reintento:VeredictoGrupo": 1
  },
  "2026-12-30": {
-  "tarea:VeredictoGrupo": 17,
-  "texto": 45,
-  "gemini-3.5-flash-lite": 45,
-  "tarea:VeredictoDuplicado": 5,
-  "tarea:FichaCurada": 20,
-  "error:503": 3,
-  "reintento:FichaCurada": 3,
-  "embedding": 20
+  "tarea:VeredictoGrupo": 55,
+  "texto": 149,
+  "gemini-3.5-flash-lite": 148,
+  "tarea:VeredictoDuplicado": 13,
+  "tarea:FichaCurada": 64,
+  "error:503": 16,
+  "reintento:FichaCurada": 10,
+  "embedding": 59,
+  "tarea:RespuestaTriage": 2,
+  "reintento:VeredictoDuplicado": 2,
+  "reintento:VeredictoGrupo": 3,
+  "gemini-3.1-flash-lite": 1
  }
 }
