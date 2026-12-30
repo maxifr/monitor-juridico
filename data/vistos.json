@@ -17666,5 +17666,583 @@
   "fecha": "2026-12-29T20:05:30+00:00",
   "novedad": "3d41960c717c",
   "fuente": "infobae"
+ },
+ "ab8e19ed2a03e307cde06aaffd520ca0234a01a57a3d43be275958979151ad33": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "21b0256c55b527a8c42e525058644113a04669683cffb861fc122ef79cd2a2b7": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "13e5dbf7a5c45ab81906943f0af63a71c1b35bead254969cd4dfe017fe403590": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "5c640ff5e7ebffd9d70f18642299776a058d278537435dd3d7fa5413f7a2c69b": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "4a75697b036cfc22bb1d51dee800586a43a67916216da3f8d137a554b88f165f": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "af0ba264ef774b0161b436789e91e3638e7fbe6a23aed73c34260438c6ffe61b": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "e5d7d30db065e486f1cbdc0626162c766971ea73d38ae14058f3e0422ac8dce5": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "b1739d787c55f0fb53e1f0803087874e5fa8554f11de32cc8b3d47246ad1a51b": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "03c7742adb0dde3c11f60b76696eff8741999af2dd7b71b8c2b31fd2f9ec0d6a": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "42515ce9f7dd006ac2dd19f8cf00e451c84460e6d43737fafbe6ca8aca1e42f9": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "733459a786454f7bc2b7ecac0616ad2088b3cc6e7336b4051970037e0147acad": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "0e931b060ac5de3d7310af6581ca823eebf0679e3cfb3c38c6e6e6d69eca6034": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "f80b29fcba69ae10c072d7e6bc8fd6ff4dd85136bb7467cb8a901cd2620b58c7": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "b04b06ff399d3d26d7ccc3390e989ff17cd46b046ee85f9d39033dabc5bf7773": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "6ba90e9ac65c9b4d2a87ff3159d993ea43ff91b2fbd0d1af0379127593685bdd": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "c824d8d2d21bdd31c639c7ae9a0e22192998895c152c3e15cab4236f5049800a": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "81f4a21dacd2de1b07fd3a045ffd626d5a6da607e46be07d9128f4034d457203": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "b098d221eaa44bbc989485cc618db1915bd4703fc2028ec08c3dc1769a6013ec": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "d79492e56970d3d4b76ae43ac795ae93bc16ee9072e8998d17bb455bd41bfaeb": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "e1a04edc2ee0f9816b5819b586761886681a70a0e14c75f176b2302003eb3ddc": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "ce706926f1b6c6f3bab1317a931f8f07e6d3aa31ab9b9a444f85d88f4f0af361": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "769b36461d27cec3e25b20d7d9969978069cd0cff14a124b5f683fb2950c28cc": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "b750ad15fe6646de1ae8f57d4db55f9a627905ac35db6a2ec658b7f64123a9ea": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "46c4a3cfead15d9ed511ef66e2281e800f106cd4d8d9cb711b080d03ed33d759": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "01cfc2c50a1e6afcde5086533a4648f0e3913b1151ca942965cd1b14e2be5d43": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "0b41c3b0969a7a895ea471efe062bda1e148974d9b69e0731d45ba2b3cfdea11": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "a5f6db97636d530e6dc715a49ac08edf13775bf37a7385dac430691b2cbdd3a3": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "e524e4eba49ed5c9556fc722cc4e510455b3fe1effc50bb08fd7a737ac763f78": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "e651be1b631cb7b8976662809e7e58d9f7dc1c9a5ca02b0f413c3c595301ecc1": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "3f87f5a2109dbb650480baeeee076f7fc301c4273287782f69a1c6775fa18921": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "ad6792df9d0000d20ab37e99a4fae9f7d50142f05b1ddc9aaba2e705e9024681": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "d62414ad9273fda7c49dd1c7f1398a85202741146e645ec0c2081155cdf7e8ff": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "5736de208ae71edd603c0edddd0d8ea064a17827809c2bc5d4c96e9ab9b20016": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "6102e54f84fdaecc1d0dd4ada1584c7b7bfa41bab4051f702a68ee13885123c3": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "4dee908f7e050cc6d238a1525d3b06e4917ceb71c345e98c43dc07504446062b": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "101cb6ea97a985efdf6d3583651a45ff589e959676e1285940774cc4ed2b12be": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "ba1e071522a268643eb50b50e3fbc249a4ca29af3611384a4e99125919e28afc": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "f1f0544444521555dd0455d534985898ea8173dbe531f4a24ccd53647f000797": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "58d25463eaee8f7d66254382f694b3bdb855eb78071e0a271697f1409c76c1f8": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "37ee4fe3383db3670cf65d5d74c01bcb1710217c7819a3c8fc594c274b57f634": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "906d9af32f8a4a644f947d879f7edb3b8147cd84372675258118eb0a07ec9e2c": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "1735aa073c63f7ff432ccb88b5cf84086e3c0732d0d1d7fae40e11d53db26ad7": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "bfee2116e3178d9bb02eb61182236486bddd32fcc9937820c7b1264ce582f768": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "49a28b07870e169b01c7492a340cb1f56e81d14922b7b726715d2e3bc73f5a12": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "28b50aa578bf5ee7ed32f818e9e70b352aa425a1207b06a59ce2104934c76369": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "784f5d13aee9785a8b5484a90c405b8dad04dcde9e8744a18bcc93aba23ff120": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "d7aeab7688153d782efa3bc080b1e0d5a797f9b591a22940d51772bb89dbce20": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "6af06bc805cd1ffbfc5557e573c44d73627cb337c900d966d5f69ccba8f489fd": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "42d655151a845bc507010b122fa08675a5628e6b8d0ba01a99b28f2ec035407d": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "3401249038ef026a29e1d857a7b6b56146e5dfffff7733eaab35c2d9b3a262b8": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "676ad9d15a8bd538ab0d73b446a5c8768746fa08dd4181c1c380547033112f01": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "6192e8ec90090655654537566a4aab2155186c522c547dc522db355c02350d14": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "a873dce8fb9be4c9fb6073023a0f97900268ded759d7afa2c04a65175a6b739c": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "e96faeee12138702af2bf3c935d464bbfa3d4aa87a975ba17371c2d9747ad807": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "0a1659e7cffa7986f5c5fa45801ef63d78c514e597f77374310781bffc85027b": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:08+00:00",
+  "fuente": "bora"
+ },
+ "dbcda20fffd40115f733721f747acc07ebf123c775b672bc9560e362f9b5b43d": {
+  "estado": "prefiltro",
+  "fecha": "2026-12-30T07:51:12+00:00",
+  "fuente": "bora"
+ },
+ "e25977981f9b5b980797f78079edc2dbda7a361d8f1f1367658ecf80a0600c29": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:51:57+00:00",
+  "fuente": "bora"
+ },
+ "5ecc063b4b9e3598f5fa5c43df32ec12f29b016815744d6d1d99ba9a109ed4d5": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:51:57+00:00",
+  "fuente": "aldia"
+ },
+ "2bbd6397b8f6034eb3c23d01b29c14a89eb2cdadd2aef90f93ed02786d53024d": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:51:57+00:00",
+  "fuente": "aldia"
+ },
+ "c4f4debcfe6bb4ccd4b8a761d8fb58fdc8e53ee9959a328f9f696f6e448c1257": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:51:57+00:00",
+  "fuente": "aldia"
+ },
+ "e709d80b38627c69bbabcababaa7f55330e53e86695bed1d5041fbdac8fc3f6d": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:51:57+00:00",
+  "fuente": "aldia"
+ },
+ "a7b17829b3789412e9ab1e07cc2e9196c54c34c8a9f74ca1e821c69c6d844fdd": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:52:00+00:00",
+  "fuente": "diario_judicial"
+ },
+ "973256487f22b187f8d68039a11a428fc422a094ee809ec178aa790c3eacab27": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:52:00+00:00",
+  "fuente": "diario_judicial"
+ },
+ "90304b0309322be48a192e89189ebf4808df53fbaa7bb7790381bc85ed0f408c": {
+  "estado": "descartado_triage",
+  "fecha": "2026-12-30T07:52:00+00:00",
+  "fuente": "diario_judicial"
+ },
+ "d8a1d52b349ddf0ffe28258b9ff13248338c574c6073625baee71c36a0bcc37e": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:52:14+00:00",
+  "novedad": "d8a1d52b349d",
+  "fuente": "bora"
+ },
+ "301bf16190983fb7189c4ce273c1e5c93d7756878e62dcb6d814b7a3d48f50c3": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:52:37+00:00",
+  "novedad": "301bf1619098",
+  "fuente": "bora"
+ },
+ "01c467791aea2b439226e0ada922f6967a44e9613a4c05c1f5be459af88ec0bf": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:52:58+00:00",
+  "novedad": "01c467791aea",
+  "fuente": "bora"
+ },
+ "21a3d07e8b3662da8510868d482a6e6012e91db949820870b008f0329e3071d7": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:53:07+00:00",
+  "novedad": "21a3d07e8b36",
+  "fuente": "bora"
+ },
+ "0c3eab4fa5f1049f1518656a47f2147a81b3dd1c20d34cddf58a48276c7a10aa": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:53:51+00:00",
+  "novedad": "0c3eab4fa5f1",
+  "fuente": "bora"
+ },
+ "eda0f0714de34837cbe3091bd5313a8bff16d350c77ca8097936ea0e4eed6d19": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:54:17+00:00",
+  "novedad": "eda0f0714de3",
+  "fuente": "bora"
+ },
+ "c6b6c4100f9c69c306faf110e158831ef9e1aee034214dda5eada6e35a83c00f": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:54:35+00:00",
+  "novedad": "c6b6c4100f9c",
+  "fuente": "bora"
+ },
+ "e595fca9167d3cb811419bb2acd34e6d00a693eaf49e2d52a160b327e07ad3de": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:54:54+00:00",
+  "novedad": "e595fca9167d",
+  "fuente": "bora"
+ },
+ "86db3c9f19ab53d6d740a15c776b6c24917decd504d3812be2d98a2126a8a020": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:55:16+00:00",
+  "novedad": "86db3c9f19ab",
+  "fuente": "bora"
+ },
+ "0ad9b98dc81088c3852beb590fbf677b0e547a0ff3faf6e9c66e510dbf72dfd4": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:55:45+00:00",
+  "novedad": "0ad9b98dc810",
+  "fuente": "mpf"
+ },
+ "e5fb7f5742ca197c52ff3cb5d15cff9f9908ab9853259d6af0f95dcffb1a523e": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T07:56:10+00:00",
+  "novedad": "29db12df8a0f",
+  "fuente": "palabras_derecho"
+ },
+ "250bbabe5c2118f09eb44a0819bdbea0f7c098216b346bb288d1e36eafc8a785": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T07:56:22+00:00",
+  "novedad": "dd725d8e2def",
+  "fuente": "aldia"
+ },
+ "4e7c9dbb7e3ef19f6f311c4d751cb6f312cf8af78969832b374d2a50d3d3eeb7": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:56:37+00:00",
+  "novedad": "4e7c9dbb7e3e",
+  "fuente": "aldia"
+ },
+ "7aa005650a9d7fa2fec4eb46f1dc0f855c954bde2a2031193a67e75db900c06b": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:56:59+00:00",
+  "novedad": "7aa005650a9d",
+  "fuente": "aldia"
+ },
+ "9dacf81bb6f3d370b50e0f9eeae02e0122f1bc312fe29da92bd8b7ac36ff6f1f": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:57:14+00:00",
+  "novedad": "9dacf81bb6f3",
+  "fuente": "aldia"
+ },
+ "769f7425c12c5fb82bf1f394c488e7a04bae535634e0134cfa154adc9461c2f9": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:58:01+00:00",
+  "novedad": "769f7425c12c",
+  "fuente": "aldia"
+ },
+ "59bef6cd5a1e3b0ecb758fbee9cedc9120e95717350f724597a3f29f40fa08e7": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T07:58:18+00:00",
+  "novedad": "afd6186922c4",
+  "fuente": "aldia"
+ },
+ "381c632af2cceac83e27db6585678112446185437332b180c1bc1eb5b089195e": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T07:58:24+00:00",
+  "novedad": "91a7dc9a54cf",
+  "fuente": "aldia"
+ },
+ "2d9c701a5f77f7312b071b20df972869161c2f69d47b24531fa55fd136a91211": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T07:58:43+00:00",
+  "novedad": "7879297d3c08",
+  "fuente": "aldia"
+ },
+ "0faa98114f5d7da750a119da4fb0130da451cb010df39e287a7c28e37a98b606": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:58:59+00:00",
+  "novedad": "0faa98114f5d",
+  "fuente": "aldia"
+ },
+ "efd103e106949e49678cfba27e997e5e9ed667eda8c8890d449c6f58d00f1a3a": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T07:59:32+00:00",
+  "novedad": "efd103e10694",
+  "fuente": "aldia"
+ },
+ "874c34d8f11ccc107308417f6081da2de04755b39648790afc76da063a4301dc": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T07:59:49+00:00",
+  "novedad": "8a7bb4e32024",
+  "fuente": "aldia"
+ },
+ "1d176aa37b14b4024565ba2f09ffc0c91f0d863b1bc0b50dc2b9b6777e6426aa": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:00:20+00:00",
+  "novedad": "1d176aa37b14",
+  "fuente": "aldia"
+ },
+ "60b5bf2f7816a8944860d4ef2952b67f7fcbe2d1728ccd4d5e4628c9ba8104aa": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T08:00:55+00:00",
+  "novedad": "8bf263e6ee97",
+  "fuente": "aldia"
+ },
+ "9dba3a133eb4c7522db8e33e812c12cb385ebec9b9ce1ed4ccb53840a9fec28b": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T08:01:07+00:00",
+  "novedad": "64cd284eb841",
+  "fuente": "aldia"
+ },
+ "e166a23f4ebbdf4ee8fc3b1de44903abf9ded7c687493c1428b5c65af3d7ff2e": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T08:01:22+00:00",
+  "novedad": "92cc2c3c756e",
+  "fuente": "aldia"
+ },
+ "ac0a066192e54aa543fa9fd748a380e06d7458b55ed46b1cffbf3323c293801a": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T08:01:37+00:00",
+  "novedad": "6511e6fe13e8",
+  "fuente": "aldia"
+ },
+ "10b6e0296a00fd24d06f262717be5f0734ab7bdcfcbfd67c2c172e9d3d8b45cf": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:01:53+00:00",
+  "novedad": "10b6e0296a00",
+  "fuente": "diario_judicial"
+ },
+ "a61ea2e6a27bf465b0a4eab443bba12aa0fa22797950a4096eca80098119f563": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:02:26+00:00",
+  "novedad": "a61ea2e6a27b",
+  "fuente": "diario_judicial"
+ },
+ "11718a3f1b3a9ccdbb05936cd5d530b8f1457c13f071e2aaef74fb5dda2b0f2e": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T08:02:38+00:00",
+  "novedad": "7ccbad09469b",
+  "fuente": "diario_judicial"
+ },
+ "24d426973b9a1200e76890da72c0e8acbbd580d9da5ebb0181cd9a99cc169797": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:02:47+00:00",
+  "novedad": "24d426973b9a",
+  "fuente": "diario_judicial"
+ },
+ "61f737039ff31fd3a4849670269b0cfe9daa8ed8086fbf07af64e2e6ccc5427c": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T08:03:11+00:00",
+  "novedad": "44f6384bf64b",
+  "fuente": "diario_judicial"
+ },
+ "32a30b17318cb5bd546d3f6cdfd53a9982a793c369d1014773efca0b0c8c3ebe": {
+  "estado": "fusionado",
+  "fecha": "2026-12-30T08:03:37+00:00",
+  "novedad": "c5470de920bf",
+  "fuente": "diario_judicial"
+ },
+ "ef760815f6f218c224bd74419214b4464f54c3fcb8e4da3921630769be18bdcd": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:04:08+00:00",
+  "novedad": "ef760815f6f2",
+  "fuente": "diario_judicial"
+ },
+ "77ba657dd8cdb2bc0cded1455ee02e84817ac5cf7a7505430a556794e8074517": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:04:25+00:00",
+  "novedad": "77ba657dd8cd",
+  "fuente": "diario_judicial"
+ },
+ "e2388653f9affa532a21c11a33c591d38f09c127f423a4e5a19d759b75f85423": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:04:35+00:00",
+  "novedad": "e2388653f9af",
+  "fuente": "infobae"
+ },
+ "d14ffba2b85dbba40dbb765e7bc9341765a6880cce7a3b9044d975554f48af4b": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:05:10+00:00",
+  "novedad": "d14ffba2b85d",
+  "fuente": "infobae"
+ },
+ "bb0e2848cdc3aa521906359e83ce3345117b414c52f745ce67b1ca080d8f5fb7": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:05:27+00:00",
+  "novedad": "bb0e2848cdc3",
+  "fuente": "infobae"
+ },
+ "ba96ed4832466cd7197bc7feae992cc057bd8033fc733023c703a7fe63bc06b4": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:05:43+00:00",
+  "novedad": "ba96ed483246",
+  "fuente": "infobae"
+ },
+ "6f4ebde0e736bca852050decd23cc0509bab4e54b4da6a21222bb0d67b677bdf": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:05:58+00:00",
+  "novedad": "6f4ebde0e736",
+  "fuente": "infobae"
+ },
+ "c86c296e07397afcd47dfe74bb842129917dab077fdffed292a98251edfa1ff6": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:06:13+00:00",
+  "novedad": "c86c296e0739",
+  "fuente": "infobae"
+ },
+ "de0991c6b015a8f6f163d710b188bf4fced8601dac21c329d060c162475163c7": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:06:39+00:00",
+  "novedad": "de0991c6b015",
+  "fuente": "infobae"
+ },
+ "3c68772caa9b57da596da1b6a8f85aa350e5352564403c2ab0a4c3fb0328cd6b": {
+  "estado": "publicado",
+  "fecha": "2026-12-30T08:06:47+00:00",
+  "novedad": "3c68772caa9b",
+  "fuente": "infobae"
  }
 }

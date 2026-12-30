@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-29T19:46:20+00:00",
- "fin": "2026-12-29T20:05:30+00:00",
- "duracion_s": 1150.5,
+ "inicio": "2026-12-30T07:50:34+00:00",
+ "fin": "2026-12-30T08:06:47+00:00",
+ "duracion_s": 972.7,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 229,
- "ya_vistos": 196,
- "prefiltrados": 0,
+ "candidatos": 239,
+ "ya_vistos": 132,
+ "prefiltrados": 56,
  "antiguos": 0,
- "descartados_triage": 4,
- "curados": 29,
+ "descartados_triage": 8,
+ "curados": 43,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 22,
- "fusionados": 7,
+ "publicados": 30,
+ "fusionados": 13,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -27,8 +27,8 @@
    "ok": true
   },
   "bora": {
-   "candidatos": 76,
-   "nuevos": 0,
+   "candidatos": 66,
+   "nuevos": 11,
    "ok": true
   },
   "saij": {
@@ -51,7 +51,7 @@
   },
   "mpf": {
    "candidatos": 17,
-   "nuevos": 7,
+   "nuevos": 1,
    "ok": true
   },
   "justicia_ar": {
@@ -66,64 +66,70 @@
   },
   "palabras_derecho": {
    "candidatos": 19,
-   "nuevos": 6,
+   "nuevos": 1,
    "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 3,
+   "nuevos": 0,
    "ok": true
   },
   "aldia": {
-   "candidatos": 0,
-   "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
+   "candidatos": 20,
+   "nuevos": 20,
+   "ok": true
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 11,
    "ok": true
   },
   "eldial": {
    "candidatos": 9,
-   "nuevos": 6,
+   "nuevos": 0,
    "ok": true
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 11,
+   "nuevos": 8,
    "ok": true
   }
  },
  "errores": [
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
-  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
-  "aldia: ErrorHTTP: HTTP 403 en https://aldiaargentina.microjuris.com/feed/"
+  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
  ],
  "nuevas": [
-  "3d816db1d7a5",
-  "4011151e0a51",
-  "fb4071bb52e8",
-  "24e8ac9f65e4",
-  "f8f2771e0f21",
-  "7ccbad09469b",
-  "dd591b84ad87",
-  "7377b54ec4f5",
-  "8f6b01552bc8",
-  "c5470de920bf",
-  "585b910dae6b",
-  "5c67e65ebab4",
-  "79b56bdf1d82",
-  "7c587824bf78",
-  "81f98b920994",
-  "6cda831c8f8f",
-  "5f8e8f40bdf3",
-  "29db12df8a0f",
-  "6bbcfd2ff1d1",
-  "11594787e9d2",
-  "bbbc9170c490",
-  "3d41960c717c"
+  "d8a1d52b349d",
+  "301bf1619098",
+  "01c467791aea",
+  "21a3d07e8b36",
+  "0c3eab4fa5f1",
+  "eda0f0714de3",
+  "c6b6c4100f9c",
+  "e595fca9167d",
+  "86db3c9f19ab",
+  "0ad9b98dc810",
+  "4e7c9dbb7e3e",
+  "7aa005650a9d",
+  "9dacf81bb6f3",
+  "769f7425c12c",
+  "0faa98114f5d",
+  "efd103e10694",
+  "1d176aa37b14",
+  "10b6e0296a00",
+  "a61ea2e6a27b",
+  "24d426973b9a",
+  "ef760815f6f2",
+  "77ba657dd8cd",
+  "e2388653f9af",
+  "d14ffba2b85d",
+  "bb0e2848cdc3",
+  "ba96ed483246",
+  "6f4ebde0e736",
+  "c86c296e0739",
+  "de0991c6b015",
+  "3c68772caa9b"
  ]
 }

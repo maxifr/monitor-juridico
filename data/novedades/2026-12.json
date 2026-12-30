@@ -1,51 +1,1123 @@
 [
  {
-  "id": "c5470de920bf",
-  "url_hash": "c5470de920bf94809a9b3649fd1a485e90f3e05dda3d4f077806a333c171c33d",
-  "fuente": "eldial",
-  "fuente_nombre": "elDial.com",
-  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67352",
-  "prioridad": 58,
+  "id": "e2388653f9af",
+  "url_hash": "e2388653f9affa532a21c11a33c591d38f09c127f423a4e5a19d759b75f85423",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/30/el-pavimento-se-hundio-y-su-auto-quedo-atrapado-en-una-rotonda-de-zona-norte-la-justicia-responsabilizo-a-la-municipalidad/",
+  "prioridad": 40,
   "fuente_oficial": false,
   "dominio_publico": false,
-  "titulo": "Inversión inmobiliaria hotelera en el extranjero y el concepto de consumidor",
-  "titulo_original": "Defensa del consumidor (Nacional / Comercial)",
-  "bajada": "Se analiza si la adquisición de una unidad hotelera con finalidad lucrativa en Estados Unidos encuadra en el régimen de defensa del consumidor y el beneficio de gratuidad.",
-  "tipo": "Fallo",
-  "materia": "Consumo",
+  "titulo": "Responsabilizan a un municipio por hundimiento de calzada",
+  "titulo_original": "El pavimento se hundió y su auto quedó atrapado en una rotonda de Zona Norte: la Justicia responsabilizó a la municipalidad",
+  "bajada": "La Cámara de Apelación en lo Contencioso Administrativo de San Martín confirmó la condena a una comuna por daños sufridos tras ceder el pavimento.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
   "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Comercial",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Contencioso Administrativo de San Martín",
   "caratula": "",
   "identificador_legal": "",
   "id_legal_norm": null,
-  "holding": "Se debate la aplicación del estatuto del consumidor respecto de la adquisición de una unidad hotelera en el extranjero con fines de inversión y lucro, evaluando el alcance del concepto de destinatario final y la procedencia de la tasa de justicia.",
+  "holding": "Se confirmó la responsabilidad extracontractual de la municipalidad por la deficiencia en el servicio de conservación de las calles, al no acreditar tareas de mantenimiento ni una causa ajena que justificara el hundimiento de la calzada donde cayó el vehículo.",
   "puntos_clave": [
-   "Análisis de la finalidad lucrativa en la adquisición de inmuebles.",
-   "Delimitación del concepto de consumidor y destinatario final.",
-   "Aplicación del beneficio de gratuidad y tasa de justicia."
+   "La Cámara declaró desiertos varios agravios del municipio por falta de crítica concreta.",
+   "Se valoraron en conjunto la historia clínica, el reclamo administrativo tempestivo y las fotografías del expediente.",
+   "El municipio no probó una causa ajena ni aportó registros sobre el estado de conservación del lugar."
   ],
-  "impacto_practico": "Útil para litigantes y operadores jurídicos que discuten la competencia y los beneficios procesales en contratos de inversión inmobiliaria internacional con ribetes de consumo.",
-  "normas_citadas": [],
+  "impacto_practico": "Permite a los litigantes sostener la responsabilidad municipal por falta de servicio vial ante defectos en la vía pública basándose en prueba presuncional y documental administrativa.",
+  "normas_citadas": [
+   "Ley Orgánica de las Municipalidades"
+  ],
   "etiquetas": [
-   "defensa del consumidor",
-   "inversión inmobiliaria",
-   "destinatario final",
-   "tasa de justicia"
+   "responsabilidad estatal",
+   "daño y perjuicios",
+   "vía pública",
+   "contencioso administrativo"
   ],
-  "cita_sugerida": "Cámara Comercial, Jurisprudencia sobre defensa del consumidor e inversión inmobiliaria.",
+  "cita_sugerida": "Cámara de Apelación en lo Contencioso Administrativo de San Martín, 30/12/2026",
   "alto_impacto": false,
   "citas_textuales": [],
   "extracto_oficial": "",
   "oficial": {},
-  "fecha": "2026-12-29T19:46:42+00:00",
-  "ingresado": "2026-12-29T19:56:20+00:00",
+  "fecha": "2026-12-30T06:24:24+00:00",
+  "ingresado": "2026-12-30T08:04:34+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d14ffba2b85d",
+  "url_hash": "d14ffba2b85dbba40dbb765e7bc9341765a6880cce7a3b9044d975554f48af4b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/30/denuncio-que-su-odontologa-le-saco-los-implantes-a-martillazos-y-la-demando-por-mala-praxis-la-justicia-ordeno-indemnizarla/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Mala praxis odontológica: ordenan indemnizar a paciente tras retirar implantes",
+  "titulo_original": "Denunció que su odontóloga le sacó los implantes a “martillazos” y la demandó por mala praxis: la Justicia ordenó indemnizarla",
+  "bajada": "La Cámara revocó el fallo de primera instancia y condenó a una odontóloga y su aseguradora a pagar 10 millones de pesos por un tratamiento implantológico inadecuado y la falta de entrega de la historia clínica.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de Lomas de Zamora (Sala III)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara de Apelación determinó la responsabilidad profesional al ponderar conjuntamente la confesión presunta de la demandada por su ausencia a la audiencia de posiciones, el dictamen pericial que calificó el tratamiento como inadecuado y la injustificada omisión de presentar la historia clínica ante el requerimiento judicial, revirtiendo así el rechazo inicial de la demanda.",
+  "puntos_clave": [
+   "La ausencia injustificada a la audiencia de posiciones genera una presunción que, sumada a la pericia técnica desfavorable, acredita la mala praxis.",
+   "La omisión de presentar la historia clínica pese a la intimación judicial juega en contra del profesional, quien se encontraba en mejores condiciones de aportarla.",
+   "Se fijó una indemnización de 10 millones de pesos orientada a cubrir la rehabilitación odontológica, limitada a los rubros concretamente reclamados."
+  ],
+  "impacto_practico": "Permite a los litigantes respaldar reclamos de mala praxis médica u odontológica mediante la ponderación integral de la prueba indiciaria, la inasistencia a la absolución de posiciones y el incumplimiento en la entrega de la historia clínica por parte del demandado.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "mala praxis",
+   "responsabilidad profesional",
+   "historia clinica",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de Lomas de Zamora, Sala III",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-30T06:23:59+00:00",
+  "ingresado": "2026-12-30T08:04:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "bb0e2848cdc3",
+  "url_hash": "bb0e2848cdc3aa521906359e83ce3345117b414c52f745ce67b1ca080d8f5fb7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/30/se-fracturo-en-un-hotel-alojamiento-un-juez-le-otorgo-una-indemnizacion-millonaria-pero-perdio-el-caso-en-la-camara/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Rechazan demanda contra hotel alojamiento por caída en jacuzzi",
+  "titulo_original": "Se fracturó en un hotel alojamiento, un juez le otorgó una indemnización millonaria, pero perdió el caso en la Cámara",
+  "bajada": "La Cámara revocó una millonaria condena al concluir que no se acreditó el nexo causal entre el desnivel y la lesión.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial de Quilmes, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El tribunal de alzada determinó que la protección al consumidor y el deber de seguridad no configuran una garantía automática de indemnidad ante cualquier accidente. Para condenar al prestador era necesario probar que el riesgo de la cosa o una omisión de seguridad causó el daño, extremo que no fue demostrado ya que la mecánica de la caída no se probó y el acompañante egresó del sector sin inconvenientes.",
+  "puntos_clave": [
+   "La Cámara revocó la condena de primera instancia y rechazó la demanda por daños y perjuicios.",
+   "Se estableció que el deber de seguridad del proveedor no implica una garantía absoluta de indemnidad ante accidentes.",
+   "Faltó acreditación fehaciente del nexo causal entre las características edilicias del lugar y la caída de la clienta."
+  ],
+  "impacto_practico": "Útil para litigantes en derecho del consumidor y responsabilidad civil, ya que delimita el alcance del deber de seguridad al exigir prueba concreta de la relación causal entre el supuesto defecto y el daño, desestimando la responsabilidad objetiva automática ante caídas en establecimientos comerciales.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "relación de consumo",
+   "deber de seguridad",
+   "responsabilidad civil",
+   "nexo causal",
+   "daños y perjuicios"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de Quilmes, Sala I, sentencia de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-30T06:23:42+00:00",
+  "ingresado": "2026-12-30T08:05:12+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "eda0f0714de3",
+  "url_hash": "eda0f0714de34837cbe3091bd5313a8bff16d350c77ca8097936ea0e4eed6d19",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352539/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Actualización de tarifa sustitutiva del Convenio de Corresponsabilidad Gremial UATRE - Cámara del Tabaco de Jujuy",
+  "titulo_original": "Disposición 17/2026 — Ministerio de Capital Humano - Subsecretaría de Seguridad Social",
+  "bajada": "Se aprueba la actualización de la tarifa sustitutiva del período 2025/2026 del Convenio de Corresponsabilidad Gremial entre UATRE y la Cámara del Tabaco de Jujuy.",
+  "tipo": "Norma",
+  "materia": "Previsional",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Capital Humano - Subsecretaría de Seguridad Social",
+  "caratula": "",
+  "identificador_legal": "Disposición 17/2026",
+  "id_legal_norm": "DISPOSICION 17/2026",
+  "holding": "Se aprueba la actualización de la tarifa sustitutiva del Convenio de Corresponsabilidad Gremial celebrado entre UATRE y la Cámara del Tabaco de Jujuy para el período 2025/2026, estableciendo su forma de pago en cuatro cuotas mensuales y consecutivas para enero, febrero, marzo y abril de 2027.",
+  "puntos_clave": [
+   "Aprobación de la actualización de la tarifa sustitutiva del Convenio de Corresponsabilidad Gremial UATRE y Cámara del Tabaco de Jujuy.",
+   "La tarifa es complementaria de la aprobada por la Disposición N° 12/2026 para el período 2025/2026.",
+   "El monto se abonará en cuatro pagos iguales, mensuales y consecutivos correspondientes a enero, febrero, marzo y abril de 2027."
+  ],
+  "impacto_practico": "Permite a los empleadores de la actividad tabacalera en Jujuy regidos por este convenio calcular y abonar la tarifa sustitutiva actualizada en cuatro cuotas durante el primer cuatrimestre de 2027.",
+  "normas_citadas": [
+   "Ley N° 26.377",
+   "Ley N° 26.773",
+   "Ley N° 27.541",
+   "Decreto N° 1370/2008",
+   "Decreto N° 128/2019"
+  ],
+  "etiquetas": [
+   "seguridad social",
+   "convenio de corresponsabilidad gremial",
+   "uatre",
+   "tarifa sustitutiva",
+   "trabajo rural"
+  ],
+  "cita_sugerida": "Subsecretaría de Seguridad Social, Disposición 17/2026, Boletín Oficial 30/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Apruébase la actualización de la tarifa sustitutiva del período 2025/2026 del Convenio de Corresponsabilidad Gremial",
+   "se utilizará para calcular el monto a abonarse en cuatro pagos iguales, mensuales y consecutivos"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Apruébase la actualización de la tarifa sustitutiva del período 2025/2026 del Convenio de Corresponsabilidad Gremial celebrado entre la UNIÓN ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES (UATRE) y la CÁMARA DEL TABACO DE JUJUY, homologado por la Resolución N° 38/2012 de la entonces SECRETARÍA DE SEGURIDAD SOCIAL, que como ANEXO N° IF-2026-122354067-APN-DNCRSS#MCH forma parte integrante de la presente. ARTÍCULO 2°.- La tarifa sustitutiva aprobada por el ARTÍCULO 1º de la present",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:54:16+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "e595fca9167d",
+  "url_hash": "e595fca9167d3cb811419bb2acd34e6d00a693eaf49e2d52a160b327e07ad3de",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352541/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Adecuación de tarifas sustitutivas de Convenios de Corresponsabilidad Gremial por el Fondo de Asistencia Laboral",
+  "titulo_original": "Disposición 19/2026 — Ministerio de Capital Humano - Subsecretaría de Seguridad Social",
+  "bajada": "Se sustituyen diversos anexos de tarifas sustitutivas de Convenios de Corresponsabilidad Gremial para incorporar el Fondo de Asistencia Laboral (FAL) y las reducciones de contribuciones patronales a partir de diciembre de 2026.",
+  "tipo": "Norma",
+  "materia": "Previsional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Capital Humano - Subsecretaría de Seguridad Social",
+  "caratula": "",
+  "identificador_legal": "Disposición 19/2026",
+  "id_legal_norm": "DISPOSICION 19/2026",
+  "holding": "La Subsecretaría de Seguridad Social adecua la composición y tablas de distribución de las tarifas sustitutivas de varios Convenios de Corresponsabilidad Gremial (actividades tabacalera, forestal, agrícolas, yerbatera, foresto industrial y de cosecha y empaque de limón en distintas provincias) para incorporar el Fondo de Asistencia Laboral (FAL) y reflejar la reducción de contribuciones patronales prevista en la Ley N° 27.802, aplicándose a las obligaciones devengadas desde diciembre de 2026 sin alterar los valores totales de las tarifas.",
+  "puntos_clave": [
+   "Se incorporan los efectos del Fondo de Asistencia Laboral (FAL) en las tarifas sustitutivas de Convenios de Corresponsabilidad Gremial.",
+   "La medida comprende obligaciones de la seguridad social devengadas a partir de diciembre de 2026.",
+   "Se mantienen inalterados los valores totales y las vigencias de las tarifas sustitutivas oportunamente aprobadas para cada actividad."
+  ],
+  "impacto_practico": "Permite a los empleadores y operadores de las actividades comprendidas adecuar la liquidación de las obligaciones de seguridad social al nuevo esquema del Fondo de Asistencia Laboral dentro de los Convenios de Corresponsabilidad Gremial.",
+  "normas_citadas": [
+   "Ley N° 26.377",
+   "Ley N° 26.940",
+   "Ley N° 27.541",
+   "Ley N° 27.802",
+   "Decreto N° 408/2026",
+   "Decreto N° 1.228/2026"
+  ],
+  "etiquetas": [
+   "seguridad social",
+   "convenios de corresponsabilidad gremial",
+   "fondo de asistencia laboral",
+   "contribuciones patronales",
+   "tarifa sustitutiva"
+  ],
+  "cita_sugerida": "Subsecretaría de Seguridad Social, Disposición 19/2026, Boletín Oficial 30 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "incorporar el Fondo de Asistencia Laboral (FAL) en su composición",
+   "obligaciones de la Seguridad Social devengadas a partir de diciembre de 2026",
+   "manteniéndose inalterados los valores totales y las vigencias de las tarifas sustitutivas"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Sustitúyese el Anexo N° IF-2026-61344544-APN-DNCRSS#MCH que forma parte integrante de la Disposición N° 9/2026 de la SUBSECRETARÍA DE SEGURIDAD SOCIAL, correspondiente al Convenio de Corresponsabilidad Gremial para la actividad tabacalera de la Provincia del CHACO, homologado por la Resolución N° 4 de fecha 1° de septiembre de 2010 de la entonces SECRETARÍA DE SEGURIDAD SOCIAL, por el Anexo I N° IF-2026-123291573-APN-DNCRSS#MCH, que forma parte integrante de la presente Disposició",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:54:48+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "d8a1d52b349d",
+  "url_hash": "d8a1d52b349ddf0ffe28258b9ff13248338c574c6073625baee71c36a0bcc37e",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352500/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ANSES: Haberes mínimos y máximos previsionales de enero de 2027",
+  "titulo_original": "Resolución 347/2026 — Administración Nacional de la Seguridad Social",
+  "bajada": "La ANSES fijó los nuevos montos de las prestaciones del SIPA, haberes mínimos y máximos, bases imponibles y la PBU para enero de 2027.",
+  "tipo": "Norma",
+  "materia": "Previsional",
+  "instancia": "Otro",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración Nacional de la Seguridad Social",
+  "caratula": "",
+  "identificador_legal": "Resolución 347/2026",
+  "id_legal_norm": "RESOLUCION 347/2026",
+  "holding": "Se establecen los importes de los haberes mínimos y máximos del SIPA, la Prestación Básica Universal (PBU), la PUAM y las bases imponibles a partir de enero de 2027, aplicando el porcentaje de movilidad correspondiente a las variaciones del Índice de Precios al Consumidor.",
+  "puntos_clave": [
+   "El haber mínimo garantizado desde enero de 2027 se fija en $ 460.694,41.",
+   "El haber máximo vigente desde enero de 2027 asciende a $ 3.100.037,10.",
+   "La Prestación Básica Universal (PBU) se establece en $ 210.746,66 y la PUAM en $ 368.555,53."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y previsionales conocer los nuevos importes de las prestaciones, bases imponibles y haberes mínimos y máximos aplicables a las jubilaciones y pensiones del sistema integrado a partir del período devengado enero de 2027.",
+  "normas_citadas": [
+   "Ley N° 24.241",
+   "Ley N° 26.417",
+   "Ley N° 27.260",
+   "Decreto N° 274/24",
+   "Decreto N° 110/18"
+  ],
+  "etiquetas": [
+   "previsional",
+   "anses",
+   "movilidad",
+   "haber mínimo",
+   "sipa"
+  ],
+  "cita_sugerida": "Administración Nacional de la Seguridad Social, Resolución 347/2026, Boletín Oficial de la República Argentina, 30 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "el haber mínimo garantizado vigente a partir del mes de enero de 2027",
+   "el haber máximo vigente a partir del mes de enero de 2027",
+   "Establécese el importe de la Prestación Básica Universal (PBU)"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Establécese que el haber mínimo garantizado vigente a partir del mes de enero de 2027, dispuesto de conformidad con las previsiones de los artículos 8° de la Ley N° 26.417 y 2° del Decreto N° 274/24, será de PESOS CUATROCIENTOS SESENTA MIL SEISCIENTOS NOVENTA Y CUATRO CON CUARENTA Y UN CENTAVOS ($ 460.694,41). ARTÍCULO 2°.- Establécese que el haber máximo vigente a partir del mes de enero de 2027, dispuesto de conformidad con las previsiones de los artículos 9° de la Ley N° 26.417",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:52:13+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c6b6c4100f9c",
+  "url_hash": "c6b6c4100f9c69c306faf110e158831ef9e1aee034214dda5eada6e35a83c00f",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352540/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Actualización de tarifa sustitutiva del Convenio de Corresponsabilidad Gremial UATRE - Cámara del Tabaco de Salta",
+  "titulo_original": "Disposición 18/2026 — Ministerio de Capital Humano - Subsecretaría de Seguridad Social",
+  "bajada": "Se aprueba la actualización de la tarifa sustitutiva del período 2025/2026 para la actividad tabacalera en Salta, complementaria de la Disposición N° 11/2026.",
+  "tipo": "Norma",
+  "materia": "Previsional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Subsecretaría de Seguridad Social",
+  "caratula": "",
+  "identificador_legal": "Disposición 18/2026",
+  "id_legal_norm": "DISPOSICION 18/2026",
+  "holding": "Se aprueba la actualización de la tarifa sustitutiva del período 2025/2026 del Convenio de Corresponsabilidad Gremial entre UATRE y la Cámara del Tabaco de Salta, complementaria de la tarifa aprobada por la Disposición N° 11/2026, aplicable a cuatro pagos mensuales para los meses de enero a abril de 2027.",
+  "puntos_clave": [
+   "Actualización de la tarifa sustitutiva para el período 2025/2026 del Convenio UATRE y Cámara del Tabaco de Salta.",
+   "La tarifa es complementaria de la aprobada por la Disposición N° 11/2026 de la Subsecretaría de Seguridad Social.",
+   "El monto se abonará en cuatro pagos iguales, mensuales y consecutivos correspondientes a enero, febrero, marzo y abril de 2027."
+  ],
+  "impacto_practico": "Permite a los empleadores de la actividad tabacalera en Salta calcular y abonar las obligaciones de seguridad social bajo la modalidad complementaria dispuesta para el período.",
+  "normas_citadas": [
+   "Ley N° 26.377",
+   "Ley N° 26.773",
+   "Ley N° 27.541",
+   "Decreto N° 1370/2008",
+   "Decreto N° 128/2019",
+   "Resolución N° 39/2012"
+  ],
+  "etiquetas": [
+   "seguridad social",
+   "convenio de corresponsabilidad gremial",
+   "uatre",
+   "tarifa sustitutiva",
+   "tabaco"
+  ],
+  "cita_sugerida": "Subsecretaría de Seguridad Social, Disposición 18/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Apruébase la actualización de la tarifa sustitutiva del período 2025/2026 del Convenio de Corresponsabilidad Gremial",
+   "la tarifa sustitutiva aprobada por el ARTÍCULO 1° de la presente es complementaria de la tarifa sustitutiva aprobada por la Disposición N° 11"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Apruébase la actualización de la tarifa sustitutiva del período 2025/2026 del Convenio de Corresponsabilidad Gremial celebrado entre la UNIÓN ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES (UATRE) y la CÁMARA DEL TABACO DE SALTA, homologado por la Resolución N° 39/2012 de la entonces SECRETARÍA DE SEGURIDAD SOCIAL, que como ANEXO N° IF-2026-122639040-APN-DNCRSS#MCH, forma parte integrante de la presente. ARTÍCULO 2°.- La tarifa sustitutiva aprobada por el ARTÍCULO 1° de la presen",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:54:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "86db3c9f19ab",
+  "url_hash": "86db3c9f19ab53d6d740a15c776b6c24917decd504d3812be2d98a2126a8a020",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352542/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Nueva Tabla de Valuación de Automotores y Motovehículos para aranceles registrales",
+  "titulo_original": "Disposición 332/2026 — Ministerio de Justicia - Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios",
+  "bajada": "Se aprueba la nueva tabla de valuación de automotores y motovehículos para el cálculo de aranceles de inscripción inicial y transferencia, con vigencia desde el 1° de enero de 2027.",
+  "tipo": "Norma",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios",
+  "caratula": "",
+  "identificador_legal": "Disposición 332/2026",
+  "id_legal_norm": "DISPOSICION 332/2026",
+  "holding": "Se sustituye la tabla de valuación de automotores y motovehículos utilizada para calcular los aranceles de inscripción inicial y transferencia en los Registros Seccionales, aplicando los parámetros de ACARA y la CCA, y estableciendo la pauta de cálculo para los modelos no listados.",
+  "puntos_clave": [
+   "Sustituye la Tabla de Valuación de Automotores y Motovehículos previa aprobada por Disposición N° DI-2026-160-APN-DNRNPACP#MJ.",
+   "Establece que para los modelos y años no incluidos en la tabla se debe adicionar un 8% al valor del año inmediato anterior.",
+   "Entra en vigencia a partir del 1° de enero de 2027."
+  ],
+  "impacto_practico": "Permite a los Registros Seccionales, comerciantes y usuarios calcular correctamente los aranceles de inscripción inicial y transferencia basados en los valores actualizados de mercado.",
+  "normas_citadas": [
+   "Resolución M.J. y D.H. Nº 314/2002",
+   "Disposición N° DI-2026-160-APN-DNRNPACP#MJ"
+  ],
+  "etiquetas": [
+   "automotores",
+   "aranceles",
+   "valuacion",
+   "dnrpa",
+   "transferencia"
+  ],
+  "cita_sugerida": "Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios, Disposición 332/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Sustitúyese la Tabla de Valuación de los Automotores y Motovehículos",
+   "La presente entrará en vigencia a partir del día 1° de enero de 2027."
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Sustitúyese la Tabla de Valuación de los Automotores y Motovehículos, oportunamente puesta en vigencia por Disposición N° DI-2026-160-APN-DNRNPACP#MJ para el cálculo de los aranceles establecidos por Resolución M.J. y D.H. Nº 314 del 16 de mayo de 2002 y sus modificatorias para los trámites de Inscripción Inicial y Transferencia, por la Tabla de Valuación de los Automotores y Motovehículos que obra como Anexo de la presente (IF-2026-123749400-APN-DT#MJ) ARTÍCULO 2°.- A los fines d",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:55:10+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "301bf1619098",
+  "url_hash": "301bf16190983fb7189c4ce273c1e5c93d7756878e62dcb6d814b7a3d48f50c3",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352502/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Actualización de asignaciones familiares de ANSES: incremento del 1,52% desde enero 2027",
+  "titulo_original": "Resolución 349/2026 — Administración Nacional de la Seguridad Social",
+  "bajada": "La ANSES estableció un incremento del 1,52% en los límites, rangos de ingresos y montos de las asignaciones familiares a partir de enero de 2027.",
+  "tipo": "Norma",
+  "materia": "Previsional",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Administración Nacional de la Seguridad Social",
+  "caratula": "",
+  "identificador_legal": "Resolución 349/2026",
+  "id_legal_norm": "RESOLUCION 349/2026",
+  "holding": "Se dispuso un incremento del 1,52% aplicable a los límites y rangos de ingresos del grupo familiar y a los montos de las asignaciones familiares de la Ley N° 24.714 a partir de enero de 2027, estableciendo además topes máximos de ingresos excluyentes por integrante.",
+  "puntos_clave": [
+   "Se fija un incremento del 1,52% para las asignaciones familiares desde enero de 2027.",
+   "Se actualizan los límites y rangos de ingresos del grupo familiar conforme la movilidad legal.",
+   "Se fija en PESOS TRES MILLONES TRESCIENTOS NOVENTA Y TRES MIL SEISCIENTOS VEINTICUATRO el ingreso máximo individual excluyente."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y previsionalistas conocer los nuevos montos, topes y rangos aplicables al sistema de asignaciones familiares a partir del período enero de 2027.",
+  "normas_citadas": [
+   "Ley N° 24.714",
+   "Ley N° 27.160",
+   "Ley N° 27.743",
+   "Decreto N° 514/2021",
+   "Decreto N° 274/2024",
+   "Decreto N° 63/2025"
+  ],
+  "etiquetas": [
+   "asignaciones familiares",
+   "anses",
+   "movilidad",
+   "seguridad social"
+  ],
+  "cita_sugerida": "Administración Nacional de la Seguridad Social, Resolución 349/2026, 29/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [
+   "será equivalente a UNO CON CINCUENTA Y DOS CENTÉCIMOS POR CIENTO (1,52%)",
+   "a partir del mes de enero de 2027",
+   "excluye a dicho grupo del cobro de las asignaciones familiares"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- El incremento de los límites y rangos de ingresos del grupo familiar y de los montos de las asignaciones familiares previstas en la Ley N° 24.714, sus normas complementarias y modificatorias, con excepción de las establecidas en los incisos d) y e) del artículo 6° de la misma, será equivalente a UNO CON CINCUENTA Y DOS CENTÉCIMOS POR CIENTO (1,52%), que se aplicará sobre los límites, rangos y montos establecidos en los Anexos mencionados en el artículo 2° de la Resolución N° RESOL",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:52:23+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "21a3d07e8b36",
+  "url_hash": "21a3d07e8b3662da8510868d482a6e6012e91db949820870b008f0329e3071d7",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352523/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Restricción de concurrencia administrativa a eventos deportivos por 48 meses",
+  "titulo_original": "Resolución 1341/2026 — Ministerio de Seguridad Nacional",
+  "bajada": "El Ministerio de Seguridad Nacional dispuso la prohibición de ingreso a eventos deportivos en todo el país por el plazo de 48 meses para tres personas tras incidentes de violencia en la provincia de Córdoba.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Seguridad Nacional",
+  "caratula": "",
+  "identificador_legal": "Resolución 1341/2026",
+  "id_legal_norm": "RESOLUCION 1341/2026",
+  "holding": "Se aplica la medida restrictiva de concurrencia administrativa a todo evento deportivo en el territorio nacional con fundamento en las facultades otorgadas por el Decreto N° 246/17 y la Resolución MS N° 354/17, a raíz de los hechos de violencia protagonizados por los imputados durante un encuentro futbolístico en la provincia de Córdoba.",
+  "puntos_clave": [
+   "Aplicación de restricción de concurrencia administrativa por 48 meses a tres individuos.",
+   "La medida abarca a todo evento deportivo en el territorio nacional a través del programa Tribuna Segura.",
+   "El sustento normativo surge del Decreto N° 246/17 y la Resolución MS N° 354/17."
+  ],
+  "impacto_practico": "Permite a las autoridades de aplicación y fuerzas de seguridad impedir de manera formal el ingreso de los sancionados a cualquier estadio o evento deportivo en el país.",
+  "normas_citadas": [
+   "Ley N° 22.520",
+   "Ley N° 20.655",
+   "Decreto N° 246/17",
+   "Decreto N° 50/19",
+   "Resolución MS N° 354/17"
+  ],
+  "etiquetas": [
+   "tribuna segura",
+   "espectáculos deportivos",
+   "restricción de concurrencia",
+   "violencia en el fútbol"
+  ],
+  "cita_sugerida": "Ministerio de Seguridad Nacional, Resolución 1341/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Aplícase la “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional",
+   "por el plazo de CUARENTA Y OCHO (48) MESES en los términos de los artículos 2° y 3° de la Resolución MS Nº 354/17"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°.- Aplícase la “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional a: Javier Eugenio DOMINGUEZ, con DNI Nº 28.051.915; Martín DEHEZA con DNI Nº 47.667.559 y Valentín Nicolás HEREDIA con DNI Nº 45.404.189 por el plazo de CUARENTA Y OCHO (48) MESES en los términos de los artículos 2° y 3° de la Resolución MS Nº 354/17 y modificatorias, en función del Decreto N° 246/17, reglamentario de la Ley N° 20.655 y modificatorias. ARTICULO 2°.- La p",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:53:06+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "0c3eab4fa5f1",
+  "url_hash": "0c3eab4fa5f1049f1518656a47f2147a81b3dd1c20d34cddf58a48276c7a10aa",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352530/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "ARCA: Abrogación de la Resolución General N° 5.938",
+  "titulo_original": "Resolución General 5944/2026 — Agencia de Recaudación y Control Aduanero: Resolución General N° 5938. Su abrogación.",
+  "bajada": "Se abroga la Resolución General N° 5.938/2026 por razones de oportunidad, mérito y conveniencia antes de su entrada en aplicación.",
+  "tipo": "Norma",
+  "materia": "Tributario",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Agencia de Recaudación y Control Aduanero",
+  "caratula": "",
+  "identificador_legal": "Resolución General 5944/2026",
+  "id_legal_norm": "RESOLUCION GENERAL 5944/2026",
+  "holding": "El Director Ejecutivo de la Agencia de Recaudación y Control Aduanero dispuso abrogar la Resolución General N° 5.938 del 21 de diciembre de 2026, con efectos retroactivos a la fecha de su publicación, debido a que la normativa aún no había tenido principio de ejecución y se consideró oportuno realizar nuevos análisis técnicos.",
+  "puntos_clave": [
+   "Se abroga la Resolución General N° 5.938 de ARCA.",
+   "La medida se fundamenta en razones de oportunidad, mérito y conveniencia.",
+   "La norma anterior no llegó a tener principio de ejecución."
+  ],
+  "impacto_practico": "Deja sin efecto la obligación de información prevista para el año calendario 2027 y siguientes que había sido establecida por la norma abrogada.",
+  "normas_citadas": [
+   "Decreto N° 618/1997",
+   "Decreto N° 953/2024",
+   "Decreto N° 13/2025"
+  ],
+  "etiquetas": [
+   "arca",
+   "abrogación",
+   "resolución general",
+   "régimen informativo"
+  ],
+  "cita_sugerida": "Agencia de Recaudación y Control Aduanero, Resolución General 5944/2026, 30 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "corresponde proceder a su abrogación",
+   "Abrogar la Resolución General N° 5.938",
+   "cuestiones de oportunidad, mérito y conveniencia"
+  ],
+  "extracto_oficial": "Resolución General N° 5938. Su abrogación. ARTÍCULO 1°.- Abrogar la Resolución General N° 5.938 del 21 de diciembre de 2026, desde la fecha que fuera publicada en el Boletín Oficial (23/12/2026), a tenor de los fundamentos expuestos en el Considerando de la presente. ARTÍCULO 2°.- Comuníquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL para su publicación en el Boletín Oficial y archívese. Andres Edgardo Vazquez e. 30/12/2026 N° 98268/26 v. 30/12/2026",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:53:26+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "01c467791aea",
+  "url_hash": "01c467791aea2b439226e0ada922f6967a44e9613a4c05c1f5be459af88ec0bf",
+  "fuente": "bora",
+  "fuente_nombre": "Boletín Oficial (1.ª sección)",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352522/20261230",
+  "prioridad": 95,
+  "fuente_oficial": true,
+  "dominio_publico": true,
+  "titulo": "Restricción de concurrencia administrativa a estadios por 48 meses",
+  "titulo_original": "Resolución 1336/2026 — Ministerio de Seguridad Nacional",
+  "bajada": "El Ministerio de Seguridad Nacional dispuso la prohibición de ingreso a espectáculos deportivos por el plazo de cuarenta y ocho meses a quince personas involucradas en incidentes violentos.",
+  "tipo": "Norma",
+  "materia": "Penal",
+  "instancia": "Poder Ejecutivo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Ministerio de Seguridad Nacional",
+  "caratula": "",
+  "identificador_legal": "Resolución 1336/2026",
+  "id_legal_norm": "RESOLUCION 1336/2026",
+  "holding": "Se aplica la medida restrictiva de concurrencia administrativa a todo evento deportivo en el territorio nacional por el plazo de 48 meses a los simpatizantes identificados, con fundamento en los disturbios, agresión a personal policial y daños materiales acaecidos tras un encuentro futbolístico.",
+  "puntos_clave": [
+   "Se impone restricción de concurrencia a 15 personas por 48 meses en todo el territorio nacional.",
+   "La medida se fundamenta en los hechos de violencia, resistencia a la autoridad y lesiones ocurridos tras un partido de San Martín de Burzaco y Excursionistas.",
+   "Se instruye la registración de los causantes en el Programa Tribuna Segura."
+  ],
+  "impacto_practico": "Permite a las fuerzas de seguridad y organismos de control impedir el ingreso de los simpatizantes sancionados a cualquier estadio del país mediante el sistema Tribuna Segura.",
+  "normas_citadas": [
+   "Ley N° 22.520",
+   "Ley N° 20.655",
+   "Decreto N° 246/17",
+   "Decreto N° 50/19",
+   "Resolución MS N° 354/17"
+  ],
+  "etiquetas": [
+   "tribuna segura",
+   "derecho de admisión",
+   "espectáculos deportivos",
+   "violencia en el fútbol"
+  ],
+  "cita_sugerida": "Ministerio de Seguridad Nacional, Resolución 1336/2026",
+  "alto_impacto": false,
+  "citas_textuales": [
+   "Aplicase “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional",
+   "por CUARENTA Y OCHO (48) MESES en los términos de los artículos 2° y 3° de la Resolución MS Nº 354/17"
+  ],
+  "extracto_oficial": "ARTÍCULO 1°. - Aplicase “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional a: Leandro Emanuel Jesús LEDESMA, con DNI N° 36.819.071; Darío Martín ORTIZ, con DNI N° 38.080.843; Gastón Ezequiel VILLEGAS, con DNI N° 37.193.694; Marcelo Damián LEDESMA, con DNI N° 42.833.600; Diego Hernán COLMAN, con DNI N° 38.301.050; Leandro Nahuel COFRE, con DNI N° 40.812.046; Brayan CONDOMI, con DNI N° 93.648.703; Néstor Javier SILVA, con DNI N° 33.502.208; Brian E",
+  "oficial": {},
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "ingresado": "2026-12-30T07:52:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ba96ed483246",
+  "url_hash": "ba96ed4832466cd7197bc7feae992cc057bd8033fc733023c703a7fe63bc06b4",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/la-pareja-de-lazaro-baez-seguira-bajo-arresto-domiciliario-en-la-causa-por-presunto-lavado-de-activos/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación confirmó el arresto domiciliario de la pareja de Lázaro Báez",
+  "titulo_original": "La pareja de Lázaro Báez seguirá bajo arresto domiciliario en la causa por presunto lavado de activos",
+  "bajada": "La Cámara Federal de Casación Penal rechazó un recurso de la defensa y ratificó el arresto domiciliario con vigilancia electrónica de Claudia Insaurralde en una causa por presunto lavado de activos.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal declaró inadmisible el recurso de queja interpuesto por la defensa contra la decisión que mantuvo el arresto domiciliario con vigilancia electrónica, al considerar que no se demostró una cuestión federal debidamente fundamentada, arbitrariedad ni un perjuicio de imposible reparación posterior.",
+  "puntos_clave": [
+   "La Cámara Federal de Casación Penal rechazó la queja interpuesta por la defensa de Claudia Insaurralde.",
+   "Se confirmó el arresto domiciliario con vigilancia electrónica en reemplazo de la prisión preventiva en cárcel común.",
+   "Los jueces sostuvieron que la recurrente no acreditó cuestión federal, arbitrariedad ni perjuicio irreparable."
+  ],
+  "impacto_practico": "Permite a los litigantes conocer los recaudos de admisibilidad exigidos por la Casación Federal para revisar decisiones sobre modalidades de coerción personal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "arresto domiciliario",
+   "lavado de activos",
+   "casación penal",
+   "prisión preventiva"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, causa s/ lavado de activos.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T23:24:11+00:00",
+  "ingresado": "2026-12-30T08:05:29+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "6f4ebde0e736",
+  "url_hash": "6f4ebde0e736bca852050decd23cc0509bab4e54b4da6a21222bb0d67b677bdf",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/casacion-anulo-el-sobreseimiento-del-pata-medina-en-una-causa-por-asociacion-ilicita-lavado-de-dinero-y-extorsion/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación anuló el sobreseimiento del “Pata” Medina en causa por asociación ilícita y lavado",
+  "titulo_original": "Casación anuló el sobreseimiento del “Pata” Medina en una causa por asociación ilícita, lavado de dinero y extorsión",
+  "bajada": "La Sala III de la Cámara Federal de Casación Penal anuló el sobreseimiento dictado a favor del ex líder de la UOCRA de La Plata y ordenó que el expediente continúe su curso ante un nuevo juez.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal (Sala III)",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Cámara Federal de Casación Penal determinó que resultaba prematuro dictar el sobreseimiento y anular la investigación basándose en sospechas y circunstancias que aún se encontraban bajo investigación en el expediente conexo 'Gestapo sindical', toda vez que los involucrados en dicho sumario paralelo contaban únicamente con falta de mérito y no existían pruebas concluyentes de un direccionamiento ilegal de la causa principal.",
+  "puntos_clave": [
+   "Se anuló el sobreseimiento de Juan Pablo 'Pata' Medina y otros nueve acusados por asociación ilícita, lavado de dinero y extorsión.",
+   "El tribunal dispuso que la causa vuelva a primera instancia para que se sortee un nuevo juez que defina la continuidad del proceso.",
+   "La mayoría de la Sala III consideró prematuro invalidar la investigación a partir de los elementos del expediente conocido como 'Gestapo sindical'."
+  ],
+  "impacto_practico": "Permite a los fiscales reanudar el trámite hacia el juicio oral en una causa de gran relevancia institucional vinculada a delitos económicos y sindicales, fijando estándares sobre cuándo una investigación paralela sobre supuesta persecución política puede o no anular un proceso penal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "sobreseimiento",
+   "asociación ilícita",
+   "lavado de dinero",
+   "casación penal",
+   "uocra"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala III, causa sobre asociación ilícita y lavado de dinero (Juan Pablo Medina)",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T23:22:20+00:00",
+  "ingresado": "2026-12-30T08:05:52+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "c86c296e0739",
+  "url_hash": "c86c296e07397afcd47dfe74bb842129917dab077fdffed292a98251edfa1ff6",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/la-causa-por-el-intento-de-robo-a-rosatti-paso-a-la-justicia-federal-tras-detectarse-vinculos-con-el-episodio-de-2024/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La causa por el intento de robo a Rosatti pasó a la Justicia Federal",
+  "titulo_original": "La causa por el intento de robo a Rosatti pasó a la Justicia Federal tras detectarse vínculos con el episodio de 2024",
+  "bajada": "El Tribunal Oral en lo Criminal y Correccional N° 8 se declaró incompetente en la causa por el intento de robo al vehículo oficial del presidente de la Corte Suprema, Horacio Rosatti, al detectarse vínculos con un hecho similar ocurrido en 2024 y posibles maniobras de mayor alcance.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Tribunal Oral en lo Criminal y Correccional N° 8",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El juez Juan Manuel Mejuto declaró la incompetencia del fuero ordinario para remitir las actuaciones al Juzgado Federal a cargo de Julián Ercolini, luego de advertir coincidencias objetivas y nexos personales entre los nuevos imputados y un condenado por un episodio idéntico en 2024, lo que excede el marco de un delito común contra la propiedad ante la hipótesis de una maniobra coordinada contra el presidente de la Corte Suprema.",
+  "puntos_clave": [
+   "El juez Juan Manuel Mejuto se declaró incompetente a pedido del Ministerio Público Fiscal y remitió el expediente al juzgado federal de Julián Ercolini.",
+   "La medida se adoptó tras detectarse vínculos personales y logísticos entre los nuevos detenidos y Damián Berruet, condenado por un intento de robo idéntico contra el mismo vehículo en mayo de 2024.",
+   "La investigación federal evaluará si los episodios formaron parte de una maniobra de mayor alcance o espionaje contra Horacio Rosatti."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos y fiscales unificar bajo la órbita federal investigaciones conexas sobre atentados o seguimientos a altas autoridades institucionales cuando surgen patrones comunes y nexos asociativos.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "incompetencia",
+   "justicia federal",
+   "horacio rosatti",
+   "robo agravado"
+  ],
+  "cita_sugerida": "Tribunal Oral en lo Criminal y Correccional N° 8, Causa por intento de robo a Horacio Rosatti, 29 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T23:17:26+00:00",
+  "ingresado": "2026-12-30T08:06:11+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "10b6e0296a00",
+  "url_hash": "10b6e0296a00fd24d06f262717be5f0734ab7bdcfcbfd67c2c172e9d3d8b45cf",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105201-cuanto-vale-una-valija-si-no-se-sabe-que-habia-adentro",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Pérdida de equipaje: indemnizan a pasajera aunque no probó el contenido exacto de la valija",
+  "titulo_original": "¿Cuánto vale una valija si no se sabe qué había adentro?",
+  "bajada": "La Justicia federal condenó a una aerolínea a indemnizar el daño material y moral por el extravío de una valija, estimando prudencialmente el perjuicio ante la falta de prueba específica sobre su contenido.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Nacional en lo Civil y Comercial Federal N° 1",
+  "caratula": "NEIBIRT, SONIA ELIZABETH c/ JET SMART AIRLINES SA s/ PÉRDIDA/DAÑO DE EQUIPAJE",
+  "identificador_legal": "Expte. 4633/2024",
+  "id_legal_norm": "EXPTE. 4633/2024",
+  "holding": "La falta de prueba directa sobre el contenido específico de una valija extraviada no impide reconocer una indemnización por daño material, el cual se presume ante la pérdida del equipaje y puede estimarse mediante indicios como el destino, la época del año y el nivel socioeconómico. Asimismo, se rechazan los daños punitivos por aplicación de la exclusión expresa del Convenio de Montreal en el transporte aéreo internacional.",
+  "puntos_clave": [
+   "La pérdida de equipaje genera la presunción razonable de un daño material, aun sin prueba fehaciente del detalle o valor de los objetos.",
+   "Para cuantificar el perjuicio se pueden ponderar indicios como la temporada de verano, el destino del viaje y el nivel socioeconómico.",
+   "El Convenio de Montreal excluye la aplicación de daños punitivos en el transporte aéreo internacional de equipaje."
+  ],
+  "impacto_practico": "Permite a los litigantes y magistrados fundamentar la reparación por daño material en supuestos de pérdida de equipaje donde la prueba del contenido es deficiente o inexistente, utilizando pautas indiciarias.",
+  "normas_citadas": [
+   "art. 63 ley 24.240",
+   "Convenio de Montreal de 1999",
+   "art. 17 inc. 2 del Convenio de Montreal",
+   "art. 29 del Convenio de Montreal",
+   "art. 482 del CPCCN"
+  ],
+  "etiquetas": [
+   "pérdida de equipaje",
+   "transporte aéreo",
+   "daño material",
+   "convenio de montreal",
+   "relación de consumo"
+  ],
+  "cita_sugerida": "Juzgado Nacional en lo Civil y Comercial Federal N° 1, \"Neibirt, Sonia Elizabeth c/ Jet Smart Airlines SA s/ pérdida/daño de equipaje\", 28/12/2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063583-original.pdf"
+  },
+  "fecha": "2026-12-29T22:49:24+00:00",
+  "ingresado": "2026-12-30T08:01:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "a61ea2e6a27b",
+  "url_hash": "a61ea2e6a27bf465b0a4eab443bba12aa0fa22797950a4096eca80098119f563",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105170-un-boton-en-la-india-un-aplicativo-en-la-argentina",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Corte Suprema de la India: un pedido de audiencia no puede rechazarse por omitir cliquear un botón digital",
+  "titulo_original": "Un botón en la India, un aplicativo en la Argentina",
+  "bajada": "El máximo tribunal indio anuló una liquidación fiscal al determinar que la falta de uso de un botón específico en el portal no extingue el derecho estatutario a ser oído cuando el pedido fue fehacientemente realizado por escrito.",
+  "tipo": "Fallo",
+  "materia": "Tributario",
+  "instancia": "Tribunal internacional",
+  "jurisdiccion": "Internacional",
+  "tribunal": "Supreme Court of India",
+  "caratula": "Nem Chand Ghiya v. Dy. Commissioner of Income Tax / Asst. Commissioner of Income Tax 4(1) & Ors.",
+  "identificador_legal": "2026 INSC 1359",
+  "id_legal_norm": "2026 INSC 1359",
+  "holding": "La Corte Suprema de la India estableció que una exigencia formal surgida exclusivamente de la interfaz informática o de un instructivo interno (como cliquear un botón específico) no puede anteponerse ni suplantar un derecho conferido por la ley tributaria. Si la administración recibió un pedido oportuno y claro de audiencia por vía electrónica, el defecto del portal no puede ser utilizado para conculcar el derecho de defensa y la garantía de ser oído antes de emitir un acto adverso.",
+  "puntos_clave": [
+   "La ley otorga el derecho a la audiencia y la Administración no puede suprimirlo mediante una exigencia procedimental de interfaz no prevista legalmente.",
+   "Un pedido escrito y recibido tempestivamente no puede ser ignorado bajo el argumento de que faltó presionar un botón específico en el portal web oficial.",
+   "Las reglas procesales son instrumentos para el servicio de la justicia y no deben constituir un obstáculo formal para su realización."
+  ],
+  "impacto_practico": "Constituye un valioso precedente comparado para litigantes y asesores fiscales que enfrentan el rigorismo formal de las plataformas digitales estatales, reforzando la postura de que los defectos de interfaz o el incumplimiento de requisitos puramente informáticos no pueden extinguir derechos sustanciales concedidos por ley.",
+  "normas_citadas": [
+   "Section 144B of the Income Tax Act, 1961",
+   "Section 68 of the Income Tax Act, 1961",
+   "Article 226 of the Constitution of India"
+  ],
+  "etiquetas": [
+   "derecho de defensa",
+   "tributario",
+   "procedimiento administrativo",
+   "tecnología",
+   "jurisprudencia extranjera"
+  ],
+  "cita_sugerida": "Supreme Court of India, Nem Chand Ghiya v. Dy. Commissioner of Income Tax, 2026 INSC 1359",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063543-original.pdf"
+  },
+  "fecha": "2026-12-29T22:20:18+00:00",
+  "ingresado": "2026-12-30T08:02:09+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "de0991c6b015",
+  "url_hash": "de0991c6b015a8f6f163d710b188bf4fced8601dac21c329d060c162475163c7",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/casacion-confirmo-la-condena-por-contrabando-del-coleccionista-de-objetos-nazis-de-beccar/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Casación confirmó condena por contrabando al coleccionista de objetos nazis",
+  "titulo_original": "Casación confirmó la condena por contrabando del coleccionista de objetos nazis de Beccar",
+  "bajada": "La Cámara Federal de Casación Penal ratificó las condenas de los hermanos Olivares por contrabando de mercaderías pero anuló la sentencia contra un exjefe aduanero por contradicciones probatorias.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Casación",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal de Casación Penal, Sala IV",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala IV ratificó las penas por contrabando agravado al comprobar mediante escuchas, registros y filmaciones que los imputados ingresaron mercadería comercial como equipaje personal para eludir controles, manteniendo las condenas de los hermanos Olivares y excluyendo el cohecho, al tiempo que anuló la condena de un exfuncionario aduanero por la contradicción de fundarse en la participación de un coimputado previamente sobreseído.",
+  "puntos_clave": [
+   "Se confirmó la condena a cuatro años de prisión para Carlos y Oscar Olivares por contrabando agravado por la intervención de tres o más personas.",
+   "Se ratificó la pena de dos años y seis meses de prisión en suspenso para Liliana Lucía Olivares como partícipe secundaria.",
+   "Se anuló la condena contra el exjefe aduanero Alberto Germán Guevara y se devolvieron las actuaciones por contradicciones sobre el rol de un agente previamente sobreseído."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos analizar los límites probatorios en causas de contrabando con intervención aduanera y el impacto de nulidades parciales por contradicciones sobre coimputados.",
+  "normas_citadas": [
+   "Ley 25.743",
+   "Ley 27.743",
+   "artículo 865 del Código Aduanero"
+  ],
+  "etiquetas": [
+   "contrabando",
+   "casación penal",
+   "aduana",
+   "nulidad"
+  ],
+  "cita_sugerida": "Cámara Federal de Casación Penal, Sala IV, 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T21:41:49+00:00",
+  "ingresado": "2026-12-30T08:06:22+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "3c68772caa9b",
+  "url_hash": "3c68772caa9b57da596da1b6a8f85aa350e5352564403c2ab0a4c3fb0328cd6b",
+  "fuente": "infobae",
+  "fuente_nombre": "Infobae Judiciales",
+  "url": "https://www.infobae.com/judiciales/2026/12/29/la-camara-federal-concedio-el-recurso-de-casacion-de-tolosa-paz-y-quintela-en-la-causa-por-el-manejo-de-fondos-viales/",
+  "prioridad": 40,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Cámara Federal concedió recurso de casación a Tolosa Paz y Quintela en causa por fondos viales",
+  "titulo_original": "La Cámara Federal concedió el recurso de casación de Tolosa Paz y Quintela en la causa por el manejo de fondos viales",
+  "bajada": "La Cámara Federal admitió el recurso de casación interpuesto por la diputada Victoria Tolosa Paz y el gobernador Ricardo Quintela para discutir su apartamiento como querellantes.",
+  "tipo": "Noticia",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Federal porteña, Sala I",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala I de la Cámara Federal concedió el recurso de casación presentado contra el fallo que los había apartado como querellantes, permitiendo así que la Cámara Federal de Casación Penal revise si poseían un perjuicio real y directo para intervenir en la causa sobre el manejo del fideicomiso SisVial.",
+  "puntos_clave": [
+   "La Cámara Federal concedió el recurso de casación a Victoria Tolosa Paz y Ricardo Quintela.",
+   "Buscan revertir el fallo que los apartó como querellantes en la causa por el fideicomiso vial SisVial.",
+   "El caso investiga la administración de recursos del Impuesto sobre los Combustibles Líquidos y obras viales en distintas provincias."
+  ],
+  "impacto_practico": "Permite a las defensas o querellantes intervinientes llevar la discusión sobre la legitimación activa al máximo tribunal penal federal.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "casación",
+   "querellante",
+   "fideicomiso vial",
+   "fondos viales"
+  ],
+  "cita_sugerida": "Cámara Federal porteña, Sala I, causa por administración de recursos del fideicomiso SisVial",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T21:40:32+00:00",
+  "ingresado": "2026-12-30T08:06:43+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "24d426973b9a",
+  "url_hash": "24d426973b9a1200e76890da72c0e8acbbd580d9da5ebb0181cd9a99cc169797",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105202-el-tio-no-paga-la-cuota-alimentaria",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Imposibilidad de extender la cuota alimentaria al tío paterno ante la insolvencia del progenitor",
+  "titulo_original": "El tío no paga la cuota alimentaria",
+  "bajada": "La Cámara Civil y Comercial de La Matanza ratificó que el deber alimentario derivado del parentesco es taxativo y no alcanza a los tíos, descartando la aplicación analógica del régimen de ascendientes.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelación en lo Civil y Comercial del Departamento Judicial de La Matanza, Sala I",
+  "caratula": "M. J. C/ P. A. M. S/ Alimentos",
+  "identificador_legal": "LM-23109-2022",
+  "id_legal_norm": "LM-23109-2022",
+  "holding": "El artículo 537 del Código Civil y Comercial de la Nación establece de manera taxativa el elenco de parientes obligados a prestarse alimentos —ascendientes, descendientes y hermanos—, excluyendo a los colaterales de tercer grado como los tíos. Los principios constitucionales y convencionales, como el interés superior del niño y la solidaridad familiar, operan como pautas de interpretación pero no constituyen una fuente autónoma para crear obligaciones patrimoniales por vía pretoriana a sujetos no contemplados por la ley.",
+  "puntos_clave": [
+   "El elenco de sujetos obligados al pago de alimentos entre parientes previsto en el art. 537 del CCyC es taxativo.",
+   "La obligación alimentaria de los tíos no puede crearse por vía analógica ni suplirse invocando principios constitucionales como el interés superior del niño.",
+   "La intervención tardía del Ministerio Público Pupilar en segunda instancia subsana la omisión inicial bajo el principio de instrumentalidad de las formas si no hubo perjuicio procesal."
+  ],
+  "impacto_practico": "El fallo delimita el alcance de la responsabilidad alimentaria en el derecho de familia, vedando la posibilidad de reclamar alimentos a tíos u otros colaterales no enumerados legalmente, aun ante la insolvencia del progenitor y la inexistencia de abuelos.",
+  "normas_citadas": [
+   "art. 537 del CCyC",
+   "art. 668 del CCyC",
+   "art. 103 del CCyC",
+   "Ley 26.061"
+  ],
+  "etiquetas": [
+   "cuota alimentaria",
+   "obligación alimentaria",
+   "parientes colaterales",
+   "interés superior del niño",
+   "derecho de familia"
+  ],
+  "cita_sugerida": "Cámara de Apelación en lo Civil y Comercial de La Matanza, Sala I, \"M. J. C/ P. A. M. S/ Alimentos\", 15/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063584-original.pdf"
+  },
+  "fecha": "2026-12-29T20:05:21+00:00",
+  "ingresado": "2026-12-30T08:02:42+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "norma descartada: art. 3 de la Convención sobre los Derechos del Niño"
+   ]
   },
   "modelo": "gemini-3.5-flash-lite"
  },
@@ -303,6 +1375,56 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "0ad9b98dc810",
+  "url_hash": "0ad9b98dc81088c3852beb590fbf677b0e547a0ff3faf6e9c66e510dbf72dfd4",
+  "fuente": "mpf",
+  "fuente_nombre": "Ministerio Público Fiscal",
+  "url": "https://www.fiscales.gob.ar/fiscalias/piden-llevar-a-juicio-al-ultimo-detenido-por-el-homicidio-de-un-jubilado-en-nunez-y-por-un-intento-robo-en-un-edificio-en-villa-del-parque/",
+  "prioridad": 88,
+  "fuente_oficial": true,
+  "dominio_publico": false,
+  "titulo": "Piden elevación a juicio por el homicidio de un jubilado en Núñez y tentativa de robo en Villa del Parque",
+  "titulo_original": "Piden llevar a juicio al último detenido por el homicidio de un jubilado en Núñez y por un intento robo en un edificio en Villa del Parque",
+  "bajada": "La fiscalía solicitó llevar a juicio oral al último detenido por el crimen de un jubilado y por un intento de robo en un edificio.",
+  "tipo": "Noticia",
+  "materia": "Penal",
+  "instancia": "Ministerio Público",
+  "jurisdiccion": "CABA",
+  "tribunal": "Fiscalía de Distrito de los barrios de Saavedra y Núñez",
+  "caratula": "",
+  "identificador_legal": "Juzgado Nacional en lo Criminal y Correccional N°37",
+  "id_legal_norm": "JUZGADO NACIONAL EN LO CRIMINAL Y CORRECCIONAL 37",
+  "holding": "El Ministerio Público Fiscal requirió la elevación a juicio oral de la investigación seguida contra el último imputado y coimputados por los delitos de homicidio agravado y robo agravado en poblado y en banda en grado de tentativa, tras acumular las causas por conexidad subjetiva.",
+  "puntos_clave": [
+   "Se solicitó la elevación a juicio del último detenido por el homicidio agravado de un jubilado en Núñez.",
+   "La investigación acumuló por conexidad subjetiva un hecho posterior de tentativa de robo en un edificio de Villa del Parque.",
+   "La fiscalía atribuyó al principal acusado la coautoría de homicidio agravado por ensañamiento, concurso premeditado y criminis causae."
+  ],
+  "impacto_practico": "Útil para fiscales y defensores para analizar criterios de acumulación por conexidad subjetiva en causas penales complejas y calificaciones por homicidio criminis causae.",
+  "normas_citadas": [],
+  "etiquetas": [
+   "homicidio agravado",
+   "criminis causae",
+   "elevacion a juicio",
+   "tentativa de robo"
+  ],
+  "cita_sugerida": "Ministerio Público Fiscal, Piden llevar a juicio al último detenido por el homicidio de un jubilado en Núñez, 29 de diciembre de 2026.",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T19:41:55+00:00",
+  "ingresado": "2026-12-30T07:55:44+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "6cda831c8f8f",
   "url_hash": "6cda831c8f8f4327eb0c49f74bd4e69cc3ab135706271eba40a197bdcee53f01",
   "fuente": "infobae",
@@ -448,63 +1570,6 @@
   "oficial": {},
   "fecha": "2026-12-29T17:07:32+00:00",
   "ingresado": "2026-12-29T19:47:35+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 3,
-   "citas_total": 3,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
-  "id": "29db12df8a0f",
-  "url_hash": "29db12df8a0ffded868bf69333d0cf83f40de09a527499f9966e8a185647ca2d",
-  "fuente": "infobae",
-  "fuente_nombre": "Infobae Judiciales",
-  "url": "https://www.infobae.com/judiciales/2026/12/29/financiamiento-universitario-la-justicia-declaro-abstracto-el-reclamo-tras-la-aprobacion-del-presupuesto-2027/",
-  "prioridad": 40,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Financiamiento universitario: la Justicia declaró abstracto el reclamo",
-  "titulo_original": "Financiamiento universitario: la Justicia declaró abstracto el reclamo tras la aprobación del Presupuesto 2027",
-  "bajada": "La Cámara Contencioso Administrativo Federal declaró abstracto el amparo contra el decreto presidencial que condicionaba la Ley de Financiamiento Universitario, tras la sanción del Presupuesto 2027.",
-  "tipo": "Noticia",
-  "materia": "Contencioso Administrativo",
-  "instancia": "Cámara",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Cámara Contencioso Administrativo Federal",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "El tribunal de apelaciones declaró abstracto el amparo al advertir que la sanción de la ley 27.846 de Presupuesto General de la Administración Nacional para 2027 incorporó las partidas y garantizó los recursos cuestionados, dejando sin objeto la controversia sobre el decreto 759/2025 que condicionaba la aplicación de la ley universitaria.",
-  "puntos_clave": [
-   "La Cámara Contencioso Administrativo Federal declaró abstracto el amparo promovido por el CIN y la UBA.",
-   "La decisión se fundamentó en que el artículo 11 de la ley 27.846 de Presupuesto 2027 incorporó las partidas necesarias para las universidades.",
-   "El tribunal determinó que ya no subsiste una controversia actual sobre la falta de fuente de financiamiento tras la nueva ley de presupuesto."
-  ],
-  "impacto_practico": "Permite a los operadores jurídicos y universitarios advertir que las disputas cautelares y de fondo en torno a la ejecución de la Ley de Financiamiento Universitario han quedado sin materia judicial ante la previsión expresa de partidas en la ley de presupuesto.",
-  "normas_citadas": [
-   "ley 27.846",
-   "decreto 759/2025",
-   "ley 27.795",
-   "artículo 83 de la Constitución Nacional",
-   "ley 24.629"
-  ],
-  "etiquetas": [
-   "financiamiento universitario",
-   "presupuesto",
-   "amparo",
-   "universidades públicas",
-   "poder ejecutivo"
-  ],
-  "cita_sugerida": "Cámara Contencioso Administrativo Federal, resol. del 29/12/2026",
-  "alto_impacto": true,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-29T17:05:36+00:00",
-  "ingresado": "2026-12-29T20:02:38+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,
@@ -740,14 +1805,23 @@
   "oficial": {},
   "fecha": "2026-12-29T15:00:00+00:00",
   "ingresado": "2026-12-29T19:53:02+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105203-buenos-aires-tiene-una-nueva-ley-contra-la-discriminacion",
+    "titulo": "Buenos Aires tiene una nueva ley contra la discriminación",
+    "fecha": "2026-12-29T20:10:42+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T08:02:38+00:00"
  },
  {
   "id": "6d46f3269bda",
@@ -810,6 +1884,71 @@
   },
   "modelo": "gemini-3.5-flash-lite",
   "actualizado": "2026-12-29T19:52:21+00:00"
+ },
+ {
+  "id": "29db12df8a0f",
+  "url_hash": "29db12df8a0ffded868bf69333d0cf83f40de09a527499f9966e8a185647ca2d",
+  "fuente": "palabras_derecho",
+  "fuente_nombre": "Palabras del Derecho",
+  "url": "https://www.palabrasdelderecho.com.ar/articulo/7202/Financiamiento-Universitario-la-Justicia-Federal-declaro-abstracto-el-reclamo,-tras-la-aprobacion-del-Presupuesto-2027",
+  "prioridad": 72,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Financiamiento Universitario: la Justicia declaró abstracto el reclamo por el Presupuesto 2027",
+  "titulo_original": "Financiamiento Universitario: la Justicia Federal declaró abstracto el reclamo, tras la aprobación del Presupuesto 2027",
+  "bajada": "La Cámara Contencioso Administrativo Federal declaró abstracto el amparo del Consejo Interuniversitario Nacional al considerar que la sanción del Presupuesto 2027 resolvió la controversia sobre los fondos.",
+  "tipo": "Fallo",
+  "materia": "Contencioso Administrativo",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal, Sala III",
+  "caratula": "Consejo Interuniversitario Nacional y otros c/ EN - PEN - Dto 759/25 s/ amparo ley 16.986",
+  "identificador_legal": "CAF 39475/2025",
+  "id_legal_norm": "CAF 39475/2025",
+  "holding": "La Sala III declaró la abstracción de la pretensión al advertir que la sanción de la Ley de Presupuesto General para 2027 y la fijación de partidas específicas en su artículo 11 superaron el conflicto originario sobre el decreto 759/2025, tornando inexistente caso o controversia actual.",
+  "puntos_clave": [
+   "La Cámara Contencioso Administrativo Federal declaró abstracto el amparo promovido por el Consejo Interuniversitario Nacional.",
+   "Se consideró que la sanción del Presupuesto 2027 y su artículo 11 dejaron sin materia la discusión sobre el decreto 759/2025.",
+   "Se ordenó reasignar la causa a otro juez de primera instancia por irregularidades en el trámite procedimental."
+  ],
+  "impacto_practico": "Permite a los litigantes advertir cómo la modificación de circunstancias presupuestarias y legislativas sobrevinientes puede derivar en la declaración de planteos abstractos en materia de amparos colectivos.",
+  "normas_citadas": [
+   "art. 83 CN",
+   "Ley 27.795",
+   "Ley 27.846",
+   "Ley 24.629",
+   "Decreto 759/2025"
+  ],
+  "etiquetas": [
+   "financiamiento universitario",
+   "cuestión abstracta",
+   "presupuesto",
+   "amparo"
+  ],
+  "cita_sugerida": "CNCAF, Sala III, \"Consejo Interuniversitario Nacional y otros c/ EN - PEN - Dto 759/25 s/ amparo ley 16.986\", 29/12/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T15:00:00+00:00",
+  "ingresado": "2026-12-29T20:02:38+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2026/12/29/financiamiento-universitario-la-justicia-declaro-abstracto-el-reclamo-tras-la-aprobacion-del-presupuesto-2027/",
+    "titulo": "Financiamiento universitario: la Justicia declaró abstracto el reclamo tras la aprobación del Presupuesto 2027",
+    "fecha": "2026-12-29T17:05:36+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T07:56:10+00:00"
  },
  {
   "id": "24e8ac9f65e4",
@@ -1015,6 +2154,194 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "c5470de920bf",
+  "url_hash": "c5470de920bf94809a9b3649fd1a485e90f3e05dda3d4f077806a333c171c33d",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105198-una-inversion-que-no-fue-consumo",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Inversión inmobiliaria con fines de renta no encuadra como relación de consumo",
+  "titulo_original": "Una inversión que no fue consumo",
+  "bajada": "La Cámara Comercial confirmó que una inversión en un hotel en el exterior orientada a obtener rentabilidad periódica no constituye un acto de consumo final, por lo que rechaza el beneficio de gratuidad.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Comercial, Sala A",
+  "caratula": "YUNES, PATRICIA ALEJANDRA c/ DEVELOPER SA Y OTROS s/ORDINARIO",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "La Sala A determinó que la compra de una unidad hotelera con el propósito primordial de obtener una renta periódica excluye la operación del régimen protectorio del consumidor, ya que el bien no se destina al uso personal o familiar ni sale de la cadena de valor en los términos del art. 1 de la Ley 26.361 y el art. 1092 del CCCN, confirmando la obligación de pagar la tasa de justicia.",
+  "puntos_clave": [
+   "La protección de la Ley de Defensa del Consumidor requiere que el adquirente actúe como destinatario final en beneficio propio o familiar.",
+   "Las operaciones orientadas a la obtención de una renta periódica o lucro incorporan el bien a una actividad rentable, descartando el consumo final.",
+   "La mera invocación de una relación de consumo en el escrito de demanda no habilita automáticamente la aplicación de la LDC ni el beneficio de gratuidad."
+  ],
+  "impacto_practico": "Advierte a los litigantes que las demandas por incumplimiento contractual derivadas de inversiones financieras o inmobiliarias con fines de renta no gozan del beneficio de gratuidad de la LDC, debiendo afrontar el pago de la tasa de justicia.",
+  "normas_citadas": [
+   "art. 1 LDC",
+   "art. 53 LDC",
+   "art. 1092 CCCN",
+   "Ley 26.361",
+   "Ley 26.856"
+  ],
+  "etiquetas": [
+   "relación de consumo",
+   "tasa de justicia",
+   "destinatario final",
+   "inversión inmobiliaria",
+   "beneficio de gratuidad"
+  ],
+  "cita_sugerida": "CNCom, Sala A, \"Yunes, Patricia Alejandra c/ Developer SA y otros s/ ordinario\", 01/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063578-original.pdf"
+  },
+  "fecha": "2026-12-29T09:11:13+00:00",
+  "ingresado": "2026-12-29T19:56:20+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67352",
+    "titulo": "Defensa del consumidor (Nacional / Comercial)",
+    "fecha": "2026-12-29T19:46:42+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T08:03:37+00:00"
+ },
+ {
+  "id": "4e7c9dbb7e3e",
+  "url_hash": "4e7c9dbb7e3ef19f6f311c4d751cb6f312cf8af78969832b374d2a50d3d3eeb7",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/29/fallos-csjn-la-situacion-de-vulnerabilidad-es-una-circunstancia-a-considerar-cuando-se-trata-de-juzgar-la-constitucionalidad-del-impuesto-a-las-ganancias-sobre-haberes-previsionales/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "CSJN: La vulnerabilidad debe considerarse al juzgar Ganancias en jubilaciones",
+  "titulo_original": "CSJN: La situación de vulnerabilidad es una circunstancia a considerar cuando se trata de juzgar la constitucionalidad del impuesto a las ganancias sobre haberes previsionales",
+  "bajada": "La Corte Suprema dispuso que la situación de vulnerabilidad por edad avanzada y salud debe ponderarse al analizar la constitucionalidad del impuesto a las ganancias sobre haberes previsionales.",
+  "tipo": "Fallo",
+  "materia": "Previsional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "Aramouni, Alberto c/ AFIP s/ acción meramente declarativa de inconstitucionalidad",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Máximo Tribunal resolvió que la sola capacidad contributiva resulta insuficiente para aplicar el impuesto a las ganancias sobre haberes previsionales cuando se aleguen y acrediten circunstancias concretas de vulnerabilidad, tales como edad avanzada, patologías severas y discapacidad. La Ley 27.617 no reemplaza la doctrina del precedente 'García' si no pondera dichas condiciones de vulnerabilidad, las cuales ahora cuentan con un refuerzo normativo derivado de la jerarquía constitucional otorgada a la Convención Interamericana sobre Protección de los Derechos Humanos de las Personas Mayores mediante la Ley 27.700.",
+  "puntos_clave": [
+   "La capacidad contributiva debe conjugarse con la vulnerabilidad vital del jubilado.",
+   "La Ley 27.617 no exime automáticamente al jubilado si este acredita una situación de vulnerabilidad específica.",
+   "La Ley 27.700 otorga jerarquía constitucional a la Convención Interamericana sobre Protección de los Derechos Humanos de las Personas Mayores."
+  ],
+  "impacto_practico": "Permite a los litigantes y jubilados en situación de vulnerabilidad (vejez, discapacidad o enfermedad grave) cuestionar las retenciones del impuesto a las ganancias más allá de los límites cuantitativos previstos en las leyes 27.617 y concordantes, invocando directamente la doctrina de la Corte Suprema y los estándares de tutela reforzada.",
+  "normas_citadas": [
+   "Ley 27617",
+   "Ley 27700",
+   "Ley 20628",
+   "Convención Interamericana sobre Protección de los Derechos Humanos de las Personas Mayores"
+  ],
+  "etiquetas": [
+   "impuesto a las ganancias",
+   "haberes previsionales",
+   "vulnerabilidad",
+   "jubilados",
+   "derechos de las personas mayores"
+  ],
+  "cita_sugerida": "CSJN, Aramouni, Alberto c/ AFIP s/ acción meramente declarativa de inconstitucionalidad, 3 de diciembre de 2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T09:00:42+00:00",
+  "ingresado": "2026-12-30T07:56:27+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "7aa005650a9d",
+  "url_hash": "7aa005650a9d7fa2fec4eb46f1dc0f855c954bde2a2031193a67e75db900c06b",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/29/fallos-indemnizacion-para-una-pasajera-ante-la-cancelacion-de-su-vuelo-internacional-y-los-incumplimientos-de-la-aerolinea-que-frustraron-el-viaje-turistico-que-habia-contratado/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Responsabilidad de aerolíneas por cancelación de vuelo internacional y rechazo de defensa de no show",
+  "titulo_original": "Indemnización para una pasajera ante la cancelación de su vuelo internacional y los incumplimientos de la aerolínea que frustraron el viaje turístico que había contratado",
+  "bajada": "Un juzgado federal condenó a una aerolínea a indemnizar a una pasajera por la cancelación de un vuelo internacional, rechazando la defensa de no show al acreditarse que el vuelo no operó y que no se informó adecuadamente.",
+  "tipo": "Fallo",
+  "materia": "Consumo",
+  "instancia": "Primera instancia",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Juzgado Federal de Rosario N° 2",
+  "caratula": "OXANDABARAT DORNELLES, MARIA BELEN c/ SOCIETE AIR FRANCE Y/O KLM COMPAÑIA REAL HOLANDESA DE AVIACION S.A. Y/O V1 TOUR OPERADOR SRL Y/O DE LORETO CIRO EDUARDO s/ LEY DE DEFENSA DEL CONSUMIDOR",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "Corresponde admitir la demanda de daños contra la línea aérea ante la falta de prestación del servicio y la omisión de acreditar una debida notificación de cancelación o alternativas de reprogramación, descartando la aplicación de penalidades por no show cuando la frustración del viaje responde a circunstancias ajenas al pasajero.",
+  "puntos_clave": [
+   "La defensa de 'No Show' resulta improcedente si el vuelo no se realizó o la falta de embarque obedeció a causas ajenas al consumidor.",
+   "Las aerolíneas tienen la carga probatoria de demostrar que informaron fehacientemente la cancelación y ofrecieron alternativas de reprogramación.",
+   "Se desestimó la demanda contra el intermediario turístico al no acreditarse la recepción de fondos ni la venta directa del pasaje por su parte."
+  ],
+  "impacto_practico": "Útil para litigantes en derecho del consumo y aeronáutico al fijar criterios sobre la carga probatoria de las aerolíneas frente a defensas de 'No Show' y restricciones sanitarias.",
+  "normas_citadas": [
+   "art. 52 bis Ley 24.240",
+   "Ley 24.240",
+   "Convenio de Montreal de 1999",
+   "Ley 17.285",
+   "Resolución 1532/98 MEyOySP",
+   "Ley 23.928"
+  ],
+  "etiquetas": [
+   "transporte aéreo",
+   "defensa del consumidor",
+   "no show",
+   "daños y perjuicios",
+   "cancelación de vuelo"
+  ],
+  "cita_sugerida": "Juzgado Federal de Rosario N° 2, 'Oxandabarat Dornelles, Maria Belen c/ Societe Air France y/o KLM y/o otros s/ Ley de Defensa del Consumidor', 10/12/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-29T09:00:23+00:00",
+  "ingresado": "2026-12-30T07:56:55+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "bbbc9170c490",
   "url_hash": "bbbc9170c490ef0377366706a10ebc5922875d7fb134252fbfe7d3b155400e61",
   "fuente": "infobae",
@@ -1161,6 +2488,66 @@
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "ef760815f6f2",
+  "url_hash": "ef760815f6f218c224bd74419214b4464f54c3fcb8e4da3921630769be18bdcd",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105196-la-condena-quedo-en-el-camino-de-la-prescripcion",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Prescripción de la pena en homicidio culposo vial y diferencia con la acción penal",
+  "titulo_original": "La condena quedó en el camino de la prescripción",
+  "bajada": "El Superior Tribunal de Justicia de La Pampa estableció que, dictada una sentencia condenatoria firme, no corresponde analizar la prescripción de la acción penal sino la de la pena.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "La Pampa",
+  "tribunal": "Superior Tribunal de Justicia de La Pampa, Sala B",
+  "caratula": "CAPRIN, Orestes Carlos en legajo por oposición a la prescripción s/recurso de casación presentado por los querellantes particulares",
+  "identificador_legal": "legajo nº 12910/12",
+  "id_legal_norm": "LEGAJO No 12910/12",
+  "holding": "La Sala B del Superior Tribunal de Justicia de La Pampa determinó que, una vez dictada una sentencia condenatoria que se encuentra firme y pasó en autoridad de cosa juzgada, precluye la posibilidad de analizar la prescripción de la acción penal, debiendo examinarse exclusivamente la prescripción de la pena conforme los artículos 65 y 66 del Código Penal.",
+  "puntos_clave": [
+   "La prescripción de la acción penal opera antes de existir una condena firme, mientras que la prescripción de la pena rige una vez impuesta la sanción.",
+   "Con la sentencia firme, precluye la discusión sobre la prescripción de la acción penal aunque la Corte Suprema haya reenviado las actuaciones para revisar la modalidad de ejecución.",
+   "El plazo de la prescripción de la pena comienza a correr desde la notificación de la sentencia condenatoria que adquiere firmeza."
+  ],
+  "impacto_practico": "Permite a los operadores jurídicos delimitar correctamente los plazos y supuestos de procedencia entre la extinción de la acción penal y la prescripción de la pena ante demoras prolongadas en la etapa recursiva.",
+  "normas_citadas": [
+   "art. 59 inc. 3 CP",
+   "art. 62 inc. 2 CP",
+   "art. 65 CP",
+   "art. 66 CP",
+   "art. 67 CP",
+   "art. 411 CPP"
+  ],
+  "etiquetas": [
+   "prescripción de la pena",
+   "prescripción de la acción penal",
+   "homicidio culposo",
+   "cosa juzgada",
+   "recurso de casación"
+  ],
+  "cita_sugerida": "STJ La Pampa, Sala B, “Caprín, Orestes Carlos s/recurso de casación”, 07/10/2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063574-original.pdf"
+  },
+  "fecha": "2026-12-29T06:54:41+00:00",
+  "ingresado": "2026-12-30T08:03:59+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
@@ -1343,6 +2730,13 @@
     "url": "https://www.palabrasdelderecho.com.ar/articulo/7198/El-Gobierno-modifico-los-requisitos-para-obtener-la-ciudadania-argentina-por-inversion-y-exigira-acreditar-residencia-en-el-pais",
     "titulo": "El Gobierno modificó los requisitos para obtener la ciudadanía argentina por inversión y exigirá acreditar residencia en el país",
     "fecha": "2026-12-29T15:00:00+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/29/legislacion-ciudadania-argentina-se-modifican-las-condiciones-para-obtenerla-a-partir-de-grandes-inversiones/",
+    "titulo": "Ciudadanía argentina: Se modifican las condiciones para obtenerla a partir de grandes inversiones",
+    "fecha": "2026-12-29T09:12:32+00:00"
    }
   ],
   "verificacion": {
@@ -1352,7 +2746,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-29T19:52:08+00:00"
+  "actualizado": "2026-12-30T07:56:22+00:00"
  },
  {
   "id": "d8a0a42ed62d",
@@ -3692,6 +5086,122 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "9dacf81bb6f3",
+  "url_hash": "9dacf81bb6f3d370b50e0f9eeae02e0122f1bc312fe29da92bd8b7ac36ff6f1f",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/28/fallos-en-atencion-a-los-sucesivos-prestamos-por-el-estado-de-vulnerabilidad-de-la-actora-se-establece-una-limitacion-razonable-a-los-descuentos-sobre-el-salario/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Límite razonable a descuentos salariales por préstamos bancarios ante vulnerabilidad",
+  "titulo_original": "En atención a los sucesivos préstamos: Por el estado de vulnerabilidad de la actora se establece una limitación razonable a los descuentos sobre el salario",
+  "bajada": "La Cámara admitió una medida cautelar para limitar al 20% los débitos automáticos sobre el salario de una empleada policial en situación de vulnerabilidad.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, Sala III",
+  "caratula": "R. N. M. c/ Banco de la Nación Argentina s/ habeas data",
+  "identificador_legal": "MJ-JU-M-161791-AR",
+  "id_legal_norm": "MJ-JU-M-161791-AR",
+  "holding": "Se admite la medida cautelar solicitada al acreditarse la verosimilitud del derecho y el peligro en la demora, estableciendo que los descuentos por préstamos bancarios sobre la cuenta sueldo de la actora no deben superar la proporción del 20% prevista en el Decreto 484/87, ponderando el carácter alimentario del salario y la protección constitucional de la familia frente a la retención de casi la totalidad de sus haberes.",
+  "puntos_clave": [
+   "Se impone un límite razonable a los débitos bancarios sobre la cuenta sueldo de la actora aplicando analógicamente el tope del Decreto 484/87.",
+   "Se pondera la situación de extrema vulnerabilidad de la actora y su grupo familiar, incluyendo un hijo con discapacidad y problemas de salud propios.",
+   "Se reconoce la naturaleza alimentaria del salario y la necesidad de tutelar los derechos de los consumidores frente a la retención total de haberes."
+  ],
+  "impacto_practico": "Permite a los litigantes fundamentar medidas cautelares para proteger ingresos alimentarios frente a débitos masivos por préstamos digitales, aun cuando las deudas hayan sido contraídas voluntariamente.",
+  "normas_citadas": [
+   "art. 14 bis CN",
+   "art. 17 CN",
+   "art. 42 CN",
+   "Decreto 484/87",
+   "Ley 24.240",
+   "Ley 20.744"
+  ],
+  "etiquetas": [
+   "medida cautelar",
+   "salario",
+   "bancos",
+   "consumidores",
+   "vulnerabilidad"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, Sala III, R. N. M. c/ Banco de la Nación Argentina s/ habeas data, 27 de octubre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-28T09:00:49+00:00",
+  "ingresado": "2026-12-30T07:57:08+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "769f7425c12c",
+  "url_hash": "769f7425c12c5fb82bf1f394c488e7a04bae535634e0134cfa154adc9461c2f9",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/28/fallos-se-indemniza-a-una-mujer-con-raquitismo-hipofosfatemico-por-la-difusion-y-las-burlas-realizadas-sobre-su-imagen-a-traves-de-redes-sociales/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Indemnizan a mujer con raquitismo por burlas y difusión de su imagen en redes",
+  "titulo_original": "Se indemniza a una mujer con raquitismo hipofosfatémico por la difusión y las burlas realizadas sobre su imagen a través de redes sociales",
+  "bajada": "La Cámara confirmó la condena por daños tras constatarse que el demandado filmó, hizo zoom, editó y viralizó un video burlándose de la condición física de la actora en un local bailable.",
+  "tipo": "Fallo",
+  "materia": "Civil y Comercial",
+  "instancia": "Cámara",
+  "jurisdiccion": "Entre Ríos",
+  "tribunal": "Cámara de Apelaciones de Gualeguaychú, Sala I en lo Civil y Comercial",
+  "caratula": "",
+  "identificador_legal": "Expte. N.o 11.678",
+  "id_legal_norm": "EXPTE. O 11678",
+  "holding": "Corresponde admitir la demanda de daños y perjuicios y confirmar la condena impuesta cuando se acredita que el demandado, bajo la apariencia de documentar un evento general en un local bailable, focalizó y realizó un zoom sobre una persona con una condición de salud visible (raquitismo hipofosfatémico), editó el material con leyendas agraviantes y lo difundió masivamente en redes sociales, configurando una agresión identitaria, una lesión al honor, a la imagen y a la dignidad, así como violencia de género psicológica.",
+  "puntos_clave": [
+   "La focalización y edición de un video en redes sociales sobre una persona con discapacidad o condición visible constituye una agresión identitaria y no una simple toma general.",
+   "El pedido de disculpas informal formulado en redes sociales no equivale a un reconocimiento técnico-jurídico de responsabilidad, pero sirve como elemento indiciario de la autoría y materialidad del hecho.",
+   "Se ratificó la procedencia acumulada del daño extrapatrimonial y psicológico, así como el deber de resarcir el costo de un tratamiento psicoterapéutico futuro."
+  ],
+  "impacto_practico": "Útil para litigantes y operadores judiciales en demandas por daños derivados de violaciones al derecho a la imagen, honor y dignidad en entornos digitales, así como en supuestos de violencia de género y discriminación mediante la viralización de contenidos.",
+  "normas_citadas": [
+   "Ley 26.485",
+   "art. 1770 CCC",
+   "Ley 23.592",
+   "art. 1726 CCC"
+  ],
+  "etiquetas": [
+   "daños y perjuicios",
+   "redes sociales",
+   "derecho a la propia imagen",
+   "violencia de género",
+   "discriminación"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones de Gualeguaychú, Sala I, X c/ S/ Ordinario Daños y Perjuicios, 01/10/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-28T09:00:33+00:00",
+  "ingresado": "2026-12-30T07:57:56+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": [
+    "caratula descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
   "id": "266325e455bc",
   "url_hash": "266325e455bc7fc58ad941b389e25ae9635e3607a21243d254dff8217cc3293c",
   "fuente": "diario_judicial",
@@ -4028,6 +5538,13 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38093",
     "titulo": "Arca actualiza por uva los montos del régimen penal tributario y de las multas fiscales que regirán desde enero de 2027.",
     "fecha": "2026-12-28T22:10:44+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/28/legislacion-arca-actualiza-los-montos-del-regimen-penal-tributario-y-las-multas-formales-para-2027/",
+    "titulo": "ARCA actualiza los montos del Régimen Penal Tributario y las multas formales para 2027",
+    "fecha": "2026-12-28T08:00:32+00:00"
    }
   ],
   "verificacion": {
@@ -4037,7 +5554,7 @@
    "avisos": []
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-28T22:19:28+00:00"
+  "actualizado": "2026-12-30T07:58:18+00:00"
  },
  {
   "id": "91a7dc9a54cf",
@@ -4092,14 +5609,23 @@
   "oficial": {},
   "fecha": "2026-12-28T03:00:00+00:00",
   "ingresado": "2026-12-28T08:01:22+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/28/legislacion-arca-prorroga-excepciones-de-ganancias-e-iva-en-importaciones-hasta-2027/",
+    "titulo": "ARCA prorroga excepciones de Ganancias e IVA en importaciones hasta 2027",
+    "fecha": "2026-12-28T08:00:28+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T07:58:24+00:00"
  },
  {
   "id": "7879297d3c08",
@@ -4150,14 +5676,23 @@
   "oficial": {},
   "fecha": "2026-12-28T03:00:00+00:00",
   "ingresado": "2026-12-28T08:02:14+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/28/legislacion-fondo-fiduciario-de-enfermedades-profesionales-nueva-suma-fija-con-vencimiento-en-enero-2027/",
+    "titulo": "Fondo Fiduciario de Enfermedades Profesionales: nueva suma fija con vencimiento en enero 2027",
+    "fecha": "2026-12-28T08:00:11+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T07:58:43+00:00"
  },
  {
   "id": "75b5aff5c9b3",
@@ -6060,56 +7595,6 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
-  "id": "92cc2c3c756e",
-  "url_hash": "92cc2c3c756ea4052f7e1430f1ce2edba05bb471fad6e2e726514868159decbe",
-  "fuente": "eldial",
-  "fuente_nombre": "elDial.com",
-  "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38086",
-  "prioridad": 58,
-  "fuente_oficial": false,
-  "dominio_publico": false,
-  "titulo": "Feriado judicial los días 24 y 31 de diciembre de 2026",
-  "titulo_original": "Feriado judicial los días 24 y 31 de diciembre de 2026.",
-  "bajada": "La Corte Suprema de Justicia de la Nación declaró feriado judicial para los días 24 y 31 de diciembre de 2026 en todo el país.",
-  "tipo": "Norma",
-  "materia": "Institucional",
-  "instancia": "CSJN",
-  "jurisdiccion": "Nacional/Federal",
-  "tribunal": "Corte Suprema de Justicia de la Nación",
-  "caratula": "",
-  "identificador_legal": "",
-  "id_legal_norm": null,
-  "holding": "La Corte Suprema de Justicia de la Nación dispuso feriado judicial para los días 24 y 31 de diciembre de 2026 para todos los tribunales federales y nacionales de la República Argentina, adhiriendo de esta manera al asueto establecido por el Poder Ejecutivo Nacional aplicable a la Administración Pública Nacional.",
-  "puntos_clave": [
-   "Declaración de feriado judicial para el 24 de diciembre de 2026.",
-   "Declaración de feriado judicial para el 31 de diciembre de 2026.",
-   "Alcance a todos los tribunales federales y nacionales del país en consonancia con el Poder Ejecutivo Nacional."
-  ],
-  "impacto_practico": "Permite a los operadores jurídicos programar plazos procesales y audiencias teniendo en cuenta la suspensión de actividades en los tribunales federales y nacionales durante esas fechas.",
-  "normas_citadas": [],
-  "etiquetas": [
-   "feriado judicial",
-   "csjn",
-   "plazos procesales",
-   "asueto"
-  ],
-  "cita_sugerida": "Corte Suprema de Justicia de la Nación, feriado judicial 24 y 31 de diciembre de 2026.",
-  "alto_impacto": false,
-  "citas_textuales": [],
-  "extracto_oficial": "",
-  "oficial": {},
-  "fecha": "2026-12-23T18:50:56+00:00",
-  "ingresado": "2026-12-23T18:58:00+00:00",
-  "fuentes_adicionales": [],
-  "verificacion": {
-   "citas_verificadas": 2,
-   "citas_total": 2,
-   "modo": "completo",
-   "avisos": []
-  },
-  "modelo": "gemini-3.5-flash-lite"
- },
- {
   "id": "3a2755fd8436",
   "url_hash": "3a2755fd84363cef35a7aa272d4938c70defbb23a085189fd78e807b44263c13",
   "fuente": "mpf",
@@ -7153,6 +8638,239 @@
   "modelo": "gemini-3.5-flash-lite"
  },
  {
+  "id": "0faa98114f5d",
+  "url_hash": "0faa98114f5d7da750a119da4fb0130da451cb010df39e287a7c28e37a98b606",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/23/fallos-regimen-penal-juvenil-rechazo-de-la-excarcelacion-del-imputado-menor-de-edad-por-aplicacion-del-nuevo-regimen/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Régimen penal juvenil: confirmación del rechazo de excarcelación por aplicación de la Ley 27.801",
+  "titulo_original": "Régimen penal juvenil: Rechazo de la excarcelación del imputado menor de edad, por aplicación del nuevo régimen",
+  "bajada": "La Cámara confirmó el rechazo de la excarcelación de un menor imputado por robo en banda en grado de tentativa, ponderando los riesgos procesales y la reiteración de causas bajo el nuevo régimen.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Cámara",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara Nacional de Apelaciones en lo Criminal y Correccional, Sala VI",
+  "caratula": "L. B. M. s/ legajo de medidas de coerción y morigeración",
+  "identificador_legal": "MJ-JU-M-161844-AR",
+  "id_legal_norm": "MJ-JU-M-161844-AR",
+  "holding": "Corresponde confirmar el rechazo de la excarcelación de un imputado menor de edad en el marco del nuevo Régimen Penal Juvenil -Ley 27.801-, ya que si bien la escala penal en abstracto permitiría una condena de ejecución condicional, se acreditan serios indicadores de riesgo de elusión vinculados a la cantidad de procesos acumulados en breve tiempo por delitos contra la propiedad y el modus operandi.",
+  "puntos_clave": [
+   "Aplicación temporal y material del nuevo Régimen Penal Juvenil (Ley 27.801) a un imputado menor de edad.",
+   "Valoración de los riesgos procesales y de elusión ante múltiples causas previas en un lapso menor a un mes.",
+   "Disidencia centrada en la falta de cumplimiento de los criterios de necesidad, proporcionalidad y razonabilidad del encierro preventivo según estándares de la Convención sobre los Derechos del Niño."
+  ],
+  "impacto_practico": "Útil para operadores jurídicos que litigan bajo la Ley 27.801, al delimitar los criterios de valoración sobre el riesgo de fuga y la procedencia del encarcelamiento preventivo en menores de edad.",
+  "normas_citadas": [
+   "Ley 27.801",
+   "art. 316 CPPN",
+   "art. 317 CPPN",
+   "art. 39 Ley 27.801",
+   "art. 37 CDN"
+  ],
+  "etiquetas": [
+   "régimen penal juvenil",
+   "excarcelación",
+   "riesgo de elusión",
+   "robo en banda",
+   "menores"
+  ],
+  "cita_sugerida": "Cámara Nacional de Apelaciones en lo Criminal y Correccional, Sala VI, L. B. M. s/ legajo de medidas de coerción y morigeración, 13/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T09:00:31+00:00",
+  "ingresado": "2026-12-30T07:58:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "efd103e10694",
+  "url_hash": "efd103e106949e49678cfba27e997e5e9ed667eda8c8890d449c6f58d00f1a3a",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/23/fallos-retiro-inmediato-de-las-publicaciones-efectuadas-en-redes-sociales-concernientes-al-conflicto-familiar/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Ordenan el retiro de publicaciones en redes sobre conflicto familiar y prohíben difundir datos de menores",
+  "titulo_original": "Retiro inmediato de las publicaciones efectuadas en redes sociales concernientes al conflicto familiar",
+  "bajada": "La Cámara confirmó una medida cautelar que exige eliminar contenidos de redes sociales sobre un litigio de familia y prohíbe futuras publicaciones que identifiquen directa o indirectamente a los niños.",
+  "tipo": "Fallo",
+  "materia": "Familia",
+  "instancia": "Cámara",
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "tribunal": "Cámara de Apelaciones en lo Civil y Comercial de La Matanza, Sala I",
+  "caratula": "C. M. A. c/ C. N. G. s/ Plan de Parentalidad",
+  "identificador_legal": "Expte LM -12850 – 2026",
+  "id_legal_norm": "EXPTE LM -12850 – 2026",
+  "holding": "Corresponde confirmar la medida cautelar que ordena el retiro de publicaciones en redes sociales y prohíbe la difusión de datos del litigio familiar para resguardar el interés superior del niño y su derecho a la intimidad, dado que la combinación de elementos del caso genera un riesgo previsible de identificación, sin que ello configure censura previa.",
+  "puntos_clave": [
+   "Se confirma la obligación de retirar publicaciones en redes sociales sobre un conflicto familiar judicializado y se prohíbe la difusión futura de datos que identifiquen a los menores.",
+   "La prohibición de difundir datos amparados por la reserva de los procesos de familia no constituye censura previa sino una tutela preventiva legítima.",
+   "El peligro en la demora se deriva de la dinámica de las redes y la huella digital, siendo innecesario aguardar a que el daño psíquico se consume."
+  ],
+  "impacto_practico": "Constituye un precedente relevante para litigantes y operadores de familia sobre los límites de la libertad de expresión de los letrados en redes sociales frente a la protección de la intimidad de niños, niñas y adolescentes.",
+  "normas_citadas": [
+   "art. 232 CPCC",
+   "art. 1713 CCivCom",
+   "art. 22 Ley 26061",
+   "art. 3 Convención sobre los Derechos del Niño",
+   "art. 706 inc. c CCivCom",
+   "art. 708 CCivCom"
+  ],
+  "etiquetas": [
+   "medidas cautelares",
+   "interés superior del niño",
+   "redes sociales",
+   "derecho a la intimidad",
+   "procesos de familia"
+  ],
+  "cita_sugerida": "Cámara de Apelaciones en lo Civil y Comercial de La Matanza, Sala I, C. M. A. s/ medidas Precautorias, 19/11/2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T09:00:24+00:00",
+  "ingresado": "2026-12-30T07:59:21+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "1d176aa37b14",
+  "url_hash": "1d176aa37b14b4024565ba2f09ffc0c91f0d863b1bc0b50dc2b9b6777e6426aa",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/23/actualidad-diputados-sanciono-el-presupuesto-2027-y-el-super-rigi-y-ludopatia-ii-vuelve-al-senado/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "Diputados sancionó el Presupuesto 2027 y el Súper RIGI",
+  "titulo_original": "#Actualidad Diputados sancionó el Presupuesto 2027 y el Súper RIGI, y Ludopatía II vuelve al Senado",
+  "bajada": "La Cámara baja convirtió en ley el Presupuesto 2027 y el Súper RIGI, mientras que el proyecto de prevención de la ludopatía volvió al Senado.",
+  "tipo": "Norma",
+  "materia": "Constitucional",
+  "instancia": "Poder Legislativo",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Cámara de Diputados de la Nación",
+  "caratula": "",
+  "identificador_legal": "Ley 27.834",
+  "id_legal_norm": "LEY 27834",
+  "holding": "La Cámara de Diputados sancionó el Presupuesto 2027 aceptando las modificaciones introducidas por el Senado, que incluyeron la fijación de las partidas universitarias en 9,3 billones de pesos, la eliminación del Fondo Anticíclico y topes de financiamiento para ARCA. Asimismo, aprobó el régimen de incentivos denominado Súper RIGI con exigencias de integración de proveedores locales y penalidades específicas, y devolvió al Senado el proyecto complementario de prevención de la ludopatía tras introducir cambios en el recinto.",
+  "puntos_clave": [
+   "Sanción definitiva del Presupuesto 2027 con modificaciones del Senado, incluyendo partidas universitarias por 9,3 billones de pesos.",
+   "Aprobación del Súper RIGI, exigiendo al menos un 20% de contratación de proveedores nacionales y estableciendo multas del 100% por incumplimiento.",
+   "Retorno a la Cámara de Senadores del proyecto de ley complementario de prevención de la ludopatía tras modificaciones en los artículos 15 y 17."
+  ],
+  "impacto_practico": "Permite conocer las pautas macroeconómicas y fiscales aprobadas para el ejercicio 2027, las condiciones y exigencias de contratación local para los grandes proyectos de inversión del Súper RIGI, y las restricciones regulatorias sobre medios de pago y publicidad para plataformas de juego en línea.",
+  "normas_citadas": [
+   "Ley 27.834"
+  ],
+  "etiquetas": [
+   "presupuesto",
+   "rigi",
+   "ludopatia",
+   "congreso",
+   "universidades"
+  ],
+  "cita_sugerida": "Cámara de Diputados de la Nación, Presupuesto 2027 y Súper RIGI, 22 de diciembre de 2026.",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T08:00:50+00:00",
+  "ingresado": "2026-12-30T07:59:58+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "92cc2c3c756e",
+  "url_hash": "92cc2c3c756ea4052f7e1430f1ce2edba05bb471fad6e2e726514868159decbe",
+  "fuente": "aldia",
+  "fuente_nombre": "Al Día Argentina (Microjuris)",
+  "url": "https://aldiaargentina.microjuris.com/2026/12/23/legislacion-la-corte-suprema-declara-feriado-judicial-el-24-y-el-31-de-diciembre-de-2026/",
+  "prioridad": 63,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "La Corte Suprema declara feriado judicial el 24 y el 31 de diciembre de 2026",
+  "titulo_original": "La Corte Suprema declara feriado judicial el 24 y el 31 de diciembre de 2026",
+  "bajada": "La Corte Suprema de Justicia de la Nación dispuso feriado judicial para los días 24 y 31 de diciembre de 2026 en todos los tribunales federales y nacionales del país.",
+  "tipo": "Acordada",
+  "materia": "Institucional",
+  "instancia": "CSJN",
+  "jurisdiccion": "Nacional/Federal",
+  "tribunal": "Corte Suprema de Justicia de la Nación",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal declaró feriado judicial los días 24 y 31 de diciembre de 2026 en consonancia con el asueto otorgado por el Poder Ejecutivo Nacional para la Administración Pública Nacional mediante el decreto 1512/2026.",
+  "puntos_clave": [
+   "Se declara feriado judicial los días 24 y 31 de diciembre de 2026.",
+   "La medida rige para todos los tribunales federales y nacionales del país.",
+   "La decisión se adopta en sintonía con el decreto 1512/2026 del Poder Ejecutivo Nacional."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales y litigantes computar la suspensión de plazos procesales correspondientes a las fechas indicadas.",
+  "normas_citadas": [
+   "Acordada 42/2026",
+   "decreto 1512/2026",
+   "acordada 15/2023",
+   "acordada 12/2024"
+  ],
+  "etiquetas": [
+   "feriado judicial",
+   "corte suprema",
+   "plazos procesales"
+  ],
+  "cita_sugerida": "CSJN, Acordada 42/2026, 22 de diciembre de 2026",
+  "alto_impacto": false,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {},
+  "fecha": "2026-12-23T08:00:00+00:00",
+  "ingresado": "2026-12-23T18:58:00+00:00",
+  "fuentes_adicionales": [
+   {
+    "fuente": "eldial",
+    "fuente_nombre": "elDial.com",
+    "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/legislacion1.asp?base=99&id=38086",
+    "titulo": "Feriado judicial los días 24 y 31 de diciembre de 2026.",
+    "fecha": "2026-12-23T18:50:56+00:00"
+   }
+  ],
+  "verificacion": {
+   "citas_verificadas": 2,
+   "citas_total": 2,
+   "modo": "completo",
+   "avisos": [
+    "identificador_legal descartado: no figura en la fuente"
+   ]
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T08:01:22+00:00"
+ },
+ {
   "id": "e2483f1d923e",
   "url_hash": "e2483f1d923e5ee4feb304d5c8ce0caa4a0268380936b47b149f0fa0f7276abd",
   "fuente": "eldial",
@@ -7352,6 +9070,13 @@
     "url": "https://www.eldial.com/nuevo/nuevo_diseno/v2/fallo4.asp?base=14&id=67324",
     "titulo": "Homicidio simple cometido mediante dolo eventual, bajo la modalidad de comisión por omisión (Santa Fe / Civil)",
     "fecha": "2026-12-23T07:09:21+00:00"
+   },
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/22/actualidad-maradona-condenan-a-los-seis-profesionales-de-salud-imputados-en-la-causa-por-su-muerte/",
+    "titulo": "#Actualidad Maradona: Condenan a los seis profesionales de salud imputados en la causa por su muerte",
+    "fecha": "2026-12-22T17:10:17+00:00"
    }
   ],
   "verificacion": {
@@ -7363,7 +9088,7 @@
    ]
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-24T07:29:27+00:00"
+  "actualizado": "2026-12-30T08:01:37+00:00"
  },
  {
   "id": "eeaff41865d3",
@@ -7781,14 +9506,23 @@
   "oficial": {},
   "fecha": "2026-12-23T03:00:00+00:00",
   "ingresado": "2026-12-23T07:16:09+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/23/legislacion-arca-sustituye-el-regimen-de-intercambio-automatico-de-informacion-sobre-cuentas-financieras/",
+    "titulo": "ARCA sustituye el régimen de intercambio automático de información sobre cuentas financieras",
+    "fecha": "2026-12-23T08:00:11+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T08:00:55+00:00"
  },
  {
   "id": "8a7bb4e32024",
@@ -7840,14 +9574,23 @@
   "oficial": {},
   "fecha": "2026-12-23T03:00:00+00:00",
   "ingresado": "2026-12-23T07:15:13+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/23/legislacion-la-igj-fija-el-29-de-diciembre-de-2026-como-vencimiento-de-la-tasa-anual/",
+    "titulo": "La IGJ fija el 29 de diciembre de 2026 como vencimiento de la tasa anual",
+    "fecha": "2026-12-23T08:00:53+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T07:59:49+00:00"
  },
  {
   "id": "64cd284eb841",
@@ -7901,14 +9644,23 @@
   "oficial": {},
   "fecha": "2026-12-23T03:00:00+00:00",
   "ingresado": "2026-12-23T07:13:53+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "aldia",
+    "fuente_nombre": "Al Día Argentina (Microjuris)",
+    "url": "https://aldiaargentina.microjuris.com/2026/12/23/legislacion-el-gobierno-otorga-un-bono-extraordinario-previsional-de-hasta-70-000-que-se-pagara-en-enero-de-2027/",
+    "titulo": "El Gobierno otorga un bono extraordinario previsional de hasta $70.000 que se pagará en enero de 2027",
+    "fecha": "2026-12-23T08:00:01+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 2,
    "citas_total": 2,
    "modo": "completo",
    "avisos": []
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2026-12-30T08:01:07+00:00"
  },
  {
   "id": "1bebf7ac340f",
@@ -15555,6 +17307,13 @@
     "url": "https://www.palabrasdelderecho.com.ar/articulo/7192/Caso-CFK-la-tutela-de-la-dignidad-humana-frente-a-las-condiciones-de-detencion-",
     "titulo": "Caso CFK: la tutela de la dignidad humana frente a las condiciones de detención",
     "fecha": "2026-12-23T15:00:00+00:00"
+   },
+   {
+    "fuente": "diario_judicial",
+    "fuente_nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-105200-cuando-cumplir-las-reglas-no-alcanza-para-flexibilizarlas",
+    "titulo": "Cuando cumplir las reglas no alcanza para flexibilizarlas",
+    "fecha": "2026-12-29T18:57:26+00:00"
    }
   ],
   "verificacion": {
@@ -15566,7 +17325,7 @@
    ]
   },
   "modelo": "gemini-3.5-flash-lite",
-  "actualizado": "2026-12-23T18:56:54+00:00"
+  "actualizado": "2026-12-30T08:03:11+00:00"
  },
  {
   "id": "2cf1b41185bf",
@@ -18037,6 +19796,60 @@
   "oficial": {},
   "fecha": "2026-12-16T13:07:37+00:00",
   "ingresado": "2026-12-16T21:05:47+00:00",
+  "fuentes_adicionales": [],
+  "verificacion": {
+   "citas_verificadas": 3,
+   "citas_total": 3,
+   "modo": "completo",
+   "avisos": []
+  },
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ {
+  "id": "77ba657dd8cd",
+  "url_hash": "77ba657dd8cdb2bc0cded1455ee02e84817ac5cf7a7505430a556794e8074517",
+  "fuente": "diario_judicial",
+  "fuente_nombre": "Diario Judicial",
+  "url": "https://www.diariojudicial.com/news-105111-la-cuota-impaga-tambien-es-violencia-economica",
+  "prioridad": 60,
+  "fuente_oficial": false,
+  "dominio_publico": false,
+  "titulo": "El impago de la cuota alimentaria constituye violencia económica según el TSJ de Córdoba",
+  "titulo_original": "La cuota impaga también es violencia económica",
+  "bajada": "La Sala Penal rechazó la casación de un condenado por incumplimiento de los deberes de asistencia familiar y destacó que la falta de aportes traslada desproporcionadamente los costos de crianza a la madre.",
+  "tipo": "Fallo",
+  "materia": "Penal",
+  "instancia": "Tribunal Superior provincial",
+  "jurisdiccion": "Córdoba",
+  "tribunal": "Sala Penal del Tribunal Superior de Justicia de Córdoba",
+  "caratula": "",
+  "identificador_legal": "",
+  "id_legal_norm": null,
+  "holding": "El Tribunal Superior de Justicia confirmó la condena por incumplimiento de los deberes de asistencia familiar al determinar que el impago injustificado de la cuota alimentaria configura violencia económica contra la madre, afectando su autonomía y profundizando desigualdades al recargar sobre ella los costos de crianza.",
+  "puntos_clave": [
+   "Se confirmó la condena de seis meses de prisión en suspenso por incumplimiento de los deberes de asistencia familiar.",
+   "El tribunal concluyó que el incumplimiento no obedeció a una imposibilidad real sino a una priorización de otros intereses económicos del imputado.",
+   "Se aplicó perspectiva de género al considerar que la falta de aportes genera una doble victimización al sobrecargar económicamente a la madre cuidadora."
+  ],
+  "impacto_practico": "Permite a los operadores judiciales encuadrar el incumplimiento alimentario reiterado dentro de las formas de violencia económica amparadas por la normativa nacional e internacional de protección a la mujer.",
+  "normas_citadas": [
+   "Ley 26.485"
+  ],
+  "etiquetas": [
+   "violencia económica",
+   "cuota alimentaria",
+   "perspectiva de género",
+   "asistencia familiar"
+  ],
+  "cita_sugerida": "TSJ Córdoba, Sala Penal, 26/11/2026",
+  "alto_impacto": true,
+  "citas_textuales": [],
+  "extracto_oficial": "",
+  "oficial": {
+   "url_fallo": "https://www.diariojudicial.com/uploads/0000063463-original.pdf"
+  },
+  "fecha": "2026-12-16T12:50:03+00:00",
+  "ingresado": "2026-12-30T08:04:14+00:00",
   "fuentes_adicionales": [],
   "verificacion": {
    "citas_verificadas": 3,

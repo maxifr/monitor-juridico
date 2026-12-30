@@ -1,16 +1,4 @@
 {
- "2026-12-16": {
-  "tarea:RespuestaTriage": 3,
-  "texto": 183,
-  "gemini-3.5-flash-lite": 183,
-  "tarea:FichaCurada": 47,
-  "embedding": 43,
-  "tarea:VeredictoDuplicado": 107,
-  "error:503": 26,
-  "reintento:FichaCurada": 16,
-  "reintento:RespuestaTriage": 1,
-  "reintento:VeredictoDuplicado": 9
- },
  "2026-12-17": {
   "tarea:RespuestaTriage": 3,
   "texto": 230,
@@ -139,16 +127,28 @@
   "tarea:RespuestaTriage": 2
  },
  "2026-12-29": {
-  "tarea:RespuestaTriage": 4,
-  "texto": 261,
-  "gemini-3.5-flash-lite": 259,
-  "tarea:FichaCurada": 62,
-  "embedding": 61,
-  "tarea:VeredictoDuplicado": 165,
-  "error:503": 32,
-  "reintento:FichaCurada": 15,
+  "tarea:RespuestaTriage": 6,
+  "texto": 316,
+  "gemini-3.5-flash-lite": 314,
+  "tarea:FichaCurada": 85,
+  "embedding": 84,
+  "tarea:VeredictoDuplicado": 168,
+  "error:503": 40,
+  "reintento:FichaCurada": 22,
   "reintento:VeredictoDuplicado": 14,
   "reintento:RespuestaTriage": 1,
-  "gemini-3.1-flash-lite": 2
+  "gemini-3.1-flash-lite": 2,
+  "tarea:VeredictoGrupo": 19,
+  "reintento:VeredictoGrupo": 1
+ },
+ "2026-12-30": {
+  "tarea:VeredictoGrupo": 17,
+  "texto": 45,
+  "gemini-3.5-flash-lite": 45,
+  "tarea:VeredictoDuplicado": 5,
+  "tarea:FichaCurada": 20,
+  "error:503": 3,
+  "reintento:FichaCurada": 3,
+  "embedding": 20
  }
 }
