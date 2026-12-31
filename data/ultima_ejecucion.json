@@ -1,18 +1,18 @@
 {
- "inicio": "2026-12-31T07:54:02+00:00",
- "fin": "2026-12-31T07:58:29+00:00",
- "duracion_s": 266.7,
+ "inicio": "2026-12-31T19:40:21+00:00",
+ "fin": "2026-12-31T19:46:28+00:00",
+ "duracion_s": 367.3,
  "modelo": "gemini-3.5-flash-lite",
- "candidatos": 254,
- "ya_vistos": 146,
- "prefiltrados": 95,
+ "candidatos": 273,
+ "ya_vistos": 255,
+ "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 1,
- "curados": 12,
+ "descartados_triage": 3,
+ "curados": 15,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 12,
- "fusionados": 0,
+ "publicados": 14,
+ "fusionados": 1,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -28,7 +28,7 @@
   },
   "bora": {
    "candidatos": 100,
-   "nuevos": 5,
+   "nuevos": 0,
    "ok": true
   },
   "saij": {
@@ -65,14 +65,13 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 0,
-   "nuevos": 0,
-   "ok": false,
-   "error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
+   "candidatos": 19,
+   "nuevos": 4,
+   "ok": true
   },
   "pensamiento_penal": {
    "candidatos": 10,
-   "nuevos": 2,
+   "nuevos": 0,
    "ok": true
   },
   "aldia": {
@@ -82,7 +81,7 @@
   },
   "diario_judicial": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 11,
    "ok": true
   },
   "eldial": {
@@ -92,28 +91,29 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 6,
+   "nuevos": 3,
    "ok": true
   }
  },
  "errores": [
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
-  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
-  "palabras_derecho: ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
+  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
  ],
  "nuevas": [
-  "0a1c855774ea",
-  "4215e9bda20a",
-  "f2d7d9f6b88a",
-  "27be37c3274f",
-  "f47d44017562",
-  "56aefd894ca5",
-  "af4e3e2cad41",
-  "277c3f0a8ec0",
-  "811ce7de455c",
-  "397265e9f6b3",
-  "b681495f1ca2",
-  "bbe16d003d70"
+  "94ab4d07b055",
+  "11ed3799c868",
+  "4fc5c143a34e",
+  "cae0674763af",
+  "cda289f62fc5",
+  "fe887d35419a",
+  "961f7b4b0e87",
+  "a9ea21eb69e6",
+  "f50ed5a1d5fc",
+  "b608766afb87",
+  "5bc1de73459f",
+  "0e9f3436927d",
+  "62d85001355f",
+  "fdba68e2bd3d"
  ]
 }
