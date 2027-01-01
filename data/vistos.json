@@ -19195,5 +19195,29 @@
   "fecha": "2026-12-31T19:46:28+00:00",
   "novedad": "81f98b920994",
   "fuente": "infobae"
+ },
+ "be5ff6cde8c4f4eaf29ba3e847fccab6264bea2bdefffb7ab2035b24066b9901": {
+  "estado": "fusionado",
+  "fecha": "2027-01-01T08:06:21+00:00",
+  "novedad": "76417943751a",
+  "fuente": "infobae"
+ },
+ "3a18cb08d6c07aefd605fcb7dbaef28c69a2b197c50d04f6b0ed43eb91e00413": {
+  "estado": "publicado",
+  "fecha": "2027-01-01T08:06:34+00:00",
+  "novedad": "3a18cb08d6c0",
+  "fuente": "infobae"
+ },
+ "550fa4c5148b2fdf428e7dbb804795ff53facb4f0757059c996ef553b0b53a94": {
+  "estado": "publicado",
+  "fecha": "2027-01-01T08:06:49+00:00",
+  "novedad": "550fa4c5148b",
+  "fuente": "infobae"
+ },
+ "bb3d2fc3c0c42adbdbcfe4f8c5cacd20d42648421fddb70a009f2bac00e1f0ca": {
+  "estado": "publicado",
+  "fecha": "2027-01-01T08:07:04+00:00",
+  "novedad": "bb3d2fc3c0c4",
+  "fuente": "infobae"
  }
 }
