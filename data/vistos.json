@@ -19219,5 +19219,46 @@
   "fecha": "2027-01-01T08:07:04+00:00",
   "novedad": "bb3d2fc3c0c4",
   "fuente": "infobae"
+ },
+ "893d652434ecac201a1c5c4d4494070e52c5cc9d0cadfbb70a746bae67683374": {
+  "estado": "descartado_triage",
+  "fecha": "2027-01-02T07:41:58+00:00",
+  "fuente": "infobae"
+ },
+ "ed45d1980ddc38e2ea781fb701b622a0bc512907798b0d4d9a3d7dd8b206b1ae": {
+  "estado": "publicado",
+  "fecha": "2027-01-02T07:42:13+00:00",
+  "novedad": "ed45d1980ddc",
+  "fuente": "infobae"
+ },
+ "c21283b6b483f11a411d2fba1bafa11bf996d359d57a0f48806115ebc8784491": {
+  "estado": "publicado",
+  "fecha": "2027-01-02T07:42:28+00:00",
+  "novedad": "c21283b6b483",
+  "fuente": "infobae"
+ },
+ "b0053fc2c8bf8e5267518efb86fd287207f1884681fd0e1e0166146e8a0a8b69": {
+  "estado": "publicado",
+  "fecha": "2027-01-02T07:42:43+00:00",
+  "novedad": "b0053fc2c8bf",
+  "fuente": "infobae"
+ },
+ "e7571646697e3a78fca8606b1bc71cd032f9727d771463c70e53a41a01692144": {
+  "estado": "fusionado",
+  "fecha": "2027-01-02T07:43:05+00:00",
+  "novedad": "b681495f1ca2",
+  "fuente": "infobae"
+ },
+ "85f863d81433653d805408230a5efdb4a535a70d32c36d1043a1160313322916": {
+  "estado": "publicado",
+  "fecha": "2027-01-02T07:43:20+00:00",
+  "novedad": "85f863d81433",
+  "fuente": "infobae"
+ },
+ "83abb2c6fec6eb46ce0265c38938e26fbf34e8640e99cda8de59c7773f25d8b2": {
+  "estado": "publicado",
+  "fecha": "2027-01-02T07:43:35+00:00",
+  "novedad": "83abb2c6fec6",
+  "fuente": "infobae"
  }
 }

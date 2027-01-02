@@ -1,18 +1,18 @@
 {
- "inicio": "2027-01-01T19:37:27+00:00",
- "fin": "2027-01-01T19:37:57+00:00",
- "duracion_s": 30.7,
- "modelo": "",
- "candidatos": 273,
- "ya_vistos": 273,
+ "inicio": "2027-01-02T07:41:24+00:00",
+ "fin": "2027-01-02T07:43:35+00:00",
+ "duracion_s": 131.5,
+ "modelo": "gemini-3.5-flash-lite",
+ "candidatos": 254,
+ "ya_vistos": 247,
  "prefiltrados": 0,
  "antiguos": 0,
- "descartados_triage": 0,
- "curados": 0,
+ "descartados_triage": 1,
+ "curados": 6,
  "descartados_ia": 0,
  "cuarentena": 0,
- "publicados": 0,
- "fusionados": 0,
+ "publicados": 5,
+ "fusionados": 1,
  "pendientes": 0,
  "sin_cuota": false,
  "por_fuente": {
@@ -65,9 +65,10 @@
    "ok": true
   },
   "palabras_derecho": {
-   "candidatos": 19,
+   "candidatos": 0,
    "nuevos": 0,
-   "ok": true
+   "ok": false,
+   "error": "ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
   },
   "pensamiento_penal": {
    "candidatos": 10,
@@ -91,14 +92,21 @@
   },
   "infobae": {
    "candidatos": 20,
-   "nuevos": 0,
+   "nuevos": 7,
    "ok": true
   }
  },
  "errores": [
   "saij: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
   "saij_tdf: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/busqueda",
-  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/"
+  "saij_boletin: ErrorHTTP: HTTP 403 en https://www.saij.gob.ar/boletin-saij/",
+  "palabras_derecho: ErrorHTTP: HTTP 403 en https://www.palabrasdelderecho.com.ar/"
  ],
- "nuevas": []
+ "nuevas": [
+  "ed45d1980ddc",
+  "c21283b6b483",
+  "b0053fc2c8bf",
+  "85f863d81433",
+  "83abb2c6fec6"
+ ]
 }

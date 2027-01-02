@@ -818,7 +818,15 @@
   "oficial": {},
   "fecha": "2026-12-31T05:03:42+00:00",
   "ingresado": "2026-12-31T07:58:11+00:00",
-  "fuentes_adicionales": [],
+  "fuentes_adicionales": [
+   {
+    "fuente": "infobae",
+    "fuente_nombre": "Infobae Judiciales",
+    "url": "https://www.infobae.com/judiciales/2027/01/02/rafecas-aparto-a-peritos-de-la-afa-en-la-causa-por-presunto-lavado-vinculada-a-la-mansion-de-pilar-y-ordeno-acelerar-un-estudio-contable/",
+    "titulo": "Rafecas apartó a peritos de la AFA en la causa por presunto lavado vinculada a la mansión de Pilar y ordenó acelerar un estudio contable",
+    "fecha": "2027-01-02T05:19:55+00:00"
+   }
+  ],
   "verificacion": {
    "citas_verificadas": 3,
    "citas_total": 3,
@@ -827,7 +835,8 @@
     "caratula descartado: no figura en la fuente"
    ]
   },
-  "modelo": "gemini-3.5-flash-lite"
+  "modelo": "gemini-3.5-flash-lite",
+  "actualizado": "2027-01-02T07:43:05+00:00"
  },
  {
   "id": "f2d7d9f6b88a",
